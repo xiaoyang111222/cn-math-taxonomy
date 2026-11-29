@@ -1,11 +1,11 @@
 # -*- coding: utf-8 -*-
-"""初中英语「N年级X册 待核」65 点的两类标记。
+"""初中英语「旧版课时」65 点的两类标记（2026-11-29 前挂「N年级X册 待核」）。
 
 catalog_status 沿用道法已经使用的字段名，取值是另一对，不能和道法混用：
 
 - body_checked_no_lesson：已核教材但未找到对应课业。已有该书点的正文、
   Reading Plus 或语法附录页码/课文，足以说明在已核范围内未见可改挂的课业。
-  章节仍是「N年级X册 待核」。
+  章节已于 2026-11-29 改挂「N年级X册 旧版课时 <修订前单元名>」，跨课综合题挂「旧版课时 综合复习」，见 OLD_LESSON 与 chapter_for。
 - evidence_insufficient：证据仍不足。只核过目录、只有概括句、只看了少数页面，
   或记录对不上该点。不够支持上一类时用这个值。
 
@@ -715,6 +715,7 @@ def attach_pending(topic, spec):
             )
         if topic.get("name") != rec["name"] or spec.get("name") != rec["name"]:
             raise SystemExit("待核点名与规格不一致：%s" % spec["key"])
+        topic["chapter"] = chapter_for(rec["id"])
         topic["catalog_status"] = rec["catalog_status"]
         topic["catalog_note"] = rec["catalog_note"]
         return topic
@@ -750,6 +751,82 @@ def _volume(tid):
     raise SystemExit("未分册：%s" % tid)
 
 
+# 2026-11-29 处置：65 点单独立「旧版课时」类目。chapter = 「<册> 旧版课时 <修订前单元名>」，
+# 跨课综合题用「综合复习」。旧版单元名来自 2026-11-29 逐点判定（每点 4 道题对照修订前目录）。
+OLD_LESSON = {
+    'cne_j053': 'How do you get to school?',
+    'cne_j054': 'How do you get to school?',
+    'cne_j055': 'How do you get to school?',
+    'cne_j056': 'How do you get to school?',
+    'cne_j097': 'What did you do last weekend?',
+    'cne_j113': "What's the best movie theater?",
+    'cne_j115': "What's the best movie theater?",
+    'cne_j116': "What's the best movie theater?",
+    'cne_j117': 'Do you want to watch a game show?',
+    'cne_j119': 'Do you want to watch a game show?',
+    'cne_j120': 'Do you want to watch a game show?',
+    'cne_j133': 'Can you come to my party?',
+    'cne_j134': 'Can you come to my party?',
+    'cne_j135': 'Can you come to my party?',
+    'cne_j136': 'Can you come to my party?',
+    'cne_j138': "If you go to the party, you'll have a great time!",
+    'cne_j141': "If you go to the party, you'll have a great time!",
+    'cne_j156': "Why don't you talk to your parents?",
+    'cne_j157': "Why don't you talk to your parents?",
+    'cne_j172': '综合复习',
+    'cne_j178': 'Have you ever been to a museum?',
+    'cne_j180': 'Have you ever been to a museum?',
+    'cne_j181': 'Have you ever been to a museum?',
+    'cne_j182': 'Have you ever been to a museum?',
+    'cne_j183': "I've had this bike for three years.",
+    'cne_j185': "I've had this bike for three years.",
+    'cne_j186': "I've had this bike for three years.",
+    'cne_j188': 'How can we become good learners?',
+    'cne_j191': 'I think that mooncakes are delicious!',
+    'cne_j194': 'I think that mooncakes are delicious!',
+    'cne_j195': 'I think that mooncakes are delicious!',
+    'cne_j196': 'Could you please tell me where the restrooms are?',
+    'cne_j198': 'Could you please tell me where the restrooms are?',
+    'cne_j199': 'Could you please tell me where the restrooms are?',
+    'cne_j201': 'I used to be afraid of the dark.',
+    'cne_j204': 'What are the shirts made of?',
+    'cne_j206': 'What are the shirts made of?',
+    'cne_j207': 'What are the shirts made of?',
+    'cne_j212': 'Teenagers should be allowed to choose their own clothes.',
+    'cne_j213': 'Teenagers should be allowed to choose their own clothes.',
+    'cne_j214': 'Teenagers should be allowed to choose their own clothes.',
+    'cne_j215': 'Teenagers should be allowed to choose their own clothes.',
+    'cne_j216': 'It must belong to Carla.',
+    'cne_j217': 'It must belong to Carla.',
+    'cne_j218': 'It must belong to Carla.',
+    'cne_j219': 'It must belong to Carla.',
+    'cne_j225': "You're supposed to shake hands.",
+    'cne_j228': 'Sad movies make me cry.',
+    'cne_j229': 'Sad movies make me cry.',
+    'cne_j230': 'Sad movies make me cry.',
+    'cne_j231': 'Sad movies make me cry.',
+    'cne_j232': 'Life is full of the unexpected.',
+    'cne_j233': 'Life is full of the unexpected.',
+    'cne_j234': 'Life is full of the unexpected.',
+    'cne_j235': 'Life is full of the unexpected.',
+    'cne_j236': "We're trying to save the earth!",
+    'cne_j237': '综合复习',
+    'cne_j238': "We're trying to save the earth!",
+    'cne_j239': "We're trying to save the earth!",
+    'cne_j240': '综合复习',
+    'cne_j241': 'I remember meeting all of you in Grade 7.',
+    'cne_j242': 'I remember meeting all of you in Grade 7.',
+    'cne_j243': '综合复习',
+    'cne_j244': 'I remember meeting all of you in Grade 7.',
+    'cne_j245': '综合复习',
+}
+
+
+def chapter_for(tid):
+    """这 65 点现在的章节字符串，与 data/topics.json 保持一致。"""
+    return "%s 旧版课时 %s" % (_volume(tid), OLD_LESSON[tid])
+
+
 def count_by_volume():
     volumes = ["七年级上册", "七年级下册", "八年级上册", "八年级下册", "九年级上册"]
     out = {v: {BODY_CHECKED_NO_LESSON: 0, EVIDENCE_INSUFFICIENT: 0} for v in volumes}
@@ -764,7 +841,7 @@ def render_doc():
     a = lines.append
     a("# 初中英语待核点分类（2026-11-12）")
     a("")
-    a("65 个仍挂「N年级X册 待核」的初中英语知识点，按核对记录分成两类。")
+    a("65 个初中英语知识点，按核对记录分成两类。章节已于 2026-11-29 改挂「N年级X册 旧版课时 <修订前单元名>」，跨课综合题挂「旧版课时 综合复习」。")
     a("不删点，不改稳定 id、点名、题目、先修、学期、unit 90 和章节字符串，也不改挂到已确认单元。")
     a("2026-11-12 续核把八上 10 个点从证据不足改为已核未见对应课业；近义句和偶发句不改挂。")
     a("同日续核再把九上 33 个点改为已核未见对应课业。65 点现全部是这一类，证据不足为 0。")
@@ -781,8 +858,8 @@ def render_doc():
     a("| `evidence_insufficient` | 证据仍不足 |")
     a("")
     a("`catalog_note` 是一句可追溯的理由。证据路径写在下面各表，不进前台。")
-    a("explore 仍按 `chapter` 字符串分组；diagnose 的 `parseChapter` 仍把「N年级X册 待核」解析为未挂到具体单元。")
-    a("本批不改界面。前台仍只显示「待核」，不显示这两类的新分组。")
+    a("explore 按 `chapter` 字符串分组，这 65 点自成「旧版课时」组；diagnose 的 `parseChapter` 仍把它们解析为未挂到新版具体单元。")
+    a("这两类标记仍不进前台；前台只显示「旧版课时」章节名。")
     a("")
     a("## 计数")
     a("")

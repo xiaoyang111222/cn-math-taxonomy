@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""初中英语 65 个待核点的两类标记：数据、规格和文档一致，且不改挂、不改题。"""
+"""初中英语 65 个旧版课时点的两类标记：数据、规格和文档一致，且不改挂新版、不改题。"""
 import hashlib
 import json
 import os
@@ -27,7 +27,7 @@ BUILD_PATH = os.path.join(ROOT, "scripts", "enj_build.py")
 # 不含 catalog_status / catalog_note。只改这两项取值时 CORE_SHA 不变。
 QUESTION_SHA = "775f38979fc05bc292fc13872ced180aa24c5056dc8351414105be2b9c8761ad"
 EDGE_SHA = "7974e573d6e169951d1bc87666236bebd683e3f11048176cddbbede427b28c66"
-CORE_SHA = "c9b08b8b71d43e49a3d6a4f3b374466bcb23c05453251de7cd62ccf05702e962"
+CORE_SHA = "60cf8e9c46575bc66ea64d9892d01e3e36e706fc8044af764fb46954bafc76b4"
 MORALITY_SHA = "8b377550178306ebd1883671a85939c30ff9ae8a19f3952ad0b418fd0863d870"
 
 # 2026-11-12 从证据不足改为已核未见课业的八上 10 点、九上 33 点。
@@ -53,11 +53,11 @@ BODY_CHECKED_KEPT = (
 )
 
 VOL_CHAPTER = {
-    "七年级上册": (7, "上", "七年级上册 待核"),
-    "七年级下册": (7, "下", "七年级下册 待核"),
-    "八年级上册": (8, "上", "八年级上册 待核"),
-    "八年级下册": (8, "下", "八年级下册 待核"),
-    "九年级上册": (9, "上", "九年级上册 待核"),
+    "七年级上册": (7, "上"),
+    "七年级下册": (7, "下"),
+    "八年级上册": (8, "上"),
+    "八年级下册": (8, "下"),
+    "九年级上册": (9, "上"),
 }
 
 
@@ -135,11 +135,11 @@ def test_data_marks_match_spec_and_leave_mounts():
     for tid, rec in sorted(P.BY_ID.items()):
         topic = by_id[tid]
         vol = P._volume(tid)
-        grade, semester, chapter = VOL_CHAPTER[vol]
+        grade, semester = VOL_CHAPTER[vol]
         assert topic["name"] == rec["name"]
         assert topic["grade"] == grade
         assert topic["semester"] == semester
-        assert topic["chapter"] == chapter
+        assert topic["chapter"] == P.chapter_for(tid)
         assert topic["catalog_status"] == rec["catalog_status"]
         assert topic["catalog_note"] == rec["catalog_note"]
         assert topic["catalog_status"] not in P.MORALITY_STATUS
@@ -162,7 +162,7 @@ def test_data_marks_match_spec_and_leave_mounts():
     assert extra == []
     pending = [
         t["id"] for t in topics
-        if str(t.get("id", "")).startswith("cne_j") and str(t.get("chapter", "")).endswith(" 待核")
+        if str(t.get("id", "")).startswith("cne_j") and " 旧版课时 " in str(t.get("chapter", ""))
     ]
     assert set(pending) == set(P.BY_ID)
 
