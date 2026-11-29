@@ -27618,12 +27618,6 @@
     "reason": "按教科版科学的常见教学顺序，先学「植物的变化」，再学「校园里的植物」。"
   },
   {
-    "topicId": "cns_p008",
-    "prerequisiteId": "cns_p006",
-    "strength": "soft",
-    "reason": "按教科版科学的常见教学顺序，先学「校园里的植物」，再学「我们的身体」。"
-  },
-  {
     "topicId": "cns_p009",
     "prerequisiteId": "cns_p008",
     "strength": "soft",
@@ -27652,12 +27646,6 @@
     "prerequisiteId": "cns_p013",
     "strength": "soft",
     "reason": "按教科版科学的常见教学顺序，先学「观察与比较」，再学「做个「时间胶囊」」。"
-  },
-  {
-    "topicId": "cns_p016",
-    "prerequisiteId": "cns_p014",
-    "strength": "soft",
-    "reason": "按教科版科学的常见教学顺序，先学「做个「时间胶囊」」，再学「观察物体的特征」。"
   },
   {
     "topicId": "cns_p017",
@@ -27690,12 +27678,6 @@
     "reason": "按教科版科学的常见教学顺序，先学「哪个流动得快」，再学「它们去哪里了」。"
   },
   {
-    "topicId": "cns_p024",
-    "prerequisiteId": "cns_p022",
-    "strength": "soft",
-    "reason": "按教科版科学的常见教学顺序，先学「它们去哪里了」，再学「我们周围的动物」。"
-  },
-  {
     "topicId": "cns_p025",
     "prerequisiteId": "cns_p024",
     "strength": "soft",
@@ -27726,12 +27708,6 @@
     "reason": "按教科版科学的常见教学顺序，先学「它们吃什么」，再学「动物联欢会」。"
   },
   {
-    "topicId": "cns_p031",
-    "prerequisiteId": "cns_p030",
-    "strength": "soft",
-    "reason": "按教科版科学的常见教学顺序，先学「动物联欢会」，再学「动物的「家」」。"
-  },
-  {
     "topicId": "cns_p032",
     "prerequisiteId": "cns_p031",
     "strength": "soft",
@@ -27748,12 +27724,6 @@
     "prerequisiteId": "cns_p033",
     "strength": "soft",
     "reason": "按教科版科学的常见教学顺序，先学「家里的物品」，再学「设计小房子」。"
-  },
-  {
-    "topicId": "cns_p038",
-    "prerequisiteId": "cns_p036",
-    "strength": "soft",
-    "reason": "按教科版科学的常见教学顺序，先学「「小房子」展示会」，再学「地球家园有什么」。"
   },
   {
     "topicId": "cns_p039",
@@ -27792,12 +27762,6 @@
     "reason": "按教科版科学的常见教学顺序，先学「太阳与白天」，再学「夜晚的月亮」。"
   },
   {
-    "topicId": "cns_p046",
-    "prerequisiteId": "cns_p044",
-    "strength": "soft",
-    "reason": "按教科版科学的常见教学顺序，先学「夜晚的月亮」，再学「恐龙的故事」。"
-  },
-  {
     "topicId": "cns_p047",
     "prerequisiteId": "cns_p046",
     "strength": "soft",
@@ -27828,12 +27792,6 @@
     "reason": "按教科版科学的常见教学顺序，先学「制作恐龙模型」，再学「我们的恐龙公园」。"
   },
   {
-    "topicId": "cns_p054",
-    "prerequisiteId": "cns_p052",
-    "strength": "soft",
-    "reason": "按教科版科学的常见教学顺序，先学「我们的恐龙公园」，再学「磁铁能吸引什么」。"
-  },
-  {
     "topicId": "cns_p059",
     "prerequisiteId": "cns_p055",
     "strength": "soft",
@@ -27844,12 +27802,6 @@
     "prerequisiteId": "cns_p059",
     "strength": "soft",
     "reason": "按教科版科学的常见教学顺序，先学「让小车动起来」，再学「隔物吸铁」。"
-  },
-  {
-    "topicId": "cns_p061",
-    "prerequisiteId": "cns_p223",
-    "strength": "soft",
-    "reason": "按教科版科学的常见教学顺序，先学「我们来钓鱼」，再学「我们关心天气」。"
   },
   {
     "topicId": "cns_p062",
@@ -27888,12 +27840,6 @@
     "reason": "按教科版科学的常见教学顺序，先学「天气预报」，再学「天气的影响」。"
   },
   {
-    "topicId": "cns_p067",
-    "prerequisiteId": "cns_p261",
-    "strength": "soft",
-    "reason": "按教科版科学的常见教学顺序，先学「天气的影响」，再学「水到哪里去了」。"
-  },
-  {
     "topicId": "cns_p070",
     "prerequisiteId": "cns_p068",
     "strength": "soft",
@@ -27916,12 +27862,6 @@
     "prerequisiteId": "cns_p074",
     "strength": "soft",
     "reason": "按教科版科学的常见教学顺序，先学「加快溶解」，再学「用水分离」。"
-  },
-  {
-    "topicId": "cns_p076",
-    "prerequisiteId": "cns_p075",
-    "strength": "soft",
-    "reason": "按教科版科学的常见教学顺序，先学「用水分离」，再学「运动和位置」。"
   },
   {
     "topicId": "cns_p077",
@@ -27960,12 +27900,6 @@
     "reason": "按教科版科学的常见教学顺序，先学「设计和制作“过山车”」，再学「测试“过山车”」。"
   },
   {
-    "topicId": "cns_p082",
-    "prerequisiteId": "cns_p263",
-    "strength": "soft",
-    "reason": "按教科版科学的常见教学顺序，先学「测试“过山车”」，再学「根据太阳辨别方向」。"
-  },
-  {
     "topicId": "cns_p083",
     "prerequisiteId": "cns_p082",
     "strength": "soft",
@@ -27996,12 +27930,6 @@
     "reason": "按教科版科学的常见教学顺序，先学「制作指南针」，再学「用指南针“寻宝”」。"
   },
   {
-    "topicId": "cns_p087",
-    "prerequisiteId": "cns_p266",
-    "strength": "soft",
-    "reason": "按教科版科学的常见教学顺序，先学「用指南针“寻宝”」，再学「不同种类的动物」。"
-  },
-  {
     "topicId": "cns_p088",
     "prerequisiteId": "cns_p087",
     "strength": "soft",
@@ -28024,12 +27952,6 @@
     "prerequisiteId": "cns_p267",
     "strength": "soft",
     "reason": "按教科版科学的常见教学顺序，先学「蚕变了新模样」，再学「茧中钻出了蚕蛾」。"
-  },
-  {
-    "topicId": "cns_p093",
-    "prerequisiteId": "cns_p092",
-    "strength": "soft",
-    "reason": "按教科版科学的常见教学顺序，先学「动物的生命周期」，再学「地球是我们的家园」。"
   },
   {
     "topicId": "cns_p094",
@@ -28074,12 +27996,6 @@
     "reason": "按教科版科学的常见教学顺序，先学「地球的「兄弟姐妹」」，再学「制作地球科普海报」。"
   },
   {
-    "topicId": "cns_p100",
-    "prerequisiteId": "cns_p099",
-    "strength": "soft",
-    "reason": "按教科版科学的常见教学顺序，先学「制作地球科普海报」，再学「感受空气」。"
-  },
-  {
     "topicId": "cns_p101",
     "prerequisiteId": "cns_p100",
     "strength": "soft",
@@ -28108,12 +28024,6 @@
     "prerequisiteId": "cns_p106",
     "strength": "soft",
     "reason": "按教科版科学的常见教学顺序，先学「风的成因」，再学「自制打气筒」。"
-  },
-  {
-    "topicId": "cns_p107",
-    "prerequisiteId": "cns_p224",
-    "strength": "soft",
-    "reason": "按教科版科学的常见教学顺序，先学「自制打气筒」，再学「我们的呼吸与消化」。"
   },
   {
     "topicId": "cns_p108",
@@ -28152,12 +28062,6 @@
     "reason": "按教科版科学的常见教学顺序，先学「食物在身体里的旅行」，再学「呵护我们的器官」。"
   },
   {
-    "topicId": "cns_p114",
-    "prerequisiteId": "cns_p113",
-    "strength": "soft",
-    "reason": "按教科版科学的常见教学顺序，先学「呵护我们的器官」，再学「声音是怎样产生的」。"
-  },
-  {
     "topicId": "cns_p116",
     "prerequisiteId": "cns_p115",
     "strength": "soft",
@@ -28186,12 +28090,6 @@
     "prerequisiteId": "cns_p118",
     "strength": "soft",
     "reason": "按教科版科学的常见教学顺序，先学「声音的传播」，再学「保护听力」。"
-  },
-  {
-    "topicId": "cns_p120",
-    "prerequisiteId": "cns_p119",
-    "strength": "soft",
-    "reason": "按教科版科学的常见教学顺序，先学「保护听力」，再学「种子里孕育着新生命」。"
   },
   {
     "topicId": "cns_p228",
@@ -28230,12 +28128,6 @@
     "reason": "按教科版科学的常见教学顺序，先学「种子的传播」，再学「凤仙花的一生」。"
   },
   {
-    "topicId": "cns_p127",
-    "prerequisiteId": "cns_p126",
-    "strength": "soft",
-    "reason": "按教科版科学的常见教学顺序，先学「凤仙花的一生」，再学「电和我们的生活」。"
-  },
-  {
     "topicId": "cns_p128",
     "prerequisiteId": "cns_p127",
     "strength": "soft",
@@ -28252,12 +28144,6 @@
     "prerequisiteId": "cns_p131",
     "strength": "soft",
     "reason": "按教科版科学的常见教学顺序，先学「导体和绝缘体」，再学「电路中的开关」。"
-  },
-  {
-    "topicId": "cns_p231",
-    "prerequisiteId": "cns_p230",
-    "strength": "soft",
-    "reason": "按教科版科学的常见教学顺序，先学「模拟安装照明电路」，再学「岩石与土壤的故事」。"
   },
   {
     "topicId": "cns_p133",
@@ -28284,12 +28170,6 @@
     "reason": "按教科版科学的常见教学顺序，先学「比较不同的土壤」，再学「岩石、土壤和我们」。"
   },
   {
-    "topicId": "cns_p138",
-    "prerequisiteId": "cns_p233",
-    "strength": "soft",
-    "reason": "按教科版科学的常见教学顺序，先学「岩石、土壤和我们」，再学「研究放大镜」。"
-  },
-  {
     "topicId": "cns_p139",
     "prerequisiteId": "cns_p138",
     "strength": "soft",
@@ -28306,12 +28186,6 @@
     "prerequisiteId": "cns_p142",
     "strength": "soft",
     "reason": "按教科版科学的常见教学顺序，先学「观察水中的微小生物」，再学「微生物与人类」。"
-  },
-  {
-    "topicId": "cns_p144",
-    "prerequisiteId": "cns_p143",
-    "strength": "soft",
-    "reason": "按教科版科学的常见教学顺序，先学「微生物与人类」，再学「各种各样的工具」。"
   },
   {
     "topicId": "cns_p235",
@@ -28344,22 +28218,10 @@
     "reason": "按教科版科学的常见教学顺序，先学「给小车安装方向盘」，再学「社会发展与工具和技术」。"
   },
   {
-    "topicId": "cns_p150",
-    "prerequisiteId": "cns_p149",
-    "strength": "soft",
-    "reason": "按教科版科学的常见教学顺序，先学「社会发展与工具和技术」，再学「拆解我的小车模型」。"
-  },
-  {
     "topicId": "cns_p152",
     "prerequisiteId": "cns_p151",
     "strength": "soft",
     "reason": "按教科版科学的常见教学顺序，先学「用重物驱动小车」，再学「用弹力驱动小车」。"
-  },
-  {
-    "topicId": "cns_p156",
-    "prerequisiteId": "cns_p236",
-    "strength": "soft",
-    "reason": "按教科版科学的常见教学顺序，先学「评价「月球小车」」，再学「地球的表面」。"
   },
   {
     "topicId": "cns_p158",
@@ -28384,12 +28246,6 @@
     "prerequisiteId": "cns_p161",
     "strength": "soft",
     "reason": "按教科版科学的常见教学顺序，先学「水对地表的作用」，再学「风对地表的作用」。"
-  },
-  {
-    "topicId": "cns_p162",
-    "prerequisiteId": "cns_p237",
-    "strength": "soft",
-    "reason": "按教科版科学的常见教学顺序，先学「风对地表的作用」，再学「种子发芽实验」。"
   },
   {
     "topicId": "cns_p163",
@@ -28422,22 +28278,10 @@
     "reason": "按教科版科学的常见教学顺序，先学「当环境改变了」，再学「食物链和食物网」。"
   },
   {
-    "topicId": "cns_p169",
-    "prerequisiteId": "cns_p168",
-    "strength": "soft",
-    "reason": "按教科版科学的常见教学顺序，先学「设计和制作生态瓶」，再学「船的历史」。"
-  },
-  {
     "topicId": "cns_p173",
     "prerequisiteId": "cns_p172",
     "strength": "soft",
     "reason": "按教科版科学的常见教学顺序，先学「增加船的载重量」，再学「给船装上动力」。"
-  },
-  {
-    "topicId": "cns_p175",
-    "prerequisiteId": "cns_p238",
-    "strength": "soft",
-    "reason": "按教科版科学的常见教学顺序，先学「制作与测试我们的小船」，再学「地球——宇宙的奇迹」。"
   },
   {
     "topicId": "cns_p176",
@@ -28476,12 +28320,6 @@
     "reason": "按教科版科学的常见教学顺序，先学「让资源再生」，再学「分析一个实际的环境问题」。"
   },
   {
-    "topicId": "cns_p180",
-    "prerequisiteId": "cns_p240",
-    "strength": "soft",
-    "reason": "按教科版科学的常见教学顺序，先学「分析一个实际的环境问题」，再学「温度与水的变化」。"
-  },
-  {
     "topicId": "cns_p181",
     "prerequisiteId": "cns_p180",
     "strength": "soft",
@@ -28504,12 +28342,6 @@
     "prerequisiteId": "cns_p184",
     "strength": "soft",
     "reason": "按教科版科学的常见教学顺序，先学「热在水中的传递」，再学「哪个传热快」。"
-  },
-  {
-    "topicId": "cns_p186",
-    "prerequisiteId": "cns_p241",
-    "strength": "soft",
-    "reason": "按教科版科学的常见教学顺序，先学「做个保温杯」，再学「生长发育的信息」。"
   },
   {
     "topicId": "cns_p187",
@@ -28548,12 +28380,6 @@
     "reason": "按教科版科学的常见教学顺序，先学「管理我们的情绪」，再学「制订健康生活计划」。"
   },
   {
-    "topicId": "cns_p191",
-    "prerequisiteId": "cns_p190",
-    "strength": "soft",
-    "reason": "按教科版科学的常见教学顺序，先学「制订健康生活计划」，再学「怎样能看到物体」。"
-  },
-  {
     "topicId": "cns_p194",
     "prerequisiteId": "cns_p193",
     "strength": "soft",
@@ -28566,12 +28392,6 @@
     "reason": "按教科版科学的常见教学顺序，先学「制作潜望镜」，再学「制造彩虹」。"
   },
   {
-    "topicId": "cns_p197",
-    "prerequisiteId": "cns_p196",
-    "strength": "soft",
-    "reason": "按教科版科学的常见教学顺序，先学「制造彩虹」，再学「利用地球模型来研究」。"
-  },
-  {
     "topicId": "cns_p245",
     "prerequisiteId": "cns_p198",
     "strength": "soft",
@@ -28582,12 +28402,6 @@
     "prerequisiteId": "cns_p199",
     "strength": "soft",
     "reason": "按教科版科学的常见教学顺序，先学「哪里先迎来黎明」，再学「影长的四季变化」。"
-  },
-  {
-    "topicId": "cns_p202",
-    "prerequisiteId": "cns_p246",
-    "strength": "soft",
-    "reason": "按教科版科学的常见教学顺序，先学「四季变化」，再学「时间在流逝」。"
   },
   {
     "topicId": "cns_p203",
@@ -28620,12 +28434,6 @@
     "reason": "按教科版科学的常见教学顺序，先学「制作钟摆」，再学「时间与变化」。"
   },
   {
-    "topicId": "cns_p206",
-    "prerequisiteId": "cns_p205",
-    "strength": "soft",
-    "reason": "按教科版科学的常见教学顺序，先学「时间与变化」，再学「了解我们的住房」。"
-  },
-  {
     "topicId": "cns_p207",
     "prerequisiteId": "cns_p206",
     "strength": "soft",
@@ -28636,12 +28444,6 @@
     "prerequisiteId": "cns_p207",
     "strength": "soft",
     "reason": "按教科版科学的常见教学顺序，先学「认识工程」，再学「建造塔台」。"
-  },
-  {
-    "topicId": "cns_p210",
-    "prerequisiteId": "cns_p252",
-    "strength": "soft",
-    "reason": "按教科版科学的常见教学顺序，先学「评估改进塔台模型」，再学「校园生物大搜索」。"
   },
   {
     "topicId": "cns_p253",
@@ -28680,12 +28482,6 @@
     "reason": "按教科版科学的常见教学顺序，先学「古代生物的多样性」，再学「保护生物多样性」。"
   },
   {
-    "topicId": "cns_p215",
-    "prerequisiteId": "cns_p254",
-    "strength": "soft",
-    "reason": "按教科版科学的常见教学顺序，先学「保护生物多样性」，再学「太阳系大家庭」。"
-  },
-  {
     "topicId": "cns_p255",
     "prerequisiteId": "cns_p215",
     "strength": "soft",
@@ -28720,12 +28516,6 @@
     "prerequisiteId": "cns_p218",
     "strength": "soft",
     "reason": "按教科版科学的常见教学顺序，先学「浩瀚的宇宙」，再学「探索宇宙」。"
-  },
-  {
-    "topicId": "cns_p219",
-    "prerequisiteId": "cns_p257",
-    "strength": "soft",
-    "reason": "按教科版科学的常见教学顺序，先学「探索宇宙」，再学「厨房里的物质与变化」。"
   },
   {
     "topicId": "cns_p221",
