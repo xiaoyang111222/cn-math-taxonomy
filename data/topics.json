@@ -1,5 +1,59 @@
 [
   {
+    "id": "cnm_p015",
+    "name": "上下前后左右",
+    "domain": "综合与实践",
+    "grade": 1,
+    "semester": "上",
+    "chapter": "一年级上册 综合与实践 数学游戏",
+    "type": "application",
+    "description": "会用上、下、前、后、左、右描述物体的相对位置。",
+    "mastery_criteria": [
+      "能用上下前后左右说出物体在哪里",
+      "知道换一个观察的人，左右可能不一样"
+    ],
+    "diagnostic_question": {
+      "question": "面向黑板站好，你正对着的那一边叫什么？",
+      "answer": "前面"
+    },
+    "external": false,
+    "standards": [
+      {
+        "id": "cms-2022:1.IP.04",
+        "confidence": "exact"
+      }
+    ]
+  },
+  {
+    "id": "cnm_p022",
+    "name": "找一找、分一分",
+    "domain": "综合与实践",
+    "grade": 1,
+    "semester": "上",
+    "chapter": "一年级上册 综合与实践 数学游戏",
+    "type": "modeling",
+    "description": "能在校园、操场等地方找一找、数一数，用数介绍身边的事物，并按一种标准把物品分成两类。",
+    "mastery_criteria": [
+      "能用数说出身边事物的个数",
+      "能说出自己分类用的标准"
+    ],
+    "diagnostic_question": {
+      "question": "分类要先定标准。把铅笔按颜色分开，要先确定什么？",
+      "answer": "分类标准"
+    },
+    "external": false,
+    "standards": [
+      {
+        "id": "cms-2022:1.IP.01",
+        "confidence": "exact"
+      },
+      {
+        "id": "cms-2022:1.SP.01",
+        "confidence": "exact"
+      }
+    ]
+  },
+  {
     "id": "cnm_p001",
     "name": "1到5各数的认识",
     "domain": "数与代数",
@@ -363,31 +417,6 @@
     ]
   },
   {
-    "id": "cnm_p015",
-    "name": "上下前后左右",
-    "domain": "综合与实践",
-    "grade": 1,
-    "semester": "上",
-    "chapter": "一年级上册 综合与实践 数学游戏",
-    "type": "application",
-    "description": "会用上、下、前、后、左、右描述物体的相对位置。",
-    "mastery_criteria": [
-      "能用上下前后左右说出物体在哪里",
-      "知道换一个观察的人，左右可能不一样"
-    ],
-    "diagnostic_question": {
-      "question": "面向黑板站好，你正对着的那一边叫什么？",
-      "answer": "前面"
-    },
-    "external": false,
-    "standards": [
-      {
-        "id": "cms-2022:1.IP.04",
-        "confidence": "exact"
-      }
-    ]
-  },
-  {
     "id": "cnm_p016",
     "name": "11～20各数的认识",
     "domain": "数与代数",
@@ -537,35 +566,6 @@
       },
       {
         "id": "cms-2022:1.NA.07",
-        "confidence": "exact"
-      }
-    ]
-  },
-  {
-    "id": "cnm_p022",
-    "name": "找一找、分一分",
-    "domain": "综合与实践",
-    "grade": 1,
-    "semester": "上",
-    "chapter": "一年级上册 综合与实践 数学游戏",
-    "type": "modeling",
-    "description": "能在校园、操场等地方找一找、数一数，用数介绍身边的事物，并按一种标准把物品分成两类。",
-    "mastery_criteria": [
-      "能用数说出身边事物的个数",
-      "能说出自己分类用的标准"
-    ],
-    "diagnostic_question": {
-      "question": "分类要先定标准。把铅笔按颜色分开，要先确定什么？",
-      "answer": "分类标准"
-    },
-    "external": false,
-    "standards": [
-      {
-        "id": "cms-2022:1.IP.01",
-        "confidence": "exact"
-      },
-      {
-        "id": "cms-2022:1.SP.01",
         "confidence": "exact"
       }
     ]
@@ -1779,31 +1779,6 @@
       }
     ],
     "external": false
-  },
-  {
-    "id": "cnm_p060",
-    "name": "简单的变化规律",
-    "domain": "数与代数",
-    "grade": 2,
-    "semester": "下",
-    "chapter": "二年级下册 第5单元 复习与关联",
-    "type": "reasoning",
-    "description": "能发现一列数每次增加或减少相同的数，并写出后面的数。暂挂「复习与关联·应用提升」，新版目录未单列变化规律，待核。",
-    "mastery_criteria": [
-      "能说出规律是每次加几或减几",
-      "能按规律写出下一个数"
-    ],
-    "diagnostic_question": {
-      "question": "一列数 2，5，8。每次增加的一样多，8 的后面是多少？",
-      "answer": "11"
-    },
-    "external": false,
-    "standards": [
-      {
-        "id": "cms-2022:1.NA.08",
-        "confidence": "exact"
-      }
-    ]
   },
   {
     "id": "cnm_p221",
@@ -7054,6 +7029,31 @@
     ]
   },
   {
+    "id": "cnm_p060",
+    "name": "简单的变化规律",
+    "domain": "数与代数",
+    "grade": 2,
+    "semester": "下",
+    "chapter": "二年级下册 第5单元 复习与关联",
+    "type": "reasoning",
+    "description": "能发现一列数每次增加或减少相同的数，并写出后面的数。暂挂「复习与关联·应用提升」，新版目录未单列变化规律，待核。",
+    "mastery_criteria": [
+      "能说出规律是每次加几或减几",
+      "能按规律写出下一个数"
+    ],
+    "diagnostic_question": {
+      "question": "一列数 2，5，8。每次增加的一样多，8 的后面是多少？",
+      "answer": "11"
+    },
+    "external": false,
+    "standards": [
+      {
+        "id": "cms-2022:1.NA.08",
+        "confidence": "exact"
+      }
+    ]
+  },
+  {
     "id": "cnm_p273",
     "name": "我的时间小书",
     "domain": "综合与实践",
@@ -7462,7 +7462,7 @@
     "domain": "数与代数",
     "grade": 1,
     "semester": "下",
-    "chapter": "一年级下册 第7单元 数学广场",
+    "chapter": "一年级下册 综合与实践 数学广场",
     "type": "reasoning",
     "description": "数墙里上面一块的数等于下面相邻两块的数之和，能在 20 以内据此求出未知的一块。",
     "mastery_criteria": [
@@ -7513,7 +7513,7 @@
     "domain": "数与代数",
     "grade": 1,
     "semester": "上",
-    "chapter": "一年级上册 第6单元 20 以内数的加减法（一）",
+    "chapter": "一年级上册 综合与实践 20 以内数的加减法",
     "type": "reasoning",
     "description": "把 20 以内的进位加法整理成加法表，发现一个加数加 1、得数也加 1 等规律，并能借助加减互逆整理出相应的减法算式。",
     "mastery_criteria": [
@@ -7591,7 +7591,7 @@
     "domain": "数与代数",
     "grade": 2,
     "semester": "上",
-    "chapter": "二年级上册 第6单元 数学广场",
+    "chapter": "二年级上册 综合与实践 数学广场",
     "type": "reasoning",
     "description": "知道三阶幻方每行、每列、每条对角线上三个数的和都相等，能根据已知数填出空格。",
     "mastery_criteria": [
@@ -70695,7 +70695,7 @@
     "domain": "中国古代史",
     "grade": 7,
     "semester": "上",
-    "chapter": "七年级上册 第4单元 三国两晋南北朝时期：孕育统一和民族交融",
+    "chapter": "七年级上册 第4单元 三国两晋南北朝时期：政权分立与民族交融",
     "type": "conceptual",
     "description": "知道官渡之战、赤壁之战和三国建立。",
     "mastery_criteria": [
@@ -70722,7 +70722,7 @@
     "domain": "中国古代史",
     "grade": 7,
     "semester": "上",
-    "chapter": "七年级上册 第4单元 三国两晋南北朝时期：孕育统一和民族交融",
+    "chapter": "七年级上册 第4单元 三国两晋南北朝时期：政权分立与民族交融",
     "type": "reasoning",
     "description": "知道西晋统一、灭亡和北方各族内迁。",
     "mastery_criteria": [
@@ -70749,7 +70749,7 @@
     "domain": "中国古代史",
     "grade": 7,
     "semester": "上",
-    "chapter": "七年级上册 第4单元 三国两晋南北朝时期：孕育统一和民族交融",
+    "chapter": "七年级上册 第4单元 三国两晋南北朝时期：政权分立与民族交融",
     "type": "conceptual",
     "description": "知道东晋建立和江南地区的开发。",
     "mastery_criteria": [
@@ -70776,7 +70776,7 @@
     "domain": "中国古代史",
     "grade": 7,
     "semester": "上",
-    "chapter": "七年级上册 第4单元 三国两晋南北朝时期：孕育统一和民族交融",
+    "chapter": "七年级上册 第4单元 三国两晋南北朝时期：政权分立与民族交融",
     "type": "reasoning",
     "description": "知道北魏统一北方和孝文帝改革。",
     "mastery_criteria": [
@@ -70803,7 +70803,7 @@
     "domain": "中国古代史",
     "grade": 7,
     "semester": "上",
-    "chapter": "七年级上册 第4单元 三国两晋南北朝时期：孕育统一和民族交融",
+    "chapter": "七年级上册 第4单元 三国两晋南北朝时期：政权分立与民族交融",
     "type": "conceptual",
     "description": "知道祖冲之、贾思勰和这一时期的书法艺术。",
     "mastery_criteria": [
@@ -70830,7 +70830,7 @@
     "domain": "中国古代史",
     "grade": 7,
     "semester": "上",
-    "chapter": "七年级上册 第4单元 三国两晋南北朝时期：孕育统一和民族交融",
+    "chapter": "七年级上册 第4单元 三国两晋南北朝时期：政权分立与民族交融",
     "type": "application",
     "description": "知道用考古材料认识中华文明起源的方法。",
     "mastery_criteria": [
