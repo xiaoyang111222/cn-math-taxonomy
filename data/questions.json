@@ -423813,5 +423813,125 @@
     "answer": "1/2",
     "explanation": "建系后 A1B=(0，2，−2)、B1C=(−2，0，−2)，数量积是 4，两个向量的模都是根号 8、乘积是 8，所以夹角的余弦值是 1/2。",
     "verify": "Fraction(abs(0*0+2*0+(-2)*(-2)), 2*2+2*2)"
+  },
+  {
+    "difficulty": "basic",
+    "type": "numeric",
+    "prompt": "9 加 5 等于多少？",
+    "answer": "14",
+    "explanation": "用凑十法：9 和 1 凑成 10，5 分成 1 和 4，10 + 4 = 14。",
+    "verify": "9+5",
+    "id": "cnm_p296_q1",
+    "topicId": "cnm_p296"
+  },
+  {
+    "difficulty": "basic",
+    "type": "numeric",
+    "prompt": "19 的前一个数是多少？",
+    "answer": "18",
+    "explanation": "从 19 往前数一个数是 18。",
+    "verify": "19-1",
+    "id": "cnm_p296_q2",
+    "topicId": "cnm_p296"
+  },
+  {
+    "difficulty": "standard",
+    "type": "numeric",
+    "prompt": "小明有 8 支铅笔，妈妈又买来 7 支，现在一共有多少支？",
+    "answer": "15",
+    "explanation": "求一共有多少，用加法：8 + 7 = 15（支）。",
+    "verify": "8+7",
+    "id": "cnm_p296_q3",
+    "topicId": "cnm_p296"
+  },
+  {
+    "difficulty": "challenge",
+    "type": "numeric",
+    "prompt": "盒子里有 6 个红球、8 个黄球，又放进去 5 个红球。现在红球有多少个？",
+    "answer": "11",
+    "explanation": "只问红球：原来 6 个，又放进 5 个，6 + 5 = 11（个）；黄球有 8 个是多余信息。",
+    "verify": "6+5",
+    "id": "cnm_p296_q4",
+    "topicId": "cnm_p296"
+  },
+  {
+    "difficulty": "basic",
+    "type": "numeric",
+    "prompt": "45 + 28 等于多少？",
+    "answer": "73",
+    "explanation": "笔算时相同数位对齐：个位 5 + 8 = 13，写 3 向十位进 1；十位 4 + 2 + 1 = 7。结果是 73。",
+    "verify": "45+28",
+    "id": "cnm_p297_q1",
+    "topicId": "cnm_p297"
+  },
+  {
+    "difficulty": "basic",
+    "type": "numeric",
+    "prompt": "比 54 多 9 的数是多少？",
+    "answer": "63",
+    "explanation": "求比一个数多几的数，用加法：54 + 9 = 63。",
+    "verify": "54+9",
+    "id": "cnm_p297_q2",
+    "topicId": "cnm_p297"
+  },
+  {
+    "difficulty": "standard",
+    "type": "numeric",
+    "prompt": "书架上原来有 82 本书，借出去 37 本，还剩多少本？",
+    "answer": "45",
+    "explanation": "求还剩多少，用减法：82 - 37 = 45（本）。",
+    "verify": "82-37",
+    "id": "cnm_p297_q3",
+    "topicId": "cnm_p297"
+  },
+  {
+    "difficulty": "challenge",
+    "type": "numeric",
+    "prompt": "小明有 50 元，买文具花了 28 元，买零食花了 15 元。还剩多少元？",
+    "answer": "7",
+    "explanation": "可以连减：50 - 28 - 15 = 7（元）；也可以先算一共花了 28 + 15 = 43 元，再用 50 - 43 = 7 元。",
+    "verify": "50-28-15",
+    "id": "cnm_p297_q4",
+    "topicId": "cnm_p297"
+  },
+  {
+    "difficulty": "basic",
+    "type": "numeric",
+    "prompt": "7 乘 8 等于多少？",
+    "answer": "56",
+    "explanation": "用乘法口诀「七八五十六」，7 × 8 = 56。",
+    "verify": "7*8",
+    "id": "cnm_p298_q1",
+    "topicId": "cnm_p298"
+  },
+  {
+    "difficulty": "basic",
+    "type": "numeric",
+    "prompt": "把 36 个桃子平均分给 4 只小猴，每只小猴分到几个？",
+    "answer": "9",
+    "explanation": "平均分用除法：36 除以 4 等于 9，用口诀「四九三十六」。每只小猴分到 9 个。",
+    "verify": "36//4",
+    "id": "cnm_p298_q2",
+    "topicId": "cnm_p298"
+  },
+  {
+    "difficulty": "standard",
+    "type": "numeric",
+    "prompt": "一盒巧克力有 6 块，9 盒一共有多少块？",
+    "answer": "54",
+    "explanation": "求 9 个 6 是多少，用乘法：6 × 9 = 54（块）。",
+    "verify": "6*9",
+    "id": "cnm_p298_q3",
+    "topicId": "cnm_p298"
+  },
+  {
+    "difficulty": "challenge",
+    "type": "numeric",
+    "prompt": "老师有 45 支铅笔，平均分给 5 个小组后，还想再买一些，使每个小组能分到 10 支。还需要买多少支？",
+    "answer": "5",
+    "explanation": "每个小组要 10 支，5 个小组共需要 5 × 10 = 50（支）；已有 45 支，还需要买 50 - 45 = 5（支）。",
+    "verify": "5*10-45",
+    "id": "cnm_p298_q4",
+    "topicId": "cnm_p298"
   }
 ]

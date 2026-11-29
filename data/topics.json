@@ -7560,6 +7560,35 @@
     ]
   },
   {
+    "id": "cnm_p297",
+    "name": "100 以内加、减法综合运用",
+    "domain": "数与代数",
+    "grade": 1,
+    "semester": "下",
+    "chapter": "一年级下册 第7单元 复习与关联",
+    "type": "application",
+    "description": "把一年级下册学过的 100 以内数的认识、笔算加、减法和数量间的加减关系串起来综合运用，能完成两步计算的实际问题。新版教材以「复习与关联」收尾，本点为全册综合点。",
+    "mastery_criteria": [
+      "能正确笔算 100 以内的加法和减法",
+      "能解决两步计算的实际问题"
+    ],
+    "diagnostic_question": {
+      "question": "45 + 28 等于多少？",
+      "answer": "73"
+    },
+    "external": false,
+    "standards": [
+      {
+        "id": "cms-2022:1.NA.04",
+        "confidence": "exact"
+      },
+      {
+        "id": "cms-2022:1.NA.07",
+        "confidence": "exact"
+      }
+    ]
+  },
+  {
     "id": "cnm_p292",
     "name": "20以内数的顺序",
     "domain": "数与代数",
@@ -7586,6 +7615,35 @@
     ]
   },
   {
+    "id": "cnm_p296",
+    "name": "20 以内进位加法综合运用",
+    "domain": "数与代数",
+    "grade": 1,
+    "semester": "上",
+    "chapter": "一年级上册 第6单元 复习与关联",
+    "type": "application",
+    "description": "把一年级上册学过的 11～20 的认识和 20 以内进位加法串起来综合运用：会算、会比较数的顺序、能从题目里选出有用的信息解决问题。新版教材以「复习与关联」收尾，本点为全册综合点。",
+    "mastery_criteria": [
+      "能熟练计算 20 以内进位加法",
+      "能选出有用的信息解决实际问题"
+    ],
+    "diagnostic_question": {
+      "question": "9 加 5 等于多少？",
+      "answer": "14"
+    },
+    "external": false,
+    "standards": [
+      {
+        "id": "cms-2022:1.NA.04",
+        "confidence": "exact"
+      },
+      {
+        "id": "cms-2022:1.NA.07",
+        "confidence": "exact"
+      }
+    ]
+  },
+  {
     "id": "cnm_p293",
     "name": "幻方",
     "domain": "数与代数",
@@ -7608,6 +7666,35 @@
         "id": "cms-2022:1.NA.06",
         "confidence": "inferred",
         "note": "数学广场的游戏载体，课标无专门条款；幻方靠加减运算与推理，取运算能力和推理意识一条。"
+      }
+    ]
+  },
+  {
+    "id": "cnm_p298",
+    "name": "表内乘、除法综合运用",
+    "domain": "数与代数",
+    "grade": 2,
+    "semester": "上",
+    "chapter": "二年级上册 第6单元 复习与关联",
+    "type": "application",
+    "description": "把二年级上册学过的表内乘法和表内除法串起来综合运用：会用乘法口诀求积、求商，能解决连续两问和需要先规划总量的问题。新版教材以「复习与关联」收尾，本点为全册综合点。",
+    "mastery_criteria": [
+      "能熟练用乘法口诀求积、求商",
+      "能综合运用乘除法解决实际问题"
+    ],
+    "diagnostic_question": {
+      "question": "7 乘 8 等于多少？",
+      "answer": "56"
+    },
+    "external": false,
+    "standards": [
+      {
+        "id": "cms-2022:1.NA.05",
+        "confidence": "exact"
+      },
+      {
+        "id": "cms-2022:1.NA.07",
+        "confidence": "exact"
       }
     ]
   },

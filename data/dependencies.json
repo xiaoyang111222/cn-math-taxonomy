@@ -39988,5 +39988,41 @@
     "prerequisiteId": "cnz_h152",
     "strength": "soft",
     "reason": "按统编版高中思想政治选择性必修3《逻辑与思维》的教学顺序，先学「逆向思维」，再学「超前思维」。"
+  },
+  {
+    "topicId": "cnm_p296",
+    "prerequisiteId": "cnm_p251",
+    "strength": "hard",
+    "reason": "学习「20 以内进位加法综合运用」需要先掌握「5、4、3、2加几」。"
+  },
+  {
+    "topicId": "cnm_p296",
+    "prerequisiteId": "cnm_p252",
+    "strength": "hard",
+    "reason": "学习「20 以内进位加法综合运用」需要先掌握「逆向用加法解决问题」。"
+  },
+  {
+    "topicId": "cnm_p297",
+    "prerequisiteId": "cnm_p034",
+    "strength": "hard",
+    "reason": "学习「100 以内加、减法综合运用」需要先掌握「笔算减法」。"
+  },
+  {
+    "topicId": "cnm_p297",
+    "prerequisiteId": "cnm_p218",
+    "strength": "hard",
+    "reason": "学习「100 以内加、减法综合运用」需要先掌握「求比一个数多（少）几的数」。"
+  },
+  {
+    "topicId": "cnm_p298",
+    "prerequisiteId": "cnm_p044",
+    "strength": "hard",
+    "reason": "学习「表内乘、除法综合运用」需要先掌握「用7～9的乘法口诀求商」。"
+  },
+  {
+    "topicId": "cnm_p298",
+    "prerequisiteId": "cnm_p268",
+    "strength": "hard",
+    "reason": "学习「表内乘、除法综合运用」需要先掌握「解决连续两问的问题」。"
   }
 ]
