@@ -35,6 +35,9 @@ jobs:
       - name: 题库答案核验
         run: python3 scripts/verify_questions.py --report /tmp/cn-math-taxonomy-verification-report.json
 
+      - name: 文档数字一致性检查
+        run: python3 scripts/check_doc_numbers.py
+
       - name: 题目示意图检查
         run: python3 scripts/check_figures.py
 
