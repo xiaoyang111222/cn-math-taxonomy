@@ -1,0 +1,37 @@
+.hero {
+  margin: 8px 0 24px;
+}
+.hero h1 {
+  font-size: clamp(28px, 4vw, 40px);
+  margin: 0 0 8px;
+  letter-spacing: -0.02em;
+}
+.hero p { margin: 0; max-width: 52rem; }
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin: 20px 0;
+}
+.steps .card strong { display: block; margin-bottom: 4px; color: var(--primary-dark); }
+@media (max-width: 800px) { .steps { grid-template-columns: 1fr; } }
+
+.stat-card .num {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--primary-dark);
+}
+.stat-card .lbl { color: var(--muted); font-size: 13px; }
+
+.cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 20px 0 28px;
+}
+
+.section-title {
+  margin: 28px 0 12px;
+  font-size: 18px;
+}

@@ -8,7 +8,8 @@
     "test": "tests"
   },
   "scripts": {
-    "test": "node scripts/run-tests.js"
+    "test": "node scripts/run-tests.js",
+    "site": "node scripts/serve-site.js"
   },
   "repository": {
     "type": "git",

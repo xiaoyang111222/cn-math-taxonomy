@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#2a9d8f" />
+  <title>知识图谱 · 中小学·高中知识图谱</title>
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="stylesheet" href="/assets/css/theme.css" />
+  <link rel="stylesheet" href="/assets/css/explore.css" />
+</head>
+<body>
+  <button class="btn secondary drawer-toggle" id="toggleSide" type="button">目录</button>
+  <div class="explore-layout" id="layout">
+    <aside class="explore-side" id="side">
+      <div class="side-pad">
+        <div class="filters">
+          <input class="input" id="search" placeholder="搜索知识点 / 章节 / id" />
+          <div class="chip-row" id="stages"></div>
+          <select id="gradeSel" class="input"><option value="">全部年级</option></select>
+          <select id="domainSel" class="input"><option value="">全部领域</option></select>
+        </div>
+        <div class="topic-tree" id="tree"></div>
+      </div>
+    </aside>
+    <section class="graph-panel">
+      <div class="graph-toolbar">
+        <label class="muted">向上
+          <select id="upLayers">
+            <option value="1">1 层</option>
+            <option value="2" selected>2 层</option>
+            <option value="3">3 层</option>
+            <option value="all">全部祖先</option>
+          </select>
+        </label>
+        <button class="btn secondary" type="button" id="fitBtn" style="min-height:36px;padding:6px 10px">适配画面</button>
+        <button class="btn secondary" type="button" id="expandAll" style="min-height:36px;padding:6px 10px;display:none">展开全部</button>
+        <div class="legend">
+          <span><i class="primary"></i>小学</span>
+          <span><i class="junior"></i>初中</span>
+          <span><i class="senior"></i>高中</span>
+          <span class="hard">硬先修</span>
+          <span class="soft">软先修</span>
+        </div>
+      </div>
+      <div id="cy"></div>
+    </section>
+    <aside class="detail-panel" id="detail">
+      <p class="muted">选一个知识点后，这里只画它附近的先修，以及后面一层会用到它的知识点。</p>
+    </aside>
+  </div>
+  <script src="/assets/vendor/cytoscape.min.js"></script>
+  <script src="/assets/vendor/dagre.min.js"></script>
+  <script src="/assets/vendor/cytoscape-dagre.js"></script>
+  <script src="/assets/js/subjects.js"></script>
+  <script src="/assets/js/storage.js"></script>
+  <script src="/assets/js/data-loader.js"></script>
+  <script src="/assets/js/graph.js"></script>
+  <script src="/assets/js/nav.js"></script>
+  <script src="/assets/js/explore.js"></script>
+</body>
+</html>
