@@ -6,9 +6,47 @@
     return getComputedStyle(document.documentElement).getPropertyValue('--stage-senior').trim() || '#c44569';
   }
 
-  function shortLabel(name) {
-    const s = String(name || '');
-    return s.length > 10 ? s.slice(0, 10) + '…' : s;
+  /** 按显示宽度估算，裁成最多 2 行，保证落在节点块内 */
+  function shortLabel(name, maxWidthPx, maxLines) {
+    maxWidthPx = maxWidthPx || 90;
+    maxLines = maxLines || 2;
+    const s = String(name || '').trim();
+    if (!s) return '';
+    const canvas = shortLabel._c || (shortLabel._c = document.createElement('canvas'));
+    const ctx = canvas.getContext('2d');
+    ctx.font = '600 10px "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif';
+    const ell = '…';
+    const ellW = ctx.measureText(ell).width;
+
+    function fitLine(str, withEllipsis) {
+      let out = '';
+      for (let i = 0; i < str.length; i++) {
+        const trial = out + str[i];
+        const limit = withEllipsis && i < str.length - 1 ? maxWidthPx - ellW : maxWidthPx;
+        if (ctx.measureText(trial).width > limit) break;
+        out = trial;
+      }
+      if (withEllipsis && out.length < str.length) out += ell;
+      return out;
+    }
+
+    if (ctx.measureText(s).width <= maxWidthPx) return s;
+
+    const lines = [];
+    let rest = s;
+    for (let line = 0; line < maxLines && rest; line++) {
+      const last = line === maxLines - 1;
+      if (!last && ctx.measureText(rest).width <= maxWidthPx) {
+        lines.push(rest);
+        rest = '';
+        break;
+      }
+      const piece = fitLine(rest, last);
+      if (!piece) break;
+      lines.push(piece);
+      rest = rest.slice(piece.replace(/…$/, '').length);
+    }
+    return lines.join('\n');
   }
 
   function createGraph(container, opts) {
@@ -17,6 +55,12 @@
     if (typeof dagre !== 'undefined' && typeof cytoscapeDagre !== 'undefined') {
       cytoscape.use(cytoscapeDagre);
     }
+
+    // 节点固定宽高；标签按更保守的内宽裁剪，避免中文/加粗时溢出色块
+    const NODE_W = 120;
+    const NODE_H = 52;
+    const TEXT_MAX = 100;
+    const LABEL_W = 78;
 
     const cy = cytoscape({
       container,
@@ -27,12 +71,18 @@
             label: 'data(label)',
             'text-valign': 'center',
             'text-halign': 'center',
-            'font-size': 11,
+            'font-size': 10,
+            'font-family': 'Segoe UI, PingFang SC, Microsoft YaHei, sans-serif',
+            'font-weight': 500,
             color: '#fff',
             'text-wrap': 'wrap',
-            'text-max-width': 88,
-            width: 96,
-            height: 36,
+            'text-max-width': LABEL_W,
+            'text-overflow': 'ellipsis',
+            'line-height': 1.15,
+            'text-margin-y': 0,
+            'text-outline-width': 0,
+            width: NODE_W,
+            height: NODE_H,
             'background-color': 'data(color)',
             'border-width': 2,
             'border-color': '#ffffffaa',
@@ -42,9 +92,9 @@
         {
           selector: 'node[?current]',
           style: {
-            'border-width': 4,
+            'border-width': 3,
             'border-color': '#111',
-            'font-weight': 'bold',
+            'font-weight': 600,
           },
         },
         {
@@ -87,7 +137,7 @@
         elements.push({
           data: {
             id: t.id,
-            label: shortLabel(t.name),
+            label: shortLabel(t.name, LABEL_W, 2),
             full: t.name,
             color: stageColor(t, subjectId),
             current: t.id === currentId,
@@ -111,9 +161,9 @@
       const layout = cy.layout({
         name: typeof cytoscapeDagre !== 'undefined' ? 'dagre' : 'breadthfirst',
         rankDir: 'TB',
-        nodeSep: 28,
+        nodeSep: 36,
         edgeSep: 16,
-        rankSep: 48,
+        rankSep: 56,
         animate: false,
         fit: true,
         padding: 24,

@@ -60,6 +60,9 @@
   z-index: 2;
   left: 12px;
   top: 12px;
+  right: 12px;
+  max-width: calc(100% - 24px);
+  box-sizing: border-box;
   display: flex;
   flex-wrap: wrap;
   gap: 6px;
@@ -68,8 +71,13 @@
   border: 1px solid var(--line);
   border-radius: 12px;
   padding: 6px;
+  overflow: hidden;
 }
-.graph-toolbar .legend { margin-left: 6px; }
+.graph-toolbar .legend {
+  margin-left: 6px;
+  flex: 1 1 auto;
+  min-width: 0;
+}
 
 .detail-panel { padding: 14px; }
 .detail-panel h2 { margin: 0 0 8px; font-size: 20px; }

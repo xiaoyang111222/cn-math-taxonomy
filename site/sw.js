@@ -1,5 +1,5 @@
 /* 基础 PWA：缓存站点壳；大数据 JSON 按需网络优先 */
-const CACHE = 'kg-shell-v1';
+const CACHE = 'kg-shell-v2';
 const SHELL = [
   '/',
   '/index.html',
