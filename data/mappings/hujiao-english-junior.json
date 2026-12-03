@@ -1,0 +1,803 @@
+{
+  "version": "hujiao",
+  "subject": "english",
+  "stage": "junior",
+  "label": "牛津上海版（五•四学制，上海教育出版社）英语 · 初中",
+  "status": "draft",
+  "source": "对照依据：国家中小学智慧教育平台五四学制英语七册的 Contents 页图，2026-12-03 抄录。平台书名是沪教版，主编束定芳，出版者上海教育出版社。维护方确认这套就是牛津上海版（五•四学制）。六年级上册 060066ae-cd3b-d133-02c2-e34685671790，六年级下册 ec3945f9-9e54-f3f1-471c-45d9675fa73b，七年级上册 9dafb61c-5293-2faf-f0a1-59e20b43eaed，七年级下册 5f72a1e5-6754-7c81-9759-b7f310b16263，八年级上册 dbfcba4a-fe4e-1693-0c18-cabaccfe81cb，八年级下册 a5e66ba2-d435-9e52-1dc4-0034467293d2，九年级上册 1dcc5207-c993-09a4-09a8-079686747f38。九年级下册未上架。unit、chapter 抄自 Contents。宾语从句三分、现在完成时与过去时的对照、不定式、unless、something/anything，核对过语法附录页图。目录对不上的不写入。status 为 draft。",
+  "contributor": "自研（官方目录2026-12-03）",
+  "note": "grade 是教材年级 6–9。term 1 是上册，2 是下册。unit 用 Contents 上的 Unit 标题或 Starter、Literature corner。chapter 用对得上的栏目名或语法名，英文照目录。人教版 chapter 里的七至九年级不按年级数字挪到上海册次。九下未上架的内容不写入 entries。",
+  "entries": {
+    "cne_j001": {
+      "grade": 8,
+      "term": 1,
+      "unit": "Unit 1 Water",
+      "chapter": "Pronunciation: Word stress",
+      "note": "本课语音是单词重音。复合词重音、派生词重音在后面的册。"
+    },
+    "cne_j002": {
+      "grade": 8,
+      "term": 2,
+      "unit": "Unit 1 Art and artists",
+      "chapter": "Pronunciation: Intonation of questions: Yes/No, Wh-, Alternative questions",
+      "note": "语音附录写明陈述句用降调、一般疑问句用升调、特殊疑问句用降调。"
+    },
+    "cne_j005": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Starter",
+      "chapter": "Introducing myself",
+      "note": "衔接单元第一节是自我介绍。"
+    },
+    "cne_j006": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Starter",
+      "chapter": "Four students' self-introductions",
+      "note": "四位同学的自我介绍。"
+    },
+    "cne_j007": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 2 Family ties",
+      "chapter": "Family members",
+      "note": "家庭成员。"
+    },
+    "cne_j008": {
+      "grade": 6,
+      "term": 2,
+      "unit": "Unit 1 Everyone is different",
+      "chapter": "Demonstrative pronouns",
+      "note": "写在 Grammar file 的 Unit 1 栏。本单元 Grammar in use 是 will。"
+    },
+    "cne_j011": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 2 Family ties",
+      "chapter": "Family members",
+      "note": "口语材料还有家庭相册和 Describing people。"
+    },
+    "cne_j013": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Starter",
+      "chapter": "A conversation: Things in my schoolbag",
+      "note": "谈话标题是书包里的物品。"
+    },
+    "cne_j014": {
+      "grade": 7,
+      "term": 1,
+      "unit": "Unit 3 Jobs",
+      "chapter": "Possessive adjectives, possessive pronouns and possessive nouns",
+      "note": "本点是形容词性物主代词。同一栏还有名词性物主代词和名词所有格。"
+    },
+    "cne_j019": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Starter",
+      "chapter": "Prepositions of place",
+      "note": "写在 Grammar basics 一栏里。"
+    },
+    "cne_j022": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 4 Sports",
+      "chapter": "Sports activities",
+      "note": "目录是体育运动，没有单列球类。"
+    },
+    "cne_j027": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 3 Food",
+      "chapter": "Food groups",
+      "note": "食物分组。"
+    },
+    "cne_j028": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 3 Food",
+      "chapter": "Countable and uncountable nouns",
+      "note": "Grammar in use 是可数与不可数名词。"
+    },
+    "cne_j030": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 3 Food",
+      "chapter": "Healthy food choices",
+      "note": "口语节是健康食物的选择。"
+    },
+    "cne_j031": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 3 Food",
+      "chapter": "An introduction: Food Guide Pagoda",
+      "note": "介绍膳食宝塔。"
+    },
+    "cne_j040": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 1 School life",
+      "chapter": "School subjects",
+      "note": "学科。"
+    },
+    "cne_j041": {
+      "grade": 8,
+      "term": 1,
+      "unit": "Unit 5 Teamwork",
+      "chapter": "Adverbial clauses of reason",
+      "note": "语法附录的连接词有 because、since、as、now that。"
+    },
+    "cne_j042": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 1 School life",
+      "chapter": "School subjects",
+      "note": "大问题是 What do you like most about school?"
+    },
+    "cne_j045": {
+      "grade": 6,
+      "term": 2,
+      "unit": "Unit 5 Green neighbourhood",
+      "chapter": "Modal verbs: can, may and should",
+      "note": "本点是 can。Grammar file 还把 could、must 写在一起。"
+    },
+    "cne_j047": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 1 School life",
+      "chapter": "School club posters",
+      "note": "学校俱乐部海报。"
+    },
+    "cne_j048": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 1 School life",
+      "chapter": "A school day",
+      "note": "篇目是学校的一天。"
+    },
+    "cne_j049": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Starter",
+      "chapter": "Time expressions",
+      "note": "写在 Grammar basics 一栏里。"
+    },
+    "cne_j050": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 4 Sports",
+      "chapter": "Adverbs of frequency",
+      "note": "写在 Grammar file 的 Unit 4 栏。本单元 Grammar in use 是疑问词 what、who。"
+    },
+    "cne_j051": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 1 School life",
+      "chapter": "Online posts: What is your school day like?",
+      "note": "帖子问学校的一天是什么样。"
+    },
+    "cne_j052": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 1 School life",
+      "chapter": "A school day",
+      "note": "阅读篇目是 A school day。"
+    },
+    "cne_j053": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 6 Travelling around China",
+      "chapter": "Ways of travelling",
+      "note": "出行方式。"
+    },
+    "cne_j056": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Literature corner",
+      "chapter": "Ways to Come to School",
+      "note": "文学角的诗，题目是上学的方式。"
+    },
+    "cne_j057": {
+      "grade": 6,
+      "term": 2,
+      "unit": "Unit 2 Rules around us",
+      "chapter": "Rules in different places",
+      "note": "含实验室规则和学校活动须知，没有单独的校规词表。"
+    },
+    "cne_j058": {
+      "grade": 6,
+      "term": 2,
+      "unit": "Unit 2 Rules around us",
+      "chapter": "The imperative",
+      "note": "Grammar in use 是祈使句。"
+    },
+    "cne_j060": {
+      "grade": 6,
+      "term": 2,
+      "unit": "Unit 2 Rules around us",
+      "chapter": "A conversation: Talking about rules in the lab",
+      "note": "口语是谈实验室规则。"
+    },
+    "cne_j061": {
+      "grade": 6,
+      "term": 2,
+      "unit": "Unit 2 Rules around us",
+      "chapter": "A display board: Lab rules",
+      "note": "读的是实验室规则，不是校规全文。"
+    },
+    "cne_j062": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 5 Animals and us",
+      "chapter": "Amazing animals",
+      "note": "动物。"
+    },
+    "cne_j065": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 5 Animals and us",
+      "chapter": "Amazing animals",
+      "note": "听力和问答是农场动物。"
+    },
+    "cne_j066": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 5 Animals and us",
+      "chapter": "My favourite animal",
+      "note": "写作是最喜欢的动物。"
+    },
+    "cne_j068": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 2 Family ties",
+      "chapter": "Present continuous",
+      "note": "Grammar in use 是现在进行时。"
+    },
+    "cne_j071": {
+      "grade": 6,
+      "term": 2,
+      "unit": "Unit 4 Weather and our lives",
+      "chapter": "Weather reports",
+      "note": "天气预报。"
+    },
+    "cne_j072": {
+      "grade": 8,
+      "term": 2,
+      "unit": "Unit 2 Great inventions and discoveries",
+      "chapter": "Exclamations",
+      "note": "Grammar in use 是感叹句。"
+    },
+    "cne_j073": {
+      "grade": 6,
+      "term": 2,
+      "unit": "Unit 4 Weather and our lives",
+      "chapter": "Weather reports",
+      "note": "听力是天气预报。口语节是季节活动。"
+    },
+    "cne_j074": {
+      "grade": 6,
+      "term": 2,
+      "unit": "Unit 4 Weather and our lives",
+      "chapter": "A weather report",
+      "note": "一篇天气预报。"
+    },
+    "cne_j076": {
+      "grade": 6,
+      "term": 2,
+      "unit": "Unit 6 Famous people in history",
+      "chapter": "There + be",
+      "note": "Grammar in use 是 There + be。"
+    },
+    "cne_j079": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 2 Family ties",
+      "chapter": "A conversation: Describing people",
+      "note": "目录是描述人，本点是外貌。"
+    },
+    "cne_j087": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 6 Travelling around China",
+      "chapter": "A place to go",
+      "note": "去处和冬季旅行点子。"
+    },
+    "cne_j088": {
+      "grade": 6,
+      "term": 2,
+      "unit": "Unit 3 Festivals across cultures",
+      "chapter": "Past simple",
+      "note": "目录写过去时。was、were 没有单独成行。"
+    },
+    "cne_j089": {
+      "grade": 6,
+      "term": 2,
+      "unit": "Unit 3 Festivals across cultures",
+      "chapter": "Past simple",
+      "note": "规则动词过去式在过去时这一栏，目录没有再拆。"
+    },
+    "cne_j091": {
+      "grade": 9,
+      "term": 1,
+      "unit": "Unit 3 Travellers' tales",
+      "chapter": "Travelling experiences",
+      "note": "写作节是旅行经历。口语节是计划一日游。"
+    },
+    "cne_j092": {
+      "grade": 9,
+      "term": 1,
+      "unit": "Unit 3 Travellers' tales",
+      "chapter": "A story: My travel story",
+      "note": "一篇我的旅行故事。"
+    },
+    "cne_j095": {
+      "grade": 6,
+      "term": 2,
+      "unit": "Unit 3 Festivals across cultures",
+      "chapter": "Irregular verbs",
+      "note": "过去时在本单元。不规则动词表在本册附录。"
+    },
+    "cne_j098": {
+      "grade": 8,
+      "term": 1,
+      "unit": "Unit 4 Then and now",
+      "chapter": "Pronunciation: Linking of sounds",
+      "note": "连读。"
+    },
+    "cne_j103": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 4 Sports",
+      "chapter": "Sports activities",
+      "note": "运动。频度副词在同一单元的语法附录。"
+    },
+    "cne_j107": {
+      "grade": 8,
+      "term": 1,
+      "unit": "Unit 5 Teamwork",
+      "chapter": "Pronunciation: Loss of plosion",
+      "note": "不完全爆破。九上 Unit 2 还有 Incomplete plosion。"
+    },
+    "cne_j108": {
+      "grade": 6,
+      "term": 2,
+      "unit": "Unit 1 Everyone is different",
+      "chapter": "What qualities do they have?",
+      "note": "探索栏问他们有什么品质。"
+    },
+    "cne_j109": {
+      "grade": 7,
+      "term": 1,
+      "unit": "Unit 5 Films",
+      "chapter": "Comparative and superlative adjectives",
+      "note": "比较级和最高级写在同一行。本点是比较级。"
+    },
+    "cne_j110": {
+      "grade": 7,
+      "term": 1,
+      "unit": "Unit 5 Films",
+      "chapter": "Comparative and superlative adjectives",
+      "note": "同一行。本点是用 than 比较。"
+    },
+    "cne_j114": {
+      "grade": 7,
+      "term": 1,
+      "unit": "Unit 5 Films",
+      "chapter": "Comparative and superlative adjectives",
+      "note": "同一行。本点是最高级。"
+    },
+    "cne_j118": {
+      "grade": 8,
+      "term": 1,
+      "unit": "Unit 3 Curious minds",
+      "chapter": "Infinitives",
+      "note": "语法附录写 want、hope 后接带 to 的不定式，并标成宾语。"
+    },
+    "cne_j122": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 6 Travelling around China",
+      "chapter": "The future: be going to",
+      "note": "Grammar in use 是 be going to。"
+    },
+    "cne_j123": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 6 Travelling around China",
+      "chapter": "A conversation: Making travel plans",
+      "note": "口语是做旅行计划。语法是 be going to。"
+    },
+    "cne_j124": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 6 Travelling around China",
+      "chapter": "Online posts: What's your plan for this winter?",
+      "note": "帖子问这个冬天的计划。"
+    },
+    "cne_j125": {
+      "grade": 8,
+      "term": 1,
+      "unit": "Unit 6 Life in the future",
+      "chapter": "Future living",
+      "note": "阅读是未来生活。"
+    },
+    "cne_j126": {
+      "grade": 6,
+      "term": 2,
+      "unit": "Unit 1 Everyone is different",
+      "chapter": "The future: will",
+      "note": "Grammar in use 是 will。"
+    },
+    "cne_j127": {
+      "grade": 6,
+      "term": 2,
+      "unit": "Unit 1 Everyone is different",
+      "chapter": "Future me",
+      "note": "项目是做一份 Future me。语法是 will。"
+    },
+    "cne_j128": {
+      "grade": 8,
+      "term": 1,
+      "unit": "Unit 6 Life in the future",
+      "chapter": "A story: A journey to 2095",
+      "note": "故事写 2095 年的旅程。"
+    },
+    "cne_j137": {
+      "grade": 8,
+      "term": 2,
+      "unit": "Unit 3 Money",
+      "chapter": "Pronunciation: Pauses and chunks/sense groups in a sentence",
+      "note": "停顿和意群。"
+    },
+    "cne_j139": {
+      "grade": 8,
+      "term": 1,
+      "unit": "Unit 6 Life in the future",
+      "chapter": "Adverbial clauses of condition",
+      "note": "由 if 引导。unless 也在这一节。"
+    },
+    "cne_j146": {
+      "grade": 7,
+      "term": 2,
+      "unit": "Unit 6 Trees",
+      "chapter": "A volunteering leaflet",
+      "note": "口语材料是志愿宣传单。"
+    },
+    "cne_j147": {
+      "grade": 8,
+      "term": 1,
+      "unit": "Unit 3 Curious minds",
+      "chapter": "Infinitives",
+      "note": "同一页把不定式标成目的状语。"
+    },
+    "cne_j148": {
+      "grade": 7,
+      "term": 2,
+      "unit": "Unit 3 A helping hand",
+      "chapter": "A conversation: Asking for and offering help",
+      "note": "请求帮助和提供帮助。"
+    },
+    "cne_j149": {
+      "grade": 7,
+      "term": 2,
+      "unit": "Unit 6 Trees",
+      "chapter": "A blog post: Volunteer experience",
+      "note": "博文是志愿经历。"
+    },
+    "cne_j150": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 2 Family ties",
+      "chapter": "Family duties",
+      "note": "家务对应 Family duties。"
+    },
+    "cne_j154": {
+      "grade": 7,
+      "term": 1,
+      "unit": "Unit 2 Strong mind",
+      "chapter": "Dealing with negative feelings",
+      "note": "探索栏是应对负面情绪。目录标题里没有 pressure。"
+    },
+    "cne_j155": {
+      "grade": 8,
+      "term": 1,
+      "unit": "Unit 4 Then and now",
+      "chapter": "Adverbial clauses of concession",
+      "note": "语法附录用 although 和 though。"
+    },
+    "cne_j158": {
+      "grade": 8,
+      "term": 2,
+      "unit": "Unit 5 Natural disasters",
+      "chapter": "News reports: Different types of natural disasters",
+      "note": "目录是自然灾害，材料里有台风，不是单列暴风雨。"
+    },
+    "cne_j159": {
+      "grade": 7,
+      "term": 2,
+      "unit": "Unit 5 Wild animals",
+      "chapter": "Past continuous",
+      "note": "Grammar in use 是过去进行时。"
+    },
+    "cne_j164": {
+      "grade": 8,
+      "term": 1,
+      "unit": "Unit 6 Life in the future",
+      "chapter": "Adverbial clauses of condition",
+      "note": "语法附录写 unless 等于 if ... not。"
+    },
+    "cne_j165": {
+      "grade": 8,
+      "term": 2,
+      "unit": "Unit 3 Money",
+      "chapter": "Adverbial clauses of purpose",
+      "note": "语法附录用 so that 和 in order that。"
+    },
+    "cne_j168": {
+      "grade": 7,
+      "term": 1,
+      "unit": "Unit 6 Mountains and rivers",
+      "chapter": "A geography quiz: Facts about mountains and rivers in the world",
+      "note": "世界山川的地理问答。"
+    },
+    "cne_j170": {
+      "grade": 7,
+      "term": 1,
+      "unit": "Unit 6 Mountains and rivers",
+      "chapter": "Interesting facts",
+      "note": "听力节是山川的事实。"
+    },
+    "cne_j171": {
+      "grade": 7,
+      "term": 1,
+      "unit": "Unit 6 Mountains and rivers",
+      "chapter": "An article: The lifeblood of cities",
+      "note": "文章讲河流与城市。"
+    },
+    "cne_j174": {
+      "grade": 7,
+      "term": 1,
+      "unit": "Unit 4 Smart home",
+      "chapter": "Present perfect",
+      "note": "Grammar in use 是现在完成时。"
+    },
+    "cne_j183": {
+      "grade": 8,
+      "term": 1,
+      "unit": "Unit 4 Then and now",
+      "chapter": "Old things from old days",
+      "note": "旧物。"
+    },
+    "cne_j186": {
+      "grade": 8,
+      "term": 1,
+      "unit": "Unit 4 Then and now",
+      "chapter": "A magazine article: Life in 19th-century Britain",
+      "note": "阅读是 19 世纪的生活。"
+    },
+    "cne_j187": {
+      "grade": 7,
+      "term": 1,
+      "unit": "Starter",
+      "chapter": "Learning from others and improving learning strategies",
+      "note": "衔接单元第四节是英语学习方式。"
+    },
+    "cne_j189": {
+      "grade": 7,
+      "term": 1,
+      "unit": "Starter",
+      "chapter": "Identifying different learning styles",
+      "note": "辨认不同的学习方式。"
+    },
+    "cne_j191": {
+      "grade": 6,
+      "term": 2,
+      "unit": "Unit 3 Festivals across cultures",
+      "chapter": "Festival foods",
+      "note": "节日食物。"
+    },
+    "cne_j192": {
+      "grade": 8,
+      "term": 2,
+      "unit": "Unit 4 Fashion",
+      "chapter": "Object clauses (I)",
+      "note": "语法附录这一栏是 think (that) 这类从句。"
+    },
+    "cne_j193": {
+      "grade": 8,
+      "term": 2,
+      "unit": "Unit 5 Natural disasters",
+      "chapter": "Object clauses (II)",
+      "note": "语法附录这一栏把一般疑问句改成 whether 或 if。"
+    },
+    "cne_j194": {
+      "grade": 6,
+      "term": 2,
+      "unit": "Unit 3 Festivals across cultures",
+      "chapter": "Festival activities",
+      "note": "节日活动。"
+    },
+    "cne_j195": {
+      "grade": 6,
+      "term": 2,
+      "unit": "Unit 3 Festivals across cultures",
+      "chapter": "An online post: How do you celebrate the Mid-Autumn Festival?",
+      "note": "帖子问怎么过中秋。"
+    },
+    "cne_j197": {
+      "grade": 8,
+      "term": 2,
+      "unit": "Unit 6 Friendship",
+      "chapter": "Object clauses (III)",
+      "note": "语法附录这一栏是特殊疑问句改成的宾语从句。"
+    },
+    "cne_j200": {
+      "grade": 8,
+      "term": 1,
+      "unit": "Unit 4 Then and now",
+      "chapter": "Cities then and now",
+      "note": "大问题是生活如何随时间变化。"
+    },
+    "cne_j202": {
+      "grade": 8,
+      "term": 1,
+      "unit": "Unit 4 Then and now",
+      "chapter": "A comparison article: Life then and now",
+      "note": "对比文章的题目是过去和现在。"
+    },
+    "cne_j203": {
+      "grade": 8,
+      "term": 1,
+      "unit": "Unit 4 Then and now",
+      "chapter": "A magazine article: Life in 19th-century Britain",
+      "note": "阅读是过去的生活。"
+    },
+    "cne_j205": {
+      "grade": 9,
+      "term": 1,
+      "unit": "Unit 4 Folk customs",
+      "chapter": "Present simple passive",
+      "note": "Grammar in use 是一般现在时被动语态。"
+    },
+    "cne_j208": {
+      "grade": 8,
+      "term": 2,
+      "unit": "Unit 2 Great inventions and discoveries",
+      "chapter": "Great ancient inventions",
+      "note": "古代发明。"
+    },
+    "cne_j209": {
+      "grade": 9,
+      "term": 1,
+      "unit": "Unit 5 Buildings",
+      "chapter": "Past simple passive",
+      "note": "Grammar in use 是一般过去时被动语态。"
+    },
+    "cne_j211": {
+      "grade": 8,
+      "term": 2,
+      "unit": "Unit 2 Great inventions and discoveries",
+      "chapter": "Descriptions of inventions",
+      "note": "发明介绍。"
+    },
+    "cne_j220": {
+      "grade": 7,
+      "term": 2,
+      "unit": "Unit 1 Music",
+      "chapter": "Music and musicians",
+      "note": "音乐和音乐家。"
+    },
+    "cne_j221": {
+      "grade": 9,
+      "term": 1,
+      "unit": "Unit 2 People and their jobs",
+      "chapter": "Relative clauses with who, which or that",
+      "note": "Grammar in use 是 who、which、that 引导的关系从句。"
+    },
+    "cne_j222": {
+      "grade": 7,
+      "term": 2,
+      "unit": "Unit 1 Music",
+      "chapter": "Music preferences",
+      "note": "口语节是音乐偏好。"
+    },
+    "cne_j223": {
+      "grade": 7,
+      "term": 2,
+      "unit": "Unit 1 Music",
+      "chapter": "The power of music",
+      "note": "阅读是音乐如何改变生活。"
+    },
+    "cne_j227": {
+      "grade": 9,
+      "term": 1,
+      "unit": "Unit 4 Folk customs",
+      "chapter": "An opinion article: Folk customs, the mirror of the past",
+      "note": "议论文讲民俗。"
+    },
+    "cne_j229": {
+      "grade": 8,
+      "term": 1,
+      "unit": "Unit 3 Curious minds",
+      "chapter": "Infinitives",
+      "note": "不带 to 的一条列出 make、let、have、see、hear。例句是 hear somebody do，没有 make somebody 加形容词。"
+    },
+    "cne_j236": {
+      "grade": 9,
+      "term": 1,
+      "unit": "Unit 6 Pollution",
+      "chapter": "Caring about pollution",
+      "note": "口语节是关心污染。"
+    },
+    "cne_j238": {
+      "grade": 9,
+      "term": 1,
+      "unit": "Unit 6 Pollution",
+      "chapter": "A discussion: Discussing causes of pollution",
+      "note": "讨论污染的原因。"
+    },
+    "cne_j239": {
+      "grade": 9,
+      "term": 1,
+      "unit": "Unit 6 Pollution",
+      "chapter": "A magazine article: A teenager's solution to plastic pollution",
+      "note": "杂志文章讲对付塑料污染。"
+    },
+    "cne_j243": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 6 Travelling around China",
+      "chapter": "Question tags",
+      "note": "写在 Grammar file 的 Unit 6 栏。本单元 Grammar in use 是 be going to。"
+    },
+    "cne_j246": {
+      "grade": 7,
+      "term": 1,
+      "unit": "Unit 3 Jobs",
+      "chapter": "Possessive adjectives, possessive pronouns and possessive nouns",
+      "note": "语法附录写名词后加撇号和 s。"
+    },
+    "cne_j247": {
+      "grade": 7,
+      "term": 1,
+      "unit": "Unit 3 Jobs",
+      "chapter": "Possessive adjectives, possessive pronouns and possessive nouns",
+      "note": "语法附录列出 mine、yours、ours、his、hers、theirs。"
+    },
+    "cne_j248": {
+      "grade": 7,
+      "term": 2,
+      "unit": "Unit 4 Honesty",
+      "chapter": "Alternative questions",
+      "note": "Grammar in use 是选择疑问句。"
+    },
+    "cne_j250": {
+      "grade": 7,
+      "term": 1,
+      "unit": "Unit 6 Mountains and rivers",
+      "chapter": "Comparison with (not) as ... as ...",
+      "note": "Grammar in use 是同级比较。"
+    },
+    "cne_j252": {
+      "grade": 7,
+      "term": 1,
+      "unit": "Unit 4 Smart home",
+      "chapter": "Present perfect",
+      "note": "语法附录在现在完成时下专设 Present perfect vs Past simple。"
+    },
+    "cne_j253": {
+      "grade": 6,
+      "term": 2,
+      "unit": "Unit 4 Weather and our lives",
+      "chapter": "Preparatory it",
+      "note": "Grammar in use 是形式主语 it。"
+    },
+    "cne_j254": {
+      "grade": 9,
+      "term": 1,
+      "unit": "Unit 6 Pollution",
+      "chapter": "Future simple passive",
+      "note": "Grammar in use 是一般将来时被动语态。"
+    }
+  }
+}
