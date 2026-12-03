@@ -475,6 +475,17 @@
     if (topic.description) parts.push(el('p', { class: 'desc', text: topic.description }));
     if (topic.root_reason) parts.push(el('p', { class: 'root-reason', text: topic.root_reason }));
 
+    var tuts = window.CnmTutorials ? window.CnmTutorials.forTopic(topic.id) : [];
+    if (tuts.length) {
+      parts.push(el('section', { class: 'tut-links-sec' },
+        el('h2', { text: '费曼情景精讲（' + tuts.length + ' 节）' }),
+        el('ul', { class: 'plain' }, tuts.map(function (it) {
+          return el('li', null,
+            el('a', { href: window.CnmTutorials.href(it.pack, it.id, topic.id, 'explore') }, it.title),
+            el('span', { class: 'muted', text: ' · ' + it.book }));
+        }))));
+    }
+
     if (topic.mastery_criteria && topic.mastery_criteria.length) {
       parts.push(el('section', null,
         el('h2', { text: '掌握标准' }),

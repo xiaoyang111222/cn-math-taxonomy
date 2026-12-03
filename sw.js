@@ -3,7 +3,7 @@
  * 改了 SHELL 或 DATA 列表、或数据结构变了，就把 VERSION 加一。 */
 'use strict';
 
-var VERSION = 'v26';
+var VERSION = 'v27';
 var CACHE = 'cnm-pwa-' + VERSION;
 var SCOPE = self.registration.scope;
 
@@ -22,6 +22,9 @@ var SHELL = [
   'children/children.css',
   'children/page.js',
   'children/history.js',
+  'learn/',
+  'learn/app.js',
+  'learn/style.css',
   'assets/site.css',
   'assets/explore.css',
   'assets/home.js',
@@ -30,6 +33,8 @@ var SHELL = [
   'assets/stem-compat.js',
   'assets/children.js',
   'assets/blindspots.js',
+  'assets/learn-progress.js',
+  'assets/tutorial-links.js',
   'assets/pwa.js',
   'assets/pwa.css',
   'assets/vendor/cytoscape.min.js',
@@ -47,7 +52,9 @@ var DATA = [
   'data/dependencies.json',
   'data/cn-curriculum-standards.json',
   'data/questions.json',
-  'data/id-aliases.json'
+  'data/id-aliases.json',
+  'data/tutorial-index.json',
+  'data/tutorial-map.json'
 ];
 
 function abs(path) { return new URL(path, SCOPE).href; }

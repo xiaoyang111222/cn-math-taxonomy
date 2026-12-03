@@ -1,0 +1,439 @@
+{
+  "version": 1,
+  "totalBooks": 21,
+  "totalModules": 342,
+  "totalLessons": 3280,
+  "totalVizCards": 2292,
+  "mappedTopics": 526,
+  "stages": [
+    {
+      "id": "junior",
+      "label": "初中底座",
+      "desc": "零基础直观模型与底层思维打通"
+    },
+    {
+      "id": "senior",
+      "label": "高中精讲",
+      "desc": "第一性原理推导与全科情景对话"
+    },
+    {
+      "id": "advanced",
+      "label": "大学与工程前沿",
+      "desc": "概率因果、电子自控与大学硬核进阶"
+    }
+  ],
+  "books": [
+    {
+      "packId": "junior/math",
+      "stage": "junior",
+      "stageLabel": "初中底座",
+      "subject": "math",
+      "subjectLabel": "数学",
+      "taxonomySubjects": [
+        "math"
+      ],
+      "title": "初中数学几何与代数底座 · 第一性原理与费曼可视化精讲手册",
+      "shortTitle": "初中数学几何与代数底座",
+      "subtitle": "16 大核心底座模块 × 160 组深度生活情景对话 × 160 幅定制几何/函数可视化图解 × 640 条四维精讲，彻底打通初中代数变形与平面几何辅助线底层逻辑",
+      "primary": "#0f3d5e",
+      "accent": "#d97706",
+      "moduleCount": 16,
+      "lessonCount": 160,
+      "vizCardCount": 91,
+      "sizeKB": 317.0,
+      "path": "data/tutorials/junior/math.json"
+    },
+    {
+      "packId": "junior/physics",
+      "stage": "junior",
+      "stageLabel": "初中底座",
+      "subject": "physics",
+      "subjectLabel": "物理",
+      "taxonomySubjects": [
+        "physics"
+      ],
+      "title": "初中物理现象直观与力学电学底座 · 第一性原理与费曼可视化精讲手册",
+      "shortTitle": "初中物理现象直观与力学电学底座",
+      "subtitle": "16 大初中核心模块 × 160 组生活现象费曼对话 × 160 幅定制物理受力/光路/电路图解 × 640 条四维精讲，彻底打通声光热力电底层直觉",
+      "primary": "#0c4a6e",
+      "accent": "#ea580c",
+      "moduleCount": 16,
+      "lessonCount": 160,
+      "vizCardCount": 116,
+      "sizeKB": 371.4,
+      "path": "data/tutorials/junior/physics.json"
+    },
+    {
+      "packId": "junior/chemistry",
+      "stage": "junior",
+      "stageLabel": "初中底座",
+      "subject": "chemistry",
+      "subjectLabel": "化学",
+      "taxonomySubjects": [
+        "chemistry"
+      ],
+      "title": "初中化学物质反应与实验探究底座 · 第一性原理与费曼可视化精讲手册",
+      "shortTitle": "初中化学物质反应与实验探究底座",
+      "subtitle": "16 大初中化学核心模块 × 160 组生活与实验费曼对话 × 160 幅定制微观/溶解度/实验图解 × 640 条四维精讲，彻底打通酸碱盐、金属与实验推断",
+      "primary": "#065f46",
+      "accent": "#d97706",
+      "moduleCount": 16,
+      "lessonCount": 160,
+      "vizCardCount": 154,
+      "sizeKB": 414.0,
+      "path": "data/tutorials/junior/chemistry.json"
+    },
+    {
+      "packId": "junior/biology",
+      "stage": "junior",
+      "stageLabel": "初中底座",
+      "subject": "biology",
+      "subjectLabel": "生物",
+      "taxonomySubjects": [
+        "biology"
+      ],
+      "title": "初中生物生命现象与生态底座 · 第一性原理与费曼可视化精讲手册",
+      "shortTitle": "初中生物生命现象与生态底座",
+      "subtitle": "16 大初中生物核心模块 × 160 组生活与实验费曼对话 × 160 幅定制细胞/生理/生态图解 × 640 条四维精讲，打通微观细胞到宏观生物圈",
+      "primary": "#15803d",
+      "accent": "#ca8a04",
+      "moduleCount": 16,
+      "lessonCount": 160,
+      "vizCardCount": 101,
+      "sizeKB": 423.6,
+      "path": "data/tutorials/junior/biology.json"
+    },
+    {
+      "packId": "junior/geography",
+      "stage": "junior",
+      "stageLabel": "初中底座",
+      "subject": "geography",
+      "subjectLabel": "地理",
+      "taxonomySubjects": [
+        "geography"
+      ],
+      "title": "初中地理地球地图、气候与中国世界底座 · 第一性原理与费曼可视化精讲手册",
+      "shortTitle": "初中地理地球地图、气候与中国世界底座",
+      "subtitle": "16 大初中地理核心模块 × 160 组空间与生活费曼对话 × 160 幅定制经纬/气候/地形图解 × 640 条四维精讲，建立全球空间坐标系",
+      "primary": "#b45309",
+      "accent": "#0369a1",
+      "moduleCount": 16,
+      "lessonCount": 160,
+      "vizCardCount": 151,
+      "sizeKB": 354.7,
+      "path": "data/tutorials/junior/geography.json"
+    },
+    {
+      "packId": "junior/cs",
+      "stage": "junior",
+      "stageLabel": "初中底座",
+      "subject": "cs",
+      "subjectLabel": "信息科技",
+      "taxonomySubjects": [],
+      "title": "青少年信息科技、计算思维与编程底座 · 第一性原理与费曼可视化精讲手册",
+      "shortTitle": "青少年信息科技、计算思维与编程底座",
+      "subtitle": "16 大青少年计算机科学核心模块 × 160 组生活与代码费曼对话 × 160 幅定制进制/算法/网络图解 × 640 条四维精讲，建立计算思维底座",
+      "primary": "#4338ca",
+      "accent": "#0d9488",
+      "moduleCount": 16,
+      "lessonCount": 160,
+      "vizCardCount": 156,
+      "sizeKB": 400.9,
+      "path": "data/tutorials/junior/cs.json"
+    },
+    {
+      "packId": "senior/math",
+      "stage": "senior",
+      "stageLabel": "高中精讲",
+      "subject": "math",
+      "subjectLabel": "数学",
+      "taxonomySubjects": [
+        "math"
+      ],
+      "title": "数学全知识 · 第一性原理与费曼情景对话可视化精讲手册",
+      "shortTitle": "数学全知识",
+      "subtitle": "80 组生活情景深度对话 × 80 幅定制数学可视化图解 × 320 条四维精讲，彻底打通底层直觉",
+      "primary": "#312e81",
+      "accent": "#e11d48",
+      "moduleCount": 10,
+      "lessonCount": 80,
+      "vizCardCount": 0,
+      "sizeKB": 179.2,
+      "path": "data/tutorials/senior/math.json"
+    },
+    {
+      "packId": "senior/physics",
+      "stage": "senior",
+      "stageLabel": "高中精讲",
+      "subject": "physics",
+      "subjectLabel": "物理",
+      "taxonomySubjects": [
+        "physics"
+      ],
+      "title": "物理全知识 · 第一性原理与费曼情景对话精讲手册",
+      "shortTitle": "物理全知识",
+      "subtitle": "10 大模块 · 80 组深度生活场景对话，从底层公理推演全物理公式体系与费曼直觉纠偏",
+      "primary": "#1d3557",
+      "accent": "#d97706",
+      "moduleCount": 10,
+      "lessonCount": 80,
+      "vizCardCount": 0,
+      "sizeKB": 384.3,
+      "path": "data/tutorials/senior/physics.json"
+    },
+    {
+      "packId": "senior/chemistry",
+      "stage": "senior",
+      "stageLabel": "高中精讲",
+      "subject": "chemistry",
+      "subjectLabel": "化学",
+      "taxonomySubjects": [
+        "chemistry"
+      ],
+      "title": "化学全知识 · 第一性原理与费曼情景对话可视化精讲手册",
+      "shortTitle": "化学全知识",
+      "subtitle": "80 组生活情景深度对话 × 80 幅定制化学可视化图解 × 320 条四维精讲，用微观粒子视角看懂万物变化",
+      "primary": "#0f5132",
+      "accent": "#0369a1",
+      "moduleCount": 10,
+      "lessonCount": 80,
+      "vizCardCount": 0,
+      "sizeKB": 190.3,
+      "path": "data/tutorials/senior/chemistry.json"
+    },
+    {
+      "packId": "senior/biology",
+      "stage": "senior",
+      "stageLabel": "高中精讲",
+      "subject": "biology",
+      "subjectLabel": "生物",
+      "taxonomySubjects": [
+        "biology"
+      ],
+      "title": "生物全知识 · 第一性原理与费曼情景对话可视化精讲手册",
+      "shortTitle": "生物全知识",
+      "subtitle": "80 组生活情景深度对话 × 80 幅定制生物可视化图解 × 320 条四维精讲，看穿生命系统的底层逻辑",
+      "primary": "#14532d",
+      "accent": "#0d9488",
+      "moduleCount": 10,
+      "lessonCount": 80,
+      "vizCardCount": 0,
+      "sizeKB": 227.6,
+      "path": "data/tutorials/senior/biology.json"
+    },
+    {
+      "packId": "senior/geography",
+      "stage": "senior",
+      "stageLabel": "高中精讲",
+      "subject": "geography",
+      "subjectLabel": "地理",
+      "taxonomySubjects": [
+        "geography"
+      ],
+      "title": "地理全知识 · 第一性原理与费曼情景对话可视化精讲手册",
+      "shortTitle": "地理全知识",
+      "subtitle": "80 组生活情景深度对话 × 80 幅定制地理可视化图解 × 320 条四维精讲，看穿地球系统与人地关系底层逻辑",
+      "primary": "#1e3a8a",
+      "accent": "#0284c7",
+      "moduleCount": 10,
+      "lessonCount": 80,
+      "vizCardCount": 0,
+      "sizeKB": 244.8,
+      "path": "data/tutorials/senior/geography.json"
+    },
+    {
+      "packId": "senior/chinese",
+      "stage": "senior",
+      "stageLabel": "高中精讲",
+      "subject": "chinese",
+      "subjectLabel": "语文",
+      "taxonomySubjects": [
+        "chinese"
+      ],
+      "title": "语文全知识 · 第一性原理与费曼情景对话可视化精讲手册",
+      "shortTitle": "语文全知识",
+      "subtitle": "80 组生活情景深度对话 × 80 幅定制语文可视化图解 × 320 条四维精讲，打通语言、文学与思辨底层逻辑",
+      "primary": "#7f1d1d",
+      "accent": "#b45309",
+      "moduleCount": 10,
+      "lessonCount": 80,
+      "vizCardCount": 0,
+      "sizeKB": 238.8,
+      "path": "data/tutorials/senior/chinese.json"
+    },
+    {
+      "packId": "senior/english",
+      "stage": "senior",
+      "stageLabel": "高中精讲",
+      "subject": "english",
+      "subjectLabel": "英语",
+      "taxonomySubjects": [
+        "english"
+      ],
+      "title": "英语全知识 · 第一性原理与费曼情景对话可视化精讲手册",
+      "shortTitle": "英语全知识",
+      "subtitle": "80 组生活情景深度对话 × 80 幅定制英语可视化图解 × 320 条四维精讲，打通词汇、句法、语篇与地道表达底层逻辑",
+      "primary": "#1e1b4b",
+      "accent": "#0f766e",
+      "moduleCount": 10,
+      "lessonCount": 80,
+      "vizCardCount": 0,
+      "sizeKB": 222.5,
+      "path": "data/tutorials/senior/english.json"
+    },
+    {
+      "packId": "advanced/prob_stats_causal",
+      "stage": "advanced",
+      "stageLabel": "大学与工程前沿",
+      "subject": "prob_stats",
+      "subjectLabel": "概率统计与因果推断",
+      "taxonomySubjects": [
+        "math"
+      ],
+      "title": "概率统计与因果推断（初中→高中→大学全贯通 500 页典藏版）· 第一性原理与费曼可视化精讲手册",
+      "shortTitle": "概率统计与因果推断（初中→高中→大学全贯通 500 页典藏版）· 第一性原理与费曼可视化精讲手册",
+      "subtitle": "40 大全贯通模块（初中 12 + 高中 12 + 大学与因果前沿 16）× 400 组深度费曼情景对话 × 400 幅定制可视化图解 × 1600 条四维精讲",
+      "primary": "#7c3aed",
+      "accent": "#0d9488",
+      "moduleCount": 40,
+      "lessonCount": 400,
+      "vizCardCount": 385,
+      "sizeKB": 1187.7,
+      "path": "data/tutorials/advanced/prob_stats_causal.json"
+    },
+    {
+      "packId": "advanced/elec_control",
+      "stage": "advanced",
+      "stageLabel": "大学与工程前沿",
+      "subject": "elec_control",
+      "subjectLabel": "电子电路与自动控制",
+      "taxonomySubjects": [
+        "physics"
+      ],
+      "title": "电子电路与自动控制工程（初中→高中→大学全贯通 500 页典藏版）· 第一性原理与费曼可视化精讲手册",
+      "shortTitle": "电子电路与自动控制工程（初中→高中→大学全贯通 500 页典藏版）· 第一性原理与费曼可视化精讲手册",
+      "subtitle": "40 大全贯通模块（初中 12 + 高中 12 + 大学与工程硬核实战 16）× 400 组深度费曼情景对话 × 400 幅定制可视化图解 × 1600 条四维精讲",
+      "primary": "#0f766e",
+      "accent": "#d97706",
+      "moduleCount": 40,
+      "lessonCount": 400,
+      "vizCardCount": 358,
+      "sizeKB": 1217.3,
+      "path": "data/tutorials/advanced/elec_control.json"
+    },
+    {
+      "packId": "advanced/math",
+      "stage": "advanced",
+      "stageLabel": "大学与工程前沿",
+      "subject": "math",
+      "subjectLabel": "大学数学",
+      "taxonomySubjects": [
+        "math"
+      ],
+      "title": "大学高等数学与线性代数进阶 · 第一性原理与费曼可视化精讲手册",
+      "shortTitle": "大学高等数学与线性代数进阶",
+      "subtitle": "16 大大学核心模块 × 160 组深度费曼情景对话 × 160 幅定制微积分/线性代数几何图解 × 640 条四维精讲，打通多元微积分、场论、微分方程与矩阵本质",
+      "primary": "#1e1b4b",
+      "accent": "#0d9488",
+      "moduleCount": 16,
+      "lessonCount": 160,
+      "vizCardCount": 102,
+      "sizeKB": 350.0,
+      "path": "data/tutorials/advanced/math.json"
+    },
+    {
+      "packId": "advanced/physics",
+      "stage": "advanced",
+      "stageLabel": "大学与工程前沿",
+      "subject": "physics",
+      "subjectLabel": "大学物理",
+      "taxonomySubjects": [
+        "physics"
+      ],
+      "title": "大学物理四大力学与现代物理进阶 · 第一性原理与费曼可视化精讲手册",
+      "shortTitle": "大学物理四大力学与现代物理进阶",
+      "subtitle": "16 大大学物理核心模块 × 160 组深度费曼对话 × 160 幅定制物理场论/波动/量子图解 × 640 条四维精讲，打通分析力学、麦克斯韦、相对论与量子力学",
+      "primary": "#1e3a8a",
+      "accent": "#d97706",
+      "moduleCount": 16,
+      "lessonCount": 160,
+      "vizCardCount": 135,
+      "sizeKB": 407.2,
+      "path": "data/tutorials/advanced/physics.json"
+    },
+    {
+      "packId": "advanced/chemistry",
+      "stage": "advanced",
+      "stageLabel": "大学与工程前沿",
+      "subject": "chemistry",
+      "subjectLabel": "大学化学",
+      "taxonomySubjects": [
+        "chemistry"
+      ],
+      "title": "大学无机、物理化学与有机合成进阶 · 第一性原理与费曼可视化精讲手册",
+      "shortTitle": "大学无机、物理化学与有机合成进阶",
+      "subtitle": "16 大大学化学核心模块 × 160 组深度费曼对话 × 160 幅定制轨道/热力学/反应机理图解 × 640 条四维精讲，打通量子化学、物化热动力学与有机机理",
+      "primary": "#115e59",
+      "accent": "#b45309",
+      "moduleCount": 16,
+      "lessonCount": 160,
+      "vizCardCount": 141,
+      "sizeKB": 476.3,
+      "path": "data/tutorials/advanced/chemistry.json"
+    },
+    {
+      "packId": "advanced/biology",
+      "stage": "advanced",
+      "stageLabel": "大学与工程前沿",
+      "subject": "biology",
+      "subjectLabel": "大学生物",
+      "taxonomySubjects": [],
+      "title": "大学分子细胞生物学、遗传与神经进阶 · 第一性原理与费曼可视化精讲手册",
+      "shortTitle": "大学分子细胞生物学、遗传与神经进阶",
+      "subtitle": "16 大大学生命科学核心模块 × 160 组深度费曼对话 × 160 幅定制生化/信号/基因图解 × 640 条四维精讲，贯通分子机制与现代生物前沿",
+      "primary": "#047857",
+      "accent": "#0284c7",
+      "moduleCount": 16,
+      "lessonCount": 160,
+      "vizCardCount": 83,
+      "sizeKB": 470.9,
+      "path": "data/tutorials/advanced/biology.json"
+    },
+    {
+      "packId": "advanced/geography",
+      "stage": "advanced",
+      "stageLabel": "大学与工程前沿",
+      "subject": "geography",
+      "subjectLabel": "大学地理",
+      "taxonomySubjects": [],
+      "title": "大学自然地理、地貌气候与 GIS 空间分析进阶 · 第一性原理与费曼可视化精讲手册",
+      "shortTitle": "大学自然地理、地貌气候与 GIS 空间分析进阶",
+      "subtitle": "16 大大学地理科学核心模块 × 160 组深度费曼对话 × 160 幅定制地貌/气候/GIS 图解 × 640 条四维精讲，贯通地球系统与空间计算",
+      "primary": "#9a3412",
+      "accent": "#0d9488",
+      "moduleCount": 16,
+      "lessonCount": 160,
+      "vizCardCount": 160,
+      "sizeKB": 405.6,
+      "path": "data/tutorials/advanced/geography.json"
+    },
+    {
+      "packId": "advanced/cs",
+      "stage": "advanced",
+      "stageLabel": "大学与工程前沿",
+      "subject": "cs",
+      "subjectLabel": "大学计算机科学",
+      "taxonomySubjects": [],
+      "title": "大学计算机科学核心四大件与现代系统进阶 · 第一性原理与费曼可视化精讲手册",
+      "shortTitle": "大学计算机科学核心四大件与现代系统进阶",
+      "subtitle": "16 大大学计算机核心模块 × 160 组深度费曼对话 × 160 幅定制架构/复杂度/协议图解 × 640 条四维精讲，打通 408 核心与分布式 AI 系统",
+      "primary": "#1e3a8a",
+      "accent": "#7c3aed",
+      "moduleCount": 16,
+      "lessonCount": 160,
+      "vizCardCount": 159,
+      "sizeKB": 456.4,
+      "path": "data/tutorials/advanced/cs.json"
+    }
+  ]
+}

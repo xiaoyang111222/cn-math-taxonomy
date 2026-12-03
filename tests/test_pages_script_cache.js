@@ -26,11 +26,15 @@ const REQUIRED = [
   './explore',
   './diagnose',
   './children',
+  './learn',
   './data/topics.json',
   './data/dependencies.json',
   './data/cn-curriculum-standards.json',
   './data/questions.json',
-  './data/id-aliases.json'
+  './data/id-aliases.json',
+  './data/tutorial-index.json',
+  './data/tutorial-map.json',
+  './data/tutorials'
 ];
 const FAKE_TOKEN = 'test-token-not-for-live';
 let passed = 0;

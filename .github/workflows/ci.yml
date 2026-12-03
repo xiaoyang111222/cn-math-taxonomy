@@ -73,3 +73,9 @@ jobs:
 
       - name: 页面脚本缓存测试
         run: node tests/test_pages_script_cache.js
+
+      - name: 费曼精讲板块测试
+        run: node tests/test_tutorials.js
+
+      - name: 费曼精讲数据校验
+        run: python3 scripts/validate_tutorials.py

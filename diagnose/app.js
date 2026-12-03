@@ -1168,9 +1168,17 @@
 
   function topicItem(id, tags, extra) {
     const t = D.graph.byId[id];
+    const tuts = window.CnmTutorials ? window.CnmTutorials.forTopic(id) : [];
+    const tutBlock = tuts.length ? h('div', { class: 'notice no-print', style: 'margin-top:8px' },
+      '费曼精讲补学：',
+      tuts.map(function (it, i) {
+        return h('span', null, i > 0 ? ' · ' : '',
+          h('a', { href: window.CnmTutorials.href(it.pack, it.id, id, 'diagnose') }, it.title + ' →'));
+      })) : null;
     return h('details', { class: 'topic' },
       h('summary', null, tags, h('span', { text: t.name }), ' ', h('span', { class: 'muted small', text: t.external ? '小学' : t.chapter })),
-      topicBody(id, extra));
+      topicBody(id, extra),
+      tutBlock);
   }
 
   function tag(cls, text) { return h('span', { class: 'tag ' + cls, text: text }); }

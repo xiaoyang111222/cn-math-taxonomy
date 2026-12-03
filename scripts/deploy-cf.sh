@@ -27,13 +27,17 @@ cp -a "$ROOT/assets" "$DIST/"
 cp -a "$ROOT/explore" "$DIST/"
 cp -a "$ROOT/diagnose" "$DIST/"
 cp -a "$ROOT/children" "$DIST/"
+cp -a "$ROOT/learn" "$DIST/"
 rm -f "$DIST/diagnose/README.md"
 cp "$ROOT/data/topics.json" \
    "$ROOT/data/dependencies.json" \
    "$ROOT/data/cn-curriculum-standards.json" \
    "$ROOT/data/questions.json" \
    "$ROOT/data/id-aliases.json" \
+   "$ROOT/data/tutorial-index.json" \
+   "$ROOT/data/tutorial-map.json" \
    "$DIST/data/"
+cp -a "$ROOT/data/tutorials" "$DIST/data/"
 
 echo "Deploying $(du -sh "$DIST" | awk '{print $1}') from $DIST ..."
 # Upload often succeeds even if wrangler then trips on a local cache path; check exit and pages.dev.
