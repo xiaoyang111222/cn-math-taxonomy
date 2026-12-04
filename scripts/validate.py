@@ -987,9 +987,9 @@ def report(ids, prereqs, dependents, n_hard, n_soft, n_en_hard, n_en_soft):
         if is_english_id(t.get("id")) and isinstance(t.get("grade"), int) and t["grade"] >= 10:
             return {10: "必修一", 11: "必修二", 12: "必修三", 13: "选必一", 14: "选必二", 15: "选必三", 16: "选必四"}.get(t["grade"], str(t["grade"]))
         if t["grade"] == 10:
-            return "高一必修一"
+            return "必修一"
         if t["grade"] == 11:
-            return "高二必修二"
+            return "必修二"
         if t["grade"] == 12:
             return "选必一"
         if t["grade"] == 13:
@@ -1000,7 +1000,7 @@ def report(ids, prereqs, dependents, n_hard, n_soft, n_en_hard, n_en_soft):
 
     c = Counter(vol_label(t) for t in math_core)
     order = ["一上", "一下", "二上", "二下", "三上", "三下", "四上", "四下", "五上", "五下", "六上", "六下",
-             "七上", "七下", "八上", "八下", "九上", "九下", "高一必修一", "高二必修二", "选必一", "选必二", "选必三"]
+             "七上", "七下", "八上", "八下", "九上", "九下", "必修一", "必修二", "选必一", "选必二", "选必三"]
     for k in order:
         if c.get(k, 0) or k[0] in "七八九" or k.startswith("高") or k.startswith("选必"):
             print("  %-8s %d" % (k, c.get(k, 0)))
