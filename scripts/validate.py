@@ -188,8 +188,8 @@ MAPPING_FILE_STATUS = ("example", "draft", "reviewed")
 # 运行时映射文件（连字符文件名，规则见 docs/hujiao-mapping-plan.md 第 2 节）：{version}-{subject}[-{stage}].json
 RT_VERSION_RE = re.compile(r"^[a-z][a-z0-9]*$")
 RT_FILE_RE = re.compile(r"^([a-z][a-z0-9]*)-([a-z]+)(?:-([a-z]+))?\.json$")
-RT_VERSIONS = ("hujiao", "hukeji")
-RT_SUBJECTS = ("math", "english", "physics", "chemistry")  # 数学自一期；英语映射自 2026-11-28 起；物理映射自 2026-11-30 起；化学映射自 2026-12-02 起
+RT_VERSIONS = ("hujiao", "hukeji", "zhongtu")  # 中华中图版自 2026-12-04 起
+RT_SUBJECTS = ("math", "english", "physics", "chemistry", "geography")  # 数学自一期；英语映射自 2026-11-28 起；物理映射自 2026-11-30 起；化学映射自 2026-12-02 起；地理映射自 2026-12-04 起，版本含中华中图版
 RT_STAGE_GRADES = {"primary": (1, 5), "junior": (6, 9), "senior": (10, 12)}  # 一期小学；二期初中（2026-11-29 起），grade 6–9；高中映射自 2026-12-01 起，grade 10–12
 RT_HEAD_FIELDS = {"version", "subject", "stage", "label", "status", "source", "contributor", "note", "entries"}
 RT_ENTRY_FIELDS = {"grade", "term", "unit", "chapter", "note"}
