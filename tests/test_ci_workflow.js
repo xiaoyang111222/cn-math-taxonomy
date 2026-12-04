@@ -9,6 +9,7 @@ const path = require('path');
 const ROOT = path.resolve(__dirname, '..');
 const WORKFLOW = path.join(ROOT, '.github/workflows/ci.yml');
 const VERIFY_RUN = 'python3 scripts/verify_questions.py --report /tmp/cn-math-taxonomy-verification-report.json';
+const { STEPS: npmSteps, REPORT_BASENAME } = require('../scripts/run-tests.js');
 let passed = 0;
 
 function test(name, fn) {
@@ -78,9 +79,20 @@ function nodeTestFiles() {
     .sort();
 }
 
-function npmParts() {
+function npmTestScript() {
   const pkg = JSON.parse(fs.readFileSync(path.join(ROOT, 'package.json'), 'utf8'));
-  return String(pkg.scripts.test || '').split(/\s*&&\s*/).map((s) => s.trim()).filter(Boolean);
+  return String(pkg.scripts.test || '').trim();
+}
+
+/** npm test 经 run-tests.js 执行的逻辑命令（与 CI 的 python3/node 形式对齐）。 */
+function npmParts() {
+  return npmSteps.map((s) => {
+    if (s.bin === 'node') return 'node ' + s.file;
+    if (s.file === 'scripts/verify_questions.py') {
+      return 'python3 scripts/verify_questions.py --report /tmp/' + REPORT_BASENAME;
+    }
+    return 'python3 ' + s.file;
+  });
 }
 
 test('工作流文件存在', () => {
@@ -209,12 +221,21 @@ test('数据仓不含网站源码：不跑浏览器测试，不引用网站目�
   }
 });
 
+test('npm test 经跨平台入口 scripts/run-tests.js 执行', () => {
+  assert.equal(npmTestScript(), 'node scripts/run-tests.js');
+  assert.ok(fs.existsSync(path.join(ROOT, 'scripts/run-tests.js')));
+});
+
 test('npm test 含数据、答案和图检查，且答案报告不写进仓库', () => {
   const npm = npmParts();
   assert.ok(npm.indexOf('python3 scripts/validate.py') >= 0);
   assert.ok(npm.indexOf('python3 scripts/check_figures.py') >= 0);
   assert.ok(npm.indexOf(VERIFY_RUN) >= 0);
   assert.ok(!npm.some((part) => /data\/verification_report\.json/.test(part)));
+  const verify = npmSteps.find((s) => s.file === 'scripts/verify_questions.py');
+  assert.ok(verify && Array.isArray(verify.args));
+  assert.ok(verify.args.some((a) => String(a).endsWith(REPORT_BASENAME)));
+  assert.ok(!verify.args.some((a) => /data[\\/]verification_report\.json/.test(a)));
 });
 
 test('parseSteps 能识别 env 与 continue-on-error', () => {

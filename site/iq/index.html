@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>儿童智商测试 · 本地演示</title>
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="stylesheet" href="/assets/css/theme.css" />
+</head>
+<body>
+  <main class="page" id="app"></main>
+  <script src="/assets/js/subjects.js"></script>
+  <script src="/assets/js/storage.js"></script>
+  <script src="/assets/js/nav.js"></script>
+  <script>
+    (function () {
+      KGNav.mountNav('iq');
+      const questions = [
+        { q: '月亮在晚上更亮，还是太阳在晚上更亮？', a: '月亮', options: ['月亮', '太阳', '一样亮'] },
+        { q: '3 后面是几？', a: '4', options: ['2', '4', '5'] },
+        { q: '哪个是动物？', a: '猫', options: ['桌子', '猫', '石头'] },
+        { q: '一周有几天？', a: '7', options: ['5', '6', '7'] },
+        { q: '冰遇热会变成？', a: '水', options: ['水', '火', '风'] },
+      ];
+      let i = 0, score = 0;
+      const app = document.getElementById('app');
+
+      function render() {
+        if (i >= questions.length) {
+          const level = score >= 4 ? '表现很好' : score >= 2 ? '继续加油' : '多练习会进步';
+          app.innerHTML = `
+            <h1>测试结束</h1>
+            <div class="card">
+              <p>答对 ${score} / ${questions.length}</p>
+              <p>${level}</p>
+              <p class="muted">这是本地演示小游戏，不是标准化智商测评，也不收集数据。</p>
+              <div class="cta-row">
+                <button class="btn" id="again" type="button">再测一次</button>
+                <a class="btn secondary" href="/">回首页</a>
+                <a class="btn ghost" href="/diagnose/">去学科学习诊断</a>
+              </div>
+            </div>`;
+          document.getElementById('again').onclick = () => { i = 0; score = 0; render(); };
+          return;
+        }
+        const cur = questions[i];
+        app.innerHTML = `
+          <h1>儿童智商测试（演示）</h1>
+          <p class="muted">第 ${i + 1} / ${questions.length} 题 · 本地演示，结果不上传</p>
+          <div class="card">
+            <div style="font-size:20px;font-weight:600;margin-bottom:16px">${cur.q}</div>
+            <div class="choices" id="opts" style="display:grid;gap:10px"></div>
+          </div>`;
+        const box = document.getElementById('opts');
+        for (const opt of cur.options) {
+          const b = document.createElement('button');
+          b.className = 'btn secondary';
+          b.type = 'button';
+          b.textContent = opt;
+          b.onclick = () => {
+            if (opt === cur.a) score++;
+            i++;
+            render();
+          };
+          box.appendChild(b);
+        }
+      }
+      render();
+    })();
+  </script>
+</body>
+</html>
