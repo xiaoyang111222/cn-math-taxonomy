@@ -193,6 +193,12 @@ RT_SUBJECTS = ("math", "english", "physics", "chemistry", "geography", "biology"
 RT_STAGE_GRADES = {"primary": (1, 5), "junior": (6, 9), "senior": (10, 12)}  # 一期小学；二期初中（2026-11-29 起），grade 6–9；高中映射自 2026-12-01 起，grade 10–12
 RT_HEAD_FIELDS = {"version", "subject", "stage", "label", "status", "source", "contributor", "note", "entries"}
 RT_ENTRY_FIELDS = {"grade", "term", "unit", "chapter", "note"}
+# 英语高中七册里必修第三册与选择性必修第一册同为 11/1、选择性必修第二册与选择性必修第三册同为 11/2，grade/term 分不开，
+# 所以只有「英语＋senior」映射的条目另带 volume（册名原文，必填），并与 grade/term 对得上；其它任何映射文件不允许 volume。
+RT_EN_SENIOR_VOLUMES = {
+    "必修第一册": (10, 1), "必修第二册": (10, 2), "必修第三册": (11, 1),
+    "选择性必修第一册": (11, 1), "选择性必修第二册": (11, 2), "选择性必修第三册": (11, 2), "选择性必修第四册": (12, 1),
+}
 RT_STATUS = ("draft", "reviewed")
 RT_BANNED_WORDS = ("示例", "占位")
 PRIMARY_MATH_ID_RE = re.compile(r"^cnm_p\d+$")
@@ -530,10 +536,18 @@ def check_runtime_mapping_files(ids):
             if not isinstance(e, dict):
                 err("%s 必须是对象" % ew)
                 continue
+            en_senior = subject == "english" and stage == "senior"
+            allowed = RT_ENTRY_FIELDS | ({"volume"} if en_senior else set())
             for k in e:
-                if k not in RT_ENTRY_FIELDS:
-                    err("%s 有未知字段 %s（允许：%s）" % (ew, k, "、".join(sorted(RT_ENTRY_FIELDS))))
+                if k not in allowed:
+                    err("%s 有未知字段 %s（允许：%s）" % (ew, k, "、".join(sorted(allowed))))
             g, term = e.get("grade"), e.get("term")
+            if en_senior:
+                vol = e.get("volume")
+                if vol not in RT_EN_SENIOR_VOLUMES:
+                    err("%s volume 必须是 %s 之一" % (ew, " / ".join(RT_EN_SENIOR_VOLUMES)))
+                elif RT_EN_SENIOR_VOLUMES[vol] != (g, term):
+                    err("%s volume %s 对应 grade/term %d/%d，现为 %r/%r" % (ew, vol, RT_EN_SENIOR_VOLUMES[vol][0], RT_EN_SENIOR_VOLUMES[vol][1], g, term))
             if not (type(g) is int and lo <= g <= hi):
                 err("%s grade 必须是 %d–%d 的整数（%s）" % (ew, lo, hi, stage))
             if not (type(term) is int and term in (1, 2)):
