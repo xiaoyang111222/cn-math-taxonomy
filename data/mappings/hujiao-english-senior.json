@@ -1,0 +1,131 @@
+{
+  "version": "hujiao",
+  "subject": "english",
+  "stage": "senior",
+  "label": "沪教版（上海教育出版社，主编邹为诚、副主编李伟英）英语 · 高中",
+  "status": "draft",
+  "source": "对照依据：国家中小学智慧教育平台 tch_material，2026-12-07 打开七册详情 JSON 与阅读器转码页图。版本标签沪教版，提供方上海教育出版社，书名普通高中教科书·英语，主编邹为诚，副主编李伟英，组织编写上海市中小学（幼儿园）课程改革委员会。不是 2022 年版课标修订版，也不是沪外教版。resource_structure.chapter_tree 七册都是空对象，单元和栏目标题抄自目录页图，语法落点另对照了 Grammar activity 正文。contentId：必修第一册 307302c5-ca49-4be1-9b45-6ffe702c3cc5，必修第二册 3d4ef8c1-f511-4723-9358-db926373495c，必修第三册 e5a7d2a5-12fa-425a-87e0-2678ea9bbe33，选择性必修第一册 a7e5c3d3-10f3-43b9-af25-40866cfe2eca，选择性必修第二册 fbd6f377-5c21-4ff4-905a-90e3fdddfe3b，选择性必修第三册 601a9768-27ca-4630-9d33-ecb1abd7977e，选择性必修第四册 9b69b588-9343-48b5-91de-1bb5a89afd9d。平台年级标签都是高中年级，没有上册、下册。年级和学期的取法写在 note。对不上或分属两节的点不写入 entries。Grammar reference 只复述单元语法，不单独作为落点。",
+  "contributor": "自研（官方目录2026-12-07）",
+  "note": "平台年级标签只有「高中年级」，七册都没有印上册、下册。本文件的 grade、term 按教材实际使用年级推断，不是把人教版的年级数字平移过来。term 不表示这一学期只有这一册。必修第一册为高一上：源 PDF 文件名含高一年级，学期是推断，它是第一册。必修第二册为高一下：文件名含高一年级，学期是推断，它接在第一册之后。高一的两个学期因此被这两册占满。选择性必修第三册的文件名是高二年级，排在它前面的册不能写成高三；选择性必修第四册的 global_label 写明高三年级。于是高二有四册，按前后分成两对：必修第三册和选择性必修第一册同为高二上，选择性必修第二册和选择性必修第三册同为高二下。这两对里，年级或学期没有印在每一册上的，都是推断。必修第三册、选择性必修第一册、选择性必修第二册的文件名没有年级。选择性必修第三册为高二下：年级见文件名，学期是推断，它落在后一对。选择性必修第四册为高三上：年级见 global_label，只有这一册标高三，学期推断为 1。高中是必修加选择性必修，不用初中牛津上海版的上册、下册口径。条目只写某一节 Grammar activity 的规则就是该点的情况。一个点分属两节，或目录里没有对应内容，不写入 entries。各册 Grammar reference 是单元语法的附录复述，不作为落点。",
+  "entries": {
+    "cne_h032": {
+      "grade": 10,
+      "term": 1,
+      "unit": "3 Choices",
+      "chapter": "Relative clauses with who, whom, which, that and whose",
+      "note": "必修第一册第 3 单元第 48–49 页，语法参考第 88–89 页。who、that 指人，which、that 指物，限定性，不用逗号。同一节还讲 whose 和 whom。"
+    },
+    "cne_h033": {
+      "grade": 10,
+      "term": 1,
+      "unit": "3 Choices",
+      "chapter": "Relative clauses with who, whom, which, that and whose",
+      "note": "必修第一册第 3 单元同一节。whose 表所属，whom 作正式宾语。"
+    },
+    "cne_h039": {
+      "grade": 10,
+      "term": 1,
+      "unit": "4 My space",
+      "chapter": "Relative clauses with when, where and why",
+      "note": "必修第一册第 4 单元第 66–67 页。when、where、why 引导限定性定语从句。"
+    },
+    "cne_h047": {
+      "grade": 11,
+      "term": 2,
+      "unit": "2 Digital humans",
+      "chapter": "The non-defining relative clause",
+      "note": "选择性必修第二册第 2 单元第 30–31 页。非限制性定语从句用逗号或短暂停顿隔开，关系词用 who、which、whose，不用 that。"
+    },
+    "cne_h048": {
+      "grade": 11,
+      "term": 2,
+      "unit": "2 Digital humans",
+      "chapter": "The non-defining relative clause",
+      "note": "选择性必修第二册第 2 单元同一节。开篇写 adds information to a noun phrase or a main clause，or a main clause 即 which 指代主句。"
+    },
+    "cne_h054": {
+      "grade": 10,
+      "term": 1,
+      "unit": "1 Our world",
+      "chapter": "Present continuous passive",
+      "note": "必修第一册第 1 单元第 12 页。构成是 am/is/are + being + 过去分词。"
+    },
+    "cne_h069": {
+      "grade": 11,
+      "term": 1,
+      "unit": "1 The media",
+      "chapter": "The verb-ing and verb-ed forms as the object complement",
+      "note": "必修第三册第 1 单元第 12–13 页规则 b：have/get + something + 过去分词。"
+    },
+    "cne_h093": {
+      "grade": 10,
+      "term": 2,
+      "unit": "4 Achievements",
+      "chapter": "The to-infinitive as the adverbial",
+      "note": "必修第二册第 4 单元第 66 页。规则 a 是目的状语。同一节也讲结果状语，例句是 only to discover。"
+    },
+    "cne_h106": {
+      "grade": 11,
+      "term": 2,
+      "unit": "1 Decisions",
+      "chapter": "The to-infinitive as the subject or predicative",
+      "note": "选择性必修第二册第 1 单元第 12 页。To drive is easy 与 It is easy to drive 同义；表语如 The most important thing is to relax。"
+    },
+    "cne_h120": {
+      "grade": 11,
+      "term": 2,
+      "unit": "2 Things that matter",
+      "chapter": "The subject clause",
+      "note": "选择性必修第三册第 2 单元第 36–37 页。that 引导主语从句，对事实作评论，可用 it 作形式主语。"
+    },
+    "cne_h121": {
+      "grade": 11,
+      "term": 2,
+      "unit": "2 Things that matter",
+      "chapter": "The subject clause",
+      "note": "选择性必修第三册第 2 单元同一节。whether 或 wh-词引导主语从句，表示不确定或有所选择。"
+    },
+    "cne_h127": {
+      "grade": 11,
+      "term": 1,
+      "unit": "4 The senses",
+      "chapter": "The predicative clause",
+      "note": "选择性必修第一册第 4 单元第 66 页。主语加系动词 be 或 seem，后接 that、whether 或 wh-词。"
+    },
+    "cne_h128": {
+      "grade": 12,
+      "term": 1,
+      "unit": "4 Technology",
+      "chapter": "The appositive clause",
+      "note": "选择性必修第四册第 4 单元第 80–81 页。抽象名词后的补充说明，连接词是 that 或 wh-词，例句是 The news that the thief had been caught。"
+    },
+    "cne_h155": {
+      "grade": 12,
+      "term": 1,
+      "unit": "2 Live longer, live better?",
+      "chapter": "The unreal conditional",
+      "note": "选择性必修第四册第 2 单元第 38–39 页，语法参考第 102–103 页。这一节讲非真实条件句，与现在相反用一般过去时和 would，be 动词用 were。"
+    },
+    "cne_h162": {
+      "grade": 12,
+      "term": 1,
+      "unit": "2 Live longer, live better?",
+      "chapter": "The unreal conditional",
+      "note": "选择性必修第四册第 2 单元同一节第 (3) 条。与过去事实相反：从句 had + 过去分词，主句 would have + 过去分词。"
+    },
+    "cne_h163": {
+      "grade": 12,
+      "term": 1,
+      "unit": "2 Live longer, live better?",
+      "chapter": "The unreal conditional",
+      "note": "选择性必修第四册第 2 单元同一节第 (4)(5) 条。现在条件配过去结果，过去条件配现在结果，包括 If it hadn't been for the people in the village。"
+    },
+    "cne_h219": {
+      "grade": 10,
+      "term": 2,
+      "unit": "1 No limits",
+      "chapter": "Ellipsis",
+      "note": "必修第二册第 1 单元第 12 页，语法参考第 87 页。情态动词或助动词之后，以及不定式的 to 之后，省略重复的动词短语，保留 to。"
+    }
+  }
+}
