@@ -4,10 +4,143 @@
   "stage": "senior",
   "label": "沪教版（上海教育出版社，主编邹为诚、副主编李伟英）英语 · 高中",
   "status": "draft",
-  "source": "对照依据：国家中小学智慧教育平台 tch_material，2026-12-07 打开七册详情 JSON 与阅读器转码页图。版本标签沪教版，提供方上海教育出版社，书名普通高中教科书·英语，主编邹为诚，副主编李伟英，组织编写上海市中小学（幼儿园）课程改革委员会。不是 2022 年版课标修订版，也不是沪外教版。resource_structure.chapter_tree 七册都是空对象，单元和栏目标题抄自目录页图，语法落点另对照了 Grammar activity 正文。contentId：必修第一册 307302c5-ca49-4be1-9b45-6ffe702c3cc5，必修第二册 3d4ef8c1-f511-4723-9358-db926373495c，必修第三册 e5a7d2a5-12fa-425a-87e0-2678ea9bbe33，选择性必修第一册 a7e5c3d3-10f3-43b9-af25-40866cfe2eca，选择性必修第二册 fbd6f377-5c21-4ff4-905a-90e3fdddfe3b，选择性必修第三册 601a9768-27ca-4630-9d33-ecb1abd7977e，选择性必修第四册 9b69b588-9343-48b5-91de-1bb5a89afd9d。平台年级标签都是高中年级，没有上册、下册。年级和学期的取法写在 note。对不上或分属两节的点不写入 entries。Grammar reference 只复述单元语法，不单独作为落点。",
+  "source": "对照依据：国家中小学智慧教育平台 tch_material，2026-12-07 打开七册详情 JSON 与阅读器转码页图。版本标签沪教版，提供方上海教育出版社，书名普通高中教科书·英语，主编邹为诚，副主编李伟英，组织编写上海市中小学（幼儿园）课程改革委员会。不是 2022 年版课标修订版，也不是沪外教版。resource_structure.chapter_tree 七册都是空对象，单元和栏目标题抄自目录页图，语法落点另对照了 Grammar activity 正文。二轮词汇、日常表达和读写对照的是七册目录里的单元主题和栏目。contentId：必修第一册 307302c5-ca49-4be1-9b45-6ffe702c3cc5，必修第二册 3d4ef8c1-f511-4723-9358-db926373495c，必修第三册 e5a7d2a5-12fa-425a-87e0-2678ea9bbe33，选择性必修第一册 a7e5c3d3-10f3-43b9-af25-40866cfe2eca，选择性必修第二册 fbd6f377-5c21-4ff4-905a-90e3fdddfe3b，选择性必修第三册 601a9768-27ca-4630-9d33-ecb1abd7977e，选择性必修第四册 9b69b588-9343-48b5-91de-1bb5a89afd9d。平台年级标签都是高中年级，没有上册、下册。年级和学期的取法写在 note。对不上或分属两节的点不写入 entries。Grammar reference 只复述单元语法，不单独作为落点。",
   "contributor": "自研（官方目录2026-12-07）",
-  "note": "平台年级标签只有「高中年级」，七册都没有印上册、下册。本文件的 grade、term 按教材实际使用年级推断，不是把人教版的年级数字平移过来。term 不表示这一学期只有这一册。必修第一册为高一上：源 PDF 文件名含高一年级，学期是推断，它是第一册。必修第二册为高一下：文件名含高一年级，学期是推断，它接在第一册之后。高一的两个学期因此被这两册占满。选择性必修第三册的文件名是高二年级，排在它前面的册不能写成高三；选择性必修第四册的 global_label 写明高三年级。于是高二有四册，按前后分成两对：必修第三册和选择性必修第一册同为高二上，选择性必修第二册和选择性必修第三册同为高二下。这两对里，年级或学期没有印在每一册上的，都是推断。必修第三册、选择性必修第一册、选择性必修第二册的文件名没有年级。选择性必修第三册为高二下：年级见文件名，学期是推断，它落在后一对。选择性必修第四册为高三上：年级见 global_label，只有这一册标高三，学期推断为 1。高中是必修加选择性必修，不用初中牛津上海版的上册、下册口径。条目只写某一节 Grammar activity 的规则就是该点的情况。一个点分属两节，或目录里没有对应内容，不写入 entries。各册 Grammar reference 是单元语法的附录复述，不作为落点。",
+  "note": "平台年级标签只有「高中年级」，七册都没有印上册、下册。本文件的 grade、term 按教材实际使用年级推断，不是把人教版的年级数字平移过来。term 不表示这一学期只有这一册。必修第一册为高一上：源 PDF 文件名含高一年级，学期是推断，它是第一册。必修第二册为高一下：文件名含高一年级，学期是推断，它接在第一册之后。高一的两个学期因此被这两册占满。选择性必修第三册的文件名是高二年级，排在它前面的册不能写成高三；选择性必修第四册的 global_label 写明高三年级。于是高二有四册，按前后分成两对：必修第三册和选择性必修第一册同为高二上，选择性必修第二册和选择性必修第三册同为高二下。这两对里，年级或学期没有印在每一册上的，都是推断。必修第三册、选择性必修第一册、选择性必修第二册的文件名没有年级。选择性必修第三册为高二下：年级见文件名，学期是推断，它落在后一对。选择性必修第四册为高三上：年级见 global_label，只有这一册标高三，学期推断为 1。高中是必修加选择性必修，不用初中牛津上海版的上册、下册口径。第一轮条目只写某一节 Grammar activity 的规则就是该点的情况。语法点若分属两节，或七册 Grammar activity 里没有这一规则，不写入 entries。各册 Grammar reference 是单元语法的附录复述，不作为落点。二轮把词汇、日常表达和读写按目录中的单元主题或栏目作单元级落点，每条 note 写明目录依据。与任何单元主题都对不上的不写入。语音没有技能栏目，不写入。",
   "entries": {
+    "cne_h004": {
+      "grade": 10,
+      "term": 1,
+      "unit": "1 Our world",
+      "chapter": "Writing an informal letter about your new school life",
+      "note": "单元级落点：主题匹配，无对应词表小节。依据必修第一册第 1 单元目录：Writing an informal letter about your new school life。"
+    },
+    "cne_h005": {
+      "grade": 10,
+      "term": 1,
+      "unit": "1 Our world",
+      "chapter": "Writing an informal letter about your new school life",
+      "note": "单元级落点：功能主题匹配，无对应功能小节。依据必修第一册第 1 单元目录：Writing an informal letter about your new school life。"
+    },
+    "cne_h006": {
+      "grade": 10,
+      "term": 1,
+      "unit": "1 Our world",
+      "chapter": "Life in a day",
+      "note": "单元级落点：体裁/主题匹配。依据必修第一册第 1 单元目录：Life in a day；Writing an informal letter about your new school life。"
+    },
+    "cne_h007": {
+      "grade": 10,
+      "term": 1,
+      "unit": "1 Our world",
+      "chapter": "Writing an informal letter about your new school life",
+      "note": "单元级落点：体裁/主题匹配。依据必修第一册第 1 单元目录：Writing an informal letter about your new school life。"
+    },
+    "cne_h009": {
+      "grade": 11,
+      "term": 2,
+      "unit": "1 Across the globe",
+      "chapter": "Improving the school curriculum",
+      "note": "单元级落点：主题匹配，无对应词表小节。依据选择性必修第三册第 1 单元目录：Improving the school curriculum；Making school meaningful。"
+    },
+    "cne_h010": {
+      "grade": 11,
+      "term": 2,
+      "unit": "1 Across the globe",
+      "chapter": "Choosing what new club to start",
+      "note": "单元级落点：主题匹配，无对应词表小节。依据选择性必修第三册第 1 单元目录：Choosing what new club to start；Deciding on a new school club。"
+    },
+    "cne_h013": {
+      "grade": 11,
+      "term": 2,
+      "unit": "1 Across the globe",
+      "chapter": "Choosing what new club to start",
+      "note": "单元级落点：功能主题匹配，无对应功能小节。依据选择性必修第三册第 1 单元目录：Choosing what new club to start；Deciding on a new school club；Improving the school curriculum。"
+    },
+    "cne_h014": {
+      "grade": 11,
+      "term": 2,
+      "unit": "1 Across the globe",
+      "chapter": "Making school meaningful",
+      "note": "单元级落点：体裁/主题匹配。依据选择性必修第三册第 1 单元目录：Making school meaningful。"
+    },
+    "cne_h015": {
+      "grade": 11,
+      "term": 2,
+      "unit": "1 Across the globe",
+      "chapter": "Choosing what new club to start",
+      "note": "单元级落点：体裁/主题匹配。依据选择性必修第三册第 1 单元目录：Choosing what new club to start；Deciding on a new school club。写作栏是 Writing a description of a place。落点依据是社团栏目。"
+    },
+    "cne_h016": {
+      "grade": 11,
+      "term": 1,
+      "unit": "4 Travellers' tales",
+      "chapter": "Planning a responsible tourism package",
+      "note": "单元级落点：主题匹配，无对应词表小节。依据必修第三册第 4 单元目录：Planning a responsible tourism package；Compound nouns for travelling。"
+    },
+    "cne_h017": {
+      "grade": 10,
+      "term": 1,
+      "unit": "2 Places",
+      "chapter": "Where history comes alive",
+      "note": "单元级落点：主题匹配，无对应词表小节。依据必修第一册第 2 单元目录：Where history comes alive；Introducing a city to foreign friends。"
+    },
+    "cne_h020": {
+      "grade": 11,
+      "term": 1,
+      "unit": "4 Travellers' tales",
+      "chapter": "Planning a responsible tourism package",
+      "note": "单元级落点：功能主题匹配，无对应功能小节。依据必修第三册第 4 单元目录：Planning a responsible tourism package；Persuading people to travel with you。"
+    },
+    "cne_h021": {
+      "grade": 11,
+      "term": 1,
+      "unit": "4 Travellers' tales",
+      "chapter": "A road less travelled",
+      "note": "单元级落点：体裁/主题匹配。依据必修第三册第 4 单元目录：A road less travelled；Planning a responsible tourism package。"
+    },
+    "cne_h022": {
+      "grade": 11,
+      "term": 1,
+      "unit": "4 Travellers' tales",
+      "chapter": "Writing a travel tale",
+      "note": "单元级落点：体裁/主题匹配。依据必修第三册第 4 单元目录：Writing a travel tale；Planning a responsible tourism package。"
+    },
+    "cne_h023": {
+      "grade": 11,
+      "term": 1,
+      "unit": "1 Feeling good",
+      "chapter": "Signing up for a sport",
+      "note": "单元级落点：主题匹配，无对应词表小节。依据选择性必修第一册第 1 单元目录：Signing up for a sport；Sporting values。"
+    },
+    "cne_h024": {
+      "grade": 11,
+      "term": 1,
+      "unit": "1 Feeling good",
+      "chapter": "Live well, play well",
+      "note": "单元级落点：主题匹配，无对应词表小节。依据选择性必修第一册第 1 单元目录：Live well, play well；Sporting values；Signing up for a sport。"
+    },
+    "cne_h027": {
+      "grade": 11,
+      "term": 1,
+      "unit": "1 Feeling good",
+      "chapter": "Signing up for a sport",
+      "note": "单元级落点：功能主题匹配，无对应功能小节。依据选择性必修第一册第 1 单元目录：Signing up for a sport；Sporting values。"
+    },
+    "cne_h028": {
+      "grade": 11,
+      "term": 1,
+      "unit": "1 Feeling good",
+      "chapter": "Sporting values",
+      "note": "单元级落点：体裁/主题匹配。依据选择性必修第一册第 1 单元目录：Sporting values；Signing up for a sport。"
+    },
+    "cne_h029": {
+      "grade": 11,
+      "term": 1,
+      "unit": "1 Feeling good",
+      "chapter": "Sporting values",
+      "note": "单元级落点：体裁/主题匹配。依据选择性必修第一册第 1 单元目录：Sporting values；Signing up for a sport。写作栏是 Writing a letter about a personal experience。落点依据是运动栏目。"
+    },
     "cne_h032": {
       "grade": 10,
       "term": 1,
@@ -22,12 +155,54 @@
       "chapter": "Relative clauses with who, whom, which, that and whose",
       "note": "必修第一册第 3 单元同一节。whose 表所属，whom 作正式宾语。"
     },
+    "cne_h037": {
+      "grade": 11,
+      "term": 2,
+      "unit": "4 Words",
+      "chapter": "Words, words, words",
+      "note": "单元级落点：主题匹配，无对应词表小节。依据选择性必修第三册第 4 单元目录：Words, words, words；Introducing rules of forming words in Chinese。"
+    },
     "cne_h039": {
       "grade": 10,
       "term": 1,
       "unit": "4 My space",
       "chapter": "Relative clauses with when, where and why",
       "note": "必修第一册第 4 单元第 66–67 页。when、where、why 引导限定性定语从句。"
+    },
+    "cne_h041": {
+      "grade": 11,
+      "term": 2,
+      "unit": "4 Words",
+      "chapter": "Words, words, words",
+      "note": "单元级落点：功能主题匹配，无对应功能小节。依据选择性必修第三册第 4 单元目录：Words, words, words；Introducing rules of forming words in Chinese。口语栏是 Doing a survey on the services of a new public library。落点依据是词语主题。"
+    },
+    "cne_h042": {
+      "grade": 10,
+      "term": 2,
+      "unit": "3 Progress?",
+      "chapter": "All you need to know about English",
+      "note": "单元级落点：体裁/主题匹配。依据必修第二册第 3 单元目录：All you need to know about English；Writing a formal email to make enquiries about an English course in the UK。"
+    },
+    "cne_h044": {
+      "grade": 10,
+      "term": 2,
+      "unit": "3 Progress?",
+      "chapter": "Writing a formal email to make enquiries about an English course in the UK",
+      "note": "单元级落点：体裁/主题匹配。依据必修第二册第 3 单元目录：Writing a formal email to make enquiries about an English course in the UK；All you need to know about English。"
+    },
+    "cne_h045": {
+      "grade": 11,
+      "term": 2,
+      "unit": "2 Things that matter",
+      "chapter": "Saved or stolen?",
+      "note": "单元级落点：主题匹配，无对应词表小节。依据选择性必修第三册第 2 单元目录：Saved or stolen?；Selecting exhibits to display at a museum。"
+    },
+    "cne_h046": {
+      "grade": 11,
+      "term": 2,
+      "unit": "2 Things that matter",
+      "chapter": "Saved or stolen?",
+      "note": "单元级落点：主题匹配，无对应词表小节。依据选择性必修第三册第 2 单元目录：Saved or stolen?；Selecting exhibits to display at a museum。"
     },
     "cne_h047": {
       "grade": 11,
@@ -43,12 +218,82 @@
       "chapter": "The non-defining relative clause",
       "note": "选择性必修第二册第 2 单元同一节。开篇写 adds information to a noun phrase or a main clause，or a main clause 即 which 指代主句。"
     },
+    "cne_h049": {
+      "grade": 11,
+      "term": 2,
+      "unit": "2 Things that matter",
+      "chapter": "Selecting exhibits to display at a museum",
+      "note": "单元级落点：功能主题匹配，无对应功能小节。依据选择性必修第三册第 2 单元目录：Selecting exhibits to display at a museum；Saved or stolen?。"
+    },
+    "cne_h050": {
+      "grade": 11,
+      "term": 2,
+      "unit": "2 Things that matter",
+      "chapter": "Saved or stolen?",
+      "note": "单元级落点：体裁/主题匹配。依据选择性必修第三册第 2 单元目录：Saved or stolen?。"
+    },
+    "cne_h051": {
+      "grade": 11,
+      "term": 2,
+      "unit": "2 Things that matter",
+      "chapter": "Saved or stolen?",
+      "note": "单元级落点：体裁/主题匹配。依据选择性必修第三册第 2 单元目录：Saved or stolen?；Selecting exhibits to display at a museum。写作栏是 Writing a story for a storytelling competition。落点依据是遗产阅读。"
+    },
     "cne_h054": {
       "grade": 10,
       "term": 1,
       "unit": "1 Our world",
       "chapter": "Present continuous passive",
       "note": "必修第一册第 1 单元第 12 页。构成是 am/is/are + being + 过去分词。"
+    },
+    "cne_h059": {
+      "grade": 11,
+      "term": 2,
+      "unit": "2 Digital humans",
+      "chapter": "A day in the life of a digital human",
+      "note": "单元级落点：主题匹配，无对应词表小节。依据选择性必修第二册第 2 单元目录：A day in the life of a digital human；Dos and don'ts for social media。"
+    },
+    "cne_h060": {
+      "grade": 11,
+      "term": 2,
+      "unit": "2 Digital humans",
+      "chapter": "Dos and don'ts for social media",
+      "note": "单元级落点：主题匹配，无对应词表小节。依据选择性必修第二册第 2 单元目录：Dos and don'ts for social media。"
+    },
+    "cne_h063": {
+      "grade": 11,
+      "term": 2,
+      "unit": "2 Digital humans",
+      "chapter": "Dos and don'ts for social media",
+      "note": "单元级落点：功能主题匹配，无对应功能小节。依据选择性必修第二册第 2 单元目录：Dos and don'ts for social media；A day in the life of a digital human。"
+    },
+    "cne_h064": {
+      "grade": 11,
+      "term": 2,
+      "unit": "2 Digital humans",
+      "chapter": "A day in the life of a digital human",
+      "note": "单元级落点：体裁/主题匹配。依据选择性必修第二册第 2 单元目录：A day in the life of a digital human。"
+    },
+    "cne_h065": {
+      "grade": 11,
+      "term": 2,
+      "unit": "2 Digital humans",
+      "chapter": "Dos and don'ts for social media",
+      "note": "单元级落点：体裁/主题匹配。依据选择性必修第二册第 2 单元目录：Dos and don'ts for social media；Writing a for and against essay about modern technology。"
+    },
+    "cne_h066": {
+      "grade": 11,
+      "term": 1,
+      "unit": "3 Paying the price",
+      "chapter": "Traditions for sale",
+      "note": "单元级落点：主题匹配，无对应词表小节。依据选择性必修第一册第 3 单元目录：Traditions for sale。"
+    },
+    "cne_h067": {
+      "grade": 12,
+      "term": 1,
+      "unit": "3 Food and ethics",
+      "chapter": "Qingtuan for the Qingming Festival",
+      "note": "单元级落点：主题匹配，无对应词表小节。依据选择性必修第四册第 3 单元目录：Qingtuan for the Qingming Festival。"
     },
     "cne_h069": {
       "grade": 11,
@@ -57,6 +302,111 @@
       "chapter": "The verb-ing and verb-ed forms as the object complement",
       "note": "必修第三册第 1 单元第 12–13 页规则 b：have/get + something + 过去分词。"
     },
+    "cne_h070": {
+      "grade": 11,
+      "term": 1,
+      "unit": "3 Paying the price",
+      "chapter": "Traditions for sale",
+      "note": "单元级落点：功能主题匹配，无对应功能小节。依据选择性必修第一册第 3 单元目录：Traditions for sale。口语栏是 Doing a survey on spending habits。落点依据是 Traditions for sale。"
+    },
+    "cne_h071": {
+      "grade": 11,
+      "term": 1,
+      "unit": "3 Paying the price",
+      "chapter": "Traditions for sale",
+      "note": "单元级落点：体裁/主题匹配。依据选择性必修第一册第 3 单元目录：Traditions for sale。"
+    },
+    "cne_h072": {
+      "grade": 11,
+      "term": 1,
+      "unit": "3 Paying the price",
+      "chapter": "Traditions for sale",
+      "note": "单元级落点：体裁/主题匹配。依据选择性必修第一册第 3 单元目录：Traditions for sale。写作栏是 Writing a letter of complaint about a purchase。落点依据是 Traditions for sale。"
+    },
+    "cne_h073": {
+      "grade": 11,
+      "term": 2,
+      "unit": "3 Creativity",
+      "chapter": "The return of Kun opera",
+      "note": "单元级落点：主题匹配，无对应词表小节。依据选择性必修第二册第 3 单元目录：The return of Kun opera。"
+    },
+    "cne_h074": {
+      "grade": 11,
+      "term": 2,
+      "unit": "3 Creativity",
+      "chapter": "The return of Kun opera",
+      "note": "单元级落点：主题匹配，无对应词表小节。依据选择性必修第二册第 3 单元目录：The return of Kun opera。"
+    },
+    "cne_h079": {
+      "grade": 11,
+      "term": 2,
+      "unit": "3 Creativity",
+      "chapter": "The return of Kun opera",
+      "note": "单元级落点：功能主题匹配，无对应功能小节。依据选择性必修第二册第 3 单元目录：The return of Kun opera；Discussing the role of art in the school curriculum。"
+    },
+    "cne_h080": {
+      "grade": 11,
+      "term": 2,
+      "unit": "3 Creativity",
+      "chapter": "The return of Kun opera",
+      "note": "单元级落点：体裁/主题匹配。依据选择性必修第二册第 3 单元目录：The return of Kun opera。"
+    },
+    "cne_h081": {
+      "grade": 11,
+      "term": 2,
+      "unit": "3 Creativity",
+      "chapter": "Writing a review of a school event",
+      "note": "单元级落点：体裁/主题匹配。依据选择性必修第二册第 3 单元目录：Writing a review of a school event；The return of Kun opera。"
+    },
+    "cne_h082": {
+      "grade": 12,
+      "term": 1,
+      "unit": "3 Food and ethics",
+      "chapter": "Qingtuan for the Qingming Festival",
+      "note": "单元级落点：主题匹配，无对应词表小节。依据选择性必修第四册第 3 单元目录：Qingtuan for the Qingming Festival。"
+    },
+    "cne_h083": {
+      "grade": 12,
+      "term": 1,
+      "unit": "3 Food and ethics",
+      "chapter": "Qingtuan for the Qingming Festival",
+      "note": "单元级落点：主题匹配，无对应词表小节。依据选择性必修第四册第 3 单元目录：Qingtuan for the Qingming Festival。"
+    },
+    "cne_h087": {
+      "grade": 12,
+      "term": 1,
+      "unit": "3 Food and ethics",
+      "chapter": "Qingtuan for the Qingming Festival",
+      "note": "单元级落点：功能主题匹配，无对应功能小节。依据选择性必修第四册第 3 单元目录：Qingtuan for the Qingming Festival。口语栏是 Talking about the best solution to food shortages。落点依据是节日阅读。"
+    },
+    "cne_h088": {
+      "grade": 12,
+      "term": 1,
+      "unit": "3 Food and ethics",
+      "chapter": "Qingtuan for the Qingming Festival",
+      "note": "单元级落点：体裁/主题匹配。依据选择性必修第四册第 3 单元目录：Qingtuan for the Qingming Festival。"
+    },
+    "cne_h089": {
+      "grade": 12,
+      "term": 1,
+      "unit": "3 Food and ethics",
+      "chapter": "Qingtuan for the Qingming Festival",
+      "note": "单元级落点：体裁/主题匹配。依据选择性必修第四册第 3 单元目录：Qingtuan for the Qingming Festival。写作栏是 Writing a for and against essay on a vegetarian diet。落点依据是节日阅读。"
+    },
+    "cne_h090": {
+      "grade": 11,
+      "term": 2,
+      "unit": "4 Inspiration",
+      "chapter": "What makes a hero?",
+      "note": "单元级落点：主题匹配，无对应词表小节。依据选择性必修第二册第 4 单元目录：What makes a hero?；Discussing the qualities of a hero。"
+    },
+    "cne_h091": {
+      "grade": 10,
+      "term": 1,
+      "unit": "2 Places",
+      "chapter": "Talking about acts of kindness",
+      "note": "单元级落点：主题匹配，无对应词表小节。依据必修第一册第 2 单元目录：Talking about acts of kindness。"
+    },
     "cne_h093": {
       "grade": 10,
       "term": 2,
@@ -64,12 +414,152 @@
       "chapter": "The to-infinitive as the adverbial",
       "note": "必修第二册第 4 单元第 66 页。规则 a 是目的状语。同一节也讲结果状语，例句是 only to discover。"
     },
+    "cne_h094": {
+      "grade": 10,
+      "term": 1,
+      "unit": "2 Places",
+      "chapter": "Talking about acts of kindness",
+      "note": "单元级落点：功能主题匹配，无对应功能小节。依据必修第一册第 2 单元目录：Talking about acts of kindness。"
+    },
+    "cne_h095": {
+      "grade": 10,
+      "term": 1,
+      "unit": "2 Places",
+      "chapter": "Talking about acts of kindness",
+      "note": "单元级落点：体裁/主题匹配。依据必修第一册第 2 单元目录：Talking about acts of kindness。阅读栏是 Where history comes alive。落点依据是口语栏 Talking about acts of kindness。"
+    },
+    "cne_h096": {
+      "grade": 10,
+      "term": 1,
+      "unit": "2 Places",
+      "chapter": "Talking about acts of kindness",
+      "note": "单元级落点：体裁/主题匹配。依据必修第一册第 2 单元目录：Talking about acts of kindness。写作栏是 Writing a travel blog。落点依据是口语栏 Talking about acts of kindness。"
+    },
+    "cne_h097": {
+      "grade": 11,
+      "term": 1,
+      "unit": "3 The way we are",
+      "chapter": "Clothing and jewellery of the Miao people",
+      "note": "单元级落点：主题匹配，无对应词表小节。依据必修第三册第 3 单元目录：Clothing and jewellery of the Miao people。"
+    },
+    "cne_h098": {
+      "grade": 11,
+      "term": 1,
+      "unit": "3 The way we are",
+      "chapter": "Clothing and jewellery of the Miao people",
+      "note": "单元级落点：主题匹配，无对应词表小节。依据必修第三册第 3 单元目录：Clothing and jewellery of the Miao people。"
+    },
+    "cne_h101": {
+      "grade": 11,
+      "term": 1,
+      "unit": "2 Making a difference",
+      "chapter": "Describing the culture of your hometown",
+      "note": "单元级落点：功能主题匹配，无对应功能小节。依据选择性必修第一册第 2 单元目录：Describing the culture of your hometown。"
+    },
+    "cne_h102": {
+      "grade": 11,
+      "term": 1,
+      "unit": "3 The way we are",
+      "chapter": "Clothing and jewellery of the Miao people",
+      "note": "单元级落点：体裁/主题匹配。依据必修第三册第 3 单元目录：Clothing and jewellery of the Miao people。"
+    },
+    "cne_h103": {
+      "grade": 11,
+      "term": 1,
+      "unit": "2 Making a difference",
+      "chapter": "Describing the culture of your hometown",
+      "note": "单元级落点：体裁/主题匹配。依据选择性必修第一册第 2 单元目录：Describing the culture of your hometown。写作栏是 Writing an opinion essay to support a charity。落点依据是 Describing the culture of your hometown。"
+    },
+    "cne_h104": {
+      "grade": 12,
+      "term": 1,
+      "unit": "4 Technology",
+      "chapter": "The story of China's lunar missions",
+      "note": "单元级落点：主题匹配，无对应词表小节。依据选择性必修第四册第 4 单元目录：The story of China's lunar missions。"
+    },
+    "cne_h105": {
+      "grade": 12,
+      "term": 1,
+      "unit": "4 Technology",
+      "chapter": "The story of China's lunar missions",
+      "note": "单元级落点：主题匹配，无对应词表小节。依据选择性必修第四册第 4 单元目录：The story of China's lunar missions。"
+    },
     "cne_h106": {
       "grade": 11,
       "term": 2,
       "unit": "1 Decisions",
       "chapter": "The to-infinitive as the subject or predicative",
       "note": "选择性必修第二册第 1 单元第 12 页。To drive is easy 与 It is easy to drive 同义；表语如 The most important thing is to relax。"
+    },
+    "cne_h108": {
+      "grade": 12,
+      "term": 1,
+      "unit": "4 Technology",
+      "chapter": "The story of China's lunar missions",
+      "note": "单元级落点：功能主题匹配，无对应功能小节。依据选择性必修第四册第 4 单元目录：The story of China's lunar missions；Giving a presentation about a technology。"
+    },
+    "cne_h109": {
+      "grade": 12,
+      "term": 1,
+      "unit": "4 Technology",
+      "chapter": "The story of China's lunar missions",
+      "note": "单元级落点：体裁/主题匹配。依据选择性必修第四册第 4 单元目录：The story of China's lunar missions。"
+    },
+    "cne_h110": {
+      "grade": 12,
+      "term": 1,
+      "unit": "4 Technology",
+      "chapter": "The story of China's lunar missions",
+      "note": "单元级落点：体裁/主题匹配。依据选择性必修第四册第 4 单元目录：The story of China's lunar missions。写作栏是 Writing a report on ICT use in schools。落点依据是月球任务阅读。"
+    },
+    "cne_h111": {
+      "grade": 11,
+      "term": 1,
+      "unit": "3 Paying the price",
+      "chapter": "Teenagers' spending habits",
+      "note": "单元级落点：主题匹配，无对应词表小节。依据选择性必修第一册第 3 单元目录：Teenagers' spending habits；Doing a survey on spending habits。"
+    },
+    "cne_h112": {
+      "grade": 11,
+      "term": 1,
+      "unit": "3 Paying the price",
+      "chapter": "Doing a survey on spending habits",
+      "note": "单元级落点：主题匹配，无对应词表小节。依据选择性必修第一册第 3 单元目录：Doing a survey on spending habits；Writing a letter of complaint about a purchase。"
+    },
+    "cne_h115": {
+      "grade": 11,
+      "term": 1,
+      "unit": "3 Paying the price",
+      "chapter": "Doing a survey on spending habits",
+      "note": "单元级落点：功能主题匹配，无对应功能小节。依据选择性必修第一册第 3 单元目录：Doing a survey on spending habits。"
+    },
+    "cne_h116": {
+      "grade": 11,
+      "term": 1,
+      "unit": "3 Paying the price",
+      "chapter": "Teenagers' spending habits",
+      "note": "单元级落点：体裁/主题匹配。依据选择性必修第一册第 3 单元目录：Teenagers' spending habits；The influencers。"
+    },
+    "cne_h117": {
+      "grade": 11,
+      "term": 1,
+      "unit": "3 Paying the price",
+      "chapter": "Writing a letter of complaint about a purchase",
+      "note": "单元级落点：体裁/主题匹配。依据选择性必修第一册第 3 单元目录：Writing a letter of complaint about a purchase。"
+    },
+    "cne_h118": {
+      "grade": 10,
+      "term": 2,
+      "unit": "4 Achievements",
+      "chapter": "Talking about the achievements of successful people",
+      "note": "单元级落点：主题匹配，无对应词表小节。依据必修第二册第 4 单元目录：Talking about the achievements of successful people；What's the greatest achievement in human history?。"
+    },
+    "cne_h119": {
+      "grade": 11,
+      "term": 2,
+      "unit": "3 Creativity",
+      "chapter": "Inventors",
+      "note": "单元级落点：主题匹配，无对应词表小节。依据选择性必修第二册第 3 单元目录：Inventors。"
     },
     "cne_h120": {
       "grade": 11,
@@ -85,6 +575,41 @@
       "chapter": "The subject clause",
       "note": "选择性必修第三册第 2 单元同一节。whether 或 wh-词引导主语从句，表示不确定或有所选择。"
     },
+    "cne_h122": {
+      "grade": 10,
+      "term": 2,
+      "unit": "4 Achievements",
+      "chapter": "Talking about the achievements of successful people",
+      "note": "单元级落点：功能主题匹配，无对应功能小节。依据必修第二册第 4 单元目录：Talking about the achievements of successful people。"
+    },
+    "cne_h123": {
+      "grade": 10,
+      "term": 2,
+      "unit": "4 Achievements",
+      "chapter": "An excerpt from The Old Man and the Sea",
+      "note": "单元级落点：体裁/主题匹配。依据必修第二册第 4 单元目录：An excerpt from The Old Man and the Sea；Talking about the achievements of successful people。"
+    },
+    "cne_h124": {
+      "grade": 10,
+      "term": 2,
+      "unit": "1 No limits",
+      "chapter": "Writing an article to describe a person you admire",
+      "note": "单元级落点：体裁/主题匹配。依据必修第二册第 1 单元目录：Writing an article to describe a person you admire。"
+    },
+    "cne_h125": {
+      "grade": 12,
+      "term": 1,
+      "unit": "4 Technology",
+      "chapter": "Imagining life in 2035",
+      "note": "单元级落点：主题匹配，无对应词表小节。依据选择性必修第四册第 4 单元目录：Imagining life in 2035；The next big thing。"
+    },
+    "cne_h126": {
+      "grade": 12,
+      "term": 1,
+      "unit": "4 Technology",
+      "chapter": "Nouns related to technology",
+      "note": "单元级落点：主题匹配，无对应词表小节。依据选择性必修第四册第 4 单元目录：Nouns related to technology；Robot cars。"
+    },
     "cne_h127": {
       "grade": 11,
       "term": 1,
@@ -99,12 +624,75 @@
       "chapter": "The appositive clause",
       "note": "选择性必修第四册第 4 单元第 80–81 页。抽象名词后的补充说明，连接词是 that 或 wh-词，例句是 The news that the thief had been caught。"
     },
+    "cne_h129": {
+      "grade": 12,
+      "term": 1,
+      "unit": "4 Technology",
+      "chapter": "Giving a presentation about a technology",
+      "note": "单元级落点：功能主题匹配，无对应功能小节。依据选择性必修第四册第 4 单元目录：Giving a presentation about a technology；Imagining life in 2035。"
+    },
+    "cne_h130": {
+      "grade": 12,
+      "term": 1,
+      "unit": "4 Technology",
+      "chapter": "The next big thing",
+      "note": "单元级落点：体裁/主题匹配。依据选择性必修第四册第 4 单元目录：The next big thing。"
+    },
+    "cne_h131": {
+      "grade": 11,
+      "term": 1,
+      "unit": "2 The things around us",
+      "chapter": "Writing an article describing a process",
+      "note": "单元级落点：体裁/主题匹配。依据必修第三册第 2 单元目录：Writing an article describing a process；The story of a T-shirt。"
+    },
+    "cne_h153": {
+      "grade": 11,
+      "term": 1,
+      "unit": "4 The senses",
+      "chapter": "Designing experiments to test claims",
+      "note": "单元级落点：主题匹配，无对应词表小节。依据选择性必修第一册第 4 单元目录：Designing experiments to test claims；Spider science。"
+    },
+    "cne_h154": {
+      "grade": 11,
+      "term": 1,
+      "unit": "4 The senses",
+      "chapter": "Designing experiments to test claims",
+      "note": "单元级落点：主题匹配，无对应词表小节。依据选择性必修第一册第 4 单元目录：Designing experiments to test claims；Spider science。"
+    },
     "cne_h155": {
       "grade": 12,
       "term": 1,
       "unit": "2 Live longer, live better?",
       "chapter": "The unreal conditional",
       "note": "选择性必修第四册第 2 单元第 38–39 页，语法参考第 102–103 页。这一节讲非真实条件句，与现在相反用一般过去时和 would，be 动词用 were。"
+    },
+    "cne_h157": {
+      "grade": 11,
+      "term": 1,
+      "unit": "4 The senses",
+      "chapter": "Designing experiments to test claims",
+      "note": "单元级落点：功能主题匹配，无对应功能小节。依据选择性必修第一册第 4 单元目录：Designing experiments to test claims；Spider science。口语栏是 Discussing ways to help blind and deaf people。落点依据是设计实验。"
+    },
+    "cne_h158": {
+      "grade": 11,
+      "term": 1,
+      "unit": "4 The senses",
+      "chapter": "A question of taste",
+      "note": "单元级落点：体裁/主题匹配。依据选择性必修第一册第 4 单元目录：A question of taste；Designing experiments to test claims；Spider science。"
+    },
+    "cne_h159": {
+      "grade": 11,
+      "term": 1,
+      "unit": "4 The senses",
+      "chapter": "Designing experiments to test claims",
+      "note": "单元级落点：体裁/主题匹配。依据选择性必修第一册第 4 单元目录：Designing experiments to test claims；Spider science。写作栏是 Writing a survey report about students' opinions on the food in the school canteen。落点依据是设计实验。"
+    },
+    "cne_h160": {
+      "grade": 10,
+      "term": 1,
+      "unit": "1 Our world",
+      "chapter": "How to study culture",
+      "note": "单元级落点：主题匹配，无对应词表小节。依据必修第一册第 1 单元目录：How to study culture；From Ireland to the USA。"
     },
     "cne_h162": {
       "grade": 12,
@@ -120,12 +708,390 @@
       "chapter": "The unreal conditional",
       "note": "选择性必修第四册第 2 单元同一节第 (4)(5) 条。现在条件配过去结果，过去条件配现在结果，包括 If it hadn't been for the people in the village。"
     },
+    "cne_h164": {
+      "grade": 10,
+      "term": 1,
+      "unit": "1 Our world",
+      "chapter": "How to study culture",
+      "note": "单元级落点：功能主题匹配，无对应功能小节。依据必修第一册第 1 单元目录：How to study culture；From Ireland to the USA。"
+    },
+    "cne_h165": {
+      "grade": 10,
+      "term": 1,
+      "unit": "1 Our world",
+      "chapter": "From Ireland to the USA",
+      "note": "单元级落点：体裁/主题匹配。依据必修第一册第 1 单元目录：From Ireland to the USA；How to study culture。"
+    },
+    "cne_h166": {
+      "grade": 10,
+      "term": 1,
+      "unit": "1 Our world",
+      "chapter": "How to study culture",
+      "note": "单元级落点：体裁/主题匹配。依据必修第一册第 1 单元目录：How to study culture；From Ireland to the USA。写作栏是 Writing an informal letter about your new school life。落点依据是 How to study culture。"
+    },
+    "cne_h167": {
+      "grade": 12,
+      "term": 1,
+      "unit": "3 Food and ethics",
+      "chapter": "Spicy chilli and Sichuan food",
+      "note": "单元级落点：主题匹配，无对应词表小节。依据选择性必修第四册第 3 单元目录：Spicy chilli and Sichuan food；Would you eat it?。"
+    },
+    "cne_h168": {
+      "grade": 12,
+      "term": 1,
+      "unit": "3 Food and ethics",
+      "chapter": "Spicy chilli and Sichuan food",
+      "note": "单元级落点：主题匹配，无对应词表小节。依据选择性必修第四册第 3 单元目录：Spicy chilli and Sichuan food；Would you eat it?。目录没有餐桌礼仪栏目。落点依据是本单元的饮食阅读。"
+    },
+    "cne_h171": {
+      "grade": 12,
+      "term": 1,
+      "unit": "3 Food and ethics",
+      "chapter": "Would you eat it?",
+      "note": "单元级落点：功能主题匹配，无对应功能小节。依据选择性必修第四册第 3 单元目录：Would you eat it?；Writing a for and against essay on a vegetarian diet。"
+    },
+    "cne_h172": {
+      "grade": 12,
+      "term": 1,
+      "unit": "3 Food and ethics",
+      "chapter": "Would you eat it?",
+      "note": "单元级落点：体裁/主题匹配。依据选择性必修第四册第 3 单元目录：Would you eat it?。"
+    },
+    "cne_h173": {
+      "grade": 12,
+      "term": 1,
+      "unit": "3 Food and ethics",
+      "chapter": "Writing a for and against essay on a vegetarian diet",
+      "note": "单元级落点：体裁/主题匹配。依据选择性必修第四册第 3 单元目录：Writing a for and against essay on a vegetarian diet；Would you eat it?。"
+    },
+    "cne_h174": {
+      "grade": 11,
+      "term": 1,
+      "unit": "4 Travellers' tales",
+      "chapter": "A road less travelled",
+      "note": "单元级落点：主题匹配，无对应词表小节。依据必修第三册第 4 单元目录：A road less travelled；The history of Route 66。"
+    },
+    "cne_h175": {
+      "grade": 11,
+      "term": 1,
+      "unit": "4 Travellers' tales",
+      "chapter": "A road less travelled",
+      "note": "单元级落点：主题匹配，无对应词表小节。依据必修第三册第 4 单元目录：A road less travelled；Writing a travel tale。"
+    },
+    "cne_h179": {
+      "grade": 11,
+      "term": 1,
+      "unit": "4 Travellers' tales",
+      "chapter": "Persuading people to travel with you",
+      "note": "单元级落点：功能主题匹配，无对应功能小节。依据必修第三册第 4 单元目录：Persuading people to travel with you；A road less travelled；Writing a travel tale。"
+    },
+    "cne_h180": {
+      "grade": 11,
+      "term": 1,
+      "unit": "4 Travellers' tales",
+      "chapter": "A road less travelled",
+      "note": "单元级落点：体裁/主题匹配。依据必修第三册第 4 单元目录：A road less travelled。"
+    },
+    "cne_h181": {
+      "grade": 11,
+      "term": 1,
+      "unit": "4 Travellers' tales",
+      "chapter": "Writing a travel tale",
+      "note": "单元级落点：体裁/主题匹配。依据必修第三册第 4 单元目录：Writing a travel tale。"
+    },
+    "cne_h189": {
+      "grade": 11,
+      "term": 2,
+      "unit": "3 Creativity",
+      "chapter": "Discussing the role of art in the school curriculum",
+      "note": "单元级落点：主题匹配，无对应词表小节。依据选择性必修第二册第 3 单元目录：Discussing the role of art in the school curriculum；Doodles and personality。"
+    },
+    "cne_h190": {
+      "grade": 11,
+      "term": 2,
+      "unit": "3 Creativity",
+      "chapter": "Discussing the role of art in the school curriculum",
+      "note": "单元级落点：主题匹配，无对应词表小节。依据选择性必修第二册第 3 单元目录：Discussing the role of art in the school curriculum；Writing a review of a school event。"
+    },
+    "cne_h193": {
+      "grade": 11,
+      "term": 2,
+      "unit": "3 Creativity",
+      "chapter": "Discussing the role of art in the school curriculum",
+      "note": "单元级落点：功能主题匹配，无对应功能小节。依据选择性必修第二册第 3 单元目录：Discussing the role of art in the school curriculum。"
+    },
+    "cne_h194": {
+      "grade": 11,
+      "term": 2,
+      "unit": "3 Creativity",
+      "chapter": "Discussing the role of art in the school curriculum",
+      "note": "单元级落点：体裁/主题匹配。依据选择性必修第二册第 3 单元目录：Discussing the role of art in the school curriculum；Doodles and personality；The return of Kun opera。"
+    },
+    "cne_h195": {
+      "grade": 11,
+      "term": 2,
+      "unit": "3 Creativity",
+      "chapter": "Writing a review of a school event",
+      "note": "单元级落点：体裁/主题匹配。依据选择性必修第二册第 3 单元目录：Writing a review of a school event；Discussing the role of art in the school curriculum。"
+    },
+    "cne_h196": {
+      "grade": 11,
+      "term": 2,
+      "unit": "3 Mind and body",
+      "chapter": "Searching for balance in life",
+      "note": "单元级落点：主题匹配，无对应词表小节。依据选择性必修第三册第 3 单元目录：Searching for balance in life。"
+    },
+    "cne_h197": {
+      "grade": 11,
+      "term": 2,
+      "unit": "3 Mind and body",
+      "chapter": "Searching for balance in life",
+      "note": "单元级落点：主题匹配，无对应词表小节。依据选择性必修第三册第 3 单元目录：Searching for balance in life。"
+    },
+    "cne_h200": {
+      "grade": 11,
+      "term": 2,
+      "unit": "3 Mind and body",
+      "chapter": "Searching for balance in life",
+      "note": "单元级落点：功能主题匹配，无对应功能小节。依据选择性必修第三册第 3 单元目录：Searching for balance in life；Presenting one's views on body image and self-esteem。"
+    },
+    "cne_h201": {
+      "grade": 11,
+      "term": 2,
+      "unit": "3 Mind and body",
+      "chapter": "Searching for balance in life",
+      "note": "单元级落点：体裁/主题匹配。依据选择性必修第三册第 3 单元目录：Searching for balance in life。"
+    },
+    "cne_h202": {
+      "grade": 11,
+      "term": 2,
+      "unit": "3 Mind and body",
+      "chapter": "Searching for balance in life",
+      "note": "单元级落点：体裁/主题匹配。依据选择性必修第三册第 3 单元目录：Searching for balance in life；Writing a letter to a newspaper about teenagers' concerns about body image。"
+    },
+    "cne_h203": {
+      "grade": 11,
+      "term": 2,
+      "unit": "2 Things that matter",
+      "chapter": "Promoting rubbish classification",
+      "note": "单元级落点：主题匹配，无对应词表小节。依据选择性必修第三册第 2 单元目录：Promoting rubbish classification；The stuff in our lives。"
+    },
+    "cne_h204": {
+      "grade": 11,
+      "term": 2,
+      "unit": "2 Things that matter",
+      "chapter": "Promoting rubbish classification",
+      "note": "单元级落点：主题匹配，无对应词表小节。依据选择性必修第三册第 2 单元目录：Promoting rubbish classification；The stuff in our lives。目录没有污染栏目。落点依据是垃圾分类和 The stuff in our lives。"
+    },
+    "cne_h207": {
+      "grade": 11,
+      "term": 2,
+      "unit": "2 Things that matter",
+      "chapter": "Promoting rubbish classification",
+      "note": "单元级落点：功能主题匹配，无对应功能小节。依据选择性必修第三册第 2 单元目录：Promoting rubbish classification；The stuff in our lives。口语栏是 Selecting exhibits to display at a museum。落点依据是垃圾分类。"
+    },
+    "cne_h208": {
+      "grade": 11,
+      "term": 2,
+      "unit": "2 Things that matter",
+      "chapter": "The stuff in our lives",
+      "note": "单元级落点：体裁/主题匹配。依据选择性必修第三册第 2 单元目录：The stuff in our lives；Promoting rubbish classification。"
+    },
+    "cne_h209": {
+      "grade": 11,
+      "term": 2,
+      "unit": "2 Things that matter",
+      "chapter": "Promoting rubbish classification",
+      "note": "单元级落点：体裁/主题匹配。依据选择性必修第三册第 2 单元目录：Promoting rubbish classification；The stuff in our lives。写作栏是 Writing a story for a storytelling competition。落点依据是垃圾分类。"
+    },
+    "cne_h210": {
+      "grade": 10,
+      "term": 2,
+      "unit": "4 Achievements",
+      "chapter": "Having a class discussion about challenges in life and how to deal with them",
+      "note": "单元级落点：主题匹配，无对应词表小节。依据必修第二册第 4 单元目录：Having a class discussion about challenges in life and how to deal with them；An excerpt from The Old Man and the Sea。"
+    },
+    "cne_h211": {
+      "grade": 10,
+      "term": 2,
+      "unit": "4 Achievements",
+      "chapter": "Having a class discussion about challenges in life and how to deal with them",
+      "note": "单元级落点：主题匹配，无对应词表小节。依据必修第二册第 4 单元目录：Having a class discussion about challenges in life and how to deal with them。"
+    },
+    "cne_h214": {
+      "grade": 10,
+      "term": 2,
+      "unit": "4 Achievements",
+      "chapter": "Having a class discussion about challenges in life and how to deal with them",
+      "note": "单元级落点：功能主题匹配，无对应功能小节。依据必修第二册第 4 单元目录：Having a class discussion about challenges in life and how to deal with them。"
+    },
+    "cne_h215": {
+      "grade": 10,
+      "term": 2,
+      "unit": "4 Achievements",
+      "chapter": "An excerpt from The Old Man and the Sea",
+      "note": "单元级落点：体裁/主题匹配。依据必修第二册第 4 单元目录：An excerpt from The Old Man and the Sea；Having a class discussion about challenges in life and how to deal with them。"
+    },
+    "cne_h216": {
+      "grade": 10,
+      "term": 2,
+      "unit": "4 Achievements",
+      "chapter": "An excerpt from The Old Man and the Sea",
+      "note": "单元级落点：体裁/主题匹配。依据必修第二册第 4 单元目录：An excerpt from The Old Man and the Sea；Having a class discussion about challenges in life and how to deal with them。写作栏是 Writing an opinion essay on PE classes。落点依据是课文和挑战讨论。"
+    },
+    "cne_h217": {
+      "grade": 11,
+      "term": 2,
+      "unit": "1 Across the globe",
+      "chapter": "Two poems",
+      "note": "单元级落点：主题匹配，无对应词表小节。依据选择性必修第三册第 1 单元目录：Two poems。该标题在第 1 单元 Self-assessment 之后，栏目名是 Exploring literature 1。"
+    },
+    "cne_h218": {
+      "grade": 11,
+      "term": 2,
+      "unit": "1 Across the globe",
+      "chapter": "Two poems",
+      "note": "单元级落点：主题匹配，无对应词表小节。依据选择性必修第三册第 1 单元目录：Two poems。该标题在第 1 单元 Self-assessment 之后，栏目名是 Exploring literature 1。"
+    },
     "cne_h219": {
       "grade": 10,
       "term": 2,
       "unit": "1 No limits",
       "chapter": "Ellipsis",
       "note": "必修第二册第 1 单元第 12 页，语法参考第 87 页。情态动词或助动词之后，以及不定式的 to 之后，省略重复的动词短语，保留 to。"
+    },
+    "cne_h221": {
+      "grade": 11,
+      "term": 2,
+      "unit": "1 Across the globe",
+      "chapter": "Two poems",
+      "note": "单元级落点：功能主题匹配，无对应功能小节。依据选择性必修第三册第 1 单元目录：Two poems。该标题在第 1 单元 Self-assessment 之后，栏目名是 Exploring literature 1。"
+    },
+    "cne_h222": {
+      "grade": 11,
+      "term": 2,
+      "unit": "1 Across the globe",
+      "chapter": "Two poems",
+      "note": "单元级落点：体裁/主题匹配。依据选择性必修第三册第 1 单元目录：Two poems。该标题在第 1 单元 Self-assessment 之后，栏目名是 Exploring literature 1。"
+    },
+    "cne_h223": {
+      "grade": 11,
+      "term": 2,
+      "unit": "1 Across the globe",
+      "chapter": "Two poems",
+      "note": "单元级落点：体裁/主题匹配。依据选择性必修第三册第 1 单元目录：Two poems。该标题在第 1 单元 Self-assessment 之后，栏目名是 Exploring literature 1。"
+    },
+    "cne_h225": {
+      "grade": 12,
+      "term": 1,
+      "unit": "4 Technology",
+      "chapter": "The next big thing",
+      "note": "单元级落点：主题匹配，无对应词表小节。依据选择性必修第四册第 4 单元目录：The next big thing；Imagining life in 2035；Nouns related to technology。"
+    },
+    "cne_h231": {
+      "grade": 10,
+      "term": 1,
+      "unit": "2 Places",
+      "chapter": "Introducing a city to foreign friends",
+      "note": "单元级落点：主题匹配，无对应词表小节。依据必修第一册第 2 单元目录：Introducing a city to foreign friends；Where history comes alive。"
+    },
+    "cne_h232": {
+      "grade": 10,
+      "term": 1,
+      "unit": "2 Places",
+      "chapter": "Where history comes alive",
+      "note": "单元级落点：主题匹配，无对应词表小节。依据必修第一册第 2 单元目录：Where history comes alive；Nanning: a city in southern China。"
+    },
+    "cne_h235": {
+      "grade": 10,
+      "term": 1,
+      "unit": "2 Places",
+      "chapter": "Introducing a city to foreign friends",
+      "note": "单元级落点：功能主题匹配，无对应功能小节。依据必修第一册第 2 单元目录：Introducing a city to foreign friends。"
+    },
+    "cne_h236": {
+      "grade": 10,
+      "term": 1,
+      "unit": "2 Places",
+      "chapter": "Where history comes alive",
+      "note": "单元级落点：体裁/主题匹配。依据必修第一册第 2 单元目录：Where history comes alive。"
+    },
+    "cne_h237": {
+      "grade": 10,
+      "term": 1,
+      "unit": "2 Places",
+      "chapter": "Writing a travel blog",
+      "note": "单元级落点：体裁/主题匹配。依据必修第一册第 2 单元目录：Writing a travel blog；Introducing a city to foreign friends。"
+    },
+    "cne_h245": {
+      "grade": 11,
+      "term": 1,
+      "unit": "2 Making a difference",
+      "chapter": "Writing an opinion essay to support a charity",
+      "note": "单元级落点：主题匹配，无对应词表小节。依据选择性必修第一册第 2 单元目录：Writing an opinion essay to support a charity；How to make our community better?。"
+    },
+    "cne_h246": {
+      "grade": 11,
+      "term": 1,
+      "unit": "2 Making a difference",
+      "chapter": "How to make our community better?",
+      "note": "单元级落点：主题匹配，无对应词表小节。依据选择性必修第一册第 2 单元目录：How to make our community better?；Presenting your opinions on school services。"
+    },
+    "cne_h249": {
+      "grade": 11,
+      "term": 1,
+      "unit": "2 Making a difference",
+      "chapter": "How to make our community better?",
+      "note": "单元级落点：功能主题匹配，无对应功能小节。依据选择性必修第一册第 2 单元目录：How to make our community better?；Writing an opinion essay to support a charity。"
+    },
+    "cne_h250": {
+      "grade": 11,
+      "term": 1,
+      "unit": "2 Making a difference",
+      "chapter": "Good runners run for good",
+      "note": "单元级落点：体裁/主题匹配。依据选择性必修第一册第 2 单元目录：Good runners run for good；Writing an opinion essay to support a charity；How to make our community better?。"
+    },
+    "cne_h251": {
+      "grade": 11,
+      "term": 1,
+      "unit": "2 Making a difference",
+      "chapter": "Writing an opinion essay to support a charity",
+      "note": "单元级落点：体裁/主题匹配。依据选择性必修第一册第 2 单元目录：Writing an opinion essay to support a charity；How to make our community better?。目录没有招募启事。落点依据是支持慈善的写作和社区主题。"
+    },
+    "cne_h252": {
+      "grade": 11,
+      "term": 2,
+      "unit": "1 Decisions",
+      "chapter": "Finding one's true vocation",
+      "note": "单元级落点：主题匹配，无对应词表小节。依据选择性必修第二册第 1 单元目录：Finding one's true vocation。"
+    },
+    "cne_h253": {
+      "grade": 11,
+      "term": 2,
+      "unit": "1 Decisions",
+      "chapter": "Writing a covering letter to apply for a job",
+      "note": "单元级落点：主题匹配，无对应词表小节。依据选择性必修第二册第 1 单元目录：Writing a covering letter to apply for a job。"
+    },
+    "cne_h257": {
+      "grade": 11,
+      "term": 2,
+      "unit": "1 Decisions",
+      "chapter": "Writing a covering letter to apply for a job",
+      "note": "单元级落点：功能主题匹配，无对应功能小节。依据选择性必修第二册第 1 单元目录：Writing a covering letter to apply for a job；Finding one's true vocation。口语栏是 Talking about decisions, regrets and things that could be different。落点依据是求职附信。"
+    },
+    "cne_h258": {
+      "grade": 11,
+      "term": 2,
+      "unit": "1 Decisions",
+      "chapter": "Finding one's true vocation",
+      "note": "单元级落点：体裁/主题匹配。依据选择性必修第二册第 1 单元目录：Finding one's true vocation。"
+    },
+    "cne_h259": {
+      "grade": 11,
+      "term": 2,
+      "unit": "1 Decisions",
+      "chapter": "Writing a covering letter to apply for a job",
+      "note": "单元级落点：体裁/主题匹配。依据选择性必修第二册第 1 单元目录：Writing a covering letter to apply for a job。目录上的写作是求职附信。"
     }
   }
 }
