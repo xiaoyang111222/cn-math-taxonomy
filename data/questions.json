@@ -11345,7 +11345,8 @@
     "explanation": "比 12 多 5，用加法：12＋5＝17。",
     "verify": "12+5",
     "id": "cnm_p218_q1",
-    "topicId": "cnm_p218"
+    "topicId": "cnm_p218",
+    "figure": "/assets/fig/cnm_p218_q1.webp"
   },
   {
     "difficulty": "basic",
@@ -33245,7 +33246,8 @@
     "prompt": "某建筑模型按 1∶100 的比例制作，模型高 0.35 m，则实际建筑高多少 m？",
     "answer": "35",
     "explanation": "实际高度=模型高度×100=0.35×100=35 m。",
-    "verify": "Fraction(35,100)*100"
+    "verify": "Fraction(35,100)*100",
+    "figure": "/assets/fig/cnm_291_q1.webp"
   },
   {
     "id": "cnm_291_q2",
@@ -33303,7 +33305,8 @@
     "prompt": "建筑模型与实物按 1∶100 的比例制作，模型的体积为 0.02 m³，则实际建筑的体积是多少 m³？",
     "answer": "20000",
     "explanation": "线段比 1:100，体积比为 1:100³=1:1000000，实际体积=0.02×1000000=20000 m³。",
-    "verify": "Fraction(2,100)*100**3"
+    "verify": "Fraction(2,100)*100**3",
+    "figure": "/assets/fig/cnm_291_q5.webp"
   },
   {
     "id": "cnm_292_q1",
@@ -147464,7 +147467,8 @@
     ],
     "answer": "B",
     "explanation": "避雷针尖端附近电场很强，会不断向空中放电，中和云层中的电荷，并通过导线把电荷导入大地，从而保护建筑物。",
-    "verify": "\"尖端放电，使云层的电荷不断被导入大地\""
+    "verify": "\"尖端放电，使云层的电荷不断被导入大地\"",
+    "figure": "/assets/fig/cnp_h057_q2.webp"
   },
   {
     "id": "cnp_h057_q3",
@@ -166197,7 +166201,8 @@
     ],
     "answer": "B",
     "explanation": "他扔了西瓜去追兔子。兔子跑进树林，没有被他抓住。",
-    "verify": "\"扔掉西瓜，去追兔子\""
+    "verify": "\"扔掉西瓜，去追兔子\"",
+    "figure": "/assets/fig/cnc_p074_q3.webp"
   },
   {
     "id": "cnc_p074_q4",
@@ -208200,7 +208205,8 @@
     ],
     "answer": "D",
     "explanation": "拉绳，竹匾才落下。钢叉是看瓜刺猹用的。",
-    "verify": "\"远远地看着，等到鸟落到秕谷上再拉绳\""
+    "verify": "\"远远地看着，等到鸟落到秕谷上再拉绳\"",
+    "figure": "/assets/fig/cnc_p448_q3.webp"
   },
   {
     "id": "cnc_p448_q4",
@@ -213714,7 +213720,8 @@
     "explanation": "飞来了要用加法：6＋3＝9。",
     "verify": "6+3",
     "id": "cnm_p253_q1",
-    "topicId": "cnm_p253"
+    "topicId": "cnm_p253",
+    "figure": "/assets/fig/cnm_p253_q1.webp"
   },
   {
     "difficulty": "basic",
@@ -213839,7 +213846,8 @@
     "explanation": "长方体、正方体有平平的面，能稳稳地叠。",
     "verify": "'长方体和正方体'",
     "id": "cnm_p254_q3",
-    "topicId": "cnm_p254"
+    "topicId": "cnm_p254",
+    "figure": "/assets/fig/cnm_p254_q3.webp"
   },
   {
     "difficulty": "challenge",
@@ -214873,7 +214881,8 @@
     "explanation": "8－3＝5。",
     "verify": "8-3",
     "id": "cnm_p272_q2",
-    "topicId": "cnm_p272"
+    "topicId": "cnm_p272",
+    "figure": "/assets/fig/cnm_p272_q2.webp"
   },
   {
     "difficulty": "standard",
@@ -226481,7 +226490,8 @@
     ],
     "answer": "C",
     "explanation": "受伤的小动物需要得到帮助，请大人协助救助是安全又合适的做法。",
-    "verify": "\"请爸爸妈妈或老师帮忙，想办法救助它\""
+    "verify": "\"请爸爸妈妈或老师帮忙，想办法救助它\"",
+    "figure": "/assets/fig/cnd_p054_q3.webp"
   },
   {
     "id": "cnd_p054_q4",
@@ -262997,7 +263007,8 @@
     ],
     "answer": "A",
     "explanation": "水资源是绿洲的生命线，过度用水会使河流下游和植被衰退。",
-    "verify": "\"节约用水，保护绿洲生态\""
+    "verify": "\"节约用水，保护绿洲生态\"",
+    "figure": "/assets/fig/cng_j056_q4.webp"
   },
   {
     "id": "cng_j057_q1",
@@ -351287,7 +351298,8 @@
     ],
     "answer": "B",
     "explanation": "内流河的水不注入海洋，水体在陆地与大气之间循环，属于陆地内循环。",
-    "verify": "\"陆地内循环\""
+    "verify": "\"陆地内循环\"",
+    "figure": "/assets/fig/cng_h014_q3.webp"
   },
   {
     "id": "cng_h014_q4",
@@ -386051,7 +386063,8 @@
     ],
     "answer": "A",
     "explanation": "随机取样和取多个样方的平均值，可以减小误差，避免人为选择的偏差。",
-    "verify": "\"随机选取多个样方，统计后取平均值\""
+    "verify": "\"随机选取多个样方，统计后取平均值\"",
+    "figure": "/assets/fig/cnb_h093_q3.webp"
   },
   {
     "id": "cnb_h093_q4",
@@ -386519,7 +386532,8 @@
     ],
     "answer": "D",
     "explanation": "不同高度的植物对光的需求和利用不同，光照是植物垂直分层的主要因素。",
-    "verify": "\"光照\""
+    "verify": "\"光照\"",
+    "figure": "/assets/fig/cnb_h098_q1.webp"
   },
   {
     "id": "cnb_h098_q2",
@@ -388082,7 +388096,8 @@
     ],
     "answer": "A",
     "explanation": "有效选择生物组分并合理布设，创造有利于生物生长的条件，使系统能自我维持，体现自生原理。",
-    "verify": "\"自生\""
+    "verify": "\"自生\"",
+    "figure": "/assets/fig/cnb_h112_q4.webp"
   },
   {
     "id": "cnb_h113_q1",
