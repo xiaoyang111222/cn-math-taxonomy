@@ -159247,7 +159247,8 @@
     ],
     "answer": "D",
     "explanation": "画上的水不会响，画上的鸟也不会被人吓飞。",
-    "verify": "\"因为写的是一幅画，不是真的山水\""
+    "verify": "\"因为写的是一幅画，不是真的山水\"",
+    "figure": "/assets/fig/cnc_p012_q3.webp"
   },
   {
     "id": "cnc_p012_q4",
@@ -160535,7 +160536,8 @@
     ],
     "answer": "B",
     "explanation": "课文写天气凉了，树叶黄了，一片片叶子从树上落下来。",
-    "verify": "\"变黄了，从树上落下来\""
+    "verify": "\"变黄了，从树上落下来\"",
+    "figure": "/assets/fig/cnc_p024_q1.webp"
   },
   {
     "id": "cnc_p024_q2",
@@ -165410,7 +165412,8 @@
     ],
     "answer": "C",
     "explanation": "挠痒痒让人想笑。课文写的是快乐，不是害怕。",
-    "verify": "\"又麻又痒，忍不住笑了\""
+    "verify": "\"又麻又痒，忍不住笑了\"",
+    "figure": "/assets/fig/cnc_p067_q3.webp"
   },
   {
     "id": "cnc_p067_q4",
@@ -264522,7 +264525,8 @@
     ],
     "answer": "B",
     "explanation": "苔藓的叶通常只由一层细胞构成，对有毒气体敏感。",
-    "verify": "\"叶很薄，有毒气体容易进入\""
+    "verify": "\"叶很薄，有毒气体容易进入\"",
+    "figure": "/assets/fig/cnb_j011_q2.webp"
   },
   {
     "id": "cnb_j011_q3",
@@ -264916,7 +264920,8 @@
     ],
     "answer": "C",
     "explanation": "鲫鱼是鱼类。海豚用肺呼吸、胎生哺乳；青蛙和扬子鳄也不是鱼。",
-    "verify": "\"鲫鱼\""
+    "verify": "\"鲫鱼\"",
+    "figure": "/assets/fig/cnb_j014_q4.webp"
   },
   {
     "id": "cnb_j015_q1",
@@ -297119,7 +297124,8 @@
     ],
     "answer": "B",
     "explanation": "浮萍漂在水面上生活。仙人掌、松树、向日葵长在陆地上。",
-    "verify": "\"浮萍\""
+    "verify": "\"浮萍\"",
+    "figure": "/assets/fig/cns_p003_q2.webp"
   },
   {
     "id": "cns_p003_q3",
@@ -367783,7 +367789,8 @@
     ],
     "answer": "A",
     "explanation": "遗址体现了南部非洲的建筑与国家水平，外来器物说明印度洋贸易联系。",
-    "verify": "\"古代非洲已有发达文明，并与其他地区存在贸易联系\""
+    "verify": "\"古代非洲已有发达文明，并与其他地区存在贸易联系\"",
+    "figure": "/assets/fig/cnh_h044_q4.webp"
   },
   {
     "id": "cnh_h045_q1",

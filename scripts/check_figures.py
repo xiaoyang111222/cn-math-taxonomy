@@ -12,6 +12,7 @@ import xml.etree.ElementTree as ET
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 QUESTIONS_PATH = os.path.join(ROOT, "data", "questions.json")
 
+_RASTER_RE = re.compile(r"^/assets/fig/[A-Za-z0-9_-]+\.webp$")
 _BAD_TAGS = {"script", "foreignobject", "image", "iframe", "embed", "object", "audio", "video", "link", "use"}
 _NS_OK = (
     'xmlns="http://www.w3.org/2000/svg"',
@@ -19,8 +20,15 @@ _NS_OK = (
 )
 
 
+def is_raster_figure(fig):
+    """figure 是白名单栅格路径 /assets/fig/<名>.webp：命中正则即合格，不再走 SVG 解析。"""
+    return isinstance(fig, str) and _RASTER_RE.fullmatch(fig) is not None
+
+
 def figure_problems(svg, where):
     """返回错误列表。空列表表示这张图可以放进页面。"""
+    if is_raster_figure(svg):
+        return []
     if not isinstance(svg, str) or not svg.strip():
         return ["%s 的图是空的" % where]
     probe = svg
@@ -71,7 +79,7 @@ def question_figure_problems(q):
             errs.append("%s 隐藏选项文字时，每个选项都要有图" % where)
         else:
             for c in choices:
-                if c.get("text") and c["text"] in c["figure"]:
+                if not is_raster_figure(c["figure"]) and c.get("text") and c["text"] in c["figure"]:
                     errs.append("%s 选项 %s 的图里写出了名称「%s」" % (where, c.get("key"), c["text"]))
     for c in choices:
         if isinstance(c, dict) and "figure" in c:
