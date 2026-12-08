@@ -11356,7 +11356,8 @@
     "explanation": "比 40 少 8，用减法：40－8＝32。",
     "verify": "40-8",
     "id": "cnm_p218_q2",
-    "topicId": "cnm_p218"
+    "topicId": "cnm_p218",
+    "figure": "/assets/fig/cnm_p218_q2.webp"
   },
   {
     "difficulty": "standard",
@@ -32393,7 +32394,8 @@
       }
     ],
     "answer": "C",
-    "explanation": "塔高=60×tan30°=60×√3/3=20√3（m）。"
+    "explanation": "塔高=60×tan30°=60×√3/3=20√3（m）。",
+    "figure": "/assets/fig/cnm_279_q1.webp"
   },
   {
     "id": "cnm_279_q2",
@@ -150352,7 +150354,8 @@
     "prompt": "质量为 60 kg 的建筑工人不慎从高处跌下，自由下落 5 m 时安全带被拉直，之后又经 1.5 s 速度减为零。g 取 10 m/s²，安全带对人的平均作用力（竖直向上）大小是多少 N？（只填数值）",
     "answer": "1000",
     "explanation": "拉直瞬间速度 v = √(2gh) = 10 m/s。取向上为正，对缓冲过程用动量定理：(F − mg)t = 0 − (−mv)，F = mg + mv/t = 600 + 60×10/1.5 = 1000 N。若忽略重力只算 mv/t，会得到 400 N。",
-    "verify": "round(60*10+60*sqrt(2*10*5)/1.5,6)"
+    "verify": "round(60*10+60*sqrt(2*10*5)/1.5,6)",
+    "figure": "/assets/fig/cnp_h092_q4.webp"
   },
   {
     "id": "cnp_h093_q1",
@@ -221758,7 +221761,8 @@
     ],
     "answer": "C",
     "explanation": "玩设施要排队、轮流玩，不能插队，也不能影响别人。",
-    "verify": "\"排到队伍后面，等轮到自己\""
+    "verify": "\"排到队伍后面，等轮到自己\"",
+    "figure": "/assets/fig/cnd_p012_q2.webp"
   },
   {
     "id": "cnd_p012_q3",
@@ -226350,7 +226354,8 @@
     ],
     "answer": "B",
     "explanation": "亲近自然是欣赏和感受，而不是破坏，摘花会伤害植物，也让别人看不到美景。",
-    "verify": "\"小红，用感官欣赏，不破坏花草\""
+    "verify": "\"小红，用感官欣赏，不破坏花草\"",
+    "figure": "/assets/fig/cnd_p053_q2.webp"
   },
   {
     "id": "cnd_p053_q3",
@@ -355270,7 +355275,8 @@
     ],
     "answer": "C",
     "explanation": "冻土反复冻融会使路基变形，以桥代路能保护冻土并保证线路稳定。",
-    "verify": "\"减少对冻土扰动，防止路基变形\""
+    "verify": "\"减少对冻土扰动，防止路基变形\"",
+    "figure": "/assets/fig/cng_h050_q4.webp"
   },
   {
     "id": "cng_h051_q1",
@@ -386561,7 +386567,8 @@
     ],
     "answer": "A",
     "explanation": "动物的分层与植物提供的栖息空间和食物条件有关。",
-    "verify": "\"不同高度的栖息空间和食物条件不同\""
+    "verify": "\"不同高度的栖息空间和食物条件不同\"",
+    "figure": "/assets/fig/cnb_h098_q2.webp"
   },
   {
     "id": "cnb_h098_q3",
@@ -387536,7 +387543,8 @@
     ],
     "answer": "D",
     "explanation": "难降解的有毒物质被生物吸收后无法排出，随着食物链逐级积累，高营养级生物体内浓度最高。",
-    "verify": "\"汞难以被分解或排出，沿食物链在高营养级生物体内逐级富集\""
+    "verify": "\"汞难以被分解或排出，沿食物链在高营养级生物体内逐级富集\"",
+    "figure": "/assets/fig/cnb_h107_q4.webp"
   },
   {
     "id": "cnb_h108_q1",
@@ -387648,7 +387656,8 @@
     ],
     "answer": "A",
     "explanation": "声音属于物理信息，用天敌的叫声使害鸟回避，是控制有害动物的生物防治方法之一。",
-    "verify": "\"利用物理信息（声音）调节种间关系，对有害动物进行生物防治\""
+    "verify": "\"利用物理信息（声音）调节种间关系，对有害动物进行生物防治\"",
+    "figure": "/assets/fig/cnb_h108_q4.webp"
   },
   {
     "id": "cnb_h109_q1",
