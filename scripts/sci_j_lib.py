@@ -37,7 +37,7 @@ def std(symbol, code, section, text):
     STD_ROWS.append((symbol, code, section, text))
 
 
-def T(key, name, unit, typ, desc, qs, stds=(), root=None):
+def T(key, name, unit, typ, desc, qs, stds=(), root=None, domain=None):
     if unit not in [u for (_g, _s, u) in UNITS]:
         raise SystemExit("%s 章未登记：%s" % (key, unit))
     if typ not in TYPES:
@@ -47,6 +47,9 @@ def T(key, name, unit, typ, desc, qs, stds=(), root=None):
     if any(t["key"] == key for t in TOPICS):
         raise SystemExit("key 重复：%s" % key)
     _u, dom = UNITS[(7, "上", unit)]
+    dom = domain or dom
+    if dom not in DOMAINS:
+        raise SystemExit("%s 领域非法：%s" % (key, dom))
     TOPICS.append({"key": key, "name": name, "unit": unit, "domain": dom, "type": typ,
                    "description": desc, "mastery_criteria": list(CRIT[dom]),
                    "stds": list(stds), "root": root, "qs": qs})

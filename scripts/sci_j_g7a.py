@@ -224,7 +224,7 @@ T("j_dqzhuandong", "地球的转动", 4, "conceptual",
       IMP("cng_j003_q2"),
       IMP("cng_j003_q3"),
       IMP("cng_j003_q4"),
-  ], stds=["dq4_earth"])
+  ], stds=["dq4_earth"], domain="地球与宇宙科学")
 E("j_dqzhuandong", "j_renshidiqiu", "hard", "地球绕地轴自转、绕太阳公转，要先认识地球的形状、经线和纬线。")
 E("j_dqzhuandong", "j_jixieyundong", "soft", "地球的转动也是机械运动，先学会用参照物描述运动。")
 E("j_dqzhuandong", "cns_p198", "hard", "小学已用地球自转解释昼夜交替，这是学习地球自转的基础。")
@@ -242,7 +242,7 @@ T("j_rydyue", "日地月的相对运动", 4, "reasoning",
       CH("standard", "发生月食时，月球处在什么月相的时候？", "满月",
          ["新月", "上弦月", "下弦月"],
          "月食时太阳、地球、月球依次排成一条直线，地球的影子遮住月球；这时月球朝向地球的一面被太阳照亮，月相是满月。"),
-  ], stds=["dq4_moon"])
+  ], stds=["dq4_moon"], domain="地球与宇宙科学")
 E("j_rydyue", "j_dqzhuandong", "hard", "日地月的相对运动建立在地球自转和公转的基础上。")
 E("j_rydyue", "cns_p095", "hard", "小学已知道月球是地球的卫星，这是学习月球绕地球运动和月相的基础。")
 E("j_rydyue", "cns_p216", "hard", "小学已学过日食，这是进一步解释日食、月食成因的基础。")
@@ -256,7 +256,7 @@ T("j_bankuai", "板块构造学说", 4, "conceptual",
          ["两个板块相互张裂分开", "火山不断喷发把山峰堆高", "流水不断把泥沙沉积在山顶"],
          "亚欧板块与印度洋板块相互碰撞挤压，使地壳隆起形成高大的山脉，碰撞至今仍在继续。"),
       IMP("cng_j009_q4"),
-  ], stds=["dq4_sys"])
+  ], stds=["dq4_sys"], domain="地球与宇宙科学")
 E("j_bankuai", "j_renshidiqiu", "soft", "板块是地球表层的分块，先认识地球的形状和大小。")
 E("j_bankuai", "cns_p156", "soft", "小学已认识平原、高原、山地等地球表面的地形，这是理解板块运动塑造地表的基础。")
 
@@ -273,7 +273,7 @@ T("j_huoshandizhen", "火山和地震", 4, "application",
          "就近躲到课桌下或墙角，保护好头部，震动停止后有序撤离",
          ["立刻乘电梯往楼下跑", "从窗户跳出去", "站在窗边看外面发生了什么"],
          "地震时电梯可能停电或损坏，跳窗容易受伤；应就近躲避、保护头部，震动停止后有序撤离。"),
-  ], stds=["dq4_sys", "dq4_hum"])
+  ], stds=["dq4_sys", "dq4_hum"], domain="地球与宇宙科学")
 E("j_huoshandizhen", "j_bankuai", "hard", "火山和地震多集中在板块交界地带，先理解板块的运动。")
 E("j_huoshandizhen", "cns_p157", "hard", "小学已知道火山喷发由地球内部的力量造成并会改变地表，这是学习火山成因的基础。")
 E("j_huoshandizhen", "cns_p158", "hard", "小学已知道地震会改变地表并学过避险方法，这是学习地震成因和防灾的基础。")
