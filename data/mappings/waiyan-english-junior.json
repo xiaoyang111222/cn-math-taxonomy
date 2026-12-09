@@ -2,7 +2,7 @@
  "version": "waiyan",
  "subject": "english",
  "stage": "junior",
- "label": "外研版（外语教学与研究出版社）英语 · 初中",
+ "label": "外研版（新版）英语 · 初中（外语教学与研究出版社）",
  "status": "draft",
  "source": "对照依据：国家中小学智慧教育平台外研社版（主编：孙有中）初中英语五册的 Scope and sequence 页图和书后 Guide to the language use 附录页图，2026-12-09 抄录。筛选条件：版本标签外研社版、学段初中、学科英语、提供方外语教学与研究出版社。五册均为「根据2022年版课程标准修订」的新版：七年级上册 adb3ff3e-323b-5895-30b3-b4aab73ebffd（2026年度），七年级下册 80a9d47b-a6c9-36c5-cd53-ba5ac343f971（2025年度），八年级上册 4631365b-5647-850e-5956-ca29c27a1d16（2026年度），八年级下册 e97b46fe-ed57-9d08-5533-60ff4bb437ae，九年级上册 2c8772f1-c624-51e1-215d-f0a35f4b5820。九年级下册未上架。新版不分 Module，每册是 Unit 1–6（七上另有 Starter）。unit 抄自 Unit 标题，chapter 抄自 Scope and sequence 的栏目名。语法点核对过附录 Guide to the language use。七下页图第 126 张和八下第 80 张平台读不到。语法和语音只落有明确讲解的栏目；词汇、日常表达、读写按单元主题落，note 带「单元级落点」。目录对不上的不写入。status 为 draft。",
  "contributor": "自研（官方目录2026-12-09）",

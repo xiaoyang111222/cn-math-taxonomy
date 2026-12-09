@@ -1,0 +1,1440 @@
+{
+ "version": "waiyan-old",
+ "subject": "english",
+ "stage": "junior",
+ "label": "外研版（旧版）英语 · 初中（外语教学与研究出版社）",
+ "status": "draft",
+ "source": "对照依据：外语教学与研究出版社《英语（新标准）》初中学生用书六册全书 PDF（七年级上册、七年级下册、八年级上册、八年级下册、九年级上册、九年级下册），取自 GitHub 仓库 TapXWorld/ChinaTextbook 的 初中/英语/外研社版-外语教学与研究出版社，2026-12-09 抄录。六册前言均写明依据《义务教育英语课程标准（2011年版）》修订，以 Module 为基本单位，书前都有 Scope and sequence 总览表，页数与书后附录页码互相对得上，没有缺页；七上 10 个学习模块、七下 12 个、八上 12 个、八下 10 个、九上 12 个、九下 8 个，各册另有两个复习模块。这套书不是国家中小学智慧教育平台上 2022 课标修订的新版（见 waiyan-english-junior.json），也不是国家平台来源。Module 与 Unit 标题另与教师之家（renjiaoshe.com「外研2011课标版」目录）、电子课本网 dzskb.com 的旧版目录逐册比对，两处网页的个别 Unit 标题与原书不一致，一律以 PDF 原书为准。语法和语音只落 Scope and sequence 或书后 Guide to language use 明文讲解、Pronunciation and speaking 栏目里确有的点（语音栏的读音表在页面图片里，已看图核对）；词汇、日常表达、读写按 Module 主题落，note 带「单元级落点」或写明与知识点的差异；对不上的不写入。七年级上册 Starter 预备级四个模块没有 Scope 行，只按单元级落点。复习模块不单独落点。status 为 draft。",
+ "contributor": "自研（外研社旧版六册PDF 2026-12-09）",
+ "note": "grade 是教材年级 7–9。term 1 是上册，2 是下册。unit 用 Module 编号加标题（七上另有 Starter Module 1–4），chapter 写 Unit 标题加栏目名；语法写 Guide to language use 的小节标题或 Scope and sequence 的栏目，语音、词汇、日常表达、读写写具体栏目。旧版是 Module 制，不分新版的 Unit 1–6。人教版 chapter 里的年级不按数字挪到外研版册次，按教材内容找落点。旧版与人教版单元主题差异大，约四分之一知识点没有对应内容，没有写入。九年级下册教材六册齐全。",
+ "entries": {
+  "cne_j152": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Starter Module 3 My English book",
+   "chapter": "Unit 2 Can you help me, please? · Dialogue",
+   "note": "「单元级落点」Starter Unit 2 对话 Can you help me, please? Yes, of course.；只是课堂上请别人帮忙，没有请人做家务的句子。"
+  },
+  "cne_j013": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Starter Module 3 My English book",
+   "chapter": "Unit 3 What colour is it? · Vocabulary list",
+   "note": "「单元级落点」Starter 词表 bag/book/desk/pen/pencil；无 key/cap/ruler"
+  },
+  "cne_j014": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Module 1 My classmates",
+   "chapter": "Scope and sequence · Structure",
+   "note": "Scope Structure 列 my/his/her/your/our 等代词；无 Guide 小节"
+  },
+  "cne_j004": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Module 1 My classmates",
+   "chapter": "Guide to language use · 动词be说明身份、年龄、状态等",
+   "note": "Scope 列 Present simple be；Guide Module 1 讲 am/is/are 变化及否定、疑问"
+  },
+  "cne_j015": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Module 1 My classmates",
+   "chapter": "Guide to language use · 动词be说明身份、年龄、状态等",
+   "note": "Guide Module 1 讲 be 一般疑问句：be 提至句首，含 Are you…? Is he…?"
+  },
+  "cne_j003": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Module 1 My classmates",
+   "chapter": "Unit 1 Nice to meet you. · Listening and vocabulary",
+   "note": "「单元级落点」词表 class/friend/name/teacher；对话含 name；无 girl/boy 成组词"
+  },
+  "cne_j005": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Module 1 My classmates",
+   "chapter": "Unit 1 Nice to meet you. · Everyday English / Module task",
+   "note": "Everyday English Hello!/Nice to meet you；Module task 为自我介绍"
+  },
+  "cne_j006": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Module 1 My classmates",
+   "chapter": "Unit 2 I’m Wang Lingling and I’m thirteen years old. · Reading and vocabulary",
+   "note": "Unit 2 阅读为三段自我介绍，含姓名、年龄、来自哪里，练习判断真假"
+  },
+  "cne_j246": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Module 2 My family",
+   "chapter": "Scope and sequence · Structure",
+   "note": "Scope Structure 列 apostrophe 表名词所有格；无 Guide 小节"
+  },
+  "cne_j008": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Module 2 My family",
+   "chapter": "Guide to language use · this, these, that, those的用法",
+   "note": "Scope 列 this/that/these/those；Guide Module 2 讲指示代词用法"
+  },
+  "cne_j007": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Module 2 My family",
+   "chapter": "Unit 1 Is this your mum? · Listening and vocabulary",
+   "note": "词表含 family, parent, sister, brother, aunt, uncle 等家庭成员词"
+  },
+  "cne_j011": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Module 2 My family",
+   "chapter": "Unit 1 Is this your mum? · Listening and vocabulary / dialogue",
+   "note": "「单元级落点」Unit 1 对话用 This is…/That’s my dad 介绍照片中的家人；Module task 写家庭"
+  },
+  "cne_j012": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Module 2 My family",
+   "chapter": "Unit 2 These are my parents. · Reading and vocabulary",
+   "note": "Unit 2 阅读为四个孩子介绍父母职业，练习填表找人物关系"
+  },
+  "cne_j019": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Module 3 My school",
+   "chapter": "Scope and sequence · Structure",
+   "note": "Scope 列 behind/next to/in front of/near 等；无 across from"
+  },
+  "cne_j076": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Module 3 My school",
+   "chapter": "Guide to language use · there be 句型的用法",
+   "note": "Scope 列 there is/are 及否定；Guide Module 3 讲肯定、否定、疑问与回答"
+  },
+  "cne_j075": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Module 3 My school",
+   "chapter": "Unit 2 The library is on the left of the playground. · Reading and vocabulary",
+   "note": "Unit 2 词表 building/dining hall/library/sports hall 等；无 reading corner"
+  },
+  "cne_j020": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Module 3 My school",
+   "chapter": "Unit 2 The library is on the left of the playground. · Writing",
+   "note": "「单元级落点」Unit 2 Writing 用 Where’s…? It’s in the middle… 问答位置"
+  },
+  "cne_j078": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Module 3 My school",
+   "chapter": "Unit 2 The library is on the left of the playground. · Reading and vocabulary",
+   "note": "Unit 2 阅读为学校地图说明，据描述标注各场所并答 Where 问句"
+  },
+  "cne_j077": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Module 3 My school",
+   "chapter": "Unit 3 Language in use · Language practice",
+   "note": "「单元级落点」Unit 3 练习 Is there a library…? Are there any…? 问有无；无 across from"
+  },
+  "cne_j023": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Module 4 Healthy food",
+   "chapter": "Guide to language use · have got 的用法；some, any 的用法",
+   "note": "Scope 列 Have/has got；Guide Module 4 讲 have got/has got 各句式"
+  },
+  "cne_j009": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Module 4 Healthy food",
+   "chapter": "Guide to language use · have got 的用法；some, any 的用法",
+   "note": "Guide Module 4 有复数变化规则表，含 sheep 同形；goose 未讲"
+  },
+  "cne_j028": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Module 4 Healthy food",
+   "chapter": "Guide to language use · have got 的用法；some, any 的用法",
+   "note": "Scope 的 Structure 列有 uncountable nouns, singular and plural nouns，附录 Guide Module 4 讲 some/any 与可数、不可数名词；a/an 只在 Unit 3 练习的 some/a(n) 句框里出现。"
+  },
+  "cne_j010": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Module 4 Healthy food",
+   "chapter": "Unit 1 We’ve got lots of apples. · Pronunciation and speaking",
+   "note": "本栏 Listen and repeat 列 /s/（drinks）与 /z/（apples、potatoes、vegetables），再听音选 /s/ 或 /z/；只涉及名词复数词尾，没有 /ɪz/；Module 6 同栏练动词第三人称 -s。"
+  },
+  "cne_j027": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Module 4 Healthy food",
+   "chapter": "Unit 1 We’ve got lots of apples. · Listening and vocabulary",
+   "note": "Unit 1 词表有 apple、beef、chicken、egg、rice 等食物词，Unit 2 另有 hamburger、ice cream，Unit 3 练习含 bananas；没有 salad。"
+  },
+  "cne_j031": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Module 4 Healthy food",
+   "chapter": "Unit 2 Is your food and drink healthy? · Reading and vocabulary",
+   "note": "「单元级落点」Unit 2 阅读讲食物和饮料是否健康，按 Healthy / Delicious 分类填表；是饮食常识短文，不是人物的饮食喜好。"
+  },
+  "cne_j030": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Module 4 Healthy food",
+   "chapter": "Unit 2 Is your food and drink healthy? · Reading and vocabulary",
+   "note": "「单元级落点」Unit 1 对话与 Everyday English 有 How about…?；Unit 2 活动 5 两人问答各自最喜欢的食物和饮料。"
+  },
+  "cne_j049": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Module 5 My school day",
+   "chapter": "Guide to language use · 行为动词的一般现在时（1）",
+   "note": "Guide Module 5 讲 half past/past/to 时刻读法，含 a quarter to"
+  },
+  "cne_j040": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Module 5 My school day",
+   "chapter": "Unit 1 I love history. · Listening and vocabulary",
+   "note": "词表 art/Chinese/geography/history/IT/maths/PE；science 未入词表"
+  },
+  "cne_j042": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Module 5 My school day",
+   "chapter": "Unit 1 I love history. · Listening and vocabulary / Everyday English",
+   "note": "「单元级落点」Unit 1 对话：最喜欢的科目是 history，because 说明原因"
+  },
+  "cne_j043": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Module 5 My school day",
+   "chapter": "Unit 1 I love history. · Listening and vocabulary",
+   "note": "「单元级落点」Unit 1 对话后有判断真假、填空，找出喜欢的科目与原因；课程话题以对话体呈现，不是短文。"
+  },
+  "cne_j048": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Module 5 My school day",
+   "chapter": "Unit 2 We start work at nine o’clock. · Reading and vocabulary",
+   "note": "「单元级落点」Unit 2 阅读与 Unit 3 词表有 get up/have lunch/do homework 等；无 shower"
+  },
+  "cne_j052": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Module 5 My school day",
+   "chapter": "Unit 2 We start work at nine o’clock. · Reading and vocabulary",
+   "note": "Unit 2 阅读 My school day 按时间讲一天安排，配图排序"
+  },
+  "cne_j051": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Module 5 My school day",
+   "chapter": "Unit 2 We start work at nine o’clock. · Writing",
+   "note": "「单元级落点」Unit 2 Writing 互谈一天作息 I get up at…；Unit 1 问 What time…?"
+  },
+  "cne_j024": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Module 6 A trip to the zoo",
+   "chapter": "Guide to language use · 行为动词的一般现在时（2）",
+   "note": "Scope 列 Does/Doesn’t；Guide Module 6 讲 does 疑问与否定；do 见 Module 5"
+  },
+  "cne_j065": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Module 6 A trip to the zoo",
+   "chapter": "Module task",
+   "note": "Unit 1 对话问 Does it eat meat?，活动 8 问答 What’s your favourite animal? / Does it come from China?；Module task 做最喜欢动物的海报；没有 Why 提问。"
+  },
+  "cne_j062": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Module 6 A trip to the zoo",
+   "chapter": "Unit 1 Does it eat meat? · Listening and vocabulary",
+   "note": "词表 bear/elephant/giraffe/lion/monkey/panda/tiger/zebra；无 koala"
+  },
+  "cne_j066": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Module 6 A trip to the zoo",
+   "chapter": "Unit 2 The tiger lives in Asia. · Reading and vocabulary",
+   "note": "Unit 2 阅读介绍多种动物，找出产地和食物等特点并填表"
+  },
+  "cne_j130": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Module 7 Computers",
+   "chapter": "Unit 1 How do I write my homework on the computer? · Learning to learn",
+   "note": "Unit 1 的 Learning to learn 明文讲用 first、next、finally 说顺序并注意逗号；对话用 First/Next/Finally 加祈使句说明电脑操作步骤，Scope 的 Function 列写 Describing a process。"
+  },
+  "cne_j131": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Module 7 Computers",
+   "chapter": "Unit 1 How do I write my homework on the computer? · Listening and vocabulary",
+   "note": "「单元级落点」Unit 1 对话按 First/Next/Finally 说明步骤；内容是电脑操作步骤，不是做食物。"
+  },
+  "cne_j050": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Module 8 Choosing presents",
+   "chapter": "Guide to language use · 行为动词的一般现在时（4）",
+   "note": "Scope 列频度副词 always 等；Guide Module 8 讲频度副词及位置"
+  },
+  "cne_j032": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Module 8 Choosing presents",
+   "chapter": "Unit 1  I always like birthday parties. · Listening and vocabulary",
+   "note": "Unit 1 词表 birthday、card、party、present，对话谈生日聚会并提到 birthday cake；没有 balloon。"
+  },
+  "cne_j133": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Module 8 Choosing presents",
+   "chapter": "Unit 1  I always like birthday parties. · Listening and vocabulary",
+   "note": "「单元级落点」Unit 1 词表 birthday/card/party/present，对话为邀请；Unit 2 含 concert"
+  },
+  "cne_j135": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Module 8 Choosing presents",
+   "chapter": "Unit 1  I always like birthday parties. · Everyday English",
+   "note": "「单元级落点」Unit 1 Would you like to come…? Yes, I’d love to；Unit 3 邮件有婉拒与原因"
+  },
+  "cne_j038": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Module 8 Choosing presents",
+   "chapter": "Unit 3 Language in use · Language practice",
+   "note": "「单元级落点」Unit 3 练习 6 有 When is your birthday? 的提问，但没有月份日期的回答；问年龄的 How old are you? 在 Starter Module 2 Unit 3 和 Module 1。"
+  },
+  "cne_j039": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Module 8 Choosing presents",
+   "chapter": "Unit 3 Language in use · Language practice",
+   "note": "「单元级落点」Unit 3 邮件：生日聚会 four o’clock on Saturday evening，在 my house"
+  },
+  "cne_j136": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Module 8 Choosing presents",
+   "chapter": "Unit 3 Language in use · Language practice",
+   "note": "Unit 3 三封邮件：Mike 邀请，Jane 接受，Jack 因要看妹妹踢球不能来"
+  },
+  "cne_j068": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Module 9 People and places",
+   "chapter": "Guide to language use · 现在进行时（1）",
+   "note": "Scope 列 Present continuous；Guide Module 9 讲 be+-ing 及变化规则"
+  },
+  "cne_j067": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Module 9 People and places",
+   "chapter": "Unit 1 We’re enjoying the school trip a lot. · Listening and vocabulary",
+   "note": "「单元级落点」Unit 1 词表为进行中的动作短语（如 buy postcards、take photos）；newspaper、soup 等词不在本模块。"
+  },
+  "cne_j070": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Module 9 People and places",
+   "chapter": "Unit 2 They’re waiting for buses or trains. · Reading and vocabulary",
+   "note": "Unit 2 新闻报道说各城市此刻人们正在做什么，练习选择与填空"
+  },
+  "cne_j069": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Module 10 Spring Festival",
+   "chapter": "Unit 1 Are you getting ready for Spring Festival? · Everyday English",
+   "note": "Everyday English This is Tony speaking；对话问 What are you doing?"
+  },
+  "cne_j150": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Module 10 Spring Festival",
+   "chapter": "Unit 1 Are you getting ready for Spring Festival? · Listening and vocabulary",
+   "note": "Unit 1 短语 cleaning the house/sweeping the floor；无 chore/rubbish"
+  },
+  "cne_j153": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Module 10 Spring Festival",
+   "chapter": "Unit 1 Are you getting ready for Spring Festival? · Listening and vocabulary",
+   "note": "「单元级落点」Unit 1 对话：Lingling 说家人各在做什么（打扫、扫地、做饭）"
+  },
+  "cne_j191": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Module 10 Spring Festival",
+   "chapter": "Unit 2 My mother’s cleaning our house and sweeping away bad luck. · Reading and vocabulary",
+   "note": "「单元级落点」Unit 2 阅读含 jiaozi/dumpling, hongbao, lantern；节日为春节，无 mooncake"
+  },
+  "cne_j247": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Module 1 Lost and found",
+   "chapter": "Guide to language use · 名词性物主代词",
+   "note": "Structure 列 Possessive pronouns；Guide Module 1 专讲名词性物主代词并有总表"
+  },
+  "cne_j016": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Module 1 Lost and found",
+   "chapter": "Unit 1 Whose bag is this? · Listening and vocabulary",
+   "note": "「单元级落点」对话 Whose bag is this? / Are these crayons yours? / It’s mine，确认物品归属"
+  },
+  "cne_j216": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Module 1 Lost and found",
+   "chapter": "Unit 1 Whose bag is this? · Listening and vocabulary",
+   "note": "「单元级落点」词框 bag, crayons, gloves, wallet, watch 等失物与 whose 问物主"
+  },
+  "cne_j045": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Module 2 What can you do?",
+   "chapter": "Guide to language use · 情态动词can",
+   "note": "Structure 列 Can/can’t；附录 Guide Module 2 讲 can 的肯定、否定、疑问及回答，附句式总表"
+  },
+  "cne_j044": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Module 2 What can you do?",
+   "chapter": "Unit 1 I can play the piano. · Listening and vocabulary",
+   "note": "「单元级落点」词框 cook, dance, play table tennis, play the piano, sing 等才艺与各俱乐部名；球类很少"
+  },
+  "cne_j046": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Module 2 What can you do?",
+   "chapter": "Unit 1 I can play the piano. · Listening and vocabulary",
+   "note": "「单元级落点」对话询问 Can you cook?、说明想加入哪个俱乐部"
+  },
+  "cne_j122": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Module 3 Making plans",
+   "chapter": "Guide to language use · 一般将来时：be going to",
+   "note": "Structure 列 Be going to；Guide Module 3 讲其肯定、否定、疑问及特殊疑问"
+  },
+  "cne_j093": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Module 3 Making plans",
+   "chapter": "Unit 1 What are you going to do at the weekend? · Listening and vocabulary",
+   "note": "「单元级落点」词框 a movie, a piano lesson, a picnic, with the housework 等周末活动短语"
+  },
+  "cne_j124": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Module 3 Making plans",
+   "chapter": "Unit 2 We’re going to cheer the players. · Reading and vocabulary",
+   "note": "「单元级落点」读三段计划（看球、五一、夏令营），找行动；不涉及职业"
+  },
+  "cne_j123": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Module 3 Making plans",
+   "chapter": "Unit 3 Language in use · Module task",
+   "note": "Module task 谈周末打算，Unit 1 对话 What are you going to do?；打算是周末活动，非长大后职业"
+  },
+  "cne_j126": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Module 4 Life in the future",
+   "chapter": "Guide to language use · 一般将来时：will",
+   "note": "Structure 列 Future simple will；Guide Module 4 讲 will 的肯定、否定、疑问，无临时决定"
+  },
+  "cne_j001": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Module 4 Life in the future",
+   "chapter": "Unit 1 Everyone will study at home. · Pronunciation and speaking",
+   "note": "本栏 Listen and mark the stress，词为 blackboard、computer、eraser、Internet、telephone，练单词重音；本册 Module 7、10 另有句子重音（stressed words）。"
+  },
+  "cne_j127": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Module 4 Life in the future",
+   "chapter": "Unit 1 Everyone will study at home. · Pronunciation and speaking",
+   "note": "「单元级落点」Unit 1 对话及 Activity 7-8 询问和预测未来学校"
+  },
+  "cne_j125": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Module 4 Life in the future",
+   "chapter": "Unit 2 Every family will have a small plane. · Reading and vocabulary",
+   "note": "「单元级落点」词框 robot, machine, job, space 及课文 future life；无 pollution"
+  },
+  "cne_j128": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Module 4 Life in the future",
+   "chapter": "Unit 2 Every family will have a small plane. · Reading and vocabulary",
+   "note": "「单元级落点」读 Life in the future 四段预测（天气、衣服、旅行、工作）并配标题"
+  },
+  "cne_j033": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Module 5 Shopping",
+   "chapter": "Guide to language use · 特殊疑问句",
+   "note": "Structure 列 How many/much；Guide Module 5 特殊疑问句小节内有 How much 例句"
+  },
+  "cne_j034": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Module 5 Shopping",
+   "chapter": "Unit 1 What can I do for you? · Listening and vocabulary",
+   "note": "「单元级落点」购物对话询问价格、嫌贵后决定买；情境为买 T 恤和食材，非生日聚会"
+  },
+  "cne_j148": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Module 5 Shopping",
+   "chapter": "Unit 1 What can I do for you? · Everyday English",
+   "note": "Everyday English Can I help you? 店员主动问需求；非志愿服务"
+  },
+  "cne_j035": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Module 5 Shopping",
+   "chapter": "Unit 1 What can I do for you? · Listening and vocabulary",
+   "note": "「单元级落点」市场购物对话，可找出价格与买多少；情境非聚会"
+  },
+  "cne_j113": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Module 6 Around town",
+   "chapter": "Unit 1 Could you tell me how to get to the National Stadium? · Listening and vocabulary",
+   "note": "「单元级落点」词框 bank, museum, restaurant, station 等城镇场所词"
+  },
+  "cne_j198": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Module 6 Around town",
+   "chapter": "Unit 1 Could you tell me how to get to the National Stadium? · Everyday English",
+   "note": "Everyday English 含 Can/Could you tell me the way/how to...?"
+  },
+  "cne_j196": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Module 6 Around town",
+   "chapter": "Unit 3 Language in use · Language practice",
+   "note": "「单元级落点」Unit 3 问路对话含 post office, bank, cinema, bus stop 等场所"
+  },
+  "cne_j199": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Module 6 Around town",
+   "chapter": "Unit 3 Language in use · Language practice",
+   "note": "「单元级落点」读问路对话并在地图上标出地点；Unit 1 对话亦为问路"
+  },
+  "cne_j088": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Module 7 My past life",
+   "chapter": "Guide to language use · 一般过去时（1）",
+   "note": "Structure 列 Past simple be；附录 Guide Module 7 讲 was/were 的肯定、否定、疑问及简略回答"
+  },
+  "cne_j018": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Module 7 My past life",
+   "chapter": "Unit 2 I was born in Quincy. · Reading and vocabulary",
+   "note": "「单元级落点」Unit 2 词框有 bathroom、bedroom、garden、kitchen、living room 等房间词；bed、table、chair 等家具词在 Module 8 的 Goldilocks 故事里。"
+  },
+  "cne_j021": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Module 7 My past life",
+   "chapter": "Unit 2 I was born in Quincy. · Reading and vocabulary",
+   "note": "「单元级落点」阅读 Betty 描述老家房子：客厅、卧室、花园、湖的位置"
+  },
+  "cne_j089": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Module 8 Story time",
+   "chapter": "Guide to language use · 一般过去时（2）",
+   "note": "Structure 列 Past simple regular verbs；Guide Module 8 讲规则动词过去式变化规则表"
+  },
+  "cne_j094": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Module 8 Story time",
+   "chapter": "Guide to language use · 一般过去时（2）",
+   "note": "Structure 列含疑问；Guide Module 8 讲 Did 疑问句、动词用原形及回答"
+  },
+  "cne_j090": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Module 8 Story time",
+   "chapter": "Unit 1 Once upon a time… · Pronunciation and speaking",
+   "note": "本栏按 /t/（finished、knocked、liked）、/d/（answered、entered）、/ɪd/（decided）三类列出 -ed 词尾并跟读（读音表在页面图片里）。"
+  },
+  "cne_j163": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Module 8 Story time",
+   "chapter": "Unit 1 Once upon a time… · Listening and vocabulary",
+   "note": "「单元级落点」词框 basket, decide, forest, gold, hair, story；另有 bowl, knock 等故事词"
+  },
+  "cne_j166": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Module 8 Story time",
+   "chapter": "Unit 3 Language in use · Module task",
+   "note": "Module task 看图编讲并复述故事，用 first, next, then, finally 连接，过去时叙述"
+  },
+  "cne_j095": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Module 9 Life history",
+   "chapter": "Guide to language use · 一般过去时（3）",
+   "note": "Structure 列 irregular verbs；Guide Module 9 列 go-went、see-saw 等"
+  },
+  "cne_j036": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Module 9 Life history",
+   "chapter": "Unit 1 He left school and began work at the age of twelve. · Listening and vocabulary",
+   "note": "「单元级落点」十二个月份与节日配对并谈节日在几月；无序数词系统教学"
+  },
+  "cne_j100": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Module 10 A holiday journey",
+   "chapter": "Guide to language use · 一般过去时（4）",
+   "note": "Scope 的 Function 列写 Talking about a holiday journey in the past，Structure 列 Past simple wh-questions；附录 Guide Module 10 讲一般过去时特殊疑问句，没有单讲陈述句。"
+  },
+  "cne_j091": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Module 10 A holiday journey",
+   "chapter": "Unit 1 What did you do? · Listening and vocabulary",
+   "note": "「单元级落点」对话问度假怎么样，回答去了迪士尼、好莱坞、游泳；Activity 5 说一次难忘假期"
+  },
+  "cne_j099": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Module 10 A holiday journey",
+   "chapter": "Unit 1 What did you do? · Listening and vocabulary",
+   "note": "「单元级落点」词框与地图 California, Hollywood, Los Angeles, Disneyland 等度假地点"
+  },
+  "cne_j102": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Module 10 A holiday journey",
+   "chapter": "Unit 2 This morning we took a walk. · Reading and vocabulary",
+   "note": "「单元级落点」Reading 读 Betty 巴黎度假邮件，找地点与活动"
+  },
+  "cne_j092": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Module 10 A holiday journey",
+   "chapter": "Unit 2 This morning we took a walk. · Writing",
+   "note": "「单元级落点」读 Betty 的度假邮件并补全日记笔记，涉及参观、用餐、购物、感受"
+  },
+  "cne_j087": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Module 10 A holiday journey",
+   "chapter": "Unit 3 Language in use · Language practice",
+   "note": "「单元级落点」Unit 3 词框含 do shopping, swim, visit, take 等旅行活动短语"
+  },
+  "cne_j101": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Module 10 A holiday journey",
+   "chapter": "Unit 3 Language in use · Language practice",
+   "note": "「单元级落点」Unit 3 两人问答 Where did you go on holiday? I went to…；Unit 1 对话也问去向"
+  },
+  "cne_j058": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Module 11 Body language",
+   "chapter": "Guide to language use · 祈使句",
+   "note": "Structure 列 Imperative sentences；Guide Module 11 讲祈使句特点、don’t、please"
+  },
+  "cne_j072": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Module 12 Western music",
+   "chapter": "Guide to language use · 感叹句和选择疑问句",
+   "note": "Structure 列 exclamations；附录 Guide Module 12 讲 What 型感叹句和陈述语序的感叹句（It’s so beautiful!）；How 型感叹句本册没有讲。"
+  },
+  "cne_j248": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Module 12 Western music",
+   "chapter": "Guide to language use · 感叹句和选择疑问句",
+   "note": "Structure 列 Alternative questions；Guide Module 12 专讲选择疑问句及 or 连接并列成分"
+  },
+  "cne_j220": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Module 12 Western music",
+   "chapter": "Unit 1 It’s so beautiful! · Listening and vocabulary",
+   "note": "「单元级落点」词框 pop, rock, modern, noisy, lively, Western, violin 等曲风乐器词"
+  },
+  "cne_j222": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Module 12 Western music",
+   "chapter": "Unit 1 It’s so beautiful! · Pronunciation and speaking",
+   "note": "Activity 8 两人问答喜欢哪种音乐并说原因；Module task 亦要求说原因"
+  },
+  "cne_j223": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Module 12 Western music",
+   "chapter": "Unit 1 It’s so beautiful! · Listening and vocabulary",
+   "note": "「单元级落点」对话与表格，找出 Tony、Lingling、Betty、Daming 各喜欢的音乐"
+  },
+  "cne_j143": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Module 1 How to learn English",
+   "chapter": "Scope and sequence · Function",
+   "note": "Scope 的 Function 列明文列出 Giving advice: We/You should…，另有 Let’s try to…、Why not…? 等建议句；附录 Guide 本模块是时态与比较级，没有单讲 should。"
+  },
+  "cne_j157": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Module 1 How to learn English",
+   "chapter": "Language practice",
+   "note": "练习 5 读 Helen 求助信和 Diana 回信，找出问题与建议；Unit 2 Writing 另有写信求建议"
+  },
+  "cne_j189": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Module 1 How to learn English",
+   "chapter": "Language practice",
+   "note": "练习 6 两人轮流就学习问题给建议；Unit 1 活动 6 也谈学习英语的问题和建议"
+  },
+  "cne_j187": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Module 1 How to learn English",
+   "chapter": "Unit 1 Let’s try to speak English as much as possible. · Listening and vocabulary",
+   "note": "「单元级落点」Unit 1 谈学习英语的方法，词表有 dictionary、look up、make a mistake 等；patient 不在本模块，expression、repeat 只在指令语里出现。"
+  },
+  "cne_j156": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Module 1 How to learn English",
+   "chapter": "Unit 1 Let’s try to speak English as much as possible. · Pronunciation and speaking",
+   "note": "活动 6 建议表达 Why don’t you/not...?；Scope Function 也列 Why don’t we/you…?"
+  },
+  "cne_j190": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Module 1 How to learn English",
+   "chapter": "Unit 2 You should smile at her! · Reading and vocabulary",
+   "note": "Unit 2 读 Language Doctor 解答三个学习问题，含看电影、说话、记单词的方法"
+  },
+  "cne_j138": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Module 1 How to learn English",
+   "chapter": "Unit 2 You should smile at her! · Reading and vocabulary",
+   "note": "「单元级落点」Module 1 讲学习建议，词表含 advise, suggest, improve 与 advice，无 organize、upset"
+  },
+  "cne_j109": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Module 2 My home town and my country",
+   "chapter": "Scope and sequence · Structure",
+   "note": "Scope 的 Structure 列 Comparative adjectives (-er)，附录 Guide Module 2 讲规则变化表；more 型比较级在 Module 3。"
+  },
+  "cne_j110": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Module 2 My home town and my country",
+   "chapter": "Guide to language use · 形容词比较级（1）",
+   "note": "附录 Guide Module 2 讲比较级后用 than 引出比较对象，含例句"
+  },
+  "cne_j250": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Module 2 My home town and my country",
+   "chapter": "Guide to language use · 形容词比较级（1）",
+   "note": "附录 Guide Module 2 讲同级比较 as... as... 及否定 not as/so... as..."
+  },
+  "cne_j168": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Module 2 My home town and my country",
+   "chapter": "Unit 1 It’s taller than many other buildings. · Listening and vocabulary",
+   "note": "「单元级落点」词汇含 river, hill, coast, mountains, island, countryside；无 desert、ocean"
+  },
+  "cne_j098": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Module 3 Sports",
+   "chapter": "Unit 1 Nothing is more enjoyable than playing tennis. · Pronunciation and speaking",
+   "note": "本栏 links the words，例句 Spain scored a minute ago.、no one scored at all、look at that 标出辅音与元音连读；九上 Module 11、12 另有连读栏。"
+  },
+  "cne_j022": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Module 3 Sports",
+   "chapter": "Unit 1 Nothing is more enjoyable than playing tennis. · Listening and vocabulary",
+   "note": "「单元级落点」词表含 baseball, basketball, football, tennis, volleyball；无 soccer 一词"
+  },
+  "cne_j026": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Module 3 Sports",
+   "chapter": "Unit 2 This year we are training more carefully. · Reading and vocabulary",
+   "note": "「单元级落点」Unit 2 阅读写校足球队的训练安排（周六上午 10 点开练）和今年的训练变化；话题与体育社团短文相近，没有队员分工。"
+  },
+  "cne_j114": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Module 4 Planes, ships and trains",
+   "chapter": "Scope and sequence · Structure",
+   "note": "Scope Structure 列形容词、副词最高级；Guide Module 4 有规则变化表和 in/of 范围用法"
+  },
+  "cne_j169": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Module 4 Planes, ships and trains",
+   "chapter": "Guide to language use · 形容词、副词的最高级",
+   "note": "Guide Module 4 对比 A is... than B 与三者以上用最高级加 in/of/among 范围"
+  },
+  "cne_j053": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Module 4 Planes, ships and trains",
+   "chapter": "Unit 1 He lives the farthest from school. · Listening and vocabulary",
+   "note": "「单元级落点」Module 4 词表为 bus, ship, taxi, train, underground，另有 bike、walk 等出行方式"
+  },
+  "cne_j056": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Module 4 Planes, ships and trains",
+   "chapter": "Unit 1 He lives the farthest from school. · Listening and vocabulary",
+   "note": "「单元级落点」Unit 1 对话读各人上学方式并填表，只涉及方式，无时间信息"
+  },
+  "cne_j055": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Module 4 Planes, ships and trains",
+   "chapter": "Unit 1 He lives the farthest from school. · Pronunciation and speaking",
+   "note": "活动 7 问答怎样上学；对话里说 takes the underground、walks；只涉及方式，未涉及用时"
+  },
+  "cne_j118": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Module 5 Lao She Teahouse",
+   "chapter": "Scope and sequence · Structure",
+   "note": "Scope Structure 列不定式作宾语；Guide Module 5 讲 want/plan/hope 后接 to do"
+  },
+  "cne_j230": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Module 5 Lao She Teahouse",
+   "chapter": "Unit 1 I wanted to see the Beijing Opera. · Everyday English",
+   "note": "Everyday English 有 How was it?；感受在 Unit 1 对话里（It was great / interesting），话题是京剧而不是电影；Scope 的 Theme 是 Recreation: plays and films。"
+  },
+  "cne_j231": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Module 5 Lao She Teahouse",
+   "chapter": "Unit 3 Language in use · Language practice",
+   "note": "Unit 3 练习 8 读学生写的话剧《茶馆》观后感并选择题；是话剧不是电影"
+  },
+  "cne_j147": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Module 6 Animals in danger",
+   "chapter": "Scope and sequence · Structure",
+   "note": "Scope Structure 列不定式作宾补和目的状语；Guide Module 6 有目的状语讲解与例句"
+  },
+  "cne_j229": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Module 6 Animals in danger",
+   "chapter": "Guide to language use · 动词不定式（2）",
+   "note": "只覆盖 make sb do：附录 Guide Module 6 不定式作宾补一节里讲 make/let/have 后省 to（如 made everyone laugh）；make sb＋形容词本册没有讲。"
+  },
+  "cne_j137": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Module 6 Animals in danger",
+   "chapter": "Unit 1 It allows people to get closer to them. · Pronunciation and speaking",
+   "note": "本栏 Listen and mark when the speaker pauses，三个句子标出停顿位置并跟读；八上 Module 8、九上多个 Module 另有同类栏目。"
+  },
+  "cne_j159": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Module 7 A famous story",
+   "chapter": "Scope and sequence · Structure",
+   "note": "Scope Structure 列过去进行时；Guide Module 7 有肯否疑问句式表和与一般过去时对比"
+  },
+  "cne_j161": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Module 7 A famous story",
+   "chapter": "Unit 1 Alice was sitting with her sister by the river. · Pronunciation and speaking",
+   "note": "活动 6 问答过去某时在做什么；Module 8 活动 6 另有 What were you doing when..."
+  },
+  "cne_j160": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Module 8 Accidents",
+   "chapter": "Scope and sequence · Structure",
+   "note": "Scope Structure 列过去进行时与 when、while 从句；Guide Module 8 讲 when/while 区别"
+  },
+  "cne_j232": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Module 8 Accidents",
+   "chapter": "Unit 1 While the lights were changing to red, a car suddenly appeared. · Listening and vocabulary",
+   "note": "「单元级落点」本模块词表有 accident、driver、hit、climb、hide、hurt、pain、medicine 等事故词；知识点所列 unexpected、backpack、block、burn 不在本模块，只是话题一致。"
+  },
+  "cne_j235": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Module 8 Accidents",
+   "chapter": "Unit 2 I was trying to pick it up when it bit me again. · Reading and vocabulary",
+   "note": "Unit 2 读被蛇咬的经过，含 A few days earlier 等先后线索，可判断事件先后"
+  },
+  "cne_j234": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Module 8 Accidents",
+   "chapter": "Unit 2 I was trying to pick it up when it bit me again. · Writing",
+   "note": "Writing 活动 6 用 One day, A few days earlier, when, while 按先后叙述意外"
+  },
+  "cne_j073": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Module 10 The weather",
+   "chapter": "Language practice",
+   "note": "练习 6 问答各地天气，含 Is it raining in Cape Town?；Unit 1 对话也有同类问句"
+  },
+  "cne_j071": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Module 10 The weather",
+   "chapter": "Unit 1 It might snow. · Listening and vocabulary",
+   "note": "「单元级落点」Unit 1 两组词表：cloud, rain, snow 等与 cloudy, rainy, snowy, sunny, windy"
+  },
+  "cne_j074": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Module 10 The weather",
+   "chapter": "Unit 2 The weather is fine all year round. · Reading and vocabulary",
+   "note": "Unit 2 读美国各地天气与最佳旅游时间并填表；练习 7 另有各方向天气预报短文"
+  },
+  "cne_j059": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Module 11 Way of life",
+   "chapter": "Scope and sequence · Structure",
+   "note": "Structure 列 must/mustn’t, can/can’t；Guide Module 11 讲 must 与 have to"
+  },
+  "cne_j061": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Module 11 Way of life",
+   "chapter": "Language practice",
+   "note": "练习 2 School rules 五条校规，用 must/must not 填空判断；非一段完整的读物"
+  },
+  "cne_j060": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Module 11 Way of life",
+   "chapter": "Unit 1 In China, we open a gift later. · Pronunciation and speaking",
+   "note": "活动 7 表格列 At school、At the dining table 的 must 与 mustn’t"
+  },
+  "cne_j224": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Module 11 Way of life",
+   "chapter": "Unit 1 In China, we open a gift later. · Listening and vocabulary",
+   "note": "「单元级落点」Unit 1 词表有 accept、attention、surprise、traditions 等，谈各国礼节习俗；bow、kiss、greet 不在本模块，只是话题一致。"
+  },
+  "cne_j227": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Module 11 Way of life",
+   "chapter": "Unit 2 In England, you usually drink tea with milk. · Reading and vocabulary",
+   "note": "Unit 2 读英国习俗短文，含称 Mr or Mrs、排队等该做不该做的事；另有送花习俗"
+  },
+  "cne_j226": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Module 11 Way of life",
+   "chapter": "Unit 2 In England, you usually drink tea with milk. · Writing",
+   "note": "Writing 活动 5 问见面时怎么做；Unit 2 课文说见面要称 Mr 或 Mrs"
+  },
+  "cne_j217": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Module 12 Help",
+   "chapter": "Scope and sequence · Structure",
+   "note": "Scope Structure 列 must, can, could 表预测；Guide Module 12 讲 must、can’t"
+  },
+  "cne_j064": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Module 1 Feelings and impressions",
+   "chapter": "Scope and sequence · Structure",
+   "note": "Structure 列 sense verbs 和 adjectives；Guide 讲感官系动词接形容词"
+  },
+  "cne_j079": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Module 1 Feelings and impressions",
+   "chapter": "Unit 2 I feel nervous when I speak Chinese. · Reading and vocabulary",
+   "note": "「单元级落点」Unit 2 词框含 tall、short、fair、pretty、young、glasses 等外貌词；无 handsome"
+  },
+  "cne_j082": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Module 1 Feelings and impressions",
+   "chapter": "Unit 2 I feel nervous when I speak Chinese. · Reading and vocabulary",
+   "note": "读邮件中的外貌描述并找出对应图片；Unit 3 另有 look like 问答"
+  },
+  "cne_j154": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Module 1 Feelings and impressions",
+   "chapter": "Unit 2 I feel nervous when I speak Chinese. · Reading and vocabulary",
+   "note": "「单元级落点」Unit 2 教 nervous、proud、sad、shy、excited 等情绪词，主题是 Feelings and moods；pressure、argue 等不在本模块，只是话题一致。"
+  },
+  "cne_j081": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Module 1 Feelings and impressions",
+   "chapter": "Unit 3 Language in use · Language practice",
+   "note": "Unit 3 练习 What does he/she look like? 与 What is he/she like?"
+  },
+  "cne_j108": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Module 1 Feelings and impressions",
+   "chapter": "Unit 3 Language in use · Language practice",
+   "note": "「单元级落点」词框有 friendly、quiet、shy、strict、proud 等描述性格的词；outgoing、serious、loud 不在本模块。"
+  },
+  "cne_j174": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Module 2 Experiences",
+   "chapter": "Scope and sequence · Structure",
+   "note": "Structure 列 Present perfect；Guide 讲 have/has+过去分词及三种句式表"
+  },
+  "cne_j181": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Module 2 Experiences",
+   "chapter": "Unit 1 I’ve also entered lots of speaking competitions. · Pronunciation and speaking",
+   "note": "Unit 1 问答 Have you ever visited...? Yes, I have. / No, I haven’t."
+  },
+  "cne_j175": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Module 3 Journey to space",
+   "chapter": "Scope and sequence · Structure",
+   "note": "Structure 列 already, just, yet；Guide 讲 just/already 肯定、yet 否定"
+  },
+  "cne_j255": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Module 3 Journey to space",
+   "chapter": "Unit 1 Has it arrived yet? · Listening and vocabulary",
+   "note": "「单元级落点」Module 3 词表有 spaceship、astronaut、planet、universe、space station 等；explore、launch 不在本模块。"
+  },
+  "cne_j184": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Module 4 Seeing the doctor",
+   "chapter": "Scope and sequence · Structure",
+   "note": "Structure 列 for and since；Guide 讲 for 加时间段、since 加时间点"
+  },
+  "cne_j002": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Module 4 Seeing the doctor",
+   "chapter": "Unit 1 I haven’t done much exercise since I got my computer. · Pronunciation and speaking",
+   "note": "本栏 Listen and notice the intonation：How long have you been like this? 标降调，Have you caught a cold? 标升调；八上 Module 1、八下 Module 6 另有语调栏。"
+  },
+  "cne_j142": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Module 4 Seeing the doctor",
+   "chapter": "Unit 1 I haven’t done much exercise since I got my computer. · Listening and vocabulary",
+   "note": "「单元级落点」Unit 1 词框 cough、fever、headache、stomach ache、toothache"
+  },
+  "cne_j144": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Module 4 Seeing the doctor",
+   "chapter": "Unit 1 I haven’t done much exercise since I got my computer. · Everyday English",
+   "note": "Unit 1 医生问诊对话含 How can I help you? 与医嘱建议；Unit 3 另有问诊填空"
+  },
+  "cne_j103": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Module 4 Seeing the doctor",
+   "chapter": "Unit 2 We have played football for a year now. · Reading and vocabulary",
+   "note": "「单元级落点」Unit 2 读四人锻炼习惯的短文，exercise 贯穿本模块；hardly、twice 等不在本模块，只是话题一致。"
+  },
+  "cne_j106": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Module 4 Seeing the doctor",
+   "chapter": "Unit 2 We have played football for a year now. · Reading and vocabulary",
+   "note": "「单元级落点」Unit 2 四人各讲自己怎么锻炼、多久，配 Activity 3 填笔记"
+  },
+  "cne_j185": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Module 4 Seeing the doctor",
+   "chapter": "Unit 3 Language in use · Language practice",
+   "note": "Unit 3 问答 How long have you had your bike? I’ve had it for two years."
+  },
+  "cne_j105": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Module 4 Seeing the doctor",
+   "chapter": "Unit 3 Language in use · Module task",
+   "note": "「单元级落点」Module task 的调查问题里有 How often do you do it?，只有一句问句，本模块没有教频率答语。"
+  },
+  "cne_j252": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Module 5 Cartoons",
+   "chapter": "Scope and sequence · Structure",
+   "note": "Structure 列三种时态综合；Guide 对比现在、过去、完成；Module 3 Guide 亦有对比"
+  },
+  "cne_j117": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Module 5 Cartoons",
+   "chapter": "Unit 1 It’s time to watch a cartoon. · Listening and vocabulary",
+   "note": "「单元级落点」本模块谈卡通片，词框有 cartoon、funny、brave 等；sitcom、educational 等电视节目类型不在本模块，只是卡通话题。"
+  },
+  "cne_j119": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Module 5 Cartoons",
+   "chapter": "Unit 1 It’s time to watch a cartoon. · Everyday English",
+   "note": "Unit 1 对话两人商量看什么卡通并表达不同意见，Everyday English 含 I don’t think we agree"
+  },
+  "cne_j120": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Module 5 Cartoons",
+   "chapter": "Unit 1 It’s time to watch a cartoon. · Listening and vocabulary",
+   "note": "Unit 1 读对话后问 Tony 和 Daming 各想看什么、为什么"
+  },
+  "cne_j176": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Module 5 Cartoons",
+   "chapter": "Unit 3 Language in use · Language practice",
+   "note": "Unit 3 对话 Have you ever read a Tintin book? No, I’ve never read..."
+  },
+  "cne_j192": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Module 8 Time off",
+   "chapter": "Scope and sequence · Structure",
+   "note": "Structure 列 Object clauses with that；Guide 讲 that 宾语从句及可省略"
+  },
+  "cne_j047": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Module 8 Time off",
+   "chapter": "Unit 3 Language in use · Language practice",
+   "note": "Unit 3 Activity 6 读三则俱乐部广告，为三个人选合适的俱乐部"
+  },
+  "cne_j193": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Module 9 Friendship",
+   "chapter": "Scope and sequence · Structure",
+   "note": "Structure 列 if, whether；Guide 讲 whether/if 宾语从句及 or not 的选择"
+  },
+  "cne_j197": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Module 9 Friendship",
+   "chapter": "Scope and sequence · Structure",
+   "note": "Structure 列疑问词宾语从句；Guide 讲疑问词引导及陈述语序"
+  },
+  "cne_j237": {
+   "grade": 9,
+   "term": 1,
+   "unit": "Module 1 Wonders of the world",
+   "chapter": "Guide to language use · 时态复习",
+   "note": "Structure 列六种时态比较；Guide Module 1 汇总六种时态用法"
+  },
+  "cne_j170": {
+   "grade": 9,
+   "term": 1,
+   "unit": "Module 1 Wonders of the world",
+   "chapter": "Unit 1 It’s more than 2,000 years old. · Listening and vocabulary",
+   "note": "Unit 1 对话用事实句说奇观多宽多高；Unit 3 练习 How high is it?"
+  },
+  "cne_j171": {
+   "grade": 9,
+   "term": 1,
+   "unit": "Module 1 Wonders of the world",
+   "chapter": "Unit 2 The Grand Canyon was not just big. · Reading and vocabulary",
+   "note": "Unit 2 阅读大峡谷短文并填表（How deep/wide/long）"
+  },
+  "cne_j194": {
+   "grade": 9,
+   "term": 1,
+   "unit": "Module 2 Public holidays",
+   "chapter": "Unit 1 My family always go somewhere interesting as soon as the holiday begins. · Pronunciation and speaking",
+   "note": "发音与口语栏小组问答中国节日：When is it? What special food do you eat?"
+  },
+  "cne_j041": {
+   "grade": 9,
+   "term": 1,
+   "unit": "Module 3 Heroes",
+   "chapter": "Guide to language use · 状语从句（2）：原因、目的和结果状语从句",
+   "note": "Structure 列 because；Guide Module 3 讲 because 原因状语从句"
+  },
+  "cne_j165": {
+   "grade": 9,
+   "term": 1,
+   "unit": "Module 3 Heroes",
+   "chapter": "Guide to language use · 状语从句（2）：原因、目的和结果状语从句",
+   "note": "Structure 列 so that；Guide Module 3 讲 so that 目的状语从句，从句含 could 等"
+  },
+  "cne_j155": {
+   "grade": 9,
+   "term": 1,
+   "unit": "Module 4 Home alone",
+   "chapter": "Guide to language use · 状语从句（3）：结果状语从句和让步状语从句",
+   "note": "Structure 列 although；Guide Module 4 讲让步状语从句，并提醒不与 but 连用"
+  },
+  "cne_j182": {
+   "grade": 9,
+   "term": 1,
+   "unit": "Module 5 Museums",
+   "chapter": "Unit 2 If you ever go to London, make sure you visit the Science Museum. · Reading and vocabulary",
+   "note": "「单元级落点」Unit 2 阅读 Tony 参观伦敦科学博物馆的经历；has been / has gone 的区分不在本模块（在 Module 1 Unit 3 练习），只是话题一致。"
+  },
+  "cne_j178": {
+   "grade": 9,
+   "term": 1,
+   "unit": "Module 5 Museums",
+   "chapter": "Unit 2 If you ever go to London, make sure you visit the Science Museum. · Reading and vocabulary",
+   "note": "「单元级落点」本模块谈博物馆，有 exhibition、experiment、physics、X-ray 等场馆词；知识点所列 camera、progress、unusual、collect 不在本模块，只是话题一致。"
+  },
+  "cne_j139": {
+   "grade": 9,
+   "term": 1,
+   "unit": "Module 6 Problems",
+   "chapter": "Guide to language use · 状语从句（5）",
+   "note": "Structure 列 if… will；Guide Module 6 讲 if 现在时+主句将来时"
+  },
+  "cne_j140": {
+   "grade": 9,
+   "term": 1,
+   "unit": "Module 6 Problems",
+   "chapter": "Unit 1 If I start after dinner, I’ll finish it before I go to bed. · Pronunciation and speaking",
+   "note": "发音与口语栏谈学习和父母问题，并用 if 句给出解决办法"
+  },
+  "cne_j205": {
+   "grade": 9,
+   "term": 1,
+   "unit": "Module 7 Great books",
+   "chapter": "Guide to language use · 被动语态（1）",
+   "note": "Structure 列 Present simple passive；Guide Module 7 讲主被动与四类句式"
+  },
+  "cne_j173": {
+   "grade": 9,
+   "term": 1,
+   "unit": "Module 7 Great books",
+   "chapter": "Unit 2 It is still read and loved. · Reading and vocabulary",
+   "note": "「单元级落点」本模块有 adventure、hero、treasure、review、dialogue，课文有 island；classic 不在本模块，只部分对应。"
+  },
+  "cne_j209": {
+   "grade": 9,
+   "term": 1,
+   "unit": "Module 8 Sports life",
+   "chapter": "Guide to language use · 被动语态（2）",
+   "note": "Structure 列 Past simple passive；Guide Module 8 讲 was/were + 过去分词"
+  },
+  "cne_j257": {
+   "grade": 9,
+   "term": 1,
+   "unit": "Module 8 Sports life",
+   "chapter": "Unit 2 He was invited to competitions around the world. · Reading and vocabulary",
+   "note": "「单元级落点」本模块有 Olympic、gold medal、competition、race、record，Around the world 有 athletes；champion 不在本模块。"
+  },
+  "cne_j254": {
+   "grade": 9,
+   "term": 1,
+   "unit": "Module 9 Great inventions",
+   "chapter": "Guide to language use · 被动语态（3）",
+   "note": "Structure 列 Future simple passive；Guide Module 9 讲 will be + 过去分词"
+  },
+  "cne_j208": {
+   "grade": 9,
+   "term": 1,
+   "unit": "Module 9 Great inventions",
+   "chapter": "Unit 1 Will computers be used more than books in the future? · Listening and vocabulary",
+   "note": "「单元级落点」本模块谈发明与技术进步，有 invention、electronic、website、mail、instruction 等；inventor、mention、daily 不在本模块，只是话题一致。"
+  },
+  "cne_j210": {
+   "grade": 9,
+   "term": 1,
+   "unit": "Module 9 Great inventions",
+   "chapter": "Unit 3 Language in use · Language practice",
+   "note": "Unit 3 两人问答 When was the telephone invented? It was invented in 1875."
+  },
+  "cne_j211": {
+   "grade": 9,
+   "term": 1,
+   "unit": "Module 9 Great inventions",
+   "chapter": "Unit 3 Language in use · Language practice",
+   "note": "Unit 3 阅读互联网与万维网的发明者、年代和用途；Unit 2 有纸与印刷术"
+  },
+  "cne_j221": {
+   "grade": 9,
+   "term": 1,
+   "unit": "Module 10 Australia",
+   "chapter": "Guide to language use · that 引导的定语从句",
+   "note": "Scope 的 Structure 列 attributive clauses with that，附录 Guide Module 10 只讲 that 引导；who、which 引导在 Module 11。"
+  },
+  "cne_j236": {
+   "grade": 9,
+   "term": 1,
+   "unit": "Module 12 Save our world",
+   "chapter": "Unit 1 If everyone starts to do something, the world will be saved. · Listening and vocabulary",
+   "note": "「单元级落点」Module 12 谈环境保护，有 factory、pollute、recycle、waste、plastic、energy 等词；litter、coal 不在本模块。"
+  },
+  "cne_j238": {
+   "grade": 9,
+   "term": 1,
+   "unit": "Module 12 Save our world",
+   "chapter": "Unit 1 If everyone starts to do something, the world will be saved. · Pronunciation and speaking",
+   "note": "发音与口语栏列本地污染问题并说该怎么做；Unit 2、Unit 3 也讲环保做法"
+  },
+  "cne_j239": {
+   "grade": 9,
+   "term": 1,
+   "unit": "Module 12 Save our world",
+   "chapter": "Unit 2 Repeat these three words daily: reduce, reuse and recycle. · Reading and vocabulary",
+   "note": "Unit 2 阅读 How to be green 倡议：reduce、reuse、recycle 的做法"
+  },
+  "cne_j249": {
+   "grade": 9,
+   "term": 2,
+   "unit": "Module 2 Education",
+   "chapter": "Guide to language use · 代词、介词与介词短语",
+   "note": "附录 Guide Module 2 的代词小节用表格列出 something/anything/nothing，没有专门讲解；Module 3 的 Guide 讲其后置形容词；Module 2 Unit 3 练习 1 有 something/anything 填空。"
+  },
+  "cne_j251": {
+   "grade": 9,
+   "term": 2,
+   "unit": "Module 2 Education",
+   "chapter": "Guide to language use · 代词、介词与介词短语",
+   "note": "Guide Module 2 代词小节「反身代词」：作宾语、同位语的例句"
+  },
+  "cne_j202": {
+   "grade": 9,
+   "term": 2,
+   "unit": "Module 3 Life now and then",
+   "chapter": "Unit 1 They sometimes work harder. · Listening and vocabulary",
+   "note": "「单元级落点」Unit 1 Ex1、Ex7 说过去与今天生活的不同；Unit 3 Ex2 说小镇变化"
+  },
+  "cne_j200": {
+   "grade": 9,
+   "term": 2,
+   "unit": "Module 3 Life now and then",
+   "chapter": "Unit 2 I think life is better today. · Reading and vocabulary",
+   "note": "「单元级落点」Unit 2 词表有 tiny、candles、postman、spare、used to 等谈今昔生活变化的词；humorous、silent、score、background 不在书中，只是话题一致。"
+  },
+  "cne_j203": {
+   "grade": 9,
+   "term": 2,
+   "unit": "Module 3 Life now and then",
+   "chapter": "Unit 2 I think life is better today. · Reading and vocabulary",
+   "note": "Unit 2 李奶奶今昔生活对比访谈；Unit 3 另有 Victorian 来信"
+  },
+  "cne_j151": {
+   "grade": 9,
+   "term": 2,
+   "unit": "Module 4 Rules and suggestions",
+   "chapter": "Guide to language use · 情态动词",
+   "note": "Guide Module 4「表示请求对方做事情」Could you (please)…?"
+  },
+  "cne_j084": {
+   "grade": 9,
+   "term": 2,
+   "unit": "Module 4 Rules and suggestions",
+   "chapter": "Guide to language use · 情态动词",
+   "note": "附录 Guide Module 4 把 would like 列在表示建议、邀请、意愿的表达里；点餐用法见 Module 6 Unit 3 练习 4，some/any 的区分见 Module 2 的 Guide。"
+  },
+  "cne_j145": {
+   "grade": 9,
+   "term": 2,
+   "unit": "Module 5 Look after yourself",
+   "chapter": "Unit 2 Get off the sofa! · Reading and vocabulary",
+   "note": "「单元级落点」Unit 2 阅读五条健康建议（规则式短文）；症状与建议的对话在 Unit 1，Unit 3 另有听力。"
+  },
+  "cne_j083": {
+   "grade": 9,
+   "term": 2,
+   "unit": "Module 6 Eating together",
+   "chapter": "Unit 3 Language in use · Language practice",
+   "note": "「单元级落点」Unit 3 练习 3、4 的点餐语境有 noodles、dumpling、chicken wings、soup 等；mutton、cabbage 不在书中，只覆盖部分食物词。"
+  },
+  "cne_j085": {
+   "grade": 9,
+   "term": 2,
+   "unit": "Module 6 Eating together",
+   "chapter": "Unit 3 Language in use · Language practice",
+   "note": "Unit 3 Ex4 餐厅点餐对话：Are you ready to order? I’ll have…"
+  },
+  "cne_j086": {
+   "grade": 9,
+   "term": 2,
+   "unit": "Module 6 Eating together",
+   "chapter": "Unit 3 Language in use · Language practice",
+   "note": "「单元级落点」Unit 3 Ex4 点餐对话，找食物与追加点单；无碗的大小"
+  },
+  "cne_j241": {
+   "grade": 9,
+   "term": 2,
+   "unit": "Module 8 My future life",
+   "chapter": "Unit 1 Here’s to our friendship! · Listening and vocabulary",
+   "note": "「单元级落点」本模块谈毕业前的聚会与毕业演讲（school-leavers’ party）；知识点所列 survey、standard、graduate、ceremony 不在本模块，只是话题一致。"
+  },
+  "cne_j244": {
+   "grade": 9,
+   "term": 2,
+   "unit": "Module 8 My future life",
+   "chapter": "Unit 2 I know that you will be better at maths. · Reading and vocabulary",
+   "note": "「单元级落点」Unit 2 毕业演讲回顾三年校园生活并致谢；Ex5 写演讲稿"
+  },
+  "cne_j121": {
+   "grade": 9,
+   "term": 2,
+   "unit": "Module 8 My future life",
+   "chapter": "Unit 3 Language in use · Language practice",
+   "note": "「单元级落点」Unit 3 短文与练习 7 谈 engineer、scientist、vocational school 与职业志向；pilot 在 Module 1、college 在 Module 4，本模块没有，只部分对应。"
+  }
+ }
+}
