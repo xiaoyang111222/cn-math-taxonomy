@@ -327652,6 +327652,34 @@
   {
     "id": "cns_j013_q2",
     "topicId": "cns_j013",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "太阳系的中心天体是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "地球"
+      },
+      {
+        "key": "B",
+        "text": "月球"
+      },
+      {
+        "key": "C",
+        "text": "木星"
+      },
+      {
+        "key": "D",
+        "text": "太阳"
+      }
+    ],
+    "answer": "D",
+    "explanation": "太阳系的中心是太阳，它是一颗能自己发光发热的恒星，地球等八大行星都围绕它公转。",
+    "verify": "\"太阳\""
+  },
+  {
+    "id": "cns_j013_q3",
+    "topicId": "cns_j013",
     "difficulty": "standard",
     "type": "choice",
     "prompt": "太阳系八大行星按距太阳由近及远，地球排在第几位？",
@@ -327677,34 +327705,6 @@
     "explanation": "顺序是水星、金星、地球、火星、木星、土星、天王星、海王星。",
     "verify": "\"第三位\"",
     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 220\"><circle cx=\"40\" cy=\"108\" r=\"16\" fill=\"currentColor\" fill-opacity=\"0.22\" stroke=\"none\"/><circle cx=\"40\" cy=\"108\" r=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"60\" y1=\"108\" x2=\"67\" y2=\"108\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"54.1\" y1=\"122.1\" x2=\"59.1\" y2=\"127.1\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"40\" y1=\"128\" x2=\"40\" y2=\"135\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"25.9\" y1=\"122.1\" x2=\"20.9\" y2=\"127.1\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"108\" x2=\"13\" y2=\"108\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"25.9\" y1=\"93.9\" x2=\"20.9\" y2=\"88.9\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"40\" y1=\"88\" x2=\"40\" y2=\"81\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"54.1\" y1=\"93.9\" x2=\"59.1\" y2=\"88.9\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"40\" y=\"144\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"13\" text-anchor=\"middle\">太阳</text><circle cx=\"96\" cy=\"108\" r=\"5\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"none\"/><circle cx=\"96\" cy=\"108\" r=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"96\" y=\"142\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"13\" text-anchor=\"middle\">水星</text><circle cx=\"136\" cy=\"108\" r=\"6\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"none\"/><circle cx=\"136\" cy=\"108\" r=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"136\" y=\"142\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"13\" text-anchor=\"middle\">金星</text><circle cx=\"178\" cy=\"108\" r=\"7\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"none\"/><circle cx=\"178\" cy=\"108\" r=\"7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"178\" y=\"142\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"13\" text-anchor=\"middle\">地球</text><circle cx=\"220\" cy=\"108\" r=\"6\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"none\"/><circle cx=\"220\" cy=\"108\" r=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"220\" y=\"142\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"13\" text-anchor=\"middle\">火星</text><circle cx=\"268\" cy=\"108\" r=\"12\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"none\"/><circle cx=\"268\" cy=\"108\" r=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"314\" cy=\"108\" r=\"11\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"none\"/><circle cx=\"314\" cy=\"108\" r=\"11\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"356\" cy=\"108\" r=\"8\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"none\"/><circle cx=\"356\" cy=\"108\" r=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"396\" cy=\"108\" r=\"8\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"none\"/><circle cx=\"396\" cy=\"108\" r=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"230\" y=\"176\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"13\" text-anchor=\"middle\">由近及远</text><text x=\"230\" y=\"20\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"15\" text-anchor=\"middle\">太阳系八大行星</text><text x=\"230\" y=\"208\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"12\" text-anchor=\"middle\">示意图</text></svg>"
-  },
-  {
-    "id": "cns_j013_q3",
-    "topicId": "cns_j013",
-    "difficulty": "standard",
-    "type": "choice",
-    "prompt": "“光年”是什么物理量的单位？",
-    "choices": [
-      {
-        "key": "A",
-        "text": "长度（距离）"
-      },
-      {
-        "key": "B",
-        "text": "时间"
-      },
-      {
-        "key": "C",
-        "text": "速度"
-      },
-      {
-        "key": "D",
-        "text": "年份"
-      }
-    ],
-    "answer": "A",
-    "explanation": "光年是光在一年内传播的距离，是长度单位。",
-    "verify": "\"长度（距离）\""
   },
   {
     "id": "cns_j013_q4",
@@ -328317,7 +328317,7 @@
   {
     "id": "cns_j019_q2",
     "topicId": "cns_j019",
-    "difficulty": "standard",
+    "difficulty": "basic",
     "type": "choice",
     "prompt": "地震发生时，地下岩层断裂、能量集中释放的地方叫什么？",
     "choices": [
