@@ -188,7 +188,7 @@ MAPPING_FILE_STATUS = ("example", "draft", "reviewed")
 # 运行时映射文件（连字符文件名，规则见 docs/hujiao-mapping-plan.md 第 2 节）：{version}-{subject}[-{stage}].json
 RT_VERSION_RE = re.compile(r"^[a-z][a-z0-9]*$")
 RT_FILE_RE = re.compile(r"^([a-z][a-z0-9]*)-([a-z]+)(?:-([a-z]+))?\.json$")
-RT_VERSIONS = ("hujiao", "hukeji", "zhongtu")  # 中华中图版自 2026-12-04 起
+RT_VERSIONS = ("hujiao", "hukeji", "zhongtu", "zhejiao", "waiyan")  # 中华中图版自 2026-12-04 起；浙教版、外研版自 2026-12-09 起
 RT_SUBJECTS = ("math", "english", "physics", "chemistry", "geography", "biology")  # 数学自一期；英语映射自 2026-11-28 起；物理映射自 2026-11-30 起；化学映射自 2026-12-02 起；地理映射自 2026-12-04 起，版本含中华中图版；生物映射自 2026-12-05 起
 RT_STAGE_GRADES = {"primary": (1, 5), "junior": (6, 9), "senior": (10, 12)}  # 一期小学；二期初中（2026-11-29 起），grade 6–9；高中映射自 2026-12-01 起，grade 10–12
 RT_HEAD_FIELDS = {"version", "subject", "stage", "label", "status", "source", "contributor", "note", "entries"}
@@ -530,9 +530,9 @@ def check_runtime_mapping_files(ids):
                 err("%s 小学映射只能含 cnm_p 开头的知识点" % ew)
             elif subject == "english" and stage == "primary" and not PRIMARY_ENG_ID_RE.match(tid):
                 err("%s 小学映射只能含 cne_p 开头的知识点" % ew)
-            if tid in seen_in_files and seen_in_files[tid] != fn:
-                err("%s 已出现在 %s，同一知识点不能跨文件重复" % (ew, seen_in_files[tid]))
-            seen_in_files.setdefault(tid, fn)
+            if (version, tid) in seen_in_files and seen_in_files[(version, tid)] != fn:
+                err("%s 已出现在 %s，同一版本内同一知识点不能跨文件重复" % (ew, seen_in_files[(version, tid)]))
+            seen_in_files.setdefault((version, tid), fn)
             if not isinstance(e, dict):
                 err("%s 必须是对象" % ew)
                 continue
