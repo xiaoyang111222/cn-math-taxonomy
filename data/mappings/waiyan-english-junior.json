@@ -1,0 +1,943 @@
+{
+ "version": "waiyan",
+ "subject": "english",
+ "stage": "junior",
+ "label": "外研版（外语教学与研究出版社）英语 · 初中",
+ "status": "draft",
+ "source": "对照依据：国家中小学智慧教育平台外研社版（主编：孙有中）初中英语五册的 Scope and sequence 页图和书后 Guide to the language use 附录页图，2026-12-09 抄录。筛选条件：版本标签外研社版、学段初中、学科英语、提供方外语教学与研究出版社。五册均为「根据2022年版课程标准修订」的新版：七年级上册 adb3ff3e-323b-5895-30b3-b4aab73ebffd（2026年度），七年级下册 80a9d47b-a6c9-36c5-cd53-ba5ac343f971（2025年度），八年级上册 4631365b-5647-850e-5956-ca29c27a1d16（2026年度），八年级下册 e97b46fe-ed57-9d08-5533-60ff4bb437ae，九年级上册 2c8772f1-c624-51e1-215d-f0a35f4b5820。九年级下册未上架。新版不分 Module，每册是 Unit 1–6（七上另有 Starter）。unit 抄自 Unit 标题，chapter 抄自 Scope and sequence 的栏目名。语法点核对过附录 Guide to the language use。七下页图第 126 张和八下第 80 张平台读不到。语法和语音只落有明确讲解的栏目；词汇、日常表达、读写按单元主题落，note 带「单元级落点」。目录对不上的不写入。status 为 draft。",
+ "contributor": "自研（官方目录2026-12-09）",
+ "note": "grade 是教材年级 7–9。term 1 是上册，2 是下册。unit 用 Unit 标题或 Starter。chapter 用 Scope and sequence 里的栏目名，英文照书。人教版 chapter 里的年级不按数字挪到外研版册次，按教材内容找落点。新版外研版单元主题与人教版差异大，约一半知识点没有对应单元，没有写入。九下未上架的内容不写入 entries。",
+ "entries": {
+  "cne_j001": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Unit 5 Looking into nature",
+   "chapter": "Phonetics: Stress in words (1)",
+   "note": "本栏语音是单词重音；Unit 6 另有 Stress in words (2)。"
+  },
+  "cne_j003": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Starter Welcome to junior high!",
+   "chapter": "Get to know each other",
+   "note": "「单元级落点」本节要学生说出 name，老师自称 Mr Pan；没有专门的姓名、称呼词表。"
+  },
+  "cne_j004": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Unit 2 More than fun",
+   "chapter": "Grammar: Simple present tense",
+   "note": "附录 Guide Unit 2 先讲 be 动词一般现在时（am/is/are，否定、疑问）。"
+  },
+  "cne_j005": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Starter Welcome to junior high!",
+   "chapter": "Get to know each other",
+   "note": "本节第一题 Good morning、Nice to meet you 等问候，并由老师作自我介绍，学生接着介绍自己。"
+  },
+  "cne_j006": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Starter Welcome to junior high!",
+   "chapter": "Get to know each other",
+   "note": "本节阅读是 Zhu Xiaomeng 的自我介绍（名字、年龄、生日、爱好）。"
+  },
+  "cne_j007": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Unit 3 Family ties",
+   "chapter": "Starting out",
+   "note": "「单元级落点」Starting out 图问每个家庭成员做什么；本单元以家人为主题。"
+  },
+  "cne_j009": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Starter Welcome to junior high!",
+   "chapter": "Get ready",
+   "note": "Starter 第一节 Know more about nouns：名词复数规则（-s/-es、y 变 ies、f/fe 变 ves、不规则复数、单复数同形）。"
+  },
+  "cne_j011": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Unit 3 Family ties",
+   "chapter": "Presenting ideas: Making a family photo book",
+   "note": "「单元级落点」Presenting 做家庭相册，要介绍家人。"
+  },
+  "cne_j012": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Unit 3 Family ties",
+   "chapter": "Reading: Silent love",
+   "note": "「单元级落点」阅读是写家人之爱的故事，不是介绍家庭的短文。"
+  },
+  "cne_j013": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Starter Welcome to junior high!",
+   "chapter": "Get ready",
+   "note": "本节第一题 textbook、pencil case、ruler、eraser、schoolbag、pencil、pens 配图认词。"
+  },
+  "cne_j014": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Unit 1 A new start",
+   "chapter": "Grammar: Pronouns",
+   "note": "附录 Guide 讲人称代词和物主代词，形容词性物主代词 my、your、his、her、our、their 在其中。"
+  },
+  "cne_j015": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Unit 2 More than fun",
+   "chapter": "Grammar: Simple present tense",
+   "note": "附录 Guide 同节有 be 的一般疑问句：Am I…? Is he/she/it…? Are we/you/they…?"
+  },
+  "cne_j022": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Unit 2 Go for it!",
+   "chapter": "Starting out",
+   "note": "「单元级落点」Starting out 图问 What sports can you see? 本单元主题是体育；没有球类专门词表。"
+  },
+  "cne_j024": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Unit 2 More than fun",
+   "chapter": "Grammar: Simple present tense",
+   "note": "附录 Guide 同节讲行为动词一般现在时：do not/does not，Does he … ?"
+  },
+  "cne_j025": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Unit 2 Go for it!",
+   "chapter": "Presenting ideas: Making a video of a sports moment",
+   "note": "「单元级落点」本单元 Presenting 是做体育瞬间视频；没有谈论社团运动的专门栏目。"
+  },
+  "cne_j026": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Unit 2 Go for it!",
+   "chapter": "Reading for writing: The Steel Roses of China",
+   "note": "「单元级落点」阅读是中国女子足球队的故事，写作任务也是写一支运动队，对上体育社团短文。"
+  },
+  "cne_j027": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Unit 3 Food matters",
+   "chapter": "Reading: Delicious memories",
+   "note": "「单元级落点」阅读与配图里有 dumpling、porridge、tofu、beef、pork、mutton、green onion 等食物词。"
+  },
+  "cne_j028": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Starter Welcome to junior high!",
+   "chapter": "Get ready",
+   "note": "Starter 第一节 Know more about nouns：可数名词与不可数名词，a/an 与数字的搭配。"
+  },
+  "cne_j030": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Unit 3 Food matters",
+   "chapter": "Listening and speaking: A balanced diet",
+   "note": "「单元级落点」本栏听说话题是均衡饮食，谈论食物。"
+  },
+  "cne_j031": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Unit 3 Food matters",
+   "chapter": "Reading for writing: Food across borders",
+   "note": "「单元级落点」阅读与写作是各国食物，对上饮食短文这一类。"
+  },
+  "cne_j036": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Starter Welcome to junior high!",
+   "chapter": "Get to know each other",
+   "note": "本节 Write about yourself 给出 January 到 December 的月份表。只有月份，没有序数词。"
+  },
+  "cne_j038": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Starter Welcome to junior high!",
+   "chapter": "Get to know each other",
+   "note": "本节问答 When is her/your birthday? 和 My birthday is in May."
+  },
+  "cne_j040": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Starter Welcome to junior high!",
+   "chapter": "Get ready",
+   "note": "本节第二题 Chinese、maths、English、history、geography、biology、music、PE、art 等科目配对。"
+  },
+  "cne_j041": {
+   "grade": 9,
+   "term": 1,
+   "unit": "Unit 1 Teenagers today",
+   "chapter": "Grammar: Adverbial clauses (1)",
+   "note": "附录 Guide 讲 because 引导的原因状语从句，并有 since 引导。没有 Why 提问。"
+  },
+  "cne_j042": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Starter Welcome to junior high!",
+   "chapter": "Get ready",
+   "note": "本节对话与口头练习 What subjects do you like best? I like … best."
+  },
+  "cne_j043": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Unit 1 A new start",
+   "chapter": "Reading: The first lesson",
+   "note": "「单元级落点」阅读内容是初中第一节课，不是课程介绍；对上学科、课堂这一主题。"
+  },
+  "cne_j044": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Unit 2 More than fun",
+   "chapter": "Presenting ideas: Making a plan for a school club",
+   "note": "「单元级落点」本单元主题是爱好，Presenting 做学校社团计划；没有才艺词表。"
+  },
+  "cne_j046": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Unit 2 More than fun",
+   "chapter": "Presenting ideas: Making a plan for a school club",
+   "note": "「单元级落点」本单元主题是爱好、社团；没有 Can you…? 谈论才能的专门栏目。"
+  },
+  "cne_j050": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Unit 4 Time to celebrate",
+   "chapter": "Grammar: Adverbs of frequency",
+   "note": "附录 Guide 讲 always、usually、often、sometimes、never 及其在句中的位置。"
+  },
+  "cne_j057": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Unit 5 Play by the rules?",
+   "chapter": "Presenting ideas: Designing new rules for your class",
+   "note": "「单元级落点」Presenting 是为班级设计新规则；没有校规词表。"
+  },
+  "cne_j058": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Unit 4 The art of having fun",
+   "chapter": "Grammar: Imperatives",
+   "note": "附录 Guide 讲祈使句：无主语、动词原形开头、Don't + 动词原形，加 please。"
+  },
+  "cne_j059": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Unit 3 What makes a great team?",
+   "chapter": "Grammar: Modals (1)",
+   "note": "附录 Guide 讲 must 与 have to，及 mustn't、don't have to 的区别。"
+  },
+  "cne_j060": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Unit 5 Play by the rules?",
+   "chapter": "Presenting ideas: Designing new rules for your class",
+   "note": "「单元级落点」Presenting 要说明班级新规则。"
+  },
+  "cne_j061": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Unit 5 Play by the rules?",
+   "chapter": "Reading: Rules",
+   "note": "「单元级落点」阅读题为 Rules，是一个关于规则的故事，不是校规条文。"
+  },
+  "cne_j062": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Unit 6 Fantastic friends",
+   "chapter": "Starting out",
+   "note": "「单元级落点」Starting out 是动物测验（Animal quiz）与《山海经》中的奇异动物；没有专门的动物词表。"
+  },
+  "cne_j064": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Starter Welcome to junior high!",
+   "chapter": "Get to know each other",
+   "note": "Starter 第三节本节语法 adjectives，附录讲形容词的类别和作表语、定语；用来描述心情、人物。"
+  },
+  "cne_j065": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Unit 6 Fantastic friends",
+   "chapter": "Listening and speaking: Fire rescue dog",
+   "note": "「单元级落点」本栏听说话题是救火犬，谈论动物。"
+  },
+  "cne_j066": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Unit 6 Fantastic friends",
+   "chapter": "Reading for writing: As dead as a dodo",
+   "note": "「单元级落点」阅读介绍渡渡鸟，是动物介绍类短文。"
+  },
+  "cne_j068": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Unit 6 Fantastic friends",
+   "chapter": "Grammar: Present continuous tense",
+   "note": "附录 Guide 讲 be + 动词-ing 的构成、-ing 变化规则、否定、疑问和回答。"
+  },
+  "cne_j069": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Unit 6 Fantastic friends",
+   "chapter": "Grammar: Present continuous tense",
+   "note": "附录 Guide 同节有 What are you/they/he doing? 问句和回答。"
+  },
+  "cne_j075": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Starter Welcome to junior high!",
+   "chapter": "Know your school",
+   "note": "本节认读 teaching building、dining hall、playground、library 等学校场所。"
+  },
+  "cne_j076": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Starter Welcome to junior high!",
+   "chapter": "Know your school",
+   "note": "Starter 第二节本节语法 there be 句型，附录有肯定、否定、疑问和回答，并列主语就近一致。"
+  },
+  "cne_j078": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Starter Welcome to junior high!",
+   "chapter": "Know your school",
+   "note": "「单元级落点」本节读的是学校各场所的介绍（楼层、教室数量），没有方位表达；只对上「读学校」这一主题。"
+  },
+  "cne_j083": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Unit 3 Food matters",
+   "chapter": "Starting out",
+   "note": "「单元级落点」Starting out 配对 pizza、hamburger、sushi、fish and chips 等菜肴；没有点餐情景。"
+  },
+  "cne_j087": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Unit 6 Hitting the road",
+   "chapter": "Starting out",
+   "note": "「单元级落点」本单元主题是旅行；没有「旅行活动」专门词表。"
+  },
+  "cne_j088": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Unit 1 The secrets of happiness",
+   "chapter": "Grammar: Simple past tense",
+   "note": "附录 Guide 讲 be 的过去式 was/were，有肯定、否定、一般疑问和回答。"
+  },
+  "cne_j089": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Unit 1 The secrets of happiness",
+   "chapter": "Grammar: Simple past tense",
+   "note": "附录 Guide 讲动词过去式：规则变化在词后加 -ed/-d，walk-walked、live-lived。"
+  },
+  "cne_j091": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Unit 6 Hitting the road",
+   "chapter": "Listening and speaking: A travel vlogger and his vlog",
+   "note": "「单元级落点」本栏听说话题是旅行博主的 vlog，谈论旅行经历。"
+  },
+  "cne_j092": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Unit 6 Hitting the road",
+   "chapter": "Reading: Hot and cool",
+   "note": "「单元级落点」阅读属旅行主题，题材未核对是否为日记体。"
+  },
+  "cne_j094": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Unit 1 The secrets of happiness",
+   "chapter": "Grammar: Simple past tense",
+   "note": "附录 Guide 讲一般过去时疑问句：Did you telephone…? Yes, I did./No, I didn't. 动词用原形。"
+  },
+  "cne_j095": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Unit 1 The secrets of happiness",
+   "chapter": "Grammar: Simple past tense",
+   "note": "附录 Guide 一般过去时句式表里有 go-went、take-took 等不规则形式；不规则动词表在书后 Irregular verbs。该册讲规则变化的第 126 页页图不可读，不规则过去式的专门讲解未能核对。"
+  },
+  "cne_j098": {
+   "grade": 9,
+   "term": 1,
+   "unit": "Unit 3 Past passing by",
+   "chapter": "Phonetics: Linking sounds (1)",
+   "note": "本栏讲辅音结尾的词与元音开头的词连读，例 some of /sʌməv/。"
+  },
+  "cne_j099": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Unit 6 Hitting the road",
+   "chapter": "Starting out",
+   "note": "「单元级落点」本单元主题是旅行；没有假期地点词表。"
+  },
+  "cne_j100": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Unit 1 The secrets of happiness",
+   "chapter": "Grammar: Simple past tense",
+   "note": "附录 Guide 一般过去时：谈过去的状态、行为，时间状语 last week、yesterday。"
+  },
+  "cne_j101": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Unit 6 Hitting the road",
+   "chapter": "Presenting ideas: Making a travel plan",
+   "note": "「单元级落点」Presenting 是做旅行计划，要说去哪里。"
+  },
+  "cne_j103": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Unit 2 Go for it!",
+   "chapter": "Starting out",
+   "note": "「单元级落点」本单元主题是体育与健康；没有「运动习惯」专门栏目。"
+  },
+  "cne_j107": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Unit 4 Helping out",
+   "chapter": "Phonetics: Loss of plosion",
+   "note": "本栏语音就是 Loss of plosion。"
+  },
+  "cne_j108": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Unit 3 Make it happen!",
+   "chapter": "Listening and speaking: Qualities of an inventor",
+   "note": "「单元级落点」本栏谈发明家应有的品质，涉及性格形容词；没有性格形容词专门词表。"
+  },
+  "cne_j109": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Unit 5 Amazing nature",
+   "chapter": "Grammar: Comparatives and superlatives",
+   "note": "附录 Guide 讲形容词、副词比较级的规则与不规则变化。"
+  },
+  "cne_j110": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Unit 5 Amazing nature",
+   "chapter": "Grammar: Comparatives and superlatives",
+   "note": "附录 Guide 讲比较级后用 than 引出比较对象，The Yangtze River is longer than the Yellow River."
+  },
+  "cne_j114": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Unit 5 Amazing nature",
+   "chapter": "Grammar: Comparatives and superlatives",
+   "note": "附录 Guide 讲最高级：三者及以上，形容词最高级前加 the，后面用 in/of/among 限定范围。"
+  },
+  "cne_j118": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Unit 3 Make it happen!",
+   "chapter": "Grammar: Infinitive and -ing as object",
+   "note": "附录 Guide 讲 want、plan、decide、hope、offer、learn 后接 to do 作宾语。"
+  },
+  "cne_j121": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Unit 1 Career talks",
+   "chapter": "Listening and speaking: A young man who tried 20 jobs",
+   "note": "「单元级落点」本单元主题是职业；没有职业词表。"
+  },
+  "cne_j122": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Unit 5 The power of plants",
+   "chapter": "Grammar: Simple future tense",
+   "note": "附录 Guide 一般将来时的 be going to（打算、计划），含肯定、否定、疑问和 What are you going to do?"
+  },
+  "cne_j123": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Unit 1 Career talks",
+   "chapter": "Presenting ideas: Writing a report about a job",
+   "note": "「单元级落点」Presenting 写一份职业报告；没有谈将来打算的专门栏目。"
+  },
+  "cne_j125": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Unit 4 Digital life",
+   "chapter": "Reading for writing: The fun they had (adaptation)",
+   "note": "「单元级落点」阅读与写作是对未来学校生活的想象；没有「未来生活」词表。"
+  },
+  "cne_j126": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Unit 5 The power of plants",
+   "chapter": "Grammar: Simple future tense",
+   "note": "附录 Guide 同节讲 will（预测、将来的事），含肯定、否定、疑问。"
+  },
+  "cne_j127": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Unit 4 Digital life",
+   "chapter": "Reading for writing: The fun they had (adaptation)",
+   "note": "「单元级落点」Learning to think 是 Making predictions，写作任务是预测 50 年后的学校生活。"
+  },
+  "cne_j128": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Unit 4 Digital life",
+   "chapter": "Reading for writing: The fun they had (adaptation)",
+   "note": "「单元级落点」阅读是预测未来学校生活的故事。"
+  },
+  "cne_j138": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Unit 2 Growing pains and gains",
+   "chapter": "Reading: You just don't get me!",
+   "note": "「单元级落点」Learning to think 是 Giving good advice；没有建议用词表。"
+  },
+  "cne_j139": {
+   "grade": 9,
+   "term": 1,
+   "unit": "Unit 1 Teenagers today",
+   "chapter": "Grammar: Adverbial clauses (1)",
+   "note": "附录 Guide 讲 if 条件状语从句，从句用一般现在时，主句用将来时。"
+  },
+  "cne_j140": {
+   "grade": 9,
+   "term": 1,
+   "unit": "Unit 1 Teenagers today",
+   "chapter": "Grammar: Adverbial clauses (1)",
+   "note": "附录 Guide 用 if 从句 + 祈使句表示建议，If you want to know more about it, call now."
+  },
+  "cne_j143": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Unit 3 What makes a great team?",
+   "chapter": "Grammar: Modals (1)",
+   "note": "附录 Guide 讲 should 表示建议、劝告，shouldn't 表示不应。"
+  },
+  "cne_j146": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Unit 4 Helping out",
+   "chapter": "Starting out",
+   "note": "「单元级落点」本单元主题是帮助别人；没有志愿服务词表。"
+  },
+  "cne_j147": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Unit 5 Play by the rules?",
+   "chapter": "Grammar: Infinitive of purpose",
+   "note": "附录 Guide 讲不定式作目的状语，to do、in order to、so as to。"
+  },
+  "cne_j148": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Unit 4 Helping out",
+   "chapter": "Presenting ideas: Planning a day of help",
+   "note": "「单元级落点」Presenting 是策划一个帮助别人的日子；没有 Can I help you? 类专门栏目。"
+  },
+  "cne_j149": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Unit 4 Helping out",
+   "chapter": "Reading: Adding some colour",
+   "note": "「单元级落点」阅读是小女孩 Leah 为医院捐蜡笔，是志愿活动的故事。"
+  },
+  "cne_j154": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Unit 2 Growing pains and gains",
+   "chapter": "Reading for writing: From pain to gain",
+   "note": "「单元级落点」阅读与写作涉及挫折与成长的感受；没有情绪与压力词表。"
+  },
+  "cne_j156": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Unit 3 What makes a great team?",
+   "chapter": "Learning to learn: Giving suggestions",
+   "note": "本栏讲委婉地提建议，例句有 Why don't we…? How about…? Perhaps we could…"
+  },
+  "cne_j157": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Unit 2 Growing pains and gains",
+   "chapter": "Reading: You just don't get me!",
+   "note": "「单元级落点」阅读是母子对话剧，Learning to think 是给出好建议，不是建议信。"
+  },
+  "cne_j158": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Unit 6 When disaster strikes",
+   "chapter": "Starting out",
+   "note": "「单元级落点」本单元主题是自然灾害；没有暴风雨词表。"
+  },
+  "cne_j159": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Unit 6 When disaster strikes",
+   "chapter": "Grammar: Past continuous tense",
+   "note": "附录 Guide 讲 was/were + 动词-ing 的构成、句式和与一般过去时的区别。"
+  },
+  "cne_j160": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Unit 6 When disaster strikes",
+   "chapter": "Grammar: Past continuous tense",
+   "note": "附录 Guide 讲 when、while、as 引导从句，与过去进行时连用。九上 Unit 2 另有时间状语从句。"
+  },
+  "cne_j161": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Unit 6 When disaster strikes",
+   "chapter": "Grammar: Past continuous tense",
+   "note": "附录 Guide 有 What were you doing at 7 am yesterday? I was having breakfast."
+  },
+  "cne_j162": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Unit 6 When disaster strikes",
+   "chapter": "Reading: A lost city",
+   "note": "「单元级落点」阅读是庞贝附近的灾难经历，不是暴风雨。"
+  },
+  "cne_j165": {
+   "grade": 9,
+   "term": 1,
+   "unit": "Unit 3 Past passing by",
+   "chapter": "Grammar: Adverbial clauses (3)",
+   "note": "附录 Guide 讲 so that 引导目的状语从句，从句里常用 could、can、will。"
+  },
+  "cne_j168": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Unit 5 Looking into nature",
+   "chapter": "Starting out",
+   "note": "「单元级落点」本单元主题是探索自然；没有地理名称词表。"
+  },
+  "cne_j169": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Unit 5 Amazing nature",
+   "chapter": "Grammar: Comparatives and superlatives",
+   "note": "附录 Guide 明确说比较两者用比较级、三者及以上用最高级，并列了 in/of 与 the 的使用。"
+  },
+  "cne_j170": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Unit 5 Looking into nature",
+   "chapter": "Listening and speaking: Secrets of a boiling river",
+   "note": "「单元级落点」本栏听说话题是沸腾河的地理奇观。"
+  },
+  "cne_j171": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Unit 6 Living with nature",
+   "chapter": "Reading for writing: A river of life below the earth",
+   "note": "「单元级落点」阅读是地下河的地理短文。"
+  },
+  "cne_j173": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Unit 1 This is me",
+   "chapter": "Listening and speaking: Books about finding a \"new me\"",
+   "note": "「单元级落点」本栏听说话题是书；没有「书籍与阅读」词表。"
+  },
+  "cne_j174": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Unit 1 This is me",
+   "chapter": "Grammar: Present perfect tense (1)",
+   "note": "附录 Guide 讲 have/has + 过去分词的构成、句式和不规则过去分词。"
+  },
+  "cne_j175": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Unit 1 This is me",
+   "chapter": "Grammar: Present perfect tense (1)",
+   "note": "附录 Guide 讲 just、already 用于肯定句，yet 用于否定句。"
+  },
+  "cne_j176": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Unit 1 This is me",
+   "chapter": "Learning to learn: Making comments on a book",
+   "note": "「单元级落点」本栏是对一本书发表评论；没有 Have you read…? 的现在完成时谈读书。"
+  },
+  "cne_j184": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Unit 2 Getting along",
+   "chapter": "Grammar: Present perfect tense (2)",
+   "note": "附录 Guide 讲 for 加一段时间、since 加时间点。"
+  },
+  "cne_j185": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Unit 2 Getting along",
+   "chapter": "Grammar: Present perfect tense (2)",
+   "note": "附录 Guide 有 How long have you had the dog? 这类问句和回答。"
+  },
+  "cne_j187": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Unit 1 A new start",
+   "chapter": "Listening and speaking: Making plans in junior high",
+   "note": "「单元级落点」新生适应、计划时间的听说话题；不是学习方法词表。"
+  },
+  "cne_j189": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Unit 1 A new start",
+   "chapter": "Learning to learn: Describing problems",
+   "note": "「单元级落点」本栏是说出学习、生活中的困难，对得上「交流学习」，没有「学习方法」交流。"
+  },
+  "cne_j190": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Unit 1 A new start",
+   "chapter": "Reading: The first lesson",
+   "note": "「单元级落点」阅读是第一堂课「学而不思则罔」的思考，主旨是学习中要多思考。"
+  },
+  "cne_j191": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Unit 4 Time to celebrate",
+   "chapter": "Starting out",
+   "note": "「单元级落点」本单元主题是节日；没有专门的节日食物词表。"
+  },
+  "cne_j192": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Unit 5 Looking into nature",
+   "chapter": "Grammar: Object clauses (1)",
+   "note": "附录 Guide 讲 that 引导的宾语从句，that 可省略。"
+  },
+  "cne_j193": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Unit 5 Looking into nature",
+   "chapter": "Grammar: Object clauses (1)",
+   "note": "附录 Guide 讲 whether/if 引导的宾语从句，有 or not 时用 whether。"
+  },
+  "cne_j194": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Unit 4 Time to celebrate",
+   "chapter": "Presenting ideas: Making a poster about a festival or holiday",
+   "note": "「单元级落点」Presenting 要做节日海报并介绍。"
+  },
+  "cne_j195": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Unit 4 Time to celebrate",
+   "chapter": "Reading: An unusual Spring Festival",
+   "note": "「单元级落点」阅读是春节主题短文，不是中秋；对上节日短文这一类。"
+  },
+  "cne_j197": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Unit 6 Living with nature",
+   "chapter": "Grammar: Object clauses (2)",
+   "note": "附录 Guide 讲疑问词引导的宾语从句，用陈述语序。"
+  },
+  "cne_j200": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Unit 3 Make it happen!",
+   "chapter": "Starting out",
+   "note": "「单元级落点」Starting out 是 Life then and now，问古人与今人的生活差异和发明如何改变生活。"
+  },
+  "cne_j202": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Unit 3 Make it happen!",
+   "chapter": "Starting out",
+   "note": "「单元级落点」Starting out 要求比较古人与今天的生活；没有用 used to 或一般过去时对比的专门栏目。"
+  },
+  "cne_j205": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Unit 1 Career talks",
+   "chapter": "Grammar: Passive in the simple present and the simple future",
+   "note": "附录 Guide 讲一般现在时的被动语态 am/is/are + 过去分词。"
+  },
+  "cne_j208": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Unit 3 Make it happen!",
+   "chapter": "Presenting ideas: Making a display board about an invention",
+   "note": "「单元级落点」Presenting 做发明展板；没有发明物专门词表。"
+  },
+  "cne_j209": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Unit 2 Growing pains and gains",
+   "chapter": "Grammar: Passive in the simple past",
+   "note": "附录 Guide 讲 was/were + 过去分词。"
+  },
+  "cne_j211": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Unit 3 Make it happen!",
+   "chapter": "Reading: A helping hand",
+   "note": "「单元级落点」阅读介绍 Easton 发明义肢的经过，是发明介绍类。"
+  },
+  "cne_j212": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Unit 5 Play by the rules?",
+   "chapter": "Listening and speaking: Should rules be broken sometimes?",
+   "note": "「单元级落点」本栏讨论规则要不要被打破；没有青少年规则词表。"
+  },
+  "cne_j214": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Unit 5 The power of plants",
+   "chapter": "Learning to learn: Asking for and giving permission",
+   "note": "本栏讲 May I…? Could/Can I…? 与 Certainly、Sure、Go ahead 的回答。没有 be allowed to 句型。"
+  },
+  "cne_j215": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Unit 5 Play by the rules?",
+   "chapter": "Reading for writing: Are you safe online?",
+   "note": "「单元级落点」写作是为现代生活新事物列规则；对上读规则及意见这一主题。"
+  },
+  "cne_j217": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Unit 4 Helping out",
+   "chapter": "Grammar: Modals (2)",
+   "note": "附录 Guide 讲 must 表示猜测，用于肯定句；can't 表示不可能。"
+  },
+  "cne_j220": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Unit 2 More than fun",
+   "chapter": "Reading: Rock music meets the erhu",
+   "note": "「单元级落点」阅读讲摇滚与二胡，涉及音乐种类；不是音乐类型词表。"
+  },
+  "cne_j221": {
+   "grade": 9,
+   "term": 1,
+   "unit": "Unit 4 Heroes",
+   "chapter": "Grammar: Attributive clauses (1)",
+   "note": "附录 Guide Unit 4 讲 who 引导的定语从句；that、which 在 Unit 5 Attributive clauses (2)。"
+  },
+  "cne_j223": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Unit 2 More than fun",
+   "chapter": "Reading: Rock music meets the erhu",
+   "note": "「单元级落点」阅读是关于音乐的故事，不是读音乐偏好的短文。"
+  },
+  "cne_j229": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Unit 4 Digital life",
+   "chapter": "Grammar: Infinitive as object complement",
+   "note": "附录 Guide 讲 make、let、have、hear、feel、see 后宾语补足语省略 to，例 His words made everyone laugh."
+  },
+  "cne_j231": {
+   "grade": 9,
+   "term": 1,
+   "unit": "Unit 2 On the money",
+   "chapter": "Reading for writing: A love worth more than gold",
+   "note": "「单元级落点」写作任务是为一篇故事写评论（review），对上读评论、观后感这一类。"
+  },
+  "cne_j232": {
+   "grade": 9,
+   "term": 1,
+   "unit": "Unit 4 Heroes",
+   "chapter": "Listening and speaking: Two pilots",
+   "note": "「单元级落点」本栏是飞机挡风玻璃破裂的紧急情况，涉及意外事件；没有词表。"
+  },
+  "cne_j234": {
+   "grade": 9,
+   "term": 1,
+   "unit": "Unit 4 Heroes",
+   "chapter": "Listening and speaking: Two pilots",
+   "note": "「单元级落点」本栏听两位机长讲述意外经过。"
+  },
+  "cne_j235": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Unit 6 When disaster strikes",
+   "chapter": "Reading for writing: Iron girl",
+   "note": "「单元级落点」阅读与写作是灾难后的暖心故事，对上意外事件故事这一类。"
+  },
+  "cne_j236": {
+   "grade": 9,
+   "term": 1,
+   "unit": "Unit 6 Live green",
+   "chapter": "Listening and speaking: Upcycling",
+   "note": "「单元级落点」本单元主题是环保；没有环境保护词表。"
+  },
+  "cne_j238": {
+   "grade": 9,
+   "term": 1,
+   "unit": "Unit 6 Live green",
+   "chapter": "Presenting ideas: Making a report on your family's environmental habits",
+   "note": "「单元级落点」Presenting 要报告家庭的环保习惯。"
+  },
+  "cne_j239": {
+   "grade": 9,
+   "term": 1,
+   "unit": "Unit 6 Live green",
+   "chapter": "Reading: Plastic: good or bad?",
+   "note": "「单元级落点」阅读是塑料利弊，不是环保倡议书。"
+  },
+  "cne_j242": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Unit 3 Make it happen!",
+   "chapter": "Grammar: Infinitive and -ing as object",
+   "note": "附录 Guide 讲 enjoy、practise 等接动名词，以及 remember to do 与 remember doing 不同。"
+  },
+  "cne_j246": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Unit 3 Family ties",
+   "chapter": "Grammar: Possessive nouns",
+   "note": "附录 Guide 讲名词所有格 's、s'，及无生命名词用 of 结构。"
+  },
+  "cne_j247": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Unit 1 A new start",
+   "chapter": "Grammar: Pronouns",
+   "note": "附录 Guide 同一页讲名词性物主代词 mine、yours、his、hers、ours、theirs。"
+  },
+  "cne_j250": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Unit 6 Hitting the road",
+   "chapter": "Grammar: as... as",
+   "note": "附录 Guide 讲 as…as 与 not as/so…as，两个 as 之间用形容词原级。"
+  },
+  "cne_j252": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Unit 1 This is me",
+   "chapter": "Grammar: Present perfect tense (1)",
+   "note": "附录 Guide 专段比较现在完成时与一般过去时。"
+  },
+  "cne_j254": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Unit 1 Career talks",
+   "chapter": "Grammar: Passive in the simple present and the simple future",
+   "note": "附录 Guide 讲将来时被动语态 will be done / be going to be done。"
+  },
+  "cne_j257": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Unit 2 Go for it!",
+   "chapter": "Reading for writing: The Steel Roses of China",
+   "note": "「单元级落点」本单元主题是体育；没有体育赛事词表。"
+  }
+ }
+}
