@@ -91409,6 +91409,647 @@
     ]
   },
   {
+    "id": "cns_j022",
+    "name": "生物体的结构层次",
+    "domain": "生命科学",
+    "grade": 7,
+    "semester": "下",
+    "chapter": "七年级下册 第1章 生物的结构与生殖",
+    "type": "conceptual",
+    "description": "知道细胞分裂、生长和分化形成组织，进而组成器官、系统和个体，说出植物和动物的结构层次。",
+    "mastery_criteria": [
+      "能说出生物的主要特征或生命活动",
+      "能把特征和生活环境、功能联系起来"
+    ],
+    "diagnostic_question": {
+      "question": "人体的结构层次由小到大是？",
+      "answer": "细胞、组织、器官、系统、人体"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.SM.05",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j023",
+    "name": "人和动物的生殖与发育",
+    "domain": "生命科学",
+    "grade": 7,
+    "semester": "下",
+    "chapter": "七年级下册 第1章 生物的结构与生殖",
+    "type": "conceptual",
+    "description": "知道人从受精卵开始发育，说出人体生殖系统的功能、胚胎发育和青春期的变化，了解昆虫、两栖动物、鸟的发育。",
+    "mastery_criteria": [
+      "能说出生物的主要特征或生命活动",
+      "能把特征和生活环境、功能联系起来"
+    ],
+    "diagnostic_question": {
+      "question": "男性产生精子并分泌雄性激素的器官是？",
+      "answer": "睾丸"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.SM.07",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      },
+      {
+        "id": "css-2022:4.SM.08",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j024",
+    "name": "植物的有性生殖与发育",
+    "domain": "生命科学",
+    "grade": 7,
+    "semester": "下",
+    "chapter": "七年级下册 第1章 生物的结构与生殖",
+    "type": "conceptual",
+    "description": "认识花的结构和传粉，描述果实和种子的形成过程，说出种子萌发的过程和必要条件。",
+    "mastery_criteria": [
+      "能说出生物的主要特征或生命活动",
+      "能把特征和生活环境、功能联系起来"
+    ],
+    "diagnostic_question": {
+      "question": "花粉落到雌蕊柱头上的过程叫做？",
+      "answer": "传粉"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.SM.06",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j025",
+    "name": "植物的无性生殖",
+    "domain": "生命科学",
+    "grade": 7,
+    "semester": "下",
+    "chapter": "七年级下册 第1章 生物的结构与生殖",
+    "type": "application",
+    "description": "知道枝条和叶由叶芽发育而来，说出扦插、嫁接等无性生殖方式及其在生产中的应用。",
+    "mastery_criteria": [
+      "能说出生物的主要特征或生命活动",
+      "能把特征和生活环境、功能联系起来"
+    ],
+    "diagnostic_question": {
+      "question": "无性生殖的特点是？",
+      "answer": "不经过两性生殖细胞的结合"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.SM.06",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j026",
+    "name": "细菌和真菌的结构与繁殖",
+    "domain": "生命科学",
+    "grade": 7,
+    "semester": "下",
+    "chapter": "七年级下册 第1章 生物的结构与生殖",
+    "type": "conceptual",
+    "description": "知道细菌和真菌的基本结构，说出细菌的分裂生殖、真菌的孢子等繁殖方式及其在生产生活中的应用。",
+    "mastery_criteria": [
+      "能说出生物的主要特征或生命活动",
+      "能把特征和生活环境、功能联系起来"
+    ],
+    "diagnostic_question": {
+      "question": "细菌的生殖方式是？",
+      "answer": "分裂生殖"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.SM.09",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j027",
+    "name": "病毒的结构与增殖",
+    "domain": "生命科学",
+    "grade": 7,
+    "semester": "下",
+    "chapter": "七年级下册 第1章 生物的结构与生殖",
+    "type": "conceptual",
+    "description": "知道病毒没有细胞结构，说出病毒的基本结构、寄生生活方式和增殖方式。",
+    "mastery_criteria": [
+      "能说出生物的主要特征或生命活动",
+      "能把特征和生活环境、功能联系起来"
+    ],
+    "diagnostic_question": {
+      "question": "病毒的生活方式是？",
+      "answer": "必须寄生在活细胞里"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.SM.09",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j028",
+    "name": "走进微观世界",
+    "domain": "物质科学",
+    "grade": 7,
+    "semester": "下",
+    "chapter": "七年级下册 第2章 物质的微观结构",
+    "type": "conceptual",
+    "description": "知道物质由微小的粒子构成，用粒子的运动解释扩散等现象，了解人类探索微观世界的方式。",
+    "mastery_criteria": [
+      "能说出物体或现象的主要特征",
+      "能用观察或实验的结果解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "走进花园闻到花香，说明了什么？",
+      "answer": "分子在不停地做无规则运动"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.WZ.04",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j029",
+    "name": "建构分子模型",
+    "domain": "物质科学",
+    "grade": 7,
+    "semester": "下",
+    "chapter": "七年级下册 第2章 物质的微观结构",
+    "type": "modeling",
+    "description": "用分子模型认识分子的基本特征：分子很小、不断运动、分子间有间隔，物理变化中分子本身不变。",
+    "mastery_criteria": [
+      "能说出物体或现象的主要特征",
+      "能用观察或实验的结果解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "墙内开花墙外香，主要说明？",
+      "answer": "分子在不断运动"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.WZ.04",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j030",
+    "name": "建构原子模型",
+    "domain": "物质科学",
+    "grade": 7,
+    "semester": "下",
+    "chapter": "七年级下册 第2章 物质的微观结构",
+    "type": "modeling",
+    "description": "知道原子由原子核和核外电子构成，原子核由质子和中子构成，了解原子结构的探索过程和相对原子质量。",
+    "mastery_criteria": [
+      "能说出物体或现象的主要特征",
+      "能用观察或实验的结果解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "原子核所带的电是？",
+      "answer": "正电"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.WZ.04",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j031",
+    "name": "探究物质组成的奥秘",
+    "domain": "物质科学",
+    "grade": 7,
+    "semester": "下",
+    "chapter": "七年级下册 第2章 物质的微观结构",
+    "type": "conceptual",
+    "description": "知道元素是具有相同质子数的一类原子的总称，认识常见元素符号，了解元素周期表。",
+    "mastery_criteria": [
+      "能说出物体或现象的主要特征",
+      "能用观察或实验的结果解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "决定元素种类的是？",
+      "answer": "质子数（核电荷数）"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.WZ.03",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j032",
+    "name": "用化学式表示物质",
+    "domain": "物质科学",
+    "grade": 7,
+    "semester": "下",
+    "chapter": "七年级下册 第2章 物质的微观结构",
+    "type": "procedural",
+    "description": "知道化学式的含义，知道常见元素的化合价，会根据化学式计算相对分子质量和物质的组成。",
+    "mastery_criteria": [
+      "能说出物体或现象的主要特征",
+      "能用观察或实验的结果解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "水的化学式是 H2O。其中氢原子与氧原子的个数比是？",
+      "answer": "2:1"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.WZ.03",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      },
+      {
+        "id": "css-2022:4.WZ.04",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j033",
+    "name": "质量和密度",
+    "domain": "物质科学",
+    "grade": 7,
+    "semester": "下",
+    "chapter": "七年级下册 第3章 物质的特性",
+    "type": "procedural",
+    "description": "知道质量的含义，会用天平测量质量，理解密度的意义并会测量和计算固体、液体的密度。",
+    "mastery_criteria": [
+      "能说出物体或现象的主要特征",
+      "能用观察或实验的结果解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "水的密度是 1.0×10³ kg/m³，它的物理意义是什么？",
+      "answer": "1 m³ 的水质量是 1.0×10³ kg"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.WZ.02",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j034",
+    "name": "熔化和凝固",
+    "domain": "物质科学",
+    "grade": 7,
+    "semester": "下",
+    "chapter": "七年级下册 第3章 物质的特性",
+    "type": "reasoning",
+    "description": "知道熔化和凝固的特点，会读晶体熔化和凝固的温度图像，知道熔化吸热、凝固放热。",
+    "mastery_criteria": [
+      "能说出物体或现象的主要特征",
+      "能用观察或实验的结果解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "物质从固态变成液态叫什么？",
+      "answer": "熔化"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.WZ.05",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j035",
+    "name": "汽化和液化",
+    "domain": "物质科学",
+    "grade": 7,
+    "semester": "下",
+    "chapter": "七年级下册 第3章 物质的特性",
+    "type": "reasoning",
+    "description": "知道蒸发和沸腾两种汽化方式，知道影响蒸发快慢的因素，知道液化的方式，知道汽化吸热、液化放热。",
+    "mastery_criteria": [
+      "能说出物体或现象的主要特征",
+      "能用观察或实验的结果解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "夏天从冰箱里拿出的饮料瓶外壁会“出汗”，这是什么物态变化？",
+      "answer": "液化"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.WZ.05",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j036",
+    "name": "升华和凝华",
+    "domain": "物质科学",
+    "grade": 7,
+    "semester": "下",
+    "chapter": "七年级下册 第3章 物质的特性",
+    "type": "reasoning",
+    "description": "知道升华和凝华是固态与气态之间的直接转变，知道升华吸热、凝华放热，会判断生活中的升华和凝华现象。",
+    "mastery_criteria": [
+      "能说出物体或现象的主要特征",
+      "能用观察或实验的结果解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "冬天窗玻璃内侧出现的冰花，是什么物态变化形成的？",
+      "answer": "凝华"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.WZ.05",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j037",
+    "name": "物质的变化与性质",
+    "domain": "物质科学",
+    "grade": 7,
+    "semester": "下",
+    "chapter": "七年级下册 第3章 物质的特性",
+    "type": "conceptual",
+    "description": "区分物理变化和化学变化，知道化学变化的本质是原子的重新组合，区分物理性质和化学性质。",
+    "mastery_criteria": [
+      "能说出物体或现象的主要特征",
+      "能用观察或实验的结果解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "有新物质生成的变化是？",
+      "answer": "化学变化"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.WZ.02",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      },
+      {
+        "id": "css-2022:4.WZ.06",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j038",
+    "name": "探索地球表面",
+    "domain": "地球与宇宙科学",
+    "grade": 7,
+    "semester": "下",
+    "chapter": "七年级下册 第4章 我们生活的大地",
+    "type": "conceptual",
+    "description": "知道地球表面海洋与陆地的分布，识别平原、高原、山地、丘陵、盆地等基本地形。",
+    "mastery_criteria": [
+      "能描述地球或天体的基本特征和变化",
+      "能用模型或观测记录解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "陆地五种基本地形是？",
+      "answer": "平原、高原、山地、丘陵、盆地"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.DQ.04",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j039",
+    "name": "土壤的结构和质地",
+    "domain": "地球与宇宙科学",
+    "grade": 7,
+    "semester": "下",
+    "chapter": "七年级下册 第4章 我们生活的大地",
+    "type": "conceptual",
+    "description": "知道土壤由矿物质颗粒、腐殖质、水和空气组成，知道砂土、黏土、壤土的不同质地及其特点。",
+    "mastery_criteria": [
+      "能描述地球或天体的基本特征和变化",
+      "能用模型或观测记录解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "土壤质地主要是根据土壤中哪三种颗粒的含量比例划分的？",
+      "answer": "砂粒、粉砂粒和黏粒"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.DQ.06",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j040",
+    "name": "土壤与植物生长",
+    "domain": "地球与宇宙科学",
+    "grade": 7,
+    "semester": "下",
+    "chapter": "七年级下册 第4章 我们生活的大地",
+    "type": "reasoning",
+    "description": "知道土壤为植物提供水分、无机盐和空气，知道不同土壤适合不同植物生长，能据此解释栽培中的做法。",
+    "mastery_criteria": [
+      "能描述地球或天体的基本特征和变化",
+      "能用模型或观测记录解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "使枝叶繁茂的无机盐主要含？",
+      "answer": "氮"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.DQ.06",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j041",
+    "name": "土壤污染及其防治",
+    "domain": "地球与宇宙科学",
+    "grade": 7,
+    "semester": "下",
+    "chapter": "七年级下册 第4章 我们生活的大地",
+    "type": "application",
+    "description": "知道土壤污染的来源和危害，知道防治土壤污染的主要措施，能判断生活中哪些做法会污染土壤。",
+    "mastery_criteria": [
+      "能描述地球或天体的基本特征和变化",
+      "能用模型或观测记录解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "下列做法中，容易造成土壤污染的是？",
+      "answer": "随意丢弃废旧电池和农药瓶"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.DQ.07",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j042",
+    "name": "水土流失与土壤保护",
+    "domain": "地球与宇宙科学",
+    "grade": 7,
+    "semester": "下",
+    "chapter": "七年级下册 第4章 我们生活的大地",
+    "type": "application",
+    "description": "知道水土流失的成因和危害，知道植树种草等保护土壤的主要措施。",
+    "mastery_criteria": [
+      "能描述地球或天体的基本特征和变化",
+      "能用模型或观测记录解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "大量砍伐森林后，较容易引起？",
+      "answer": "水土流失"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.DQ.06",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      },
+      {
+        "id": "css-2022:4.DQ.07",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j043",
+    "name": "走进制造",
+    "domain": "技术与工程",
+    "grade": 7,
+    "semester": "下",
+    "chapter": "七年级下册 第5章 制造技术与工程",
+    "type": "conceptual",
+    "description": "知道制造是把原材料加工成产品的过程，知道制造需要先明确需求，并要根据用途选择合适的材料。",
+    "mastery_criteria": [
+      "能说出工具、结构或作品要解决的问题",
+      "能按设计、制作、测试、改进的顺序完成任务"
+    ],
+    "diagnostic_question": {
+      "question": "下列活动中，最符合「制造」的是？",
+      "answer": "用钢材、塑料等原材料加工并装配出一辆自行车"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.JG.01",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j044",
+    "name": "我们一起来制造",
+    "domain": "技术与工程",
+    "grade": 7,
+    "semester": "下",
+    "chapter": "七年级下册 第5章 制造技术与工程",
+    "type": "modeling",
+    "description": "能在小组中分工合作，按设计、选材、制作、检验、改进的步骤制作简单的作品。",
+    "mastery_criteria": [
+      "能说出工具、结构或作品要解决的问题",
+      "能按设计、制作、测试、改进的顺序完成任务"
+    ],
+    "diagnostic_question": {
+      "question": "小组合作制作一个作品时，较合理的分工做法是？",
+      "answer": "根据每个人的特长分工，并约定各自的任务和完成时间"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.JG.02",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
     "id": "cnd_j001",
     "name": "把初中安排写成可执行计划",
     "domain": "生命安全与健康教育",

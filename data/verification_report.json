@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-09T23:25:41",
+  "generated_at": "2026-12-10T07:23:04",
   "source": "data/questions.json",
-  "total_questions": 17188,
+  "total_questions": 17280,
   "by_type": {
-    "numeric": 2992,
-    "choice": 14166,
+    "numeric": 2995,
+    "choice": 14254,
     "self": 6,
-    "short": 24
+    "short": 25
   },
   "format_errors": [],
-  "auto_verified": 16659,
+  "auto_verified": 16750,
   "mismatch": 0,
-  "unverifiable": 529,
+  "unverifiable": 530,
   "unverifiable_by_type": {
     "choice": 499,
     "self": 6,
-    "short": 24
+    "short": 25
   },
-  "numeric_choice_total": 17158,
-  "numeric_choice_auto_verified_share": 0.9709,
+  "numeric_choice_total": 17249,
+  "numeric_choice_auto_verified_share": 0.9711,
   "mismatches": [],
   "unverifiable_ids": [
     "cnm_001_q2",
@@ -549,7 +549,8 @@
     "cnm_p248_q4",
     "cnm_p249_q4",
     "cnm_p250_q3",
-    "cns_j017_q3"
+    "cns_j017_q3",
+    "cns_j039_q2"
   ],
   "second_pass": {
     "method": "独立第二遍复核（盲解）：由 Claude 子任务在看不到 answer / explanation / verify / 原作者推导的情况下重新解题，答案用 scripts/second_pass.py compare 与题库逐题比对，不一致的由我用 Python 精确计算裁决；解题者的工具调用记录已核对，只读过自己的 blind 文件。",

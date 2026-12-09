@@ -1,5 +1,5 @@
 {
-  "total": 17188,
+  "total": 17280,
   "subjects": {
     "math": {
       "file": "math.json",
@@ -39,7 +39,7 @@
     },
     "science": {
       "file": "science.json",
-      "count": 1132
+      "count": 1224
     },
     "politics": {
       "file": "politics.json",

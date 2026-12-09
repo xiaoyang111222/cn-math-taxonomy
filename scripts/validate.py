@@ -1042,7 +1042,7 @@ def report(ids, prereqs, dependents, n_hard, n_soft, n_en_hard, n_en_soft):
             print("  %-8s %d" % (k, v))
         print("科学按册：")
         scc = Counter(vol_label(t) for t in sci_core)
-        for k in ["一上", "一下", "二上", "二下", "三上", "三下", "四上", "四下", "五上", "五下", "六上", "六下", "七上"]:
+        for k in ["一上", "一下", "二上", "二下", "三上", "三下", "四上", "四下", "五上", "五下", "六上", "六下", "七上", "七下"]:
             print("  %-8s %d" % (k, scc.get(k, 0)))
     if mor_core:
         print("\n道德与法治按 domain：")

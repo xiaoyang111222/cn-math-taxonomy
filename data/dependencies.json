@@ -29628,6 +29628,342 @@
     "reason": "小学已学过评估并改进塔台模型，这是学习检验与迭代改进的基础。"
   },
   {
+    "topicId": "cns_j022",
+    "prerequisiteId": "cns_j006",
+    "strength": "hard",
+    "reason": "组织、器官由细胞分裂、分化而来，先认识细胞的结构和功能，再学习生物体的结构层次。"
+  },
+  {
+    "topicId": "cns_j023",
+    "prerequisiteId": "cns_j022",
+    "strength": "hard",
+    "reason": "生殖系统是人体的系统之一，先认识生物体的结构层次，再学习生殖系统的功能。"
+  },
+  {
+    "topicId": "cns_j023",
+    "prerequisiteId": "cns_p088",
+    "strength": "hard",
+    "reason": "小学已知道动物有卵生、胎生等繁殖方式，这是学习人和动物生殖与发育的基础。"
+  },
+  {
+    "topicId": "cns_j023",
+    "prerequisiteId": "cns_p091",
+    "strength": "soft",
+    "reason": "小学已认识昆虫的完全变态和不完全变态，这是学习昆虫发育过程的基础。"
+  },
+  {
+    "topicId": "cns_j023",
+    "prerequisiteId": "cns_p186",
+    "strength": "soft",
+    "reason": "小学已知道青春期身体的变化，这是进一步学习青春期生理变化的基础。"
+  },
+  {
+    "topicId": "cns_j023",
+    "prerequisiteId": "cns_j009",
+    "strength": "soft",
+    "reason": "两栖动物、鸟的生殖发育建立在认识脊椎动物各类群特征的基础上。"
+  },
+  {
+    "topicId": "cns_j024",
+    "prerequisiteId": "cns_j022",
+    "strength": "hard",
+    "reason": "花、果实、种子都是植物的器官，先认识生物体的结构层次。"
+  },
+  {
+    "topicId": "cns_j024",
+    "prerequisiteId": "cns_j007",
+    "strength": "soft",
+    "reason": "被子植物才有真正的花和果实，先认识种子植物的类群。"
+  },
+  {
+    "topicId": "cns_j024",
+    "prerequisiteId": "cns_p124",
+    "strength": "hard",
+    "reason": "小学已知道子房发育成果实、胚珠发育成种子，这是学习果实和种子形成的基础。"
+  },
+  {
+    "topicId": "cns_j025",
+    "prerequisiteId": "cns_j022",
+    "strength": "hard",
+    "reason": "无性生殖利用根、茎、叶等营养器官，先认识生物体的结构层次。"
+  },
+  {
+    "topicId": "cns_j025",
+    "prerequisiteId": "cns_j024",
+    "strength": "soft",
+    "reason": "与有性生殖对比着学，才能说清两种生殖方式的区别。"
+  },
+  {
+    "topicId": "cns_j026",
+    "prerequisiteId": "cns_j006",
+    "strength": "hard",
+    "reason": "细菌和真菌的结构要与动植物细胞对照着学，先认识细胞的基本结构。"
+  },
+  {
+    "topicId": "cns_j026",
+    "prerequisiteId": "cns_p143",
+    "strength": "hard",
+    "reason": "小学已知道细菌、真菌等微生物有的有益、有的有害，这是学习它们的结构、繁殖与应用的基础。"
+  },
+  {
+    "topicId": "cns_j027",
+    "prerequisiteId": "cns_j006",
+    "strength": "hard",
+    "reason": "病毒的特点是没有细胞结构，要对照细胞的结构才能理解。"
+  },
+  {
+    "topicId": "cns_j027",
+    "prerequisiteId": "cns_j026",
+    "strength": "soft",
+    "reason": "与细菌、真菌的结构和繁殖对比着学，才能说清病毒的不同。"
+  },
+  {
+    "topicId": "cns_j028",
+    "prerequisiteId": "cns_p022",
+    "strength": "soft",
+    "reason": "小学已观察盐、糖在水中消失的现象，这是想象物质由微小粒子构成的基础。"
+  },
+  {
+    "topicId": "cns_j029",
+    "prerequisiteId": "cns_j028",
+    "strength": "hard",
+    "reason": "分子模型建立在物质由微小粒子构成、粒子在运动的基础上。"
+  },
+  {
+    "topicId": "cns_j030",
+    "prerequisiteId": "cns_j029",
+    "strength": "hard",
+    "reason": "分子由原子构成，先建立分子模型，再把分子分成原子认识原子的结构。"
+  },
+  {
+    "topicId": "cns_j031",
+    "prerequisiteId": "cns_j030",
+    "strength": "hard",
+    "reason": "元素按原子的质子数划分，先认识原子的构成。"
+  },
+  {
+    "topicId": "cns_j032",
+    "prerequisiteId": "cns_j031",
+    "strength": "hard",
+    "reason": "化学式用元素符号书写，先认识元素和元素符号。"
+  },
+  {
+    "topicId": "cns_j033",
+    "prerequisiteId": "cns_j002",
+    "strength": "hard",
+    "reason": "密度的测量要先测体积，会用刻度尺和量筒测量长度、体积。"
+  },
+  {
+    "topicId": "cns_j033",
+    "prerequisiteId": "cns_p018",
+    "strength": "hard",
+    "reason": "小学已会比较物体的轻重，这是认识质量的基础。"
+  },
+  {
+    "topicId": "cns_j033",
+    "prerequisiteId": "cns_p103",
+    "strength": "soft",
+    "reason": "小学已用天平比较气球充气前后的质量，知道空气有质量。"
+  },
+  {
+    "topicId": "cns_j034",
+    "prerequisiteId": "cns_j003",
+    "strength": "hard",
+    "reason": "熔化图像是温度随时间的变化，要先会测量和读取温度。"
+  },
+  {
+    "topicId": "cns_j034",
+    "prerequisiteId": "cns_j029",
+    "strength": "soft",
+    "reason": "可以用粒子模型解释三态变化，先建立分子模型。"
+  },
+  {
+    "topicId": "cns_j034",
+    "prerequisiteId": "cns_p072",
+    "strength": "hard",
+    "reason": "小学已观察冰吸热熔化成水，这是学习熔化的基础。"
+  },
+  {
+    "topicId": "cns_j035",
+    "prerequisiteId": "cns_j034",
+    "strength": "soft",
+    "reason": "先学熔化和凝固中的吸热放热与图像分析，再学汽化和液化。"
+  },
+  {
+    "topicId": "cns_j035",
+    "prerequisiteId": "cns_j003",
+    "strength": "hard",
+    "reason": "沸腾要观察温度的变化，要会用温度计测量温度。"
+  },
+  {
+    "topicId": "cns_j035",
+    "prerequisiteId": "cns_p068",
+    "strength": "hard",
+    "reason": "小学已知道水蒸气遇冷凝结成小水珠，这是学习液化的基础。"
+  },
+  {
+    "topicId": "cns_j036",
+    "prerequisiteId": "cns_j035",
+    "strength": "hard",
+    "reason": "先学熔化、汽化、液化的吸放热，才能完整判断六种物态变化。"
+  },
+  {
+    "topicId": "cns_j036",
+    "prerequisiteId": "cns_p181",
+    "strength": "soft",
+    "reason": "小学已知道蒸发吸热、凝结放热，这是分辨吸热放热过程的基础。"
+  },
+  {
+    "topicId": "cns_j037",
+    "prerequisiteId": "cns_j029",
+    "strength": "hard",
+    "reason": "物理变化中分子不变、化学变化中分子改变，要先认识分子。"
+  },
+  {
+    "topicId": "cns_j037",
+    "prerequisiteId": "cns_j030",
+    "strength": "soft",
+    "reason": "化学变化的本质是原子重新组合，先认识原子的构成。"
+  },
+  {
+    "topicId": "cns_j037",
+    "prerequisiteId": "cns_j034",
+    "strength": "soft",
+    "reason": "熔化、凝固是典型的物理变化，可作为对比。"
+  },
+  {
+    "topicId": "cns_j037",
+    "prerequisiteId": "cns_p221",
+    "strength": "hard",
+    "reason": "小学已通过变化前后的比较发现新物质，这是区分物理变化和化学变化的基础。"
+  },
+  {
+    "topicId": "cns_j037",
+    "prerequisiteId": "cns_p258",
+    "strength": "soft",
+    "reason": "小学已知道发光发热不一定说明产生了新物质，这是判断化学变化的基础。"
+  },
+  {
+    "topicId": "cns_j038",
+    "prerequisiteId": "cns_p156",
+    "strength": "hard",
+    "reason": "小学已认识平原、高原、山地、丘陵、盆地等地形，这是进一步学习地表形态的基础。"
+  },
+  {
+    "topicId": "cns_j038",
+    "prerequisiteId": "cns_j018",
+    "strength": "soft",
+    "reason": "地表的起伏与板块运动有关，先学板块构造学说。"
+  },
+  {
+    "topicId": "cns_j038",
+    "prerequisiteId": "cns_p161",
+    "strength": "soft",
+    "reason": "小学已知道流水会侵蚀、搬运、沉积并改变地表。"
+  },
+  {
+    "topicId": "cns_j039",
+    "prerequisiteId": "cns_p137",
+    "strength": "hard",
+    "reason": "小学已比较沙质土、黏质土、壤土的颗粒、渗水和保水等特点，这是学习土壤质地的基础。"
+  },
+  {
+    "topicId": "cns_j040",
+    "prerequisiteId": "cns_j039",
+    "strength": "hard",
+    "reason": "土壤的组成、质地和结构决定它能为植物提供什么，先学土壤的结构和质地。"
+  },
+  {
+    "topicId": "cns_j040",
+    "prerequisiteId": "cns_j022",
+    "strength": "soft",
+    "reason": "根吸收水分和无机盐，要先认识根、茎、叶等器官的结构与功能。"
+  },
+  {
+    "topicId": "cns_j040",
+    "prerequisiteId": "cns_p121",
+    "strength": "soft",
+    "reason": "小学已观察种子萌发先长根，知道根向下生长、吸收水分。"
+  },
+  {
+    "topicId": "cns_j041",
+    "prerequisiteId": "cns_j039",
+    "strength": "hard",
+    "reason": "土壤污染物进入土壤并被吸附、残留，要先认识土壤的组成与结构。"
+  },
+  {
+    "topicId": "cns_j041",
+    "prerequisiteId": "cns_j040",
+    "strength": "soft",
+    "reason": "土壤污染影响植物生长，先学土壤与植物生长的关系。"
+  },
+  {
+    "topicId": "cns_j041",
+    "prerequisiteId": "cns_p176",
+    "strength": "hard",
+    "reason": "小学已知道水污染、空气污染、垃圾等环境问题及其原因，这是学习土壤污染的基础。"
+  },
+  {
+    "topicId": "cns_j041",
+    "prerequisiteId": "cns_p178",
+    "strength": "soft",
+    "reason": "小学已知道垃圾分类、减少垃圾的方法，这是学习防治土壤污染措施的基础。"
+  },
+  {
+    "topicId": "cns_j042",
+    "prerequisiteId": "cns_j039",
+    "strength": "hard",
+    "reason": "水土流失是土壤被冲走，先认识土壤的结构和质地。"
+  },
+  {
+    "topicId": "cns_j042",
+    "prerequisiteId": "cns_p161",
+    "strength": "hard",
+    "reason": "小学已知道流水会侵蚀、搬运、沉积并改变地表，这是理解水土流失成因的基础。"
+  },
+  {
+    "topicId": "cns_j042",
+    "prerequisiteId": "cns_j040",
+    "strength": "soft",
+    "reason": "植被对土壤有保护作用，先认识土壤与植物生长的关系。"
+  },
+  {
+    "topicId": "cns_j042",
+    "prerequisiteId": "cns_p233",
+    "strength": "soft",
+    "reason": "小学已了解保护土壤的一些做法，这是学习土壤保护措施的基础。"
+  },
+  {
+    "topicId": "cns_j043",
+    "prerequisiteId": "cns_j020",
+    "strength": "hard",
+    "reason": "制造是技术与工程的具体实现，先认识技术与工程。"
+  },
+  {
+    "topicId": "cns_j043",
+    "prerequisiteId": "cns_p144",
+    "strength": "hard",
+    "reason": "小学已知道各种工具解决不同问题，这是学习制造中选用工具和材料的基础。"
+  },
+  {
+    "topicId": "cns_j043",
+    "prerequisiteId": "cns_p150",
+    "strength": "soft",
+    "reason": "小学已拆解并认识小车模型的结构和功能，这是认识产品由哪些部分制造装配而成的基础。"
+  },
+  {
+    "topicId": "cns_j044",
+    "prerequisiteId": "cns_j043",
+    "strength": "hard",
+    "reason": "动手制造要先知道制造的基本过程和选材要求。"
+  },
+  {
+    "topicId": "cns_j044",
+    "prerequisiteId": "cns_j021",
+    "strength": "hard",
+    "reason": "制作中要用到明确问题、设计、制作、检验和改进的工程实践过程。"
+  },
+  {
     "topicId": "cne_j062",
     "prerequisiteId": "cne_j010",
     "strength": "soft",
