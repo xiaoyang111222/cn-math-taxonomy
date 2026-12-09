@@ -326303,6 +326303,2309 @@
     "verify": "\"也可以很美丽，例如发光、变色\""
   },
   {
+    "id": "cns_j001_q1",
+    "topicId": "cns_j001",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "科学研究的对象主要是什么？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "人与人之间的交往礼节"
+      },
+      {
+        "key": "B",
+        "text": "某位名人的生平故事"
+      },
+      {
+        "key": "C",
+        "text": "自然界的现象和规律"
+      },
+      {
+        "key": "D",
+        "text": "凭想象编出来的传说"
+      }
+    ],
+    "answer": "C",
+    "explanation": "科学是研究自然现象及其规律的活动，研究的结论要有观察和实验得来的证据。",
+    "verify": "\"自然界的现象和规律\""
+  },
+  {
+    "id": "cns_j001_q2",
+    "topicId": "cns_j001",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "下列问题中，能够通过观察和实验收集证据来回答的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "哪一首歌最好听"
+      },
+      {
+        "key": "B",
+        "text": "哪种颜色最漂亮"
+      },
+      {
+        "key": "C",
+        "text": "周末去哪里玩更开心"
+      },
+      {
+        "key": "D",
+        "text": "水加热到多少摄氏度会沸腾"
+      }
+    ],
+    "answer": "D",
+    "explanation": "科学问题可以靠观察、测量和实验得到的证据来回答；好听、漂亮、开心带有个人喜好，没有统一的测量标准。",
+    "verify": "\"水加热到多少摄氏度会沸腾\""
+  },
+  {
+    "id": "cns_j001_q3",
+    "topicId": "cns_j001",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "小明想知道「植物生长是否需要光」，下列做法中最符合科学做法的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "设计对照实验，如实记录结果，再根据证据得出结论"
+      },
+      {
+        "key": "B",
+        "text": "只凭自己的感觉直接下结论"
+      },
+      {
+        "key": "C",
+        "text": "实验结果和想法不一样就丢掉不记"
+      },
+      {
+        "key": "D",
+        "text": "只做一次实验就认定结论永远正确"
+      }
+    ],
+    "answer": "A",
+    "explanation": "科学结论要靠证据：设计对照、如实记录、根据结果下结论，实验结果与想法不符时也要如实记下来。",
+    "verify": "\"设计对照实验，如实记录结果，再根据证据得出结论\""
+  },
+  {
+    "id": "cns_j001_q4",
+    "topicId": "cns_j001",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "下列关于科学的说法，正确的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "科学只存在于实验室里，和日常生活无关"
+      },
+      {
+        "key": "B",
+        "text": "科学就在日常生活中，生活里的许多现象都可以用科学来研究和解释"
+      },
+      {
+        "key": "C",
+        "text": "科学是少数天才才能接触的神秘学问"
+      },
+      {
+        "key": "D",
+        "text": "科学结论一旦得出就永远不会改变"
+      }
+    ],
+    "answer": "B",
+    "explanation": "科学来源于对生活和自然的观察，人人都可以用科学的方法去探究；科学认识会随着新证据的出现而修正和发展。",
+    "verify": "\"科学就在日常生活中，生活里的许多现象都可以用科学来研究和解释\""
+  },
+  {
+    "id": "cns_j002_q1",
+    "topicId": "cns_j002",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "长度的国际单位是什么？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "厘米（cm）"
+      },
+      {
+        "key": "B",
+        "text": "千米（km）"
+      },
+      {
+        "key": "C",
+        "text": "秒（s）"
+      },
+      {
+        "key": "D",
+        "text": "米（m）"
+      }
+    ],
+    "answer": "D",
+    "explanation": "国际单位制中长度的基本单位是米，符号 m；秒是时间单位。",
+    "verify": "\"米（m）\""
+  },
+  {
+    "id": "cns_j002_q2",
+    "topicId": "cns_j002",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "用量筒测水的体积，读数时视线应怎样？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "与凹液面的顶部相平"
+      },
+      {
+        "key": "B",
+        "text": "与凹液面的底部相平"
+      },
+      {
+        "key": "C",
+        "text": "从上往下俯视"
+      },
+      {
+        "key": "D",
+        "text": "从下往上仰视"
+      }
+    ],
+    "answer": "B",
+    "explanation": "量筒读数时视线要与凹液面最低处相平；俯视读数偏大，仰视读数偏小。",
+    "verify": "\"与凹液面的底部相平\""
+  },
+  {
+    "id": "cns_j002_q3",
+    "topicId": "cns_j002",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "用分度值为 1 mm 的刻度尺测一支铅笔，下列记录中正确的是哪一个？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "17.5 cm"
+      },
+      {
+        "key": "B",
+        "text": "17.520 cm"
+      },
+      {
+        "key": "C",
+        "text": "175 mm"
+      },
+      {
+        "key": "D",
+        "text": "17.52 cm"
+      }
+    ],
+    "answer": "D",
+    "explanation": "分度值 1 mm = 0.1 cm，读数要估读到分度值的下一位，即 0.01 cm，所以记成 17.52 cm。",
+    "verify": "\"17.52 cm\""
+  },
+  {
+    "id": "cns_j002_q4",
+    "topicId": "cns_j002",
+    "difficulty": "standard",
+    "type": "numeric",
+    "prompt": "四次测得同一本书的宽度分别为 18.52 cm、18.51 cm、18.53 cm、18.52 cm，取平均值作为结果是多少 cm？（只填数值）",
+    "answer": "18.52",
+    "explanation": "(18.52+18.51+18.53+18.52)÷4 = 18.52 cm。多次测量取平均值可以减小误差。",
+    "verify": "(18.52+18.51+18.53+18.52)/4"
+  },
+  {
+    "id": "cns_j003_q1",
+    "topicId": "cns_j003",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "常用液体温度计是根据什么原理制成的？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "液体的热胀冷缩"
+      },
+      {
+        "key": "B",
+        "text": "固体的热胀冷缩"
+      },
+      {
+        "key": "C",
+        "text": "气体的热胀冷缩"
+      },
+      {
+        "key": "D",
+        "text": "液体的沸腾"
+      }
+    ],
+    "answer": "A",
+    "explanation": "液体温度计利用液体（水银、酒精、煤油等）热胀冷缩的性质。",
+    "verify": "\"液体的热胀冷缩\""
+  },
+  {
+    "id": "cns_j003_q2",
+    "topicId": "cns_j003",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "在 1 个标准大气压下，冰水混合物的温度是多少？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "0 ℃"
+      },
+      {
+        "key": "B",
+        "text": "100 ℃"
+      },
+      {
+        "key": "C",
+        "text": "4 ℃"
+      },
+      {
+        "key": "D",
+        "text": "-10 ℃"
+      }
+    ],
+    "answer": "A",
+    "explanation": "摄氏温度规定：标准大气压下冰水混合物为 0 ℃，沸水为 100 ℃。",
+    "verify": "\"0 ℃\""
+  },
+  {
+    "id": "cns_j003_q3",
+    "topicId": "cns_j003",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "温度计液柱的上表面在 0 ℃ 下方第 6 小格，分度值为 1 ℃，读数是多少？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "6 ℃"
+      },
+      {
+        "key": "B",
+        "text": "-4 ℃"
+      },
+      {
+        "key": "C",
+        "text": "-6 ℃"
+      },
+      {
+        "key": "D",
+        "text": "-16 ℃"
+      }
+    ],
+    "answer": "C",
+    "explanation": "液面在 0 ℃ 以下，读数为负；向下 6 格，每格 1 ℃，读作 -6 ℃（零下 6 摄氏度）。",
+    "verify": "\"-6 ℃\"",
+    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 280\"><g transform=\"translate(15 0)\"><rect x=\"120\" y=\"36\" width=\"20\" height=\"168\" fill=\"currentColor\" fill-opacity=\"0.04\" stroke=\"none\"/><rect x=\"120\" y=\"36\" width=\"20\" height=\"168\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"130\" cy=\"220\" r=\"18\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"none\"/><circle cx=\"130\" cy=\"220\" r=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"120\" y1=\"202\" x2=\"120\" y2=\"36\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"140\" y1=\"202\" x2=\"140\" y2=\"36\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"142\" y1=\"164\" x2=\"150\" y2=\"164\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"142\" y1=\"156\" x2=\"150\" y2=\"156\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"142\" y1=\"148\" x2=\"150\" y2=\"148\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"142\" y1=\"140\" x2=\"156\" y2=\"140\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"142\" y1=\"132\" x2=\"150\" y2=\"132\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"142\" y1=\"124\" x2=\"150\" y2=\"124\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"142\" y1=\"116\" x2=\"150\" y2=\"116\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"142\" y1=\"108\" x2=\"150\" y2=\"108\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"142\" y1=\"100\" x2=\"156\" y2=\"100\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"142\" y1=\"92\" x2=\"150\" y2=\"92\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"142\" y1=\"84\" x2=\"150\" y2=\"84\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"142\" y1=\"76\" x2=\"150\" y2=\"76\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"142\" y1=\"68\" x2=\"150\" y2=\"68\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"142\" y1=\"60\" x2=\"156\" y2=\"60\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"142\" y1=\"52\" x2=\"150\" y2=\"52\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"142\" y1=\"44\" x2=\"150\" y2=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"142\" y1=\"36\" x2=\"150\" y2=\"36\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"170\" y=\"105\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"14\" text-anchor=\"start\">0 ℃</text><rect x=\"123\" y=\"148\" width=\"14\" height=\"70\" fill=\"currentColor\" fill-opacity=\"0.18\" stroke=\"none\"/><rect x=\"123\" y=\"148\" width=\"14\" height=\"70\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"0\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"82\" y=\"148\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"13\" text-anchor=\"end\">第 6 小格</text><line x1=\"118\" y1=\"148\" x2=\"86\" y2=\"148\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><circle cx=\"230\" cy=\"148\" r=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"230\" y=\"153\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"16\" text-anchor=\"middle\">?</text><text x=\"150\" y=\"18\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"15\" text-anchor=\"middle\">温度计</text><text x=\"150\" y=\"270\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"12\" text-anchor=\"middle\">示意图</text></g></svg>"
+  },
+  {
+    "id": "cns_j003_q4",
+    "topicId": "cns_j003",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "一支体温计示数是 38.5 ℃，没有甩就给一位体温 37 ℃ 的人测体温，示数是多少？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "37 ℃"
+      },
+      {
+        "key": "B",
+        "text": "38.5 ℃"
+      },
+      {
+        "key": "C",
+        "text": "37.5 ℃"
+      },
+      {
+        "key": "D",
+        "text": "75.5 ℃"
+      }
+    ],
+    "answer": "B",
+    "explanation": "体温计有缩口，液柱不会自己退回。被测温度低于原示数时，示数仍是 38.5 ℃。",
+    "verify": "\"38.5 ℃\""
+  },
+  {
+    "id": "cns_j004_q1",
+    "topicId": "cns_j004",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "科学探究中，实验之前通常要先做的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "提出问题并作出猜想"
+      },
+      {
+        "key": "B",
+        "text": "直接把结论写好"
+      },
+      {
+        "key": "C",
+        "text": "只观察一次就结束"
+      },
+      {
+        "key": "D",
+        "text": "不记录现象"
+      }
+    ],
+    "answer": "A",
+    "explanation": "探究从问题和猜想开始，再用实验收集证据。",
+    "verify": "\"提出问题并作出猜想\""
+  },
+  {
+    "id": "cns_j004_q2",
+    "topicId": "cns_j004",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "记录实验现象时，应当？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "把希望出现的现象写成已经发生"
+      },
+      {
+        "key": "B",
+        "text": "写下实际看到的现象"
+      },
+      {
+        "key": "C",
+        "text": "只写和猜想一致的内容"
+      },
+      {
+        "key": "D",
+        "text": "用结论代替现象"
+      }
+    ],
+    "answer": "B",
+    "explanation": "记录的是观察到的现象，结论要在证据之后再写。",
+    "verify": "\"写下实际看到的现象\""
+  },
+  {
+    "id": "cns_j004_q3",
+    "topicId": "cns_j004",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "为研究「光照对绿豆苗生长的影响」，下列实验设计中最合理的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "两组绿豆苗光照不同，浇水量也不同"
+      },
+      {
+        "key": "B",
+        "text": "只培养一组绿豆苗，看它长得好不好"
+      },
+      {
+        "key": "C",
+        "text": "一组放在阳光下，另一组放在冰箱里"
+      },
+      {
+        "key": "D",
+        "text": "两组绿豆苗只改变光照，水、温度和苗的数量都相同"
+      }
+    ],
+    "answer": "D",
+    "explanation": "对照实验只能改变要研究的那一个因素，其他条件都要相同，结果的差别才能归因于这个因素。",
+    "verify": "\"两组绿豆苗只改变光照，水、温度和苗的数量都相同\""
+  },
+  {
+    "id": "cns_j004_q4",
+    "topicId": "cns_j004",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "实验现象与原来的猜想不一致时，应当？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "改掉现象，使它符合猜想"
+      },
+      {
+        "key": "B",
+        "text": "把这次实验从记录里删掉"
+      },
+      {
+        "key": "C",
+        "text": "不再做同类实验"
+      },
+      {
+        "key": "D",
+        "text": "根据现象重新分析，必要时再做实验"
+      }
+    ],
+    "answer": "D",
+    "explanation": "证据和猜想冲突时，要复查实验并修正猜想，不能改现象。",
+    "verify": "\"根据现象重新分析，必要时再做实验\""
+  },
+  {
+    "id": "cns_j005_q1",
+    "topicId": "cns_j005",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "显微镜的放大倍数等于？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "目镜放大倍数乘物镜放大倍数"
+      },
+      {
+        "key": "B",
+        "text": "目镜与物镜放大倍数之和"
+      },
+      {
+        "key": "C",
+        "text": "只有物镜的放大倍数"
+      },
+      {
+        "key": "D",
+        "text": "只有目镜的放大倍数"
+      }
+    ],
+    "answer": "A",
+    "explanation": "放大倍数是目镜和物镜倍数的乘积。",
+    "verify": "\"目镜放大倍数乘物镜放大倍数\"",
+    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect x=\"78\" y=\"232\" width=\"200\" height=\"18\" rx=\"4\" fill=\"currentColor\" fill-opacity=\"0.08\" stroke=\"none\"/><rect x=\"78\" y=\"232\" width=\"200\" height=\"18\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M 120 232 L 120 176\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M 120 196 Q 96 120 150 78\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"158\" y=\"164\" width=\"120\" height=\"12\" rx=\"2\" fill=\"currentColor\" fill-opacity=\"0.1\" stroke=\"none\"/><rect x=\"158\" y=\"164\" width=\"120\" height=\"12\" rx=\"2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"186\" y=\"156\" width=\"64\" height=\"8\" rx=\"1\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"214\" cy=\"206\" rx=\"26\" ry=\"9\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"190\" y=\"70\" width=\"36\" height=\"78\" rx=\"4\" fill=\"currentColor\" fill-opacity=\"0.05\" stroke=\"none\"/><rect x=\"190\" y=\"70\" width=\"36\" height=\"78\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"196\" y=\"44\" width=\"24\" height=\"26\" rx=\"3\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"208\" cy=\"152\" rx=\"24\" ry=\"7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"192\" cy=\"158\" r=\"7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"208\" cy=\"162\" r=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"224\" cy=\"158\" r=\"7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"208\" y1=\"50\" x2=\"292\" y2=\"52\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><circle cx=\"208\" cy=\"50\" r=\"2.5\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"none\"/><text x=\"298\" y=\"56\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"15\" text-anchor=\"start\">目镜</text><line x1=\"208\" y1=\"162\" x2=\"292\" y2=\"164\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><circle cx=\"208\" cy=\"162\" r=\"2.5\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"none\"/><text x=\"298\" y=\"168\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"15\" text-anchor=\"start\">物镜</text><circle cx=\"292\" cy=\"108\" r=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"292\" y=\"113\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"16\" text-anchor=\"middle\">?</text><text x=\"210\" y=\"22\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"15\" text-anchor=\"middle\">显微镜</text><text x=\"210\" y=\"268\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"12\" text-anchor=\"middle\">示意图</text></svg>"
+  },
+  {
+    "id": "cns_j005_q2",
+    "topicId": "cns_j005",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "视野中已经找到物像，但不够清晰，应调节？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "粗准焦螺旋大幅度转动"
+      },
+      {
+        "key": "B",
+        "text": "细准焦螺旋"
+      },
+      {
+        "key": "C",
+        "text": "转换器换成更小的光圈"
+      },
+      {
+        "key": "D",
+        "text": "反光镜换成平面镜"
+      }
+    ],
+    "answer": "B",
+    "explanation": "细准焦螺旋用来把物像调清晰；找到物像前才主要用粗准焦螺旋。",
+    "verify": "\"细准焦螺旋\""
+  },
+  {
+    "id": "cns_j005_q3",
+    "topicId": "cns_j005",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "目镜 10×、物镜 40× 时，显微镜的放大倍数是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "50 倍"
+      },
+      {
+        "key": "B",
+        "text": "30 倍"
+      },
+      {
+        "key": "C",
+        "text": "400 倍"
+      },
+      {
+        "key": "D",
+        "text": "4 倍"
+      }
+    ],
+    "answer": "C",
+    "explanation": "10 乘 40 等于 400。",
+    "verify": "\"400 倍\"",
+    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect x=\"78\" y=\"232\" width=\"200\" height=\"18\" rx=\"4\" fill=\"currentColor\" fill-opacity=\"0.08\" stroke=\"none\"/><rect x=\"78\" y=\"232\" width=\"200\" height=\"18\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M 120 232 L 120 176\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M 120 196 Q 96 120 150 78\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"158\" y=\"164\" width=\"120\" height=\"12\" rx=\"2\" fill=\"currentColor\" fill-opacity=\"0.1\" stroke=\"none\"/><rect x=\"158\" y=\"164\" width=\"120\" height=\"12\" rx=\"2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"186\" y=\"156\" width=\"64\" height=\"8\" rx=\"1\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"214\" cy=\"206\" rx=\"26\" ry=\"9\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"190\" y=\"70\" width=\"36\" height=\"78\" rx=\"4\" fill=\"currentColor\" fill-opacity=\"0.05\" stroke=\"none\"/><rect x=\"190\" y=\"70\" width=\"36\" height=\"78\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"196\" y=\"44\" width=\"24\" height=\"26\" rx=\"3\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"208\" cy=\"152\" rx=\"24\" ry=\"7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"192\" cy=\"158\" r=\"7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"208\" cy=\"162\" r=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"224\" cy=\"158\" r=\"7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"208\" y1=\"50\" x2=\"292\" y2=\"52\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><circle cx=\"208\" cy=\"50\" r=\"2.5\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"none\"/><text x=\"298\" y=\"56\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"15\" text-anchor=\"start\">10×</text><line x1=\"208\" y1=\"162\" x2=\"292\" y2=\"164\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><circle cx=\"208\" cy=\"162\" r=\"2.5\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"none\"/><text x=\"298\" y=\"168\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"15\" text-anchor=\"start\">40×</text><circle cx=\"292\" cy=\"108\" r=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"292\" y=\"113\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"16\" text-anchor=\"middle\">?</text><text x=\"210\" y=\"22\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"15\" text-anchor=\"middle\">显微镜</text><text x=\"210\" y=\"268\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"12\" text-anchor=\"middle\">示意图</text></svg>"
+  },
+  {
+    "id": "cns_j005_q4",
+    "topicId": "cns_j005",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "制作洋葱表皮细胞临时装片时，盖盖玻片的正确做法是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "直接把盖玻片从上方平放下压"
+      },
+      {
+        "key": "B",
+        "text": "用镊子夹起盖玻片，使它的一侧先接触水滴，再缓缓放平"
+      },
+      {
+        "key": "C",
+        "text": "把盖玻片竖着插进水滴里"
+      },
+      {
+        "key": "D",
+        "text": "先盖上盖玻片，再往载玻片上滴水"
+      }
+    ],
+    "answer": "B",
+    "explanation": "盖盖玻片时让一侧先接触水滴再缓缓放平，可以避免产生气泡，气泡会挡住视野影响观察。",
+    "verify": "\"用镊子夹起盖玻片，使它的一侧先接触水滴，再缓缓放平\""
+  },
+  {
+    "id": "cns_j006_q1",
+    "topicId": "cns_j006",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "对细胞起支持和保护作用的结构是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "细胞膜"
+      },
+      {
+        "key": "B",
+        "text": "细胞壁"
+      },
+      {
+        "key": "C",
+        "text": "细胞核"
+      },
+      {
+        "key": "D",
+        "text": "液泡"
+      }
+    ],
+    "answer": "B",
+    "explanation": "细胞壁位于植物细胞最外面，使细胞保持一定形态。",
+    "verify": "\"细胞壁\"",
+    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect x=\"70\" y=\"58\" width=\"200\" height=\"150\" rx=\"16\" fill=\"currentColor\" fill-opacity=\"0.05\" stroke=\"none\"/><rect x=\"70\" y=\"58\" width=\"200\" height=\"150\" rx=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"84\" y=\"72\" width=\"172\" height=\"122\" rx=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"152\" cy=\"138\" r=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"152\" cy=\"138\" r=\"16\" fill=\"currentColor\" fill-opacity=\"0.08\" stroke=\"none\"/><circle cx=\"152\" cy=\"138\" r=\"6\" fill=\"currentColor\" fill-opacity=\"0.35\" stroke=\"none\"/><ellipse cx=\"196\" cy=\"150\" rx=\"26\" ry=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"196\" cy=\"150\" rx=\"26\" ry=\"16\" fill=\"currentColor\" fill-opacity=\"0.06\" stroke=\"none\"/><ellipse cx=\"202\" cy=\"110\" rx=\"12\" ry=\"7\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"none\"/><ellipse cx=\"202\" cy=\"110\" rx=\"12\" ry=\"7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"162\" cy=\"104\" rx=\"10\" ry=\"6\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"none\"/><ellipse cx=\"162\" cy=\"104\" rx=\"10\" ry=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"70\" y1=\"90\" x2=\"300\" y2=\"78\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><circle cx=\"70\" cy=\"90\" r=\"2.5\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"none\"/><circle cx=\"300\" cy=\"78\" r=\"11\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"300\" y=\"83\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"16\" text-anchor=\"middle\">?</text><text x=\"210\" y=\"22\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"15\" text-anchor=\"middle\">植物细胞</text><text x=\"210\" y=\"268\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"12\" text-anchor=\"middle\">示意图</text></svg>"
+  },
+  {
+    "id": "cns_j006_q2",
+    "topicId": "cns_j006",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "草履虫整个身体由几个细胞构成？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "2 个"
+      },
+      {
+        "key": "B",
+        "text": "无数个、没有细胞界限"
+      },
+      {
+        "key": "C",
+        "text": "没有细胞"
+      },
+      {
+        "key": "D",
+        "text": "1 个"
+      }
+    ],
+    "answer": "D",
+    "explanation": "草履虫是单细胞生物，一个细胞就是一个个体。",
+    "verify": "\"1 个\""
+  },
+  {
+    "id": "cns_j006_q3",
+    "topicId": "cns_j006",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "细胞中的遗传信息主要储存在？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "细胞膜"
+      },
+      {
+        "key": "B",
+        "text": "细胞壁"
+      },
+      {
+        "key": "C",
+        "text": "液泡"
+      },
+      {
+        "key": "D",
+        "text": "细胞核"
+      }
+    ],
+    "answer": "D",
+    "explanation": "细胞核含有遗传物质，是遗传信息库。",
+    "verify": "\"细胞核\"",
+    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 230\"><path d=\"M242 30L246.01 30.45L249.81 31.78L253.22 33.93L256.07 36.78L258.22 40.19L259.55 43.99L260 48L260 182L259.55 186.01L258.22 189.81L256.07 193.22L253.22 196.07L249.81 198.22L246.01 199.55L242 200L78 200L73.99 199.55L70.19 198.22L66.78 196.07L63.93 193.22L61.78 189.81L60.45 186.01L60 182L60 48L60.45 43.99L61.78 40.19L63.93 36.78L66.78 33.93L70.19 31.78L73.99 30.45L78 30ZM241 37L243.67 37.3L246.21 38.19L248.48 39.62L250.38 41.52L251.81 43.79L252.7 46.33L253 49L253 181L252.7 183.67L251.81 186.21L250.38 188.48L248.48 190.38L246.21 191.81L243.67 192.7L241 193L79 193L76.33 192.7L73.79 191.81L71.52 190.38L69.62 188.48L68.19 186.21L67.3 183.67L67 181L67 49L67.3 46.33L68.19 43.79L69.62 41.52L71.52 39.62L73.79 38.19L76.33 37.3L79 37Z\" fill=\"currentColor\" fill-opacity=\"0.2\" fill-rule=\"evenodd\" stroke=\"none\"/><path d=\"M242 30L246.01 30.45L249.81 31.78L253.22 33.93L256.07 36.78L258.22 40.19L259.55 43.99L260 48L260 182L259.55 186.01L258.22 189.81L256.07 193.22L253.22 196.07L249.81 198.22L246.01 199.55L242 200L78 200L73.99 199.55L70.19 198.22L66.78 196.07L63.93 193.22L61.78 189.81L60.45 186.01L60 182L60 48L60.45 43.99L61.78 40.19L63.93 36.78L66.78 33.93L70.19 31.78L73.99 30.45L78 30Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M241 37L243.67 37.3L246.21 38.19L248.48 39.62L250.38 41.52L251.81 43.79L252.7 46.33L253 49L253 181L252.7 183.67L251.81 186.21L250.38 188.48L248.48 190.38L246.21 191.81L243.67 192.7L241 193L79 193L76.33 192.7L73.79 191.81L71.52 190.38L69.62 188.48L68.19 186.21L67.3 183.67L67 181L67 49L67.3 46.33L68.19 43.79L69.62 41.52L71.52 39.62L73.79 38.19L76.33 37.3L79 37Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M217.93 120L217.18 124.39L216.07 128.66L214.64 132.79L212.92 136.77L210.95 140.6L208.73 144.28L206.27 147.79L203.58 151.13L200.66 154.29L197.5 157.24L194.09 159.95L190.46 162.4L186.6 164.54L182.54 166.34L178.31 167.77L173.95 168.81L169.5 169.44L165 169.64L160.5 169.44L156.05 168.82L151.67 167.83L147.41 166.47L143.28 164.78L139.31 162.78L135.51 160.49L131.89 157.94L128.47 155.13L125.25 152.07L122.25 148.78L119.51 145.25L117.05 141.5L114.92 137.53L113.15 133.36L111.8 129.02L110.9 124.55L110.5 120L110.61 115.42L111.26 110.89L112.45 106.46L114.14 102.2L116.32 98.17L118.94 94.43L121.93 91L125.23 87.91L128.78 85.17L132.52 82.78L136.38 80.7L140.33 78.92L144.34 77.4L148.39 76.11L152.47 75.03L156.59 74.14L160.76 73.45L165 72.95L169.31 72.67L173.69 72.64L178.12 72.91L182.6 73.51L187.06 74.5L191.47 75.91L195.76 77.76L199.85 80.07L203.67 82.82L207.14 86L210.21 89.56L212.82 93.45L214.94 97.61L216.54 101.96L217.61 106.44L218.19 110.98L218.28 115.52Z\" fill=\"currentColor\" fill-opacity=\"0.05\" stroke=\"none\"/><path d=\"M217.93 120L217.18 124.39L216.07 128.66L214.64 132.79L212.92 136.77L210.95 140.6L208.73 144.28L206.27 147.79L203.58 151.13L200.66 154.29L197.5 157.24L194.09 159.95L190.46 162.4L186.6 164.54L182.54 166.34L178.31 167.77L173.95 168.81L169.5 169.44L165 169.64L160.5 169.44L156.05 168.82L151.67 167.83L147.41 166.47L143.28 164.78L139.31 162.78L135.51 160.49L131.89 157.94L128.47 155.13L125.25 152.07L122.25 148.78L119.51 145.25L117.05 141.5L114.92 137.53L113.15 133.36L111.8 129.02L110.9 124.55L110.5 120L110.61 115.42L111.26 110.89L112.45 106.46L114.14 102.2L116.32 98.17L118.94 94.43L121.93 91L125.23 87.91L128.78 85.17L132.52 82.78L136.38 80.7L140.33 78.92L144.34 77.4L148.39 76.11L152.47 75.03L156.59 74.14L160.76 73.45L165 72.95L169.31 72.67L173.69 72.64L178.12 72.91L182.6 73.51L187.06 74.5L191.47 75.91L195.76 77.76L199.85 80.07L203.67 82.82L207.14 86L210.21 89.56L212.82 93.45L214.94 97.61L216.54 101.96L217.61 106.44L218.19 110.98L218.28 115.52Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M110 80L109.77 82.6L109.1 85.13L107.99 87.5L106.49 89.64L104.64 91.49L102.5 92.99L100.13 94.1L97.6 94.77L95 95L92.4 94.77L89.87 94.1L87.5 92.99L85.36 91.49L83.51 89.64L82.01 87.5L80.9 85.13L80.23 82.6L80 80L80.23 77.4L80.9 74.87L82.01 72.5L83.51 70.36L85.36 68.51L87.5 67.01L89.87 65.9L92.4 65.23L95 65L97.6 65.23L100.13 65.9L102.5 67.01L104.64 68.51L106.49 70.36L107.99 72.5L109.1 74.87L109.77 77.4Z\" fill=\"currentColor\" fill-opacity=\"0.26\" stroke=\"none\"/><path d=\"M110 80L109.77 82.6L109.1 85.13L107.99 87.5L106.49 89.64L104.64 91.49L102.5 92.99L100.13 94.1L97.6 94.77L95 95L92.4 94.77L89.87 94.1L87.5 92.99L85.36 91.49L83.51 89.64L82.01 87.5L80.9 85.13L80.23 82.6L80 80L80.23 77.4L80.9 74.87L82.01 72.5L83.51 70.36L85.36 68.51L87.5 67.01L89.87 65.9L92.4 65.23L95 65L97.6 65.23L100.13 65.9L102.5 67.01L104.64 68.51L106.49 70.36L107.99 72.5L109.1 74.87L109.77 77.4Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"95\" cy=\"84\" r=\"3.0\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M98.33 153.77L97.58 155.04L96.34 156.05L94.69 156.76L92.7 157.13L90.48 157.14L88.13 156.79L85.77 156.11L83.53 155.11L81.51 153.86L79.81 152.42L78.53 150.86L77.72 149.25L77.43 147.68L77.67 146.23L78.42 144.96L79.66 143.95L81.31 143.24L83.3 142.87L85.52 142.86L87.87 143.21L90.23 143.89L92.47 144.89L94.49 146.14L96.19 147.58L97.47 149.14L98.28 150.75L98.57 152.32Z\" fill=\"currentColor\" fill-opacity=\"0.34\" stroke=\"none\"/><path d=\"M98.33 153.77L97.58 155.04L96.34 156.05L94.69 156.76L92.7 157.13L90.48 157.14L88.13 156.79L85.77 156.11L83.53 155.11L81.51 153.86L79.81 152.42L78.53 150.86L77.72 149.25L77.43 147.68L77.67 146.23L78.42 144.96L79.66 143.95L81.31 143.24L83.3 142.87L85.52 142.86L87.87 143.21L90.23 143.89L92.47 144.89L94.49 146.14L96.19 147.58L97.47 149.14L98.28 150.75L98.57 152.32Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M82.32 147.93L93.68 152.07\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.0\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M161 182L160.72 183.45L159.91 184.82L158.6 186.05L156.86 187.08L154.77 187.86L152.45 188.34L150 188.5L147.55 188.34L145.23 187.86L143.14 187.08L141.4 186.05L140.09 184.82L139.28 183.45L139 182L139.28 180.55L140.09 179.18L141.4 177.95L143.14 176.92L145.23 176.14L147.55 175.66L150 175.5L152.45 175.66L154.77 176.14L156.86 176.92L158.6 177.95L159.91 179.18L160.72 180.55Z\" fill=\"currentColor\" fill-opacity=\"0.34\" stroke=\"none\"/><path d=\"M161 182L160.72 183.45L159.91 184.82L158.6 186.05L156.86 187.08L154.77 187.86L152.45 188.34L150 188.5L147.55 188.34L145.23 187.86L143.14 187.08L141.4 186.05L140.09 184.82L139.28 183.45L139 182L139.28 180.55L140.09 179.18L141.4 177.95L143.14 176.92L145.23 176.14L147.55 175.66L150 175.5L152.45 175.66L154.77 176.14L156.86 176.92L158.6 177.95L159.91 179.18L160.72 180.55Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M143.95 182L156.05 182\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.0\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M232 111L230.55 110.72L229.18 109.91L227.95 108.6L226.92 106.86L226.14 104.77L225.66 102.45L225.5 100L225.66 97.55L226.14 95.23L226.92 93.14L227.95 91.4L229.18 90.09L230.55 89.28L232 89L233.45 89.28L234.82 90.09L236.05 91.4L237.08 93.14L237.86 95.23L238.34 97.55L238.5 100L238.34 102.45L237.86 104.77L237.08 106.86L236.05 108.6L234.82 109.91L233.45 110.72Z\" fill=\"currentColor\" fill-opacity=\"0.34\" stroke=\"none\"/><path d=\"M232 111L230.55 110.72L229.18 109.91L227.95 108.6L226.92 106.86L226.14 104.77L225.66 102.45L225.5 100L225.66 97.55L226.14 95.23L226.92 93.14L227.95 91.4L229.18 90.09L230.55 89.28L232 89L233.45 89.28L234.82 90.09L236.05 91.4L237.08 93.14L237.86 95.23L238.34 97.55L238.5 100L238.34 102.45L237.86 104.77L237.08 106.86L236.05 108.6L234.82 109.91L233.45 110.72Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M232 93.95L232 106.05\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.0\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M210.78 54.19L210.22 55.55L209.15 56.73L207.62 57.68L205.71 58.34L203.51 58.69L201.14 58.7L198.71 58.37L196.34 57.72L194.16 56.79L192.27 55.62L190.77 54.26L189.73 52.8L189.2 51.29L189.22 49.81L189.78 48.45L190.85 47.27L192.38 46.32L194.29 45.66L196.49 45.31L198.86 45.3L201.29 45.63L203.66 46.28L205.84 47.21L207.73 48.38L209.23 49.74L210.27 51.2L210.8 52.71Z\" fill=\"currentColor\" fill-opacity=\"0.34\" stroke=\"none\"/><path d=\"M210.78 54.19L210.22 55.55L209.15 56.73L207.62 57.68L205.71 58.34L203.51 58.69L201.14 58.7L198.71 58.37L196.34 57.72L194.16 56.79L192.27 55.62L190.77 54.26L189.73 52.8L189.2 51.29L189.22 49.81L189.78 48.45L190.85 47.27L192.38 46.32L194.29 45.66L196.49 45.31L198.86 45.3L201.29 45.63L203.66 46.28L205.84 47.21L207.73 48.38L209.23 49.74L210.27 51.2L210.8 52.71Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M194.07 50.8L205.93 53.2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.0\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M87.26 126.39L86.14 126.58L84.92 126.34L83.64 125.69L82.39 124.65L81.22 123.27L80.18 121.63L79.34 119.81L78.73 117.9L78.39 115.99L78.32 114.19L78.54 112.57L79.04 111.23L79.78 110.23L80.74 109.61L81.86 109.42L83.08 109.66L84.36 110.31L85.61 111.35L86.78 112.73L87.82 114.37L88.66 116.19L89.27 118.1L89.61 120.01L89.68 121.81L89.46 123.43L88.96 124.77L88.22 125.77Z\" fill=\"currentColor\" fill-opacity=\"0.16\" stroke=\"none\"/><path d=\"M87.26 126.39L86.14 126.58L84.92 126.34L83.64 125.69L82.39 124.65L81.22 123.27L80.18 121.63L79.34 119.81L78.73 117.9L78.39 115.99L78.32 114.19L78.54 112.57L79.04 111.23L79.78 110.23L80.74 109.61L81.86 109.42L83.08 109.66L84.36 110.31L85.61 111.35L86.78 112.73L87.82 114.37L88.66 116.19L89.27 118.1L89.61 120.01L89.68 121.81L89.46 123.43L88.96 124.77L88.22 125.77Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M80.11 114.2L85.28 115.09L82.07 119.23L87.24 120.12L83.86 123.85\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M240.29 155.5L239.65 156.44L238.62 157.16L237.27 157.61L235.65 157.79L233.84 157.67L231.95 157.27L230.05 156.61L228.26 155.71L226.65 154.63L225.31 153.42L224.3 152.13L223.69 150.84L223.49 149.61L223.71 148.5L224.35 147.56L225.38 146.84L226.73 146.39L228.35 146.21L230.16 146.33L232.05 146.73L233.95 147.39L235.74 148.29L237.35 149.37L238.69 150.58L239.7 151.87L240.31 153.16L240.51 154.39Z\" fill=\"currentColor\" fill-opacity=\"0.16\" stroke=\"none\"/><path d=\"M240.29 155.5L239.65 156.44L238.62 157.16L237.27 157.61L235.65 157.79L233.84 157.67L231.95 157.27L230.05 156.61L228.26 155.71L226.65 154.63L225.31 153.42L224.3 152.13L223.69 150.84L223.49 149.61L223.71 148.5L224.35 147.56L225.38 146.84L226.73 146.39L228.35 146.21L230.16 146.33L232.05 146.73L233.95 147.39L235.74 148.29L237.35 149.37L238.69 150.58L239.7 151.87L240.31 153.16L240.51 154.39Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M226.56 152.14L230.8 149.05L231.54 154.25L235.78 151.15L236.1 156.18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M148.6 49.34L148.71 50.47L148.39 51.68L147.64 52.9L146.52 54.08L145.06 55.15L143.35 56.07L141.48 56.78L139.53 57.25L137.6 57.46L135.79 57.39L134.2 57.06L132.89 56.47L131.95 55.66L131.4 54.66L131.29 53.53L131.61 52.32L132.36 51.1L133.48 49.92L134.94 48.85L136.65 47.93L138.52 47.22L140.47 46.75L142.4 46.54L144.21 46.61L145.8 46.94L147.11 47.53L148.05 48.34Z\" fill=\"currentColor\" fill-opacity=\"0.16\" stroke=\"none\"/><path d=\"M148.6 49.34L148.71 50.47L148.39 51.68L147.64 52.9L146.52 54.08L145.06 55.15L143.35 56.07L141.48 56.78L139.53 57.25L137.6 57.46L135.79 57.39L134.2 57.06L132.89 56.47L131.95 55.66L131.4 54.66L131.29 53.53L131.61 52.32L132.36 51.1L133.48 49.92L134.94 48.85L136.65 47.93L138.52 47.22L140.47 46.75L142.4 46.54L144.21 46.61L145.8 46.94L147.11 47.53L148.05 48.34Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M135.94 55.61L137.19 50.52L141.09 54.02L142.34 48.92L145.82 52.55\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>"
+  },
+  {
+    "id": "cns_j006_q4",
+    "topicId": "cns_j006",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "与植物细胞相比，动物细胞没有的结构是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "细胞壁、叶绿体和液泡"
+      },
+      {
+        "key": "B",
+        "text": "细胞膜和细胞质"
+      },
+      {
+        "key": "C",
+        "text": "细胞核和线粒体"
+      },
+      {
+        "key": "D",
+        "text": "只有细胞核"
+      }
+    ],
+    "answer": "A",
+    "explanation": "动物细胞没有细胞壁、叶绿体，也没有植物细胞那样的大液泡。",
+    "verify": "\"细胞壁、叶绿体和液泡\"",
+    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 280\"><ellipse cx=\"120\" cy=\"130\" rx=\"78\" ry=\"62\" fill=\"currentColor\" fill-opacity=\"0.05\" stroke=\"none\"/><ellipse cx=\"120\" cy=\"130\" rx=\"78\" ry=\"62\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"104\" cy=\"136\" r=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"104\" cy=\"136\" r=\"16\" fill=\"currentColor\" fill-opacity=\"0.08\" stroke=\"none\"/><circle cx=\"104\" cy=\"136\" r=\"6\" fill=\"currentColor\" fill-opacity=\"0.35\" stroke=\"none\"/><ellipse cx=\"142\" cy=\"122\" rx=\"8\" ry=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"128\" cy=\"152\" rx=\"7\" ry=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"120\" y=\"214\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"14\" text-anchor=\"middle\">动物细胞</text><rect x=\"250\" y=\"68\" width=\"150\" height=\"124\" rx=\"12\" fill=\"currentColor\" fill-opacity=\"0.05\" stroke=\"none\"/><rect x=\"250\" y=\"68\" width=\"150\" height=\"124\" rx=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"262\" y=\"80\" width=\"126\" height=\"100\" rx=\"10\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"302\" cy=\"134\" r=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"302\" cy=\"134\" r=\"16\" fill=\"currentColor\" fill-opacity=\"0.08\" stroke=\"none\"/><circle cx=\"302\" cy=\"134\" r=\"6\" fill=\"currentColor\" fill-opacity=\"0.35\" stroke=\"none\"/><ellipse cx=\"346\" cy=\"146\" rx=\"26\" ry=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"346\" cy=\"146\" rx=\"26\" ry=\"16\" fill=\"currentColor\" fill-opacity=\"0.06\" stroke=\"none\"/><ellipse cx=\"352\" cy=\"106\" rx=\"12\" ry=\"7\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"none\"/><ellipse cx=\"352\" cy=\"106\" rx=\"12\" ry=\"7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"312\" cy=\"100\" rx=\"10\" ry=\"6\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"none\"/><ellipse cx=\"312\" cy=\"100\" rx=\"10\" ry=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"325\" y=\"214\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"14\" text-anchor=\"middle\">植物细胞</text><line x1=\"400\" y1=\"90\" x2=\"430\" y2=\"58\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><circle cx=\"400\" cy=\"90\" r=\"2.5\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"none\"/><circle cx=\"430\" cy=\"58\" r=\"10\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"430\" y=\"63\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"16\" text-anchor=\"middle\">?</text><text x=\"230\" y=\"22\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"15\" text-anchor=\"middle\">两种细胞</text><text x=\"230\" y=\"268\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"12\" text-anchor=\"middle\">示意图</text></svg>"
+  },
+  {
+    "id": "cns_j007_q1",
+    "topicId": "cns_j007",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "藻类植物的主要特点是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "没有根、茎、叶的分化"
+      },
+      {
+        "key": "B",
+        "text": "有真正的根、茎、叶"
+      },
+      {
+        "key": "C",
+        "text": "用种子繁殖"
+      },
+      {
+        "key": "D",
+        "text": "全部生活在干旱的沙漠表面"
+      }
+    ],
+    "answer": "A",
+    "explanation": "藻类结构简单，大多生活在水中，全身都能吸收水分和无机盐。",
+    "verify": "\"没有根、茎、叶的分化\""
+  },
+  {
+    "id": "cns_j007_q2",
+    "topicId": "cns_j007",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "种子植物包括？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "藻类和蕨类"
+      },
+      {
+        "key": "B",
+        "text": "裸子植物和被子植物"
+      },
+      {
+        "key": "C",
+        "text": "只有被子植物，不包括松树"
+      },
+      {
+        "key": "D",
+        "text": "苔藓和蕨类"
+      }
+    ],
+    "answer": "B",
+    "explanation": "种子植物用种子繁殖，分为种子裸露的裸子植物和种子有果皮包被的被子植物。",
+    "verify": "\"裸子植物和被子植物\""
+  },
+  {
+    "id": "cns_j007_q3",
+    "topicId": "cns_j007",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "松树的种子外面没有果皮包被，它属于？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "被子植物"
+      },
+      {
+        "key": "B",
+        "text": "蕨类植物"
+      },
+      {
+        "key": "C",
+        "text": "裸子植物"
+      },
+      {
+        "key": "D",
+        "text": "苔藓植物"
+      }
+    ],
+    "answer": "C",
+    "explanation": "银杏、松、杉、苏铁等种子裸露，是裸子植物。",
+    "verify": "\"裸子植物\"",
+    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 250\"><path d=\"M 70 150 C 90 80 150 70 170 130\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"150\" cy=\"108\" rx=\"28\" ry=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M 138 100 L 162 92 L 158 112 Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"250\" cy=\"150\" rx=\"22\" ry=\"30\" fill=\"currentColor\" fill-opacity=\"0.1\" stroke=\"none\"/><ellipse cx=\"250\" cy=\"150\" rx=\"22\" ry=\"30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"70\" y=\"70\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"14\" text-anchor=\"start\">松树</text><text x=\"250\" y=\"196\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"14\" text-anchor=\"middle\">种子</text><path d=\"M 300 120 h 50 v 46 h -50 z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-dasharray=\"7 5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"325\" y=\"112\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"13\" text-anchor=\"middle\">果皮</text><text x=\"220\" y=\"22\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"15\" text-anchor=\"middle\">松的种子</text><text x=\"220\" y=\"238\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"12\" text-anchor=\"middle\">示意图</text></svg>"
+  },
+  {
+    "id": "cns_j007_q4",
+    "topicId": "cns_j007",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "蕨类植物与苔藓植物相比，更适应陆地生活的重要原因是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "没有根，只有假根"
+      },
+      {
+        "key": "B",
+        "text": "用种子繁殖"
+      },
+      {
+        "key": "C",
+        "text": "有根、茎、叶的分化，并有输导组织"
+      },
+      {
+        "key": "D",
+        "text": "细胞里没有叶绿体"
+      }
+    ],
+    "answer": "C",
+    "explanation": "输导组织能运输水分和有机物，根能固定植物并吸收水分。",
+    "verify": "\"有根、茎、叶的分化，并有输导组织\""
+  },
+  {
+    "id": "cns_j008_q1",
+    "topicId": "cns_j008",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "无脊椎动物的共同特点是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "都用肺呼吸"
+      },
+      {
+        "key": "B",
+        "text": "都有外骨骼"
+      },
+      {
+        "key": "C",
+        "text": "身体内没有由脊椎骨组成的脊柱"
+      },
+      {
+        "key": "D",
+        "text": "都生活在海水里"
+      }
+    ],
+    "answer": "C",
+    "explanation": "无脊椎动物种类很多，共同之处是体内没有脊柱。",
+    "verify": "\"身体内没有由脊椎骨组成的脊柱\""
+  },
+  {
+    "id": "cns_j008_q2",
+    "topicId": "cns_j008",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "水螅抓住猎物，依靠的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "外骨骼"
+      },
+      {
+        "key": "B",
+        "text": "贝壳"
+      },
+      {
+        "key": "C",
+        "text": "脊椎"
+      },
+      {
+        "key": "D",
+        "text": "刺细胞"
+      }
+    ],
+    "answer": "D",
+    "explanation": "腔肠动物（刺胞动物）有刺细胞，用来捕食和防御。",
+    "verify": "\"刺细胞\""
+  },
+  {
+    "id": "cns_j008_q3",
+    "topicId": "cns_j008",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "蝗虫能够在陆地上防止水分散失，与哪一结构有关？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "外骨骼"
+      },
+      {
+        "key": "B",
+        "text": "湿润的皮肤"
+      },
+      {
+        "key": "C",
+        "text": "贝壳里的珍珠层"
+      },
+      {
+        "key": "D",
+        "text": "脊椎骨"
+      }
+    ],
+    "answer": "A",
+    "explanation": "节肢动物的外骨骼可以保护身体，并减少水分蒸发。",
+    "verify": "\"外骨骼\""
+  },
+  {
+    "id": "cns_j008_q4",
+    "topicId": "cns_j008",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "身体由许多相似体节构成、靠刚毛和肌肉配合运动的动物是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "水母"
+      },
+      {
+        "key": "B",
+        "text": "蚯蚓"
+      },
+      {
+        "key": "C",
+        "text": "蜗牛"
+      },
+      {
+        "key": "D",
+        "text": "蛔虫"
+      }
+    ],
+    "answer": "B",
+    "explanation": "蚯蚓是环节动物，身体分节，腹面有刚毛。",
+    "verify": "\"蚯蚓\""
+  },
+  {
+    "id": "cns_j009_q1",
+    "topicId": "cns_j009",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "鱼在水中呼吸，进行气体交换的结构是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "肺"
+      },
+      {
+        "key": "B",
+        "text": "皮肤上的鳞片"
+      },
+      {
+        "key": "C",
+        "text": "鳍"
+      },
+      {
+        "key": "D",
+        "text": "鳃"
+      }
+    ],
+    "answer": "D",
+    "explanation": "水从口进入，经过鳃丝时完成气体交换。",
+    "verify": "\"鳃\"",
+    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 230\"><ellipse cx=\"210\" cy=\"112\" rx=\"120\" ry=\"48\" fill=\"currentColor\" fill-opacity=\"0.05\" stroke=\"none\"/><ellipse cx=\"210\" cy=\"112\" rx=\"120\" ry=\"48\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polygon points=\"300,112 360,78 360,146\" fill=\"currentColor\" fill-opacity=\"0.06\" stroke=\"none\"/><polygon points=\"300,112 360,78 360,146\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"130\" cy=\"100\" r=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"128\" cy=\"100\" r=\"3\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"none\"/><path d=\"M 168 86 Q 186 112 168 138\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M 176 92 Q 190 112 176 132\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><path d=\"M 210 66 Q 240 40 250 70\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M 200 158 Q 230 186 250 156\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"210\" y=\"196\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"14\" text-anchor=\"middle\">鱼</text><line x1=\"176\" y1=\"100\" x2=\"80\" y2=\"70\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><circle cx=\"176\" cy=\"100\" r=\"2.5\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"none\"/><circle cx=\"80\" cy=\"70\" r=\"11\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"80\" y=\"75\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"16\" text-anchor=\"middle\">?</text><text x=\"230\" y=\"22\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"15\" text-anchor=\"middle\">鱼</text><text x=\"230\" y=\"218\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"12\" text-anchor=\"middle\">示意图</text></svg>"
+  },
+  {
+    "id": "cns_j009_q2",
+    "topicId": "cns_j009",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "蝌蚪的呼吸器官是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "肺和气囊"
+      },
+      {
+        "key": "B",
+        "text": "鳃"
+      },
+      {
+        "key": "C",
+        "text": "角质甲"
+      },
+      {
+        "key": "D",
+        "text": "乳腺"
+      }
+    ],
+    "answer": "B",
+    "explanation": "蝌蚪生活在水中，用鳃呼吸，发育为成蛙后才主要用肺。",
+    "verify": "\"鳃\""
+  },
+  {
+    "id": "cns_j009_q3",
+    "topicId": "cns_j009",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "哺乳动物特有的生殖发育方式是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "全部卵生且不哺乳"
+      },
+      {
+        "key": "B",
+        "text": "变态发育"
+      },
+      {
+        "key": "C",
+        "text": "体外受精、水中发育"
+      },
+      {
+        "key": "D",
+        "text": "胎生、哺乳"
+      }
+    ],
+    "answer": "D",
+    "explanation": "绝大多数哺乳动物胎生，并用乳汁哺育幼崽。",
+    "verify": "\"胎生、哺乳\""
+  },
+  {
+    "id": "cns_j009_q4",
+    "topicId": "cns_j009",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "下列关于鲸的判断正确的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "鲸用肺呼吸、胎生哺乳，是哺乳动物"
+      },
+      {
+        "key": "B",
+        "text": "鲸用鳃呼吸，是鱼类"
+      },
+      {
+        "key": "C",
+        "text": "鲸体表有羽毛，是鸟类"
+      },
+      {
+        "key": "D",
+        "text": "鲸幼体用鳃、成体用肺，是两栖动物"
+      }
+    ],
+    "answer": "A",
+    "explanation": "鲸生活在水中，但具有哺乳动物的特征，不是鱼。",
+    "verify": "\"鲸用肺呼吸、胎生哺乳，是哺乳动物\""
+  },
+  {
+    "id": "cns_j010_q1",
+    "topicId": "cns_j010",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "对生物进行分类，主要依据是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "发现的先后顺序"
+      },
+      {
+        "key": "B",
+        "text": "个体的大小"
+      },
+      {
+        "key": "C",
+        "text": "形态结构等特征"
+      },
+      {
+        "key": "D",
+        "text": "生活地区的名称"
+      }
+    ],
+    "answer": "C",
+    "explanation": "分类要比较生物的形态、结构和生理特征，而不是按名字或发现顺序。",
+    "verify": "\"形态结构等特征\""
+  },
+  {
+    "id": "cns_j010_q2",
+    "topicId": "cns_j010",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "生物分类的单位从大到小依次是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "种、属、科、目、纲、门、界"
+      },
+      {
+        "key": "B",
+        "text": "界、纲、门、科、目、属、种"
+      },
+      {
+        "key": "C",
+        "text": "门、界、纲、科、属、目、种"
+      },
+      {
+        "key": "D",
+        "text": "界、门、纲、目、科、属、种"
+      }
+    ],
+    "answer": "D",
+    "explanation": "等级越大，包含的生物越多，共同特征越少。",
+    "verify": "\"界、门、纲、目、科、属、种\""
+  },
+  {
+    "id": "cns_j010_q3",
+    "topicId": "cns_j010",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "最基本的分类单位是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "种"
+      },
+      {
+        "key": "B",
+        "text": "界"
+      },
+      {
+        "key": "C",
+        "text": "门"
+      },
+      {
+        "key": "D",
+        "text": "科"
+      }
+    ],
+    "answer": "A",
+    "explanation": "同种生物的亲缘关系最近，共同特征最多。",
+    "verify": "\"种\""
+  },
+  {
+    "id": "cns_j010_q4",
+    "topicId": "cns_j010",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "使用检索表时，正确的做法是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "按特征逐条选择，直到找出名称"
+      },
+      {
+        "key": "B",
+        "text": "只看最后一行"
+      },
+      {
+        "key": "C",
+        "text": "按页码从小到大随便选"
+      },
+      {
+        "key": "D",
+        "text": "先假定名称再倒着改特征"
+      }
+    ],
+    "answer": "A",
+    "explanation": "检索表每次根据一个或一组特征分成两支，顺着符合的一支继续查。",
+    "verify": "\"按特征逐条选择，直到找出名称\""
+  },
+  {
+    "id": "cns_j011_q1",
+    "topicId": "cns_j011",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "生物多样性包括？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "只有物种数量"
+      },
+      {
+        "key": "B",
+        "text": "只有森林一种生态系统"
+      },
+      {
+        "key": "C",
+        "text": "基因多样性、物种多样性和生态系统多样性"
+      },
+      {
+        "key": "D",
+        "text": "只指动物、不包括植物"
+      }
+    ],
+    "answer": "C",
+    "explanation": "三个层次从遗传物质、生物种类到生态系统。",
+    "verify": "\"基因多样性、物种多样性和生态系统多样性\"",
+    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 230\"><rect x=\"24\" y=\"56\" width=\"130\" height=\"120\" rx=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M 50 108 Q 70 72 90 108 T 130 108\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M 50 108 Q 70 140 90 108 T 130 108\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"89\" cy=\"156\" r=\"10\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"89\" y=\"161\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"16\" text-anchor=\"middle\">?</text><rect x=\"174\" y=\"56\" width=\"130\" height=\"120\" rx=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"214\" cy=\"100\" rx=\"16\" ry=\"10\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"250\" cy=\"92\" rx=\"12\" ry=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M 230 128 q 16 -18 28 0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"239\" cy=\"156\" r=\"10\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"239\" y=\"161\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"16\" text-anchor=\"middle\">?</text><rect x=\"324\" y=\"56\" width=\"130\" height=\"120\" rx=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M 350 120 L 366 80 L 382 120 Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M 396 120 L 412 86 L 428 120 Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"404\" cy=\"132\" rx=\"26\" ry=\"7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"389\" cy=\"162\" r=\"9\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"389\" y=\"167\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"16\" text-anchor=\"middle\">?</text><text x=\"240\" y=\"22\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"15\" text-anchor=\"middle\">生物多样性</text><text x=\"240\" y=\"218\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"12\" text-anchor=\"middle\">示意图</text></svg>"
+  },
+  {
+    "id": "cns_j011_q2",
+    "topicId": "cns_j011",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "一个物种内部，不同个体的基因并不完全相同。这属于？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "生态系统多样性"
+      },
+      {
+        "key": "B",
+        "text": "只有物种多样性、与基因无关"
+      },
+      {
+        "key": "C",
+        "text": "非生物的多样性"
+      },
+      {
+        "key": "D",
+        "text": "基因多样性"
+      }
+    ],
+    "answer": "D",
+    "explanation": "基因多样性也叫遗传多样性。",
+    "verify": "\"基因多样性\""
+  },
+  {
+    "id": "cns_j011_q3",
+    "topicId": "cns_j011",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "森林、草原、湿地和海洋提供的多样性主要属于？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "生态系统多样性"
+      },
+      {
+        "key": "B",
+        "text": "一个物种内部的全部差异"
+      },
+      {
+        "key": "C",
+        "text": "分类等级中的「种」本身"
+      },
+      {
+        "key": "D",
+        "text": "非生物因素的名称"
+      }
+    ],
+    "answer": "A",
+    "explanation": "不同生态系统为不同生物提供生存条件。",
+    "verify": "\"生态系统多样性\""
+  },
+  {
+    "id": "cns_j011_q4",
+    "topicId": "cns_j011",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "多种多样的生物是长期进化的结果，保护多样性首先要？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "只记下生物的名字、可以破坏环境"
+      },
+      {
+        "key": "B",
+        "text": "保护生物赖以生活的栖息地和生态系统"
+      },
+      {
+        "key": "C",
+        "text": "让所有生物都变成同一个种"
+      },
+      {
+        "key": "D",
+        "text": "停止对化石和分类的研究"
+      }
+    ],
+    "answer": "B",
+    "explanation": "栖息地破坏后，物种和基因多样性也会失去。",
+    "verify": "\"保护生物赖以生活的栖息地和生态系统\""
+  },
+  {
+    "id": "cns_j012_q1",
+    "topicId": "cns_j012",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "地球的平均半径大约是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "40000千米"
+      },
+      {
+        "key": "B",
+        "text": "5.1亿千米"
+      },
+      {
+        "key": "C",
+        "text": "384000千米"
+      },
+      {
+        "key": "D",
+        "text": "6371千米"
+      }
+    ],
+    "answer": "D",
+    "explanation": "地球平均半径约为 6371 千米。",
+    "verify": "\"6371千米\""
+  },
+  {
+    "id": "cns_j012_q2",
+    "topicId": "cns_j012",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "0°经线又称为？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "本初子午线"
+      },
+      {
+        "key": "B",
+        "text": "赤道"
+      },
+      {
+        "key": "C",
+        "text": "国际日期变更线"
+      },
+      {
+        "key": "D",
+        "text": "北回归线"
+      }
+    ],
+    "answer": "A",
+    "explanation": "0°经线穿过英国格林尼治，称为本初子午线。",
+    "verify": "\"本初子午线\"",
+    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 250\"><circle cx=\"200\" cy=\"128\" r=\"72\" fill=\"currentColor\" fill-opacity=\"0.05\" stroke=\"none\"/><circle cx=\"200\" cy=\"128\" r=\"72\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"200\" cy=\"128\" rx=\"72\" ry=\"20.2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"200\" cy=\"128\" rx=\"27.4\" ry=\"72\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\" stroke-dasharray=\"7 5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"56\" x2=\"200\" y2=\"200\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"218\" y=\"78\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"15\" text-anchor=\"start\">0°</text><text x=\"200\" y=\"222\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"14\" text-anchor=\"middle\">赤道</text><circle cx=\"320\" cy=\"90\" r=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"320\" y=\"95\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"16\" text-anchor=\"middle\">?</text><text x=\"210\" y=\"20\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"15\" text-anchor=\"middle\">地球仪</text><text x=\"210\" y=\"238\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"12\" text-anchor=\"middle\">示意图</text></svg>"
+  },
+  {
+    "id": "cns_j012_q3",
+    "topicId": "cns_j012",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "下列事实中，不能作为「地球是球体」的证据的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "远去的帆船总是船身先消失、桅杆后消失"
+      },
+      {
+        "key": "B",
+        "text": "月食时地球投在月面上的影子边缘是圆弧形"
+      },
+      {
+        "key": "C",
+        "text": "麦哲伦船队一路向西航行，最后回到出发地"
+      },
+      {
+        "key": "D",
+        "text": "指南针的小磁针静止时指向南北"
+      }
+    ],
+    "answer": "D",
+    "explanation": "帆船消失的顺序、月食时地影的形状、环球航行都与地球的形状有关；小磁针指南北是因为地球有磁场，与地球的形状无关。",
+    "verify": "\"指南针的小磁针静止时指向南北\""
+  },
+  {
+    "id": "cns_j012_q4",
+    "topicId": "cns_j012",
+    "difficulty": "standard",
+    "type": "numeric",
+    "prompt": "地球平均半径约为 6371 km，赤道周长约为多少万千米？（取整数，只填数值）",
+    "answer": "4",
+    "explanation": "赤道周长 = 2πr ≈ 2 × 3.14 × 6371 ≈ 40000 km，也就是约 4 万千米。",
+    "verify": "round(2*pi*6371/10000)"
+  },
+  {
+    "id": "cns_j013_q1",
+    "topicId": "cns_j013",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "地球在太阳系中属于哪一类天体？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "恒星"
+      },
+      {
+        "key": "B",
+        "text": "卫星"
+      },
+      {
+        "key": "C",
+        "text": "行星"
+      },
+      {
+        "key": "D",
+        "text": "彗星"
+      }
+    ],
+    "answer": "C",
+    "explanation": "地球围绕太阳公转，是太阳系中的一颗行星。",
+    "verify": "\"行星\"",
+    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 220\"><circle cx=\"48\" cy=\"110\" r=\"18\" fill=\"currentColor\" fill-opacity=\"0.22\" stroke=\"none\"/><circle cx=\"48\" cy=\"110\" r=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"70\" y1=\"110\" x2=\"77\" y2=\"110\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"63.6\" y1=\"125.6\" x2=\"68.5\" y2=\"130.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"48\" y1=\"132\" x2=\"48\" y2=\"139\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"32.4\" y1=\"125.6\" x2=\"27.5\" y2=\"130.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"26\" y1=\"110\" x2=\"19\" y2=\"110\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"32.4\" y1=\"94.4\" x2=\"27.5\" y2=\"89.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"48\" y1=\"88\" x2=\"48\" y2=\"81\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"63.6\" y1=\"94.4\" x2=\"68.5\" y2=\"89.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"48\" y=\"148\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"14\" text-anchor=\"middle\">太阳</text><circle cx=\"110\" cy=\"110\" r=\"5\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"none\"/><circle cx=\"110\" cy=\"110\" r=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"150\" cy=\"110\" r=\"6\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"none\"/><circle cx=\"150\" cy=\"110\" r=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"194\" cy=\"110\" r=\"7\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"none\"/><circle cx=\"194\" cy=\"110\" r=\"7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"238\" cy=\"110\" r=\"6\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"none\"/><circle cx=\"238\" cy=\"110\" r=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"286\" cy=\"110\" r=\"11\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"none\"/><circle cx=\"286\" cy=\"110\" r=\"11\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"328\" cy=\"110\" r=\"10\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"none\"/><circle cx=\"328\" cy=\"110\" r=\"10\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"364\" cy=\"110\" r=\"8\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"none\"/><circle cx=\"364\" cy=\"110\" r=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"398\" cy=\"110\" r=\"8\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"none\"/><circle cx=\"398\" cy=\"110\" r=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"194\" y=\"86\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"14\" text-anchor=\"middle\">地球</text><circle cx=\"194\" cy=\"154\" r=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"194\" y=\"159\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"16\" text-anchor=\"middle\">?</text><text x=\"220\" y=\"20\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"15\" text-anchor=\"middle\">太阳系</text><text x=\"220\" y=\"208\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"12\" text-anchor=\"middle\">示意图</text></svg>"
+  },
+  {
+    "id": "cns_j013_q2",
+    "topicId": "cns_j013",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "太阳系八大行星按距太阳由近及远，地球排在第几位？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "第三位"
+      },
+      {
+        "key": "B",
+        "text": "第一位"
+      },
+      {
+        "key": "C",
+        "text": "第五位"
+      },
+      {
+        "key": "D",
+        "text": "第八位"
+      }
+    ],
+    "answer": "A",
+    "explanation": "顺序是水星、金星、地球、火星、木星、土星、天王星、海王星。",
+    "verify": "\"第三位\"",
+    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 220\"><circle cx=\"40\" cy=\"108\" r=\"16\" fill=\"currentColor\" fill-opacity=\"0.22\" stroke=\"none\"/><circle cx=\"40\" cy=\"108\" r=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"60\" y1=\"108\" x2=\"67\" y2=\"108\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"54.1\" y1=\"122.1\" x2=\"59.1\" y2=\"127.1\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"40\" y1=\"128\" x2=\"40\" y2=\"135\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"25.9\" y1=\"122.1\" x2=\"20.9\" y2=\"127.1\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"108\" x2=\"13\" y2=\"108\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"25.9\" y1=\"93.9\" x2=\"20.9\" y2=\"88.9\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"40\" y1=\"88\" x2=\"40\" y2=\"81\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"54.1\" y1=\"93.9\" x2=\"59.1\" y2=\"88.9\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"40\" y=\"144\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"13\" text-anchor=\"middle\">太阳</text><circle cx=\"96\" cy=\"108\" r=\"5\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"none\"/><circle cx=\"96\" cy=\"108\" r=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"96\" y=\"142\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"13\" text-anchor=\"middle\">水星</text><circle cx=\"136\" cy=\"108\" r=\"6\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"none\"/><circle cx=\"136\" cy=\"108\" r=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"136\" y=\"142\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"13\" text-anchor=\"middle\">金星</text><circle cx=\"178\" cy=\"108\" r=\"7\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"none\"/><circle cx=\"178\" cy=\"108\" r=\"7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"178\" y=\"142\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"13\" text-anchor=\"middle\">地球</text><circle cx=\"220\" cy=\"108\" r=\"6\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"none\"/><circle cx=\"220\" cy=\"108\" r=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"220\" y=\"142\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"13\" text-anchor=\"middle\">火星</text><circle cx=\"268\" cy=\"108\" r=\"12\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"none\"/><circle cx=\"268\" cy=\"108\" r=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"314\" cy=\"108\" r=\"11\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"none\"/><circle cx=\"314\" cy=\"108\" r=\"11\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"356\" cy=\"108\" r=\"8\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"none\"/><circle cx=\"356\" cy=\"108\" r=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"396\" cy=\"108\" r=\"8\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"none\"/><circle cx=\"396\" cy=\"108\" r=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"230\" y=\"176\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"13\" text-anchor=\"middle\">由近及远</text><text x=\"230\" y=\"20\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"15\" text-anchor=\"middle\">太阳系八大行星</text><text x=\"230\" y=\"208\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"12\" text-anchor=\"middle\">示意图</text></svg>"
+  },
+  {
+    "id": "cns_j013_q3",
+    "topicId": "cns_j013",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "“光年”是什么物理量的单位？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "长度（距离）"
+      },
+      {
+        "key": "B",
+        "text": "时间"
+      },
+      {
+        "key": "C",
+        "text": "速度"
+      },
+      {
+        "key": "D",
+        "text": "年份"
+      }
+    ],
+    "answer": "A",
+    "explanation": "光年是光在一年内传播的距离，是长度单位。",
+    "verify": "\"长度（距离）\""
+  },
+  {
+    "id": "cns_j013_q4",
+    "topicId": "cns_j013",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "可观测宇宙中，地球所在的天体系统由小到大依次是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "太阳系、地月系、银河系、可观测宇宙"
+      },
+      {
+        "key": "B",
+        "text": "地月系、太阳系、银河系、可观测宇宙"
+      },
+      {
+        "key": "C",
+        "text": "银河系、太阳系、地月系、可观测宇宙"
+      },
+      {
+        "key": "D",
+        "text": "地月系、银河系、太阳系、可观测宇宙"
+      }
+    ],
+    "answer": "B",
+    "explanation": "地球和月球组成地月系，地月系属于太阳系，太阳系属于银河系。",
+    "verify": "\"地月系、太阳系、银河系、可观测宇宙\""
+  },
+  {
+    "id": "cns_j014_q1",
+    "topicId": "cns_j014",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "最早用天文望远镜系统观测天空，并发现木星有卫星的科学家是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "哥白尼"
+      },
+      {
+        "key": "B",
+        "text": "牛顿"
+      },
+      {
+        "key": "C",
+        "text": "爱因斯坦"
+      },
+      {
+        "key": "D",
+        "text": "伽利略"
+      }
+    ],
+    "answer": "D",
+    "explanation": "伽利略在 17 世纪初把望远镜指向天空，发现了木星的卫星等现象，为日心说提供了观测证据。",
+    "verify": "\"伽利略\""
+  },
+  {
+    "id": "cns_j014_q2",
+    "topicId": "cns_j014",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "提出「太阳位于中心，地球和其他行星绕太阳运行」的学说是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "日心说"
+      },
+      {
+        "key": "B",
+        "text": "地心说"
+      },
+      {
+        "key": "C",
+        "text": "宇宙大爆炸说"
+      },
+      {
+        "key": "D",
+        "text": "大陆漂移说"
+      }
+    ],
+    "answer": "A",
+    "explanation": "哥白尼提出日心说，取代了认为地球是宇宙中心的地心说，后来被越来越多的观测事实证实。",
+    "verify": "\"日心说\""
+  },
+  {
+    "id": "cns_j014_q3",
+    "topicId": "cns_j014",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "我国发射的第一颗人造地球卫星是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "神舟五号"
+      },
+      {
+        "key": "B",
+        "text": "东方红一号"
+      },
+      {
+        "key": "C",
+        "text": "嫦娥一号"
+      },
+      {
+        "key": "D",
+        "text": "天宫一号"
+      }
+    ],
+    "answer": "B",
+    "explanation": "东方红一号于 1970 年发射升空，是我国第一颗人造地球卫星；神舟是载人飞船，嫦娥用于探月，天宫是空间站系列。",
+    "verify": "\"东方红一号\""
+  },
+  {
+    "id": "cns_j014_q4",
+    "topicId": "cns_j014",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "下列航天器（项目）中，探测对象是月球的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "天问一号探测器"
+      },
+      {
+        "key": "B",
+        "text": "天宫空间站"
+      },
+      {
+        "key": "C",
+        "text": "嫦娥系列探测器"
+      },
+      {
+        "key": "D",
+        "text": "北斗导航卫星"
+      }
+    ],
+    "answer": "C",
+    "explanation": "嫦娥系列探测器用于探测月球；天问一号探测火星；天宫空间站和北斗卫星都在地球附近的轨道上运行。",
+    "verify": "\"嫦娥系列探测器\""
+  },
+  {
+    "id": "cns_j015_q1",
+    "topicId": "cns_j015",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "坐在行驶的列车里的乘客，以哪个物体为参照物时，他是静止的？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "铁轨"
+      },
+      {
+        "key": "B",
+        "text": "路边的树"
+      },
+      {
+        "key": "C",
+        "text": "站台"
+      },
+      {
+        "key": "D",
+        "text": "他坐的车厢"
+      }
+    ],
+    "answer": "D",
+    "explanation": "乘客相对于车厢位置不变，所以以车厢为参照物他是静止的；相对于铁轨、树、站台他在运动。",
+    "verify": "\"他坐的车厢\""
+  },
+  {
+    "id": "cns_j015_q2",
+    "topicId": "cns_j015",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "下列现象中，不属于机械运动的是哪一个？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "花香四溢"
+      },
+      {
+        "key": "B",
+        "text": "汽车在公路上行驶"
+      },
+      {
+        "key": "C",
+        "text": "地球绕太阳公转"
+      },
+      {
+        "key": "D",
+        "text": "落叶飘下"
+      }
+    ],
+    "answer": "A",
+    "explanation": "机械运动是物体位置随时间的变化。花香四溢是分子的热运动，不是物体位置的机械运动。",
+    "verify": "\"花香四溢\""
+  },
+  {
+    "id": "cns_j015_q3",
+    "topicId": "cns_j015",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "一辆汽车 2 h 行驶了 144 km，它的平均速度是多少？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "288 km/h"
+      },
+      {
+        "key": "B",
+        "text": "72 km/h"
+      },
+      {
+        "key": "C",
+        "text": "20 km/h"
+      },
+      {
+        "key": "D",
+        "text": "146 km/h"
+      }
+    ],
+    "answer": "B",
+    "explanation": "v = s/t = 144 km ÷ 2 h = 72 km/h。",
+    "verify": "144/2"
+  },
+  {
+    "id": "cns_j015_q4",
+    "topicId": "cns_j015",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "小明说“月亮在云中穿行”，他选的参照物是什么？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "云"
+      },
+      {
+        "key": "B",
+        "text": "月亮"
+      },
+      {
+        "key": "C",
+        "text": "地面"
+      },
+      {
+        "key": "D",
+        "text": "小明自己"
+      }
+    ],
+    "answer": "A",
+    "explanation": "说月亮在运动，要选一个与月亮位置在变化的物体作参照物，这里是云。不能选被研究的物体本身作参照物。",
+    "verify": "\"云\""
+  },
+  {
+    "id": "cns_j016_q1",
+    "topicId": "cns_j016",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "地球自转的方向是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "自西向东"
+      },
+      {
+        "key": "B",
+        "text": "自东向西"
+      },
+      {
+        "key": "C",
+        "text": "自北向南"
+      },
+      {
+        "key": "D",
+        "text": "自南向北"
+      }
+    ],
+    "answer": "A",
+    "explanation": "从北极上空看，地球自转呈逆时针，即自西向东。",
+    "verify": "\"自西向东\"",
+    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 240\"><circle cx=\"190\" cy=\"120\" r=\"70\" fill=\"currentColor\" fill-opacity=\"0.05\" stroke=\"none\"/><circle cx=\"190\" cy=\"120\" r=\"70\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"190\" cy=\"120\" rx=\"70\" ry=\"19.6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"190\" cy=\"120\" rx=\"26.6\" ry=\"70\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\" stroke-dasharray=\"7 5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"190\" y=\"40\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"14\" text-anchor=\"middle\">北</text><text x=\"104\" y=\"125\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"14\" text-anchor=\"end\">西</text><text x=\"276\" y=\"125\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"14\" text-anchor=\"start\">东</text><text x=\"190\" y=\"214\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"14\" text-anchor=\"middle\">地球</text><circle cx=\"330\" cy=\"120\" r=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"330\" y=\"125\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"16\" text-anchor=\"middle\">?</text><text x=\"210\" y=\"20\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"15\" text-anchor=\"middle\">地球自转</text><text x=\"210\" y=\"228\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"12\" text-anchor=\"middle\">示意图</text></svg>"
+  },
+  {
+    "id": "cns_j016_q2",
+    "topicId": "cns_j016",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "昼夜交替主要是由哪一种运动引起的？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "地球公转"
+      },
+      {
+        "key": "B",
+        "text": "地球自转"
+      },
+      {
+        "key": "C",
+        "text": "月球绕地球运动"
+      },
+      {
+        "key": "D",
+        "text": "太阳黑子活动"
+      }
+    ],
+    "answer": "B",
+    "explanation": "地球不停自转，朝向太阳的一面是白天，背向太阳的一面是黑夜。",
+    "verify": "\"地球自转\"",
+    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 230\"><circle cx=\"56\" cy=\"118\" r=\"18\" fill=\"currentColor\" fill-opacity=\"0.22\" stroke=\"none\"/><circle cx=\"56\" cy=\"118\" r=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"78\" y1=\"118\" x2=\"85\" y2=\"118\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"71.6\" y1=\"133.6\" x2=\"76.5\" y2=\"138.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"56\" y1=\"140\" x2=\"56\" y2=\"147\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"40.4\" y1=\"133.6\" x2=\"35.5\" y2=\"138.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"34\" y1=\"118\" x2=\"27\" y2=\"118\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"40.4\" y1=\"102.4\" x2=\"35.5\" y2=\"97.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"56\" y1=\"96\" x2=\"56\" y2=\"89\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"71.6\" y1=\"102.4\" x2=\"76.5\" y2=\"97.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"56\" y=\"158\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"13\" text-anchor=\"middle\">太阳</text><circle cx=\"230\" cy=\"118\" r=\"64\" fill=\"currentColor\" fill-opacity=\"0.06\" stroke=\"none\"/><circle cx=\"230\" cy=\"118\" r=\"64\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M 230 54 A 64 64 0 0 1 230 182 L 230 54 Z\" fill=\"currentColor\" fill-opacity=\"0.28\" stroke=\"none\"/><text x=\"202\" y=\"124\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"15\" text-anchor=\"middle\">昼</text><text x=\"258\" y=\"124\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"15\" text-anchor=\"middle\">夜</text><circle cx=\"360\" cy=\"118\" r=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"360\" y=\"123\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"16\" text-anchor=\"middle\">?</text><text x=\"220\" y=\"20\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"15\" text-anchor=\"middle\">昼夜</text><text x=\"220\" y=\"218\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"12\" text-anchor=\"middle\">示意图</text></svg>"
+  },
+  {
+    "id": "cns_j016_q3",
+    "topicId": "cns_j016",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "北半球夏至日，太阳直射的纬线是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "赤道"
+      },
+      {
+        "key": "B",
+        "text": "南回归线"
+      },
+      {
+        "key": "C",
+        "text": "北回归线"
+      },
+      {
+        "key": "D",
+        "text": "北极圈"
+      }
+    ],
+    "answer": "C",
+    "explanation": "夏至日太阳直射北回归线（约23.5°N），北半球昼最长。",
+    "verify": "\"北回归线\"",
+    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 250\"><circle cx=\"54\" cy=\"128\" r=\"16\" fill=\"currentColor\" fill-opacity=\"0.22\" stroke=\"none\"/><circle cx=\"54\" cy=\"128\" r=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"74\" y1=\"128\" x2=\"81\" y2=\"128\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"68.1\" y1=\"142.1\" x2=\"73.1\" y2=\"147.1\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"54\" y1=\"148\" x2=\"54\" y2=\"155\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"39.9\" y1=\"142.1\" x2=\"34.9\" y2=\"147.1\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"34\" y1=\"128\" x2=\"27\" y2=\"128\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"39.9\" y1=\"113.9\" x2=\"34.9\" y2=\"108.9\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"54\" y1=\"108\" x2=\"54\" y2=\"101\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"68.1\" y1=\"113.9\" x2=\"73.1\" y2=\"108.9\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"54\" y=\"168\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"13\" text-anchor=\"middle\">太阳</text><circle cx=\"240\" cy=\"128\" r=\"70\" fill=\"currentColor\" fill-opacity=\"0.05\" stroke=\"none\"/><circle cx=\"240\" cy=\"128\" r=\"70\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"240\" cy=\"128\" rx=\"70\" ry=\"19.6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"240\" cy=\"128\" rx=\"26.6\" ry=\"70\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\" stroke-dasharray=\"7 5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"174\" y1=\"128\" x2=\"306\" y2=\"128\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"318\" y=\"133\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"14\" text-anchor=\"start\">赤道</text><ellipse cx=\"240\" cy=\"102\" rx=\"60.2\" ry=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-dasharray=\"7 5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"86\" y1=\"102\" x2=\"226.5\" y2=\"102\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"228,102 218.9,106.1 218.9,97.9\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"none\"/><circle cx=\"240\" cy=\"76\" r=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"240\" y=\"81\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"16\" text-anchor=\"middle\">?</text><text x=\"220\" y=\"20\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"15\" text-anchor=\"middle\">北半球夏至日</text><text x=\"220\" y=\"238\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"12\" text-anchor=\"middle\">示意图</text></svg>"
+  },
+  {
+    "id": "cns_j016_q4",
+    "topicId": "cns_j016",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "地球公转产生的地理现象是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "昼夜更替"
+      },
+      {
+        "key": "B",
+        "text": "地方时差异"
+      },
+      {
+        "key": "C",
+        "text": "物体水平运动方向偏转"
+      },
+      {
+        "key": "D",
+        "text": "四季更替和五带划分"
+      }
+    ],
+    "answer": "D",
+    "explanation": "公转使太阳直射点在南北回归线之间移动，从而形成四季和五带。",
+    "verify": "\"四季更替和五带划分\"",
+    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 250\"><ellipse cx=\"220\" cy=\"128\" rx=\"150\" ry=\"62\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-dasharray=\"7 5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"220\" cy=\"128\" r=\"16\" fill=\"currentColor\" fill-opacity=\"0.22\" stroke=\"none\"/><circle cx=\"220\" cy=\"128\" r=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"240\" y1=\"128\" x2=\"247\" y2=\"128\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"234.1\" y1=\"142.1\" x2=\"239.1\" y2=\"147.1\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"220\" y1=\"148\" x2=\"220\" y2=\"155\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"205.9\" y1=\"142.1\" x2=\"200.9\" y2=\"147.1\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"128\" x2=\"193\" y2=\"128\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"205.9\" y1=\"113.9\" x2=\"200.9\" y2=\"108.9\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"220\" y1=\"108\" x2=\"220\" y2=\"101\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"234.1\" y1=\"113.9\" x2=\"239.1\" y2=\"108.9\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"220\" y=\"158\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"13\" text-anchor=\"middle\">太阳</text><circle cx=\"70\" cy=\"128\" r=\"11\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"none\"/><circle cx=\"70\" cy=\"128\" r=\"11\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"220\" cy=\"66\" r=\"11\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"none\"/><circle cx=\"220\" cy=\"66\" r=\"11\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"370\" cy=\"128\" r=\"11\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"none\"/><circle cx=\"370\" cy=\"128\" r=\"11\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"220\" cy=\"190\" r=\"11\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"none\"/><circle cx=\"220\" cy=\"190\" r=\"11\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"70\" y=\"154\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"13\" text-anchor=\"middle\">地球</text><circle cx=\"220\" cy=\"214\" r=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"220\" y=\"219\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"16\" text-anchor=\"middle\">?</text><text x=\"220\" y=\"20\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"15\" text-anchor=\"middle\">地球公转</text><text x=\"220\" y=\"238\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"12\" text-anchor=\"middle\">示意图</text></svg>"
+  },
+  {
+    "id": "cns_j017_q1",
+    "topicId": "cns_j017",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "月球属于哪一类天体？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "恒星"
+      },
+      {
+        "key": "B",
+        "text": "行星"
+      },
+      {
+        "key": "C",
+        "text": "星云"
+      },
+      {
+        "key": "D",
+        "text": "卫星"
+      }
+    ],
+    "answer": "D",
+    "explanation": "月球围绕地球运转，是地球的天然卫星。",
+    "verify": "\"卫星\"",
+    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 230\"><ellipse cx=\"200\" cy=\"118\" rx=\"110\" ry=\"48\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-dasharray=\"7 5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"200\" cy=\"118\" r=\"36\" fill=\"currentColor\" fill-opacity=\"0.08\" stroke=\"none\"/><circle cx=\"200\" cy=\"118\" r=\"36\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"200\" y=\"124\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"15\" text-anchor=\"middle\">地球</text><circle cx=\"310\" cy=\"118\" r=\"10\" fill=\"currentColor\" fill-opacity=\"0.16\" stroke=\"none\"/><circle cx=\"310\" cy=\"118\" r=\"10\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"310\" y=\"86\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"14\" text-anchor=\"middle\">月球</text><circle cx=\"310\" cy=\"154\" r=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"310\" y=\"159\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"16\" text-anchor=\"middle\">?</text><text x=\"210\" y=\"20\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"15\" text-anchor=\"middle\">地月系</text><text x=\"210\" y=\"218\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"12\" text-anchor=\"middle\">示意图</text></svg>"
+  },
+  {
+    "id": "cns_j017_q2",
+    "topicId": "cns_j017",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "月相变化的周期（相邻两次满月之间的时间）大约是多少天？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "约 7 天"
+      },
+      {
+        "key": "B",
+        "text": "约 15 天"
+      },
+      {
+        "key": "C",
+        "text": "约 365 天"
+      },
+      {
+        "key": "D",
+        "text": "约 29.5 天"
+      }
+    ],
+    "answer": "D",
+    "explanation": "月相变化的周期约为 29.5 天，也就是一个月左右；365 天是地球公转一周的时间。",
+    "verify": "\"约 29.5 天\""
+  },
+  {
+    "id": "cns_j017_q3",
+    "topicId": "cns_j017",
+    "difficulty": "basic",
+    "type": "short",
+    "prompt": "当月球运行到太阳和地球之间，并且三者几乎在同一条直线上时，在地球上可能看到的天文现象叫什么？（填两个字）",
+    "answer": "日食",
+    "accept": [
+      "日食",
+      "日蚀"
+    ],
+    "explanation": "月球挡住了射向地球的一部分太阳光，就发生日食，发生日食时月相是新月。"
+  },
+  {
+    "id": "cns_j017_q4",
+    "topicId": "cns_j017",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "发生月食时，月球处在什么月相的时候？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "新月"
+      },
+      {
+        "key": "B",
+        "text": "满月"
+      },
+      {
+        "key": "C",
+        "text": "上弦月"
+      },
+      {
+        "key": "D",
+        "text": "下弦月"
+      }
+    ],
+    "answer": "B",
+    "explanation": "月食时太阳、地球、月球依次排成一条直线，地球的影子遮住月球；这时月球朝向地球的一面被太阳照亮，月相是满月。",
+    "verify": "\"满月\""
+  },
+  {
+    "id": "cns_j018_q1",
+    "topicId": "cns_j018",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "魏格纳提出的学说是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "日心说"
+      },
+      {
+        "key": "B",
+        "text": "地心说"
+      },
+      {
+        "key": "C",
+        "text": "宇宙大爆炸说"
+      },
+      {
+        "key": "D",
+        "text": "大陆漂移说"
+      }
+    ],
+    "answer": "D",
+    "explanation": "魏格纳根据南美洲和非洲轮廓吻合等现象提出大陆漂移说。",
+    "verify": "\"大陆漂移说\"",
+    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 240\"><polygon points=\"70,70 110,80 120,130 100,190 70,170 56,110\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"none\"/><polygon points=\"70,70 110,80 120,130 100,190 70,170 56,110\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polygon points=\"250,80 300,70 330,120 310,190 250,170 236,120\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"none\"/><polygon points=\"250,80 300,70 330,120 310,190 250,170 236,120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"90\" y=\"214\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"14\" text-anchor=\"middle\">南美洲</text><text x=\"290\" y=\"214\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"14\" text-anchor=\"middle\">非洲</text><line x1=\"130\" y1=\"120\" x2=\"218.5\" y2=\"120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"220,120 210.9,124.1 210.9,115.9\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"none\"/><circle cx=\"380\" cy=\"90\" r=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"380\" y=\"95\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"16\" text-anchor=\"middle\">?</text><text x=\"220\" y=\"20\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"15\" text-anchor=\"middle\">两块大陆的轮廓</text><text x=\"220\" y=\"228\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"12\" text-anchor=\"middle\">示意图</text></svg>"
+  },
+  {
+    "id": "cns_j018_q2",
+    "topicId": "cns_j018",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "海陆变迁的重要证据之一是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "四季更替"
+      },
+      {
+        "key": "B",
+        "text": "昼夜长短变化"
+      },
+      {
+        "key": "C",
+        "text": "有的高山上发现海洋生物化石"
+      },
+      {
+        "key": "D",
+        "text": "地图上的比例尺大小"
+      }
+    ],
+    "answer": "C",
+    "explanation": "高山上的海相化石说明那里曾经是海洋。",
+    "verify": "\"有的高山上发现海洋生物化石\""
+  },
+  {
+    "id": "cns_j018_q3",
+    "topicId": "cns_j018",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "喜马拉雅山脉至今仍在缓慢上升，主要是因为？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "两个板块相互张裂分开"
+      },
+      {
+        "key": "B",
+        "text": "亚欧板块与印度洋板块相互碰撞挤压"
+      },
+      {
+        "key": "C",
+        "text": "火山不断喷发把山峰堆高"
+      },
+      {
+        "key": "D",
+        "text": "流水不断把泥沙沉积在山顶"
+      }
+    ],
+    "answer": "B",
+    "explanation": "亚欧板块与印度洋板块相互碰撞挤压，使地壳隆起形成高大的山脉，碰撞至今仍在继续。",
+    "verify": "\"亚欧板块与印度洋板块相互碰撞挤压\""
+  },
+  {
+    "id": "cns_j018_q4",
+    "topicId": "cns_j018",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "红海面积在不断扩大，主要是因为两侧板块在？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "碰撞挤压"
+      },
+      {
+        "key": "B",
+        "text": "张裂拉伸"
+      },
+      {
+        "key": "C",
+        "text": "水平错动但完全静止"
+      },
+      {
+        "key": "D",
+        "text": "整体向地心沉降"
+      }
+    ],
+    "answer": "B",
+    "explanation": "红海位于非洲板块与印度洋板块张裂地带，海域逐渐扩大。",
+    "verify": "\"张裂拉伸\"",
+    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 230\"><rect x=\"50\" y=\"60\" width=\"120\" height=\"120\" rx=\"6\" fill=\"currentColor\" fill-opacity=\"0.1\" stroke=\"none\"/><rect x=\"50\" y=\"60\" width=\"120\" height=\"120\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"270\" y=\"60\" width=\"120\" height=\"120\" rx=\"6\" fill=\"currentColor\" fill-opacity=\"0.1\" stroke=\"none\"/><rect x=\"270\" y=\"60\" width=\"120\" height=\"120\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"178\" y=\"70\" width=\"84\" height=\"100\" rx=\"4\" fill=\"currentColor\" fill-opacity=\"0.05\" stroke=\"none\"/><text x=\"220\" y=\"124\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"15\" text-anchor=\"middle\">红海</text><line x1=\"160\" y1=\"120\" x2=\"71.5\" y2=\"120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"70,120 79.1,115.9 79.1,124.1\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"none\"/><line x1=\"280\" y1=\"120\" x2=\"368.5\" y2=\"120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"370,120 360.9,124.1 360.9,115.9\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"none\"/><circle cx=\"220\" cy=\"54\" r=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"220\" y=\"59\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"16\" text-anchor=\"middle\">?</text><text x=\"220\" y=\"20\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"15\" text-anchor=\"middle\">红海两侧</text><text x=\"220\" y=\"218\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"12\" text-anchor=\"middle\">示意图</text></svg>"
+  },
+  {
+    "id": "cns_j019_q1",
+    "topicId": "cns_j019",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "火山喷发时，从火山口喷出的高温熔融物质主要来自地下的什么？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "岩浆"
+      },
+      {
+        "key": "B",
+        "text": "地下水"
+      },
+      {
+        "key": "C",
+        "text": "石油"
+      },
+      {
+        "key": "D",
+        "text": "冰川融水"
+      }
+    ],
+    "answer": "A",
+    "explanation": "地下深处的岩石熔融形成岩浆，岩浆沿通道喷出地表，冷却后形成岩石。",
+    "verify": "\"岩浆\""
+  },
+  {
+    "id": "cns_j019_q2",
+    "topicId": "cns_j019",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "地震发生时，地下岩层断裂、能量集中释放的地方叫什么？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "震中"
+      },
+      {
+        "key": "B",
+        "text": "震源"
+      },
+      {
+        "key": "C",
+        "text": "震级"
+      },
+      {
+        "key": "D",
+        "text": "烈度"
+      }
+    ],
+    "answer": "B",
+    "explanation": "地下发生岩层断裂的地方叫震源；震中是震源正上方的地面位置；震级表示地震的大小。",
+    "verify": "\"震源\""
+  },
+  {
+    "id": "cns_j019_q3",
+    "topicId": "cns_j019",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "世界火山、地震主要集中在？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "板块交界地带"
+      },
+      {
+        "key": "B",
+        "text": "大陆内部的平原中心"
+      },
+      {
+        "key": "C",
+        "text": "大洋中部远离海沟处"
+      },
+      {
+        "key": "D",
+        "text": "所有赤道地区"
+      }
+    ],
+    "answer": "A",
+    "explanation": "板块交界地壳活跃，多火山地震。",
+    "verify": "\"板块交界地带\"",
+    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 230\"><rect x=\"40\" y=\"70\" width=\"160\" height=\"100\" rx=\"6\" fill=\"currentColor\" fill-opacity=\"0.08\" stroke=\"none\"/><rect x=\"40\" y=\"70\" width=\"160\" height=\"100\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"240\" y=\"70\" width=\"160\" height=\"100\" rx=\"6\" fill=\"currentColor\" fill-opacity=\"0.08\" stroke=\"none\"/><rect x=\"240\" y=\"70\" width=\"160\" height=\"100\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"120\" y=\"124\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"15\" text-anchor=\"middle\">板块</text><text x=\"320\" y=\"124\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"15\" text-anchor=\"middle\">板块</text><polygon points=\"210,72 222,96 198,96\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"none\"/><polygon points=\"210,72 222,96 198,96\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polygon points=\"210,106 222,130 198,130\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"none\"/><polygon points=\"210,106 222,130 198,130\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polygon points=\"210,140 222,164 198,164\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"none\"/><polygon points=\"210,140 222,164 198,164\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"210\" y=\"196\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"14\" text-anchor=\"middle\">火山</text><circle cx=\"210\" cy=\"54\" r=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"210\" y=\"59\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"16\" text-anchor=\"middle\">?</text><text x=\"220\" y=\"20\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"15\" text-anchor=\"middle\">火山和地震</text><text x=\"220\" y=\"218\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"12\" text-anchor=\"middle\">示意图</text></svg>"
+  },
+  {
+    "id": "cns_j019_q4",
+    "topicId": "cns_j019",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "在教室里遇到较强地震时，下列做法中较合适的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "立刻乘电梯往楼下跑"
+      },
+      {
+        "key": "B",
+        "text": "从窗户跳出去"
+      },
+      {
+        "key": "C",
+        "text": "站在窗边看外面发生了什么"
+      },
+      {
+        "key": "D",
+        "text": "就近躲到课桌下或墙角，保护好头部，震动停止后有序撤离"
+      }
+    ],
+    "answer": "D",
+    "explanation": "地震时电梯可能停电或损坏，跳窗容易受伤；应就近躲避、保护头部，震动停止后有序撤离。",
+    "verify": "\"就近躲到课桌下或墙角，保护好头部，震动停止后有序撤离\""
+  },
+  {
+    "id": "cns_j020_q1",
+    "topicId": "cns_j020",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "下列活动中，最能体现「工程」的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "发现万有引力定律"
+      },
+      {
+        "key": "B",
+        "text": "建造一座跨海大桥"
+      },
+      {
+        "key": "C",
+        "text": "记录一周的天气"
+      },
+      {
+        "key": "D",
+        "text": "观察细胞的结构"
+      }
+    ],
+    "answer": "B",
+    "explanation": "工程的核心是把设计方案建造成实物；发现定律、记录天气和观察细胞属于科学研究和观察。",
+    "verify": "\"建造一座跨海大桥\""
+  },
+  {
+    "id": "cns_j020_q2",
+    "topicId": "cns_j020",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "科学、技术、工程三者中，以发现自然规律、解释自然现象为主要目的的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "技术"
+      },
+      {
+        "key": "B",
+        "text": "工程"
+      },
+      {
+        "key": "C",
+        "text": "科学"
+      },
+      {
+        "key": "D",
+        "text": "三者的目的完全相同"
+      }
+    ],
+    "answer": "C",
+    "explanation": "科学探索和解释自然规律；技术的核心是发明，工程的核心是建造，三者目的不同但相互联系。",
+    "verify": "\"科学\""
+  },
+  {
+    "id": "cns_j020_q3",
+    "topicId": "cns_j020",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "下列例子中，属于把科学原理转化为实用技术的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "用温度计测量水的温度"
+      },
+      {
+        "key": "B",
+        "text": "给月球上的环形山命名"
+      },
+      {
+        "key": "C",
+        "text": "把岩石标本分类摆放"
+      },
+      {
+        "key": "D",
+        "text": "利用电磁感应原理制造发电机"
+      }
+    ],
+    "answer": "D",
+    "explanation": "发电机利用电磁感应的科学原理把机械能转化为电能，是科学原理转化为实用技术的例子。",
+    "verify": "\"利用电磁感应原理制造发电机\""
+  },
+  {
+    "id": "cns_j020_q4",
+    "topicId": "cns_j020",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "关于科学、技术与工程的关系，下列说法正确的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "科学为技术与工程提供原理指导，技术与工程的发展又为科学研究提供新的手段"
+      },
+      {
+        "key": "B",
+        "text": "科学、技术、工程互不相关，各自独立发展"
+      },
+      {
+        "key": "C",
+        "text": "只有先有技术，科学才有可能产生"
+      },
+      {
+        "key": "D",
+        "text": "工程只需要技术，不需要科学原理"
+      }
+    ],
+    "answer": "A",
+    "explanation": "科学、技术与工程相互影响、相互促进：科学原理指导技术发明和工程建造，新技术、新设备又帮助科学家取得新发现。",
+    "verify": "\"科学为技术与工程提供原理指导，技术与工程的发展又为科学研究提供新的手段\""
+  },
+  {
+    "id": "cns_j021_q1",
+    "topicId": "cns_j021",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "工程师解决一个工程问题时，通常最先要做的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "先动手做出成品再说"
+      },
+      {
+        "key": "B",
+        "text": "先考虑怎样发布成果"
+      },
+      {
+        "key": "C",
+        "text": "明确要解决的问题，分析限制条件，提出验收标准"
+      },
+      {
+        "key": "D",
+        "text": "先把已有设计全部推翻"
+      }
+    ],
+    "answer": "C",
+    "explanation": "工程实践从明确问题开始：先弄清要解决什么问题、有哪些限制条件、怎样才算合格，再设计、制作、检验和改进。",
+    "verify": "\"明确要解决的问题，分析限制条件，提出验收标准\""
+  },
+  {
+    "id": "cns_j021_q2",
+    "topicId": "cns_j021",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "设计模型塔时，规定「最多只能用 20 根吸管」，这属于工程问题中的？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "验收标准"
+      },
+      {
+        "key": "B",
+        "text": "设计方案"
+      },
+      {
+        "key": "C",
+        "text": "测试结果"
+      },
+      {
+        "key": "D",
+        "text": "限制条件"
+      }
+    ],
+    "answer": "D",
+    "explanation": "材料数量等是设计时必须遵守的限制条件；验收标准是用来判断作品是否合格的要求。",
+    "verify": "\"限制条件\""
+  },
+  {
+    "id": "cns_j021_q3",
+    "topicId": "cns_j021",
+    "difficulty": "standard",
+    "type": "numeric",
+    "prompt": "按 1∶20 的比例制作一座塔的模型，模型高 30 cm，实际塔高多少 m？（只填数值）",
+    "answer": "6",
+    "explanation": "实际高度 = 30 cm × 20 = 600 cm = 6 m。",
+    "verify": "30*20//100"
+  },
+  {
+    "id": "cns_j021_q4",
+    "topicId": "cns_j021",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "测试发现自制的小桥模型承重达不到验收标准，较合理的做法是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "降低验收标准，让它合格"
+      },
+      {
+        "key": "B",
+        "text": "分析原因，有依据地改进结构后再测试"
+      },
+      {
+        "key": "C",
+        "text": "不记录测试结果，直接重做"
+      },
+      {
+        "key": "D",
+        "text": "认为测试不准，保持原样"
+      }
+    ],
+    "answer": "B",
+    "explanation": "工程实践要根据测试反馈有依据地改进设计，再次检验，直到满足验收标准。",
+    "verify": "\"分析原因，有依据地改进结构后再测试\""
+  },
+  {
     "id": "cnd_j001_q1",
     "topicId": "cnd_j001",
     "difficulty": "basic",

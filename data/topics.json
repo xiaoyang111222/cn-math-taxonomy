@@ -90855,6 +90855,560 @@
     ]
   },
   {
+    "id": "cns_j001",
+    "name": "科学并不神秘",
+    "domain": "物质科学",
+    "grade": 7,
+    "semester": "上",
+    "chapter": "七年级上册 第1章 探索自然的科学",
+    "type": "conceptual",
+    "description": "知道科学是用观察、实验和证据研究自然现象的活动，科学就在日常生活中。",
+    "mastery_criteria": [
+      "能说出物体或现象的主要特征",
+      "能用观察或实验的结果解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "科学研究的对象主要是什么？",
+      "answer": "自然界的现象和规律"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [],
+    "root_reason": "浙教版初中《科学》七年级上册的第一节，是初中科学的起点；小学科学各知识点不是它的先修。"
+  },
+  {
+    "id": "cns_j002",
+    "name": "长度和体积的测量",
+    "domain": "物质科学",
+    "grade": 7,
+    "semester": "上",
+    "chapter": "七年级上册 第1章 探索自然的科学",
+    "type": "procedural",
+    "description": "会用刻度尺测量长度并估读，会用量筒测量液体体积，知道多次测量取平均值可以减小误差。",
+    "mastery_criteria": [
+      "能说出物体或现象的主要特征",
+      "能用观察或实验的结果解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "长度的国际单位是什么？",
+      "answer": "米（m）"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": []
+  },
+  {
+    "id": "cns_j003",
+    "name": "温度的测量",
+    "domain": "物质科学",
+    "grade": 7,
+    "semester": "上",
+    "chapter": "七年级上册 第1章 探索自然的科学",
+    "type": "procedural",
+    "description": "知道液体温度计的原理和摄氏温度的规定，会正确读数，了解体温计的特点。",
+    "mastery_criteria": [
+      "能说出物体或现象的主要特征",
+      "能用观察或实验的结果解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "常用液体温度计是根据什么原理制成的？",
+      "answer": "液体的热胀冷缩"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": []
+  },
+  {
+    "id": "cns_j004",
+    "name": "像科学家那样探究",
+    "domain": "物质科学",
+    "grade": 7,
+    "semester": "上",
+    "chapter": "七年级上册 第1章 探索自然的科学",
+    "type": "reasoning",
+    "description": "知道科学探究的基本环节，理解对照实验要控制变量，能如实记录并根据证据下结论。",
+    "mastery_criteria": [
+      "能说出物体或现象的主要特征",
+      "能用观察或实验的结果解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "科学探究中，实验之前通常要先做的是？",
+      "answer": "提出问题并作出猜想"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": []
+  },
+  {
+    "id": "cns_j005",
+    "name": "使用显微镜观察细胞",
+    "domain": "生命科学",
+    "grade": 7,
+    "semester": "上",
+    "chapter": "七年级上册 第2章 丰富多彩的生命世界",
+    "type": "procedural",
+    "description": "认识显微镜的主要结构，会计算放大倍数，会规范使用，并会制作简单的临时装片。",
+    "mastery_criteria": [
+      "能说出生物的主要特征或生命活动",
+      "能把特征和生活环境、功能联系起来"
+    ],
+    "diagnostic_question": {
+      "question": "显微镜的放大倍数等于？",
+      "answer": "目镜放大倍数乘物镜放大倍数"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.SM.01",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      },
+      {
+        "id": "css-2022:4.SM.02",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j006",
+    "name": "细胞的结构和功能",
+    "domain": "生命科学",
+    "grade": 7,
+    "semester": "上",
+    "chapter": "七年级上册 第2章 丰富多彩的生命世界",
+    "type": "conceptual",
+    "description": "知道植物细胞、动物细胞的基本结构及其功能，知道生物有单细胞和多细胞之分。",
+    "mastery_criteria": [
+      "能说出生物的主要特征或生命活动",
+      "能把特征和生活环境、功能联系起来"
+    ],
+    "diagnostic_question": {
+      "question": "对细胞起支持和保护作用的结构是？",
+      "answer": "细胞壁"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.SM.02",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j007",
+    "name": "形形色色的植物",
+    "domain": "生命科学",
+    "grade": 7,
+    "semester": "上",
+    "chapter": "七年级上册 第2章 丰富多彩的生命世界",
+    "type": "conceptual",
+    "description": "说出藻类、苔藓、蕨类和种子植物的主要特点，知道种子植物分为裸子植物和被子植物。",
+    "mastery_criteria": [
+      "能说出生物的主要特征或生命活动",
+      "能把特征和生活环境、功能联系起来"
+    ],
+    "diagnostic_question": {
+      "question": "藻类植物的主要特点是？",
+      "answer": "没有根、茎、叶的分化"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.SM.03",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j008",
+    "name": "无脊椎动物",
+    "domain": "生命科学",
+    "grade": 7,
+    "semester": "上",
+    "chapter": "七年级上册 第2章 丰富多彩的生命世界",
+    "type": "conceptual",
+    "description": "说出腔肠动物、环节动物、节肢动物等常见无脊椎动物的主要特点，知道它们体内没有脊柱。",
+    "mastery_criteria": [
+      "能说出生物的主要特征或生命活动",
+      "能把特征和生活环境、功能联系起来"
+    ],
+    "diagnostic_question": {
+      "question": "无脊椎动物的共同特点是？",
+      "answer": "身体内没有由脊椎骨组成的脊柱"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.SM.03",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j009",
+    "name": "脊椎动物",
+    "domain": "生命科学",
+    "grade": 7,
+    "semester": "上",
+    "chapter": "七年级上册 第2章 丰富多彩的生命世界",
+    "type": "conceptual",
+    "description": "说出鱼类、两栖类、爬行类、鸟类、哺乳类的主要特征和对环境的适应，知道它们体内有脊柱。",
+    "mastery_criteria": [
+      "能说出生物的主要特征或生命活动",
+      "能把特征和生活环境、功能联系起来"
+    ],
+    "diagnostic_question": {
+      "question": "鱼在水中呼吸，进行气体交换的结构是？",
+      "answer": "鳃"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.SM.03",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j010",
+    "name": "生物的分类",
+    "domain": "生命科学",
+    "grade": 7,
+    "semester": "上",
+    "chapter": "七年级上册 第2章 丰富多彩的生命世界",
+    "type": "procedural",
+    "description": "知道生物分类的依据和分类等级，会使用简单的检索表区分生物。",
+    "mastery_criteria": [
+      "能说出生物的主要特征或生命活动",
+      "能把特征和生活环境、功能联系起来"
+    ],
+    "diagnostic_question": {
+      "question": "对生物进行分类，主要依据是？",
+      "answer": "形态结构等特征"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.SM.03",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j011",
+    "name": "生物多样性",
+    "domain": "生命科学",
+    "grade": 7,
+    "semester": "上",
+    "chapter": "七年级上册 第2章 丰富多彩的生命世界",
+    "type": "conceptual",
+    "description": "知道生物多样性包括基因、物种和生态系统三个层次，知道保护生物多样性的意义和措施。",
+    "mastery_criteria": [
+      "能说出生物的主要特征或生命活动",
+      "能把特征和生活环境、功能联系起来"
+    ],
+    "diagnostic_question": {
+      "question": "生物多样性包括？",
+      "answer": "基因多样性、物种多样性和生态系统多样性"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.SM.04",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j012",
+    "name": "认识地球",
+    "domain": "地球与宇宙科学",
+    "grade": 7,
+    "semester": "上",
+    "chapter": "七年级上册 第3章 广袤浩瀚的宇宙",
+    "type": "conceptual",
+    "description": "知道地球是球体并说出它的大小，会用经线、纬线和经纬度描述地球上的位置。",
+    "mastery_criteria": [
+      "能描述地球或天体的基本特征和变化",
+      "能用模型或观测记录解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "地球的平均半径大约是？",
+      "answer": "6371千米"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.DQ.01",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j013",
+    "name": "太阳系的组成与结构",
+    "domain": "地球与宇宙科学",
+    "grade": 7,
+    "semester": "上",
+    "chapter": "七年级上册 第3章 广袤浩瀚的宇宙",
+    "type": "conceptual",
+    "description": "知道太阳系的组成和八大行星的顺序，知道地球与月球、太阳的关系，知道光年是长度单位。",
+    "mastery_criteria": [
+      "能描述地球或天体的基本特征和变化",
+      "能用模型或观测记录解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "地球在太阳系中属于哪一类天体？",
+      "answer": "行星"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.DQ.03",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j014",
+    "name": "人类对宇宙的探索",
+    "domain": "地球与宇宙科学",
+    "grade": 7,
+    "semester": "上",
+    "chapter": "七年级上册 第3章 广袤浩瀚的宇宙",
+    "type": "conceptual",
+    "description": "了解人类认识宇宙的历程（从地心说到日心说、望远镜的使用）和我国的航天探测成就。",
+    "mastery_criteria": [
+      "能描述地球或天体的基本特征和变化",
+      "能用模型或观测记录解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "最早用天文望远镜系统观测天空，并发现木星有卫星的科学家是？",
+      "answer": "伽利略"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.DQ.03",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j015",
+    "name": "机械运动",
+    "domain": "物质科学",
+    "grade": 7,
+    "semester": "上",
+    "chapter": "七年级上册 第4章 多种多样的运动",
+    "type": "reasoning",
+    "description": "知道机械运动，会选参照物描述物体的运动与静止，知道速度的意义并会做简单计算。",
+    "mastery_criteria": [
+      "能说出物体或现象的主要特征",
+      "能用观察或实验的结果解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "坐在行驶的列车里的乘客，以哪个物体为参照物时，他是静止的？",
+      "answer": "他坐的车厢"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.WZ.01",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j016",
+    "name": "地球的转动",
+    "domain": "物质科学",
+    "grade": 7,
+    "semester": "上",
+    "chapter": "七年级上册 第4章 多种多样的运动",
+    "type": "conceptual",
+    "description": "知道地球自转和公转的方向，会解释昼夜交替、太阳直射点移动和四季的成因。",
+    "mastery_criteria": [
+      "能说出物体或现象的主要特征",
+      "能用观察或实验的结果解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "地球自转的方向是？",
+      "answer": "自西向东"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.DQ.01",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j017",
+    "name": "日地月的相对运动",
+    "domain": "物质科学",
+    "grade": 7,
+    "semester": "上",
+    "chapter": "七年级上册 第4章 多种多样的运动",
+    "type": "reasoning",
+    "description": "知道月球是地球的卫星，知道月相变化的周期，会解释日食和月食的成因。",
+    "mastery_criteria": [
+      "能说出物体或现象的主要特征",
+      "能用观察或实验的结果解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "月球属于哪一类天体？",
+      "answer": "卫星"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.DQ.02",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j018",
+    "name": "板块构造学说",
+    "domain": "物质科学",
+    "grade": 7,
+    "semester": "上",
+    "chapter": "七年级上册 第4章 多种多样的运动",
+    "type": "conceptual",
+    "description": "知道大陆漂移和板块构造学说，知道板块的张裂和碰撞会塑造地表。",
+    "mastery_criteria": [
+      "能说出物体或现象的主要特征",
+      "能用观察或实验的结果解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "魏格纳提出的学说是？",
+      "answer": "大陆漂移说"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.DQ.04",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j019",
+    "name": "火山和地震",
+    "domain": "物质科学",
+    "grade": 7,
+    "semester": "上",
+    "chapter": "七年级上册 第4章 多种多样的运动",
+    "type": "application",
+    "description": "知道火山喷发和地震的成因及其与板块交界的关系，知道地震时的基本避险做法。",
+    "mastery_criteria": [
+      "能说出物体或现象的主要特征",
+      "能用观察或实验的结果解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "火山喷发时，从火山口喷出的高温熔融物质主要来自地下的什么？",
+      "answer": "岩浆"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.DQ.04",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      },
+      {
+        "id": "css-2022:4.DQ.05",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j020",
+    "name": "认识技术与工程",
+    "domain": "技术与工程",
+    "grade": 7,
+    "semester": "上",
+    "chapter": "七年级上册 第5章 探索技术与工程的世界",
+    "type": "conceptual",
+    "description": "知道技术的核心是发明、工程的核心是建造，了解科学、技术与工程相互影响。",
+    "mastery_criteria": [
+      "能说出工具、结构或作品要解决的问题",
+      "能按设计、制作、测试、改进的顺序完成任务"
+    ],
+    "diagnostic_question": {
+      "question": "下列活动中，最能体现「工程」的是？",
+      "answer": "建造一座跨海大桥"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.JG.01",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j021",
+    "name": "像工程师那样实践",
+    "domain": "技术与工程",
+    "grade": 7,
+    "semester": "上",
+    "chapter": "七年级上册 第5章 探索技术与工程的世界",
+    "type": "modeling",
+    "description": "知道工程实践的基本过程（明确问题、设计、制作、检验、改进），会定义限制条件和验收标准。",
+    "mastery_criteria": [
+      "能说出工具、结构或作品要解决的问题",
+      "能按设计、制作、测试、改进的顺序完成任务"
+    ],
+    "diagnostic_question": {
+      "question": "工程师解决一个工程问题时，通常最先要做的是？",
+      "answer": "明确要解决的问题，分析限制条件，提出验收标准"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.JG.02",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
     "id": "cnd_j001",
     "name": "把初中安排写成可执行计划",
     "domain": "生命安全与健康教育",

@@ -5,6 +5,9 @@
 不改数学、英语、物理、科学的知识点、先修、题目和课标。先修边只对科学边做传递约简。
 
 用法：python3 scripts/sci_build.py
+
+注意（2026-12-09）：现行 data/ 里的小学科学在本脚本生成后又有人工修订，直接重跑会改动数据；
+且本脚本按 cns_ 前缀整体剥离，会连初中科学（cns_j）一起删掉。初中科学由 sci_j_build.py 增量写入，不要重跑本脚本。
 """
 from __future__ import annotations
 

@@ -208,7 +208,7 @@ def choice_text_value(text):
     return V.parse_numeric_answer(t) if V.NUM_RE.match(t) else None
 
 
-# 物理选项常写成「数值 + 单位」（如 20 m/s、2.7 g/cm³）。只对 cnp_ 题拆出数值比较，单位必须是下面这些之一；
+# 物理选项常写成「数值 + 单位」（如 20 m/s、2.7 g/cm³）。只对 cnp_ 与 cns_j（初中科学，含自物理导入的题）题拆出数值比较，单位必须是下面这些之一；
 # 判断双解时数值相同且单位也相同才算重复（2.7 g/cm³ 与 2.7 kg/m³ 是不同选项）。
 PHY_UNITS = ("J/(kg·℃)", "kg/m³", "g/cm³", "kW·h", "m/s", "km/h", "N/kg", "J/kg", "kPa", "kW", "kJ", "kV", "kΩ",
              "mV", "mA", "mL", "mg", "mm", "cm³", "dm³", "m³", "cm²", "m²", "cm", "km", "μm", "nm", "min", "Hz", "dB",
@@ -245,7 +245,7 @@ def compare_phy_choice(q, res):
 
 
 def compare_choice(q, res):
-    if str(q.get("id", "")).startswith("cnp_"):
+    if str(q.get("id", "")).startswith(("cnp_", "cns_j")):  # 初中科学含自物理导入的「数值 + 单位」选项
         out = compare_phy_choice(q, res)
         if out is not None:
             return out

@@ -29352,6 +29352,282 @@
     "reason": "评估改进塔台模型要先测试过。"
   },
   {
+    "topicId": "cns_j002",
+    "prerequisiteId": "cns_j001",
+    "strength": "soft",
+    "reason": "先认识科学是怎样研究自然的，再学习科学研究中最基本的测量。"
+  },
+  {
+    "topicId": "cns_j002",
+    "prerequisiteId": "cns_p048",
+    "strength": "hard",
+    "reason": "小学已会用尺子测量并读数、写出单位，这是学习刻度尺的分度值、估读和量筒读数的基础。"
+  },
+  {
+    "topicId": "cns_j003",
+    "prerequisiteId": "cns_j002",
+    "strength": "soft",
+    "reason": "长度、体积的测量先学，再学温度的测量，都是读数与记录的基本训练。"
+  },
+  {
+    "topicId": "cns_j003",
+    "prerequisiteId": "cns_p062",
+    "strength": "hard",
+    "reason": "小学已认识气温计的结构和刻度并会读数，这是学习温度计的原理与规范使用的基础。"
+  },
+  {
+    "topicId": "cns_j004",
+    "prerequisiteId": "cns_j002",
+    "strength": "hard",
+    "reason": "探究要靠测量取得数据，先要会测长度和体积。"
+  },
+  {
+    "topicId": "cns_j004",
+    "prerequisiteId": "cns_j003",
+    "strength": "soft",
+    "reason": "探究中常需要测量温度的变化，先学会温度的测量。"
+  },
+  {
+    "topicId": "cns_j004",
+    "prerequisiteId": "cns_p163",
+    "strength": "soft",
+    "reason": "小学已做过比较种子发芽条件的对比实验，对控制变量有初步经验。"
+  },
+  {
+    "topicId": "cns_j005",
+    "prerequisiteId": "cns_j004",
+    "strength": "soft",
+    "reason": "观察工具的使用属于科学方法，先学探究，再学用显微镜观察细胞。"
+  },
+  {
+    "topicId": "cns_j005",
+    "prerequisiteId": "cns_p140",
+    "strength": "hard",
+    "reason": "小学已认识光学显微镜的结构并学过规范使用，这是学习放大倍数和装片观察的基础。"
+  },
+  {
+    "topicId": "cns_j006",
+    "prerequisiteId": "cns_j005",
+    "strength": "hard",
+    "reason": "细胞很小，要靠显微镜观察，才能认识它的结构。"
+  },
+  {
+    "topicId": "cns_j006",
+    "prerequisiteId": "cns_p141",
+    "strength": "hard",
+    "reason": "小学已用显微镜观察过洋葱表皮等细胞，知道生物体由细胞构成，这是学习细胞结构与功能的基础。"
+  },
+  {
+    "topicId": "cns_j007",
+    "prerequisiteId": "cns_j006",
+    "strength": "soft",
+    "reason": "植物体由细胞构成，先认识细胞，再认识各类植物的结构特点。"
+  },
+  {
+    "topicId": "cns_j007",
+    "prerequisiteId": "cns_p211",
+    "strength": "hard",
+    "reason": "小学已会按特征给植物分类、知道植物有开花与不开花之分，这是学习植物类群的基础。"
+  },
+  {
+    "topicId": "cns_j008",
+    "prerequisiteId": "cns_j006",
+    "strength": "soft",
+    "reason": "动物体由细胞构成，先认识细胞，再认识各类动物的结构特点。"
+  },
+  {
+    "topicId": "cns_j008",
+    "prerequisiteId": "cns_p212",
+    "strength": "hard",
+    "reason": "小学已会按有无脊椎等特征给动物分类，这是学习无脊椎动物的基础。"
+  },
+  {
+    "topicId": "cns_j009",
+    "prerequisiteId": "cns_j008",
+    "strength": "soft",
+    "reason": "先认识没有脊柱的无脊椎动物，再认识有脊柱的脊椎动物，对比起来更清楚。"
+  },
+  {
+    "topicId": "cns_j009",
+    "prerequisiteId": "cns_p212",
+    "strength": "hard",
+    "reason": "小学已会按有无脊椎等特征给动物分类，这是学习脊椎动物各类群的基础。"
+  },
+  {
+    "topicId": "cns_j010",
+    "prerequisiteId": "cns_j007",
+    "strength": "hard",
+    "reason": "给生物分类要依据具体类群的特征，先认识各类植物的特点。"
+  },
+  {
+    "topicId": "cns_j010",
+    "prerequisiteId": "cns_j008",
+    "strength": "hard",
+    "reason": "给生物分类要依据具体类群的特征，先认识无脊椎动物的特点。"
+  },
+  {
+    "topicId": "cns_j010",
+    "prerequisiteId": "cns_j009",
+    "strength": "hard",
+    "reason": "给生物分类要依据具体类群的特征，先认识脊椎动物的特点。"
+  },
+  {
+    "topicId": "cns_j011",
+    "prerequisiteId": "cns_j010",
+    "strength": "hard",
+    "reason": "理解物种多样性要先知道生物如何按特征分类、分成哪些类群。"
+  },
+  {
+    "topicId": "cns_j011",
+    "prerequisiteId": "cns_p254",
+    "strength": "soft",
+    "reason": "小学已知道要保护多种多样的生物、防止物种灭绝，这是理解生物多样性及其保护的基础。"
+  },
+  {
+    "topicId": "cns_j012",
+    "prerequisiteId": "cns_p093",
+    "strength": "hard",
+    "reason": "小学已知道地球是一个球体，这是进一步认识地球的形状、大小和经纬度的基础。"
+  },
+  {
+    "topicId": "cns_j013",
+    "prerequisiteId": "cns_j012",
+    "strength": "hard",
+    "reason": "认识太阳系，先要知道地球是太阳系中的一颗行星以及它的形状和大小。"
+  },
+  {
+    "topicId": "cns_j013",
+    "prerequisiteId": "cns_p215",
+    "strength": "hard",
+    "reason": "小学已认识太阳系大家庭，这是学习太阳系组成与结构的基础。"
+  },
+  {
+    "topicId": "cns_j013",
+    "prerequisiteId": "cns_p255",
+    "strength": "hard",
+    "reason": "小学已认识八颗行星，这是学习太阳系结构和行星顺序的基础。"
+  },
+  {
+    "topicId": "cns_j014",
+    "prerequisiteId": "cns_j013",
+    "strength": "hard",
+    "reason": "探索宇宙要先知道太阳系的组成与结构，才知道探测的对象和目标。"
+  },
+  {
+    "topicId": "cns_j014",
+    "prerequisiteId": "cns_p257",
+    "strength": "hard",
+    "reason": "小学已学过探索宇宙的方式和成果，这是进一步了解人类认识宇宙历程的基础。"
+  },
+  {
+    "topicId": "cns_j015",
+    "prerequisiteId": "cns_j002",
+    "strength": "hard",
+    "reason": "速度是路程与时间的比，要先会测量长度（路程）。"
+  },
+  {
+    "topicId": "cns_j015",
+    "prerequisiteId": "cns_p076",
+    "strength": "hard",
+    "reason": "小学已会用方向和距离描述物体的位置，这是用参照物描述运动的基础。"
+  },
+  {
+    "topicId": "cns_j015",
+    "prerequisiteId": "cns_p262",
+    "strength": "hard",
+    "reason": "小学已会用相同时间比较运动的快慢，这是学习速度的基础。"
+  },
+  {
+    "topicId": "cns_j016",
+    "prerequisiteId": "cns_j012",
+    "strength": "hard",
+    "reason": "地球绕地轴自转、绕太阳公转，要先认识地球的形状、经线和纬线。"
+  },
+  {
+    "topicId": "cns_j016",
+    "prerequisiteId": "cns_j015",
+    "strength": "soft",
+    "reason": "地球的转动也是机械运动，先学会用参照物描述运动。"
+  },
+  {
+    "topicId": "cns_j016",
+    "prerequisiteId": "cns_p198",
+    "strength": "hard",
+    "reason": "小学已用地球自转解释昼夜交替，这是学习地球自转的基础。"
+  },
+  {
+    "topicId": "cns_j016",
+    "prerequisiteId": "cns_p201",
+    "strength": "hard",
+    "reason": "小学已学过地球的公转，这是学习公转和四季成因的基础。"
+  },
+  {
+    "topicId": "cns_j017",
+    "prerequisiteId": "cns_j016",
+    "strength": "hard",
+    "reason": "日地月的相对运动建立在地球自转和公转的基础上。"
+  },
+  {
+    "topicId": "cns_j017",
+    "prerequisiteId": "cns_p216",
+    "strength": "hard",
+    "reason": "小学已学过日食，这是进一步解释日食、月食成因的基础。"
+  },
+  {
+    "topicId": "cns_j018",
+    "prerequisiteId": "cns_j012",
+    "strength": "soft",
+    "reason": "板块是地球表层的分块，先认识地球的形状和大小。"
+  },
+  {
+    "topicId": "cns_j018",
+    "prerequisiteId": "cns_p156",
+    "strength": "soft",
+    "reason": "小学已认识平原、高原、山地等地球表面的地形，这是理解板块运动塑造地表的基础。"
+  },
+  {
+    "topicId": "cns_j019",
+    "prerequisiteId": "cns_j018",
+    "strength": "hard",
+    "reason": "火山和地震多集中在板块交界地带，先理解板块的运动。"
+  },
+  {
+    "topicId": "cns_j019",
+    "prerequisiteId": "cns_p157",
+    "strength": "hard",
+    "reason": "小学已知道火山喷发由地球内部的力量造成并会改变地表，这是学习火山成因的基础。"
+  },
+  {
+    "topicId": "cns_j019",
+    "prerequisiteId": "cns_p158",
+    "strength": "hard",
+    "reason": "小学已知道地震会改变地表并学过避险方法，这是学习地震成因和防灾的基础。"
+  },
+  {
+    "topicId": "cns_j020",
+    "prerequisiteId": "cns_p149",
+    "strength": "hard",
+    "reason": "小学已学过社会发展与工具和技术的关系，这是认识技术与工程的基础。"
+  },
+  {
+    "topicId": "cns_j020",
+    "prerequisiteId": "cns_p207",
+    "strength": "hard",
+    "reason": "小学已初步认识工程，这是进一步认识技术与工程特点的基础。"
+  },
+  {
+    "topicId": "cns_j021",
+    "prerequisiteId": "cns_j020",
+    "strength": "hard",
+    "reason": "像工程师那样实践，先要认识技术与工程是什么。"
+  },
+  {
+    "topicId": "cns_j021",
+    "prerequisiteId": "cns_p252",
+    "strength": "hard",
+    "reason": "小学已学过评估并改进塔台模型，这是学习检验与迭代改进的基础。"
+  },
+  {
     "topicId": "cne_j062",
     "prerequisiteId": "cne_j010",
     "strength": "soft",
