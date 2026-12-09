@@ -4087,7 +4087,12 @@
     "verify": "Fraction(1,8)",
     "id": "cnm_p079_q3",
     "topicId": "cnm_p079",
-    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"12 20 200 128\"><rect x=\"28\" y=\"36\" width=\"168\" height=\"96\" fill=\"currentColor\" fill-opacity=\"0.04\" stroke=\"none\"/><rect x=\"28\" y=\"36\" width=\"168\" height=\"96\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"28\" y=\"36\" width=\"21\" height=\"96\" fill=\"currentColor\" fill-opacity=\"0.28\" stroke=\"none\"/><line x1=\"49\" y1=\"36\" x2=\"49\" y2=\"132\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"70\" y1=\"36\" x2=\"70\" y2=\"132\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"91\" y1=\"36\" x2=\"91\" y2=\"132\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"112\" y1=\"36\" x2=\"112\" y2=\"132\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"133\" y1=\"36\" x2=\"133\" y2=\"132\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"154\" y1=\"36\" x2=\"154\" y2=\"132\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"175\" y1=\"36\" x2=\"175\" y2=\"132\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><rect x=\"28\" y=\"36\" width=\"168\" height=\"96\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>"
+    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"12 20 200 128\"><rect x=\"28\" y=\"36\" width=\"168\" height=\"96\" fill=\"currentColor\" fill-opacity=\"0.04\" stroke=\"none\"/><rect x=\"28\" y=\"36\" width=\"168\" height=\"96\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"28\" y=\"36\" width=\"21\" height=\"96\" fill=\"currentColor\" fill-opacity=\"0.28\" stroke=\"none\"/><line x1=\"49\" y1=\"36\" x2=\"49\" y2=\"132\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"70\" y1=\"36\" x2=\"70\" y2=\"132\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"91\" y1=\"36\" x2=\"91\" y2=\"132\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"112\" y1=\"36\" x2=\"112\" y2=\"132\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"133\" y1=\"36\" x2=\"133\" y2=\"132\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"154\" y1=\"36\" x2=\"154\" y2=\"132\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"175\" y1=\"36\" x2=\"175\" y2=\"132\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><rect x=\"28\" y=\"36\" width=\"168\" height=\"96\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "accept": [
+      "8分之1",
+      "8分之一",
+      "八分之一"
+    ]
   },
   {
     "difficulty": "challenge",
@@ -4128,7 +4133,12 @@
     "explanation": "分母不变，2/8＋3/8＝5/8。",
     "verify": "Fraction(2,8)+Fraction(3,8)",
     "id": "cnm_p080_q3",
-    "topicId": "cnm_p080"
+    "topicId": "cnm_p080",
+    "accept": [
+      "8分之5",
+      "8分之五",
+      "八分之五"
+    ]
   },
   {
     "difficulty": "challenge",
@@ -12505,7 +12515,7 @@
     "verify": "3+4",
     "id": "cnm_p238_q3",
     "topicId": "cnm_p238",
-    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"20 20 200 172\"><line x1=\"36\" y1=\"36\" x2=\"204\" y2=\"36\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><line x1=\"36\" y1=\"64\" x2=\"204\" y2=\"64\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><line x1=\"36\" y1=\"92\" x2=\"204\" y2=\"92\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><line x1=\"36\" y1=\"120\" x2=\"204\" y2=\"120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><line x1=\"36\" y1=\"148\" x2=\"204\" y2=\"148\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><line x1=\"36\" y1=\"176\" x2=\"204\" y2=\"176\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><line x1=\"36\" y1=\"36\" x2=\"36\" y2=\"176\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><line x1=\"64\" y1=\"36\" x2=\"64\" y2=\"176\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><line x1=\"92\" y1=\"36\" x2=\"92\" y2=\"176\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><line x1=\"120\" y1=\"36\" x2=\"120\" y2=\"176\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><line x1=\"148\" y1=\"36\" x2=\"148\" y2=\"176\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><line x1=\"176\" y1=\"36\" x2=\"176\" y2=\"176\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><line x1=\"204\" y1=\"36\" x2=\"204\" y2=\"176\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><circle cx=\"64\" cy=\"148\" r=\"4.2\" fill=\"currentColor\"/><text x=\"64\" y=\"164\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"12\" text-anchor=\"middle\">(3, 2)</text><line x1=\"64\" y1=\"148\" x2=\"176\" y2=\"148\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"120\" y=\"140\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"13\" text-anchor=\"middle\">4 格</text><line x1=\"176\" y1=\"148\" x2=\"176\" y2=\"64\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"176\" y=\"98\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"13\" text-anchor=\"middle\">3 格</text></svg>"
+    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"20 20 200 180\"><line x1=\"36\" y1=\"36\" x2=\"204\" y2=\"36\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><line x1=\"36\" y1=\"64\" x2=\"204\" y2=\"64\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><line x1=\"36\" y1=\"92\" x2=\"204\" y2=\"92\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><line x1=\"36\" y1=\"120\" x2=\"204\" y2=\"120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><line x1=\"36\" y1=\"148\" x2=\"204\" y2=\"148\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><line x1=\"36\" y1=\"176\" x2=\"204\" y2=\"176\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><line x1=\"36\" y1=\"36\" x2=\"36\" y2=\"176\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><line x1=\"64\" y1=\"36\" x2=\"64\" y2=\"176\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><line x1=\"92\" y1=\"36\" x2=\"92\" y2=\"176\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><line x1=\"120\" y1=\"36\" x2=\"120\" y2=\"176\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><line x1=\"148\" y1=\"36\" x2=\"148\" y2=\"176\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><line x1=\"176\" y1=\"36\" x2=\"176\" y2=\"176\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><line x1=\"204\" y1=\"36\" x2=\"204\" y2=\"176\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><circle cx=\"92\" cy=\"148\" r=\"4.2\" fill=\"currentColor\"/><text x=\"92\" y=\"164\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"12\" text-anchor=\"middle\">(3, 2)</text><line x1=\"92\" y1=\"148\" x2=\"204\" y2=\"148\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"148\" y=\"140\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"13\" text-anchor=\"middle\">4 格</text><line x1=\"204\" y1=\"148\" x2=\"204\" y2=\"64\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"204\" y=\"98\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"13\" text-anchor=\"middle\">3 格</text><text x=\"36\" y=\"190\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-size=\"10\" text-anchor=\"middle\">1</text><text x=\"64\" y=\"190\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-size=\"10\" text-anchor=\"middle\">2</text><text x=\"92\" y=\"190\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-size=\"10\" text-anchor=\"middle\">3</text><text x=\"120\" y=\"190\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-size=\"10\" text-anchor=\"middle\">4</text><text x=\"148\" y=\"190\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-size=\"10\" text-anchor=\"middle\">5</text><text x=\"176\" y=\"190\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-size=\"10\" text-anchor=\"middle\">6</text><text x=\"204\" y=\"190\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-size=\"10\" text-anchor=\"middle\">7</text><text x=\"27\" y=\"179\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-size=\"10\" text-anchor=\"middle\">1</text><text x=\"27\" y=\"151\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-size=\"10\" text-anchor=\"middle\">2</text><text x=\"27\" y=\"123\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-size=\"10\" text-anchor=\"middle\">3</text><text x=\"27\" y=\"95\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-size=\"10\" text-anchor=\"middle\">4</text><text x=\"27\" y=\"67\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-size=\"10\" text-anchor=\"middle\">5</text><text x=\"27\" y=\"39\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-size=\"10\" text-anchor=\"middle\">6</text></svg>"
   },
   {
     "difficulty": "challenge",
@@ -16117,7 +16127,7 @@
     "topicId": "cnm_051",
     "difficulty": "basic",
     "type": "numeric",
-    "prompt": "正方体展开图有几种常见形状？每种展开图共有几个正方形？（依次作答，用逗号隔开）",
+    "prompt": "正方体的平面展开图（经旋转、翻转后能重合的算同一种）共有几种？每种展开图由几个正方形组成？（依次作答，用逗号隔开）",
     "answer": "11，6",
     "explanation": "正方体的展开图共有 11 种（1-4-1 型 6 种、2-3-1 型 3 种、2-2-2 型 1 种、3-3 型 1 种），每种都由 6 个相同的正方形组成。",
     "verify": "[6+3+1+1, 1*6]",
@@ -31607,7 +31617,7 @@
     "type": "numeric",
     "prompt": "用 36 m 篱笆围成一个矩形养殖场，并用篱笆在中间平行于矩形的宽隔开成两个小矩形（篱笆总长含隔墙）。求养殖场的最大面积（单位：m^2）。",
     "answer": "54",
-    "explanation": "长为 (36-3x)/2，S=x(36-3x)/2=-1.5(x-6)^2+54，x=6 时最大为 54。",
+    "explanation": "设矩形的宽为 x m。篱笆包含 3 段宽（两端各一段，加中间的隔墙）和 2 段长，所以长为 (36-3x)/2 m（0<x<12）。S=x(36-3x)/2=-1.5(x-6)^2+54，x=6 时面积最大，为 54 m^2。",
     "verify": "max([w*(36-3*w)/2 for w in range(1,12)])"
   },
   {
@@ -39754,7 +39764,7 @@
     "topicId": "cnm_h076",
     "difficulty": "basic",
     "type": "numeric",
-    "prompt": "ω=2 时，最小正周期除以 π 是多少？",
+    "prompt": "函数 y=sin(ωx+φ)（ω>0）中，ω=2 时，最小正周期除以 π 是多少？",
     "answer": "1",
     "explanation": "T=2π/ω=π，除以 π 得 1。",
     "verify": "1"
@@ -135132,7 +135142,7 @@
     "topicId": "cnp_017",
     "difficulty": "standard",
     "type": "choice",
-    "prompt": "在像的位置放一块光屏，光屏上能看到像吗？",
+    "prompt": "平面镜成像时，在像的位置放一块光屏，光屏上能看到像吗？",
     "choices": [
       {
         "key": "A",
@@ -136292,7 +136302,7 @@
     "topicId": "cnp_028",
     "difficulty": "standard",
     "type": "choice",
-    "prompt": "一个金属块质量 158 g、体积 20 cm³，查表可知它可能是什么？",
+    "prompt": "一个实心金属块质量 158 g、体积 20 cm³，查表可知它可能是什么？",
     "choices": [
       {
         "key": "A",
@@ -136312,7 +136322,7 @@
       }
     ],
     "answer": "C",
-    "explanation": "ρ = 158 ÷ 20 = 7.9 g/cm³，与铁的密度相同。",
+    "explanation": "实心金属块 ρ = 158 ÷ 20 = 7.9 g/cm³，与铁的密度相同。",
     "verify": "\"铁（7.9 g/cm³）\""
   },
   {
@@ -145023,11 +145033,11 @@
       },
       {
         "key": "D",
-        "text": "匀速下降的降落伞中的人"
+        "text": "匀速下降的电梯中的人"
       }
     ],
     "answer": "A",
-    "explanation": "石块只受重力，加速度为 g 向下，完全失重。匀速运动的物体加速度为零，既不超重也不失重；秋千最低点向心加速度向上，是超重。",
+    "explanation": "石块只受重力，加速度为 g 向下，完全失重。匀速上升的升降机、匀速下降的电梯中的物体加速度为零，既不超重也不失重；秋千最低点向心加速度向上，是超重。",
     "verify": "\"在空中做斜抛运动的石块\""
   },
   {
@@ -185558,11 +185568,11 @@
     "topicId": "cnc_p246",
     "difficulty": "basic",
     "type": "choice",
-    "prompt": "后来人们为什么改戴圆帽子？",
+    "prompt": "读《方帽子店》：后来人们为什么不再戴方帽子，都去新帽子店买帽子？",
     "choices": [
       {
         "key": "A",
-        "text": "圆的戴着更舒服，也更好看"
+        "text": "新帽子戴着更舒服，样式也更多"
       },
       {
         "key": "B",
@@ -185578,8 +185588,8 @@
       }
     ],
     "answer": "A",
-    "explanation": "有人做出了圆帽子，大家觉得比方的合适，就换了。",
-    "verify": "\"圆的戴着更舒服，也更好看\""
+    "explanation": "孩子们做的圆帽子像碗一样扣在头上，很舒服；新帽子店又卖各式各样舒服的好帽子，顾客最后都进了新帽子店。",
+    "verify": "\"新帽子戴着更舒服，样式也更多\""
   },
   {
     "id": "cnc_p246_q3",
@@ -188414,7 +188424,7 @@
     "topicId": "cnc_p271",
     "difficulty": "standard",
     "type": "choice",
-    "prompt": "作者从这件事里明白了什么？",
+    "prompt": "读《陀螺》：作者看到那只其貌不扬的小陀螺打败了大陀螺，从这件事里明白了什么？",
     "choices": [
       {
         "key": "A",
@@ -188434,7 +188444,7 @@
       }
     ],
     "answer": "D",
-    "explanation": "丑小鸭似的木头块，也能带来胜利。不能只看外表下结论。",
+    "explanation": "木工随便旋出的小木头块，却打败了大陀螺。文末写道'人不可貌相，海水不可斗量'，说明不能只看外表下结论。",
     "verify": "\"人不可貌相，海水不可斗量\""
   },
   {
@@ -248814,7 +248824,7 @@
     "topicId": "cnh_j064",
     "difficulty": "standard",
     "type": "choice",
-    "prompt": "1949年4月23日人民解放军占领？",
+    "prompt": "1949年4月23日，人民解放军占领了哪座城市？",
     "choices": [
       {
         "key": "A",
@@ -248834,7 +248844,7 @@
       }
     ],
     "answer": "D",
-    "explanation": "南京解放，国民党政权垮台。",
+    "explanation": "1949年4月23日，人民解放军占领国民党统治中心南京，宣告国民党在大陆统治的覆灭。（北平于1月和平解放，沈阳于1948年11月解放，徐州于1948年12月解放。）",
     "verify": "\"南京\""
   },
   {
@@ -283793,7 +283803,7 @@
     "topicId": "cnc_j073",
     "difficulty": "basic",
     "type": "choice",
-    "prompt": "本单元写作专题的题目是什么？",
+    "prompt": "统编版八年级上册第三单元（山川美景）的写作专题题目是什么？",
     "choices": [
       {
         "key": "A",
@@ -283813,7 +283823,7 @@
       }
     ],
     "answer": "C",
-    "explanation": "第三单元读的是山水诗文，写作专题就是学习描写景物。",
+    "explanation": "八年级上册第三单元读的是山水诗文，写作专题就是学习描写景物。",
     "verify": "\"学习描写景物\""
   },
   {
