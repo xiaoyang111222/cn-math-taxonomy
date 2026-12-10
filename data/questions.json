@@ -339184,6 +339184,2416 @@
     "verify": "200*0.15"
   },
   {
+    "id": "cns_j122_q1",
+    "topicId": "cns_j122",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "目前被广泛接受的宇宙起源学说是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "地心说"
+      },
+      {
+        "key": "B",
+        "text": "日心说"
+      },
+      {
+        "key": "C",
+        "text": "宇宙从来没有变化的静止说"
+      },
+      {
+        "key": "D",
+        "text": "大爆炸宇宙论"
+      }
+    ],
+    "answer": "D",
+    "explanation": "大爆炸宇宙论认为，宇宙是由一个极高温、极高密度的状态膨胀演化而来的。地心说和日心说讨论的是天体的运动，不是宇宙的起源。",
+    "verify": "\"大爆炸宇宙论\""
+  },
+  {
+    "id": "cns_j122_q2",
+    "topicId": "cns_j122",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "天文观测发现，大多数河外星系的光谱都出现红移，这说明？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "星系在远离我们，宇宙在膨胀"
+      },
+      {
+        "key": "B",
+        "text": "星系在靠近我们"
+      },
+      {
+        "key": "C",
+        "text": "宇宙在收缩"
+      },
+      {
+        "key": "D",
+        "text": "星系静止不动"
+      }
+    ],
+    "answer": "A",
+    "explanation": "光谱红移表示光源在远离观测者。大多数星系的谱线红移，说明它们都在远离我们，也就是宇宙在膨胀。",
+    "verify": "\"星系在远离我们，宇宙在膨胀\""
+  },
+  {
+    "id": "cns_j122_q3",
+    "topicId": "cns_j122",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "按照大爆炸宇宙论，下列说法正确的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "宇宙诞生以来大小从未改变"
+      },
+      {
+        "key": "B",
+        "text": "宇宙是由一个极高温、极高密度的状态膨胀演化而来的"
+      },
+      {
+        "key": "C",
+        "text": "宇宙诞生时已经有恒星和星系"
+      },
+      {
+        "key": "D",
+        "text": "宇宙是从地球向外膨胀形成的"
+      }
+    ],
+    "answer": "B",
+    "explanation": "大爆炸宇宙论认为宇宙起初极热、极密，之后不断膨胀并冷却，才逐渐形成了恒星和星系。",
+    "verify": "\"宇宙是由一个极高温、极高密度的状态膨胀演化而来的\""
+  },
+  {
+    "id": "cns_j122_q4",
+    "topicId": "cns_j122",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "用画有许多小点的气球吹大来类比宇宙膨胀，下列理解合理的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "点自身变大，类比星系本身在不断膨胀变大"
+      },
+      {
+        "key": "B",
+        "text": "只有气球中心的点才会看到别的点远离"
+      },
+      {
+        "key": "C",
+        "text": "吹大时，每个点看到其他点都在远离，距离越远的点远离得越快"
+      },
+      {
+        "key": "D",
+        "text": "气球破裂类比宇宙已经结束"
+      }
+    ],
+    "answer": "C",
+    "explanation": "气球表面均匀地被拉伸时，任何一个点看到其他点都在远离，而且距离越远退行越快，这与星系的退行相似；点本身的大小不变，表面上并没有特殊的中心点。",
+    "verify": "\"吹大时，每个点看到其他点都在远离，距离越远的点远离得越快\""
+  },
+  {
+    "id": "cns_j123_q1",
+    "topicId": "cns_j123",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "关于太阳系的形成，目前较普遍接受的观点是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "太阳系由一团星云（星际气体和尘埃）在引力作用下收缩形成"
+      },
+      {
+        "key": "B",
+        "text": "太阳系由一颗恒星爆炸后消失形成"
+      },
+      {
+        "key": "C",
+        "text": "地球最先形成，然后产生了太阳"
+      },
+      {
+        "key": "D",
+        "text": "太阳系一直是现在的样子，没有形成过程"
+      }
+    ],
+    "answer": "A",
+    "explanation": "较普遍接受的星云说认为：一团星云在自身引力作用下收缩并旋转，中心形成原始太阳，周围盘内的物质聚集形成行星等天体。",
+    "verify": "\"太阳系由一团星云（星际气体和尘埃）在引力作用下收缩形成\""
+  },
+  {
+    "id": "cns_j123_q2",
+    "topicId": "cns_j123",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "在太阳系形成过程中，星云收缩后，中心部分形成了？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "地球"
+      },
+      {
+        "key": "B",
+        "text": "原始太阳"
+      },
+      {
+        "key": "C",
+        "text": "月球"
+      },
+      {
+        "key": "D",
+        "text": "彗星"
+      }
+    ],
+    "answer": "B",
+    "explanation": "星云收缩时大部分物质向中心聚集，中心部分形成原始太阳，周围盘状物质再聚集成行星等天体。",
+    "verify": "\"原始太阳\""
+  },
+  {
+    "id": "cns_j123_q3",
+    "topicId": "cns_j123",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "太阳系的八大行星大致在同一平面上，并沿同一方向绕太阳公转，这一特点可以用什么来解释？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "它们是在不同时期从宇宙其他地方捕获来的"
+      },
+      {
+        "key": "B",
+        "text": "它们相互之间没有引力作用"
+      },
+      {
+        "key": "C",
+        "text": "它们都由同一个旋转的星云盘演化而来"
+      },
+      {
+        "key": "D",
+        "text": "它们是太阳爆炸后向各个方向抛出的碎片"
+      }
+    ],
+    "answer": "C",
+    "explanation": "星云说认为行星由同一个旋转的盘状星云聚集形成，所以公转方向一致，轨道也大致在同一平面内。",
+    "verify": "\"它们都由同一个旋转的星云盘演化而来\""
+  },
+  {
+    "id": "cns_j123_q4",
+    "topicId": "cns_j123",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "有同学说：“太阳系是由一团星云收缩形成的，所以星云中的物质最终都集中到了太阳上。”这一说法的问题是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "星云不可能收缩"
+      },
+      {
+        "key": "B",
+        "text": "行星是后来从其他星系飞来的"
+      },
+      {
+        "key": "C",
+        "text": "太阳不是由星云形成的"
+      },
+      {
+        "key": "D",
+        "text": "盘内还有一部分物质聚集形成了行星等天体，并非全部进入太阳"
+      }
+    ],
+    "answer": "D",
+    "explanation": "星云收缩后，绝大部分物质集中在中心形成太阳，但盘内仍有一部分物质聚集成了行星、卫星、小行星等天体，所以不能说全部物质都进入了太阳。",
+    "verify": "\"盘内还有一部分物质聚集形成了行星等天体，并非全部进入太阳\""
+  },
+  {
+    "id": "cns_j124_q1",
+    "topicId": "cns_j124",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "恒星能够长期发光发热，主要是因为其内部发生了？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "核裂变反应"
+      },
+      {
+        "key": "B",
+        "text": "核聚变反应"
+      },
+      {
+        "key": "C",
+        "text": "普通的燃烧反应"
+      },
+      {
+        "key": "D",
+        "text": "水的分解反应"
+      }
+    ],
+    "answer": "B",
+    "explanation": "恒星内部温度和压强极高，轻原子核（主要是氢）发生核聚变，释放出巨大的能量。",
+    "verify": "\"核聚变反应\""
+  },
+  {
+    "id": "cns_j124_q2",
+    "topicId": "cns_j124",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "下列天体中，自身能发光发热的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "地球"
+      },
+      {
+        "key": "B",
+        "text": "月球"
+      },
+      {
+        "key": "C",
+        "text": "太阳"
+      },
+      {
+        "key": "D",
+        "text": "火星"
+      }
+    ],
+    "answer": "C",
+    "explanation": "太阳是恒星，内部的核聚变使它自己发光发热；地球和火星是行星，月球是卫星，它们都不能自己发光，只能反射太阳光。",
+    "verify": "\"太阳\""
+  },
+  {
+    "id": "cns_j124_q3",
+    "topicId": "cns_j124",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "下列关于恒星演化的叙述，正确的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "恒星一旦形成就永远不变"
+      },
+      {
+        "key": "B",
+        "text": "所有恒星最终都变成黑洞"
+      },
+      {
+        "key": "C",
+        "text": "所有恒星的寿命都相同"
+      },
+      {
+        "key": "D",
+        "text": "恒星有诞生、成长和衰亡的过程"
+      }
+    ],
+    "answer": "D",
+    "explanation": "恒星由星云收缩诞生，经历稳定发光阶段后，会因燃料耗尽而走向衰亡，质量越大演化越快、寿命越短。",
+    "verify": "\"恒星有诞生、成长和衰亡的过程\""
+  },
+  {
+    "id": "cns_j124_q4",
+    "topicId": "cns_j124",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "质量不同的恒星，演化的结局不同。下列说法正确的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "质量与太阳相近的恒星，最终演化成白矮星"
+      },
+      {
+        "key": "B",
+        "text": "质量与太阳相近的恒星，最终都会爆炸成黑洞"
+      },
+      {
+        "key": "C",
+        "text": "所有恒星的结局都是中子星"
+      },
+      {
+        "key": "D",
+        "text": "质量特别大的恒星只会安静地冷却成白矮星，不会爆炸"
+      }
+    ],
+    "answer": "A",
+    "explanation": "质量与太阳相近的恒星演化到后期膨胀成红巨星，之后抛出外层物质，核心成为白矮星；质量特别大的恒星会发生超新星爆发，留下中子星或黑洞。",
+    "verify": "\"质量与太阳相近的恒星，最终演化成白矮星\""
+  },
+  {
+    "id": "cns_j125_q1",
+    "topicId": "cns_j125",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "科学家估计，地球大约形成于？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "4.6 亿年前"
+      },
+      {
+        "key": "B",
+        "text": "4.6 万年前"
+      },
+      {
+        "key": "C",
+        "text": "46 亿年前"
+      },
+      {
+        "key": "D",
+        "text": "4600 年前"
+      }
+    ],
+    "answer": "C",
+    "explanation": "根据对地球岩石和陨石的年龄测定，科学家估计地球大约形成于 46 亿年前。",
+    "verify": "\"46 亿年前\""
+  },
+  {
+    "id": "cns_j125_q2",
+    "topicId": "cns_j125",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "在没有被扰动的沉积岩地层中，一般来说？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "上面的地层比下面的地层形成得早"
+      },
+      {
+        "key": "B",
+        "text": "地层的上下位置与形成时间没有关系"
+      },
+      {
+        "key": "C",
+        "text": "最底层一定是最新形成的"
+      },
+      {
+        "key": "D",
+        "text": "下面的地层比上面的地层形成得早"
+      }
+    ],
+    "answer": "D",
+    "explanation": "沉积岩是一层一层堆积形成的，没有被扰动时，先沉积的在下，后沉积的在上，所以下面的地层更老。",
+    "verify": "\"下面的地层比上面的地层形成得早\""
+  },
+  {
+    "id": "cns_j125_q3",
+    "topicId": "cns_j125",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "地质学上把地球的历史划分为不同的地质年代，划分的主要依据是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "地壳运动和生物界的阶段性重大变化"
+      },
+      {
+        "key": "B",
+        "text": "每个时代的天气好坏"
+      },
+      {
+        "key": "C",
+        "text": "各地区的人口数量"
+      },
+      {
+        "key": "D",
+        "text": "太阳黑子活动的周期"
+      }
+    ],
+    "answer": "A",
+    "explanation": "地质年代是根据地壳运动、气候变化以及生物界出现的阶段性重大变化来划分的，岩层中的化石是重要的依据。",
+    "verify": "\"地壳运动和生物界的阶段性重大变化\""
+  },
+  {
+    "id": "cns_j125_q4",
+    "topicId": "cns_j125",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "在甲、乙两个地区的岩层中，发现了同一种早已灭绝的海洋生物化石。对此较合理的推断是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "这两处岩层一定在同一地点形成"
+      },
+      {
+        "key": "B",
+        "text": "这两处岩层形成的年代大致相近"
+      },
+      {
+        "key": "C",
+        "text": "这种生物至今仍在这两个地区生活"
+      },
+      {
+        "key": "D",
+        "text": "化石的种类与岩层形成年代无关"
+      }
+    ],
+    "answer": "B",
+    "explanation": "某一种生物只在某一段时期内存在，所以不同地区含有同一种已灭绝生物化石的岩层，形成年代大致相近，地质学上常用这种方法对比地层；但不能据此认为它们一定形成于同一地点。",
+    "verify": "\"这两处岩层形成的年代大致相近\""
+  },
+  {
+    "id": "cns_j126_q1",
+    "topicId": "cns_j126",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "现代类人猿和人类的共同祖先是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "现在的黑猩猩"
+      },
+      {
+        "key": "B",
+        "text": "森林古猿"
+      },
+      {
+        "key": "C",
+        "text": "现在的长臂猿"
+      },
+      {
+        "key": "D",
+        "text": "恐龙"
+      }
+    ],
+    "answer": "B",
+    "explanation": "人类不是由现代黑猩猩或现代猴子变成的，而是和类人猿有共同的祖先。",
+    "verify": "\"森林古猿\""
+  },
+  {
+    "id": "cns_j126_q2",
+    "topicId": "cns_j126",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "从古猿到人的进化中，最重要的标志是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "使用鳃呼吸"
+      },
+      {
+        "key": "B",
+        "text": "体表长出羽毛"
+      },
+      {
+        "key": "C",
+        "text": "直立行走"
+      },
+      {
+        "key": "D",
+        "text": "回到四足爬行"
+      }
+    ],
+    "answer": "C",
+    "explanation": "直立行走使前肢解放出来，能够使用和制造工具。",
+    "verify": "\"直立行走\""
+  },
+  {
+    "id": "cns_j126_q3",
+    "topicId": "cns_j126",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "古人类在进化过程中逐渐学会？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "用种子进行光合作用"
+      },
+      {
+        "key": "B",
+        "text": "用鳃在陆地呼吸"
+      },
+      {
+        "key": "C",
+        "text": "放弃群体生活"
+      },
+      {
+        "key": "D",
+        "text": "制造工具和使用火"
+      }
+    ],
+    "answer": "D",
+    "explanation": "工具、火和语言的发展，与脑的发展和社会生活有关。",
+    "verify": "\"制造工具和使用火\""
+  },
+  {
+    "id": "cns_j126_q4",
+    "topicId": "cns_j126",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "下列说法符合人类起源证据的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "人类和现代类人猿都起源于森林古猿"
+      },
+      {
+        "key": "B",
+        "text": "人是现代猴子直接生下来的"
+      },
+      {
+        "key": "C",
+        "text": "世界各地的人属于不同的界"
+      },
+      {
+        "key": "D",
+        "text": "人类没有哺乳动物的特征"
+      }
+    ],
+    "answer": "A",
+    "explanation": "人有毛发、胎生、哺乳，属于哺乳动物，并与类人猿亲缘关系最近。",
+    "verify": "\"人类和现代类人猿都起源于森林古猿\""
+  },
+  {
+    "id": "cns_j127_q1",
+    "topicId": "cns_j127",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "DNA 分子的空间结构呈？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "双螺旋"
+      },
+      {
+        "key": "B",
+        "text": "单链直线状"
+      },
+      {
+        "key": "C",
+        "text": "封闭的环形薄膜"
+      },
+      {
+        "key": "D",
+        "text": "多层折叠的片状"
+      }
+    ],
+    "answer": "A",
+    "explanation": "DNA 是由两条链盘旋而成的双螺旋结构，这是沃森和克里克提出的 DNA 分子模型。",
+    "verify": "\"双螺旋\""
+  },
+  {
+    "id": "cns_j127_q2",
+    "topicId": "cns_j127",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "遗传病是由什么引起的疾病？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "病毒感染"
+      },
+      {
+        "key": "B",
+        "text": "遗传物质发生改变"
+      },
+      {
+        "key": "C",
+        "text": "营养不良"
+      },
+      {
+        "key": "D",
+        "text": "细菌感染"
+      }
+    ],
+    "answer": "B",
+    "explanation": "遗传病是由遗传物质（基因或染色体）改变引起的疾病，常见的如色盲、血友病等，不是由病原体感染引起的。",
+    "verify": "\"遗传物质发生改变\""
+  },
+  {
+    "id": "cns_j127_q3",
+    "topicId": "cns_j127",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "DNA 分子中，碱基 A 总是与 T 配对，G 总是与 C 配对。如果一条链上某一段的碱基顺序是 ATGC，则与它配对的另一条链上相应的碱基顺序是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "ATGC"
+      },
+      {
+        "key": "B",
+        "text": "UACG"
+      },
+      {
+        "key": "C",
+        "text": "TACG"
+      },
+      {
+        "key": "D",
+        "text": "CGTA"
+      }
+    ],
+    "answer": "C",
+    "explanation": "按 A 与 T、G 与 C 配对：A 配 T，T 配 A，G 配 C，C 配 G，所以相应的顺序是 TACG。U 是 RNA 中的碱基，DNA 中没有。",
+    "verify": "\"TACG\""
+  },
+  {
+    "id": "cns_j127_q4",
+    "topicId": "cns_j127",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "我国法律禁止近亲结婚，主要原因是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "近亲结婚的后代都会患遗传病"
+      },
+      {
+        "key": "B",
+        "text": "近亲结婚会使后代患传染病"
+      },
+      {
+        "key": "C",
+        "text": "近亲结婚会使基因突变大量增加"
+      },
+      {
+        "key": "D",
+        "text": "近亲结婚使后代患隐性遗传病的机会大大增加"
+      }
+    ],
+    "answer": "D",
+    "explanation": "近亲携带相同隐性致病基因的可能性较大，婚配后代患隐性遗传病的机会明显增加；但并不是后代一定患病，也不是引起新的突变或传染病。",
+    "verify": "\"近亲结婚使后代患隐性遗传病的机会大大增加\""
+  },
+  {
+    "id": "cns_j128_q1",
+    "topicId": "cns_j128",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "克隆羊多莉是通过哪一类技术获得的？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "杂交育种"
+      },
+      {
+        "key": "B",
+        "text": "体细胞核移植"
+      },
+      {
+        "key": "C",
+        "text": "人工授精后胚胎移植"
+      },
+      {
+        "key": "D",
+        "text": "诱变育种"
+      }
+    ],
+    "answer": "B",
+    "explanation": "多莉是把一只羊的体细胞核移入去核的卵细胞中，发育成胚胎后植入另一只羊的子宫而诞生的，这是体细胞核移植的克隆技术。",
+    "verify": "\"体细胞核移植\""
+  },
+  {
+    "id": "cns_j128_q2",
+    "topicId": "cns_j128",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "把抗虫基因转入棉花细胞，培育出抗虫棉，这项技术属于？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "克隆技术"
+      },
+      {
+        "key": "B",
+        "text": "嫁接技术"
+      },
+      {
+        "key": "C",
+        "text": "转基因技术"
+      },
+      {
+        "key": "D",
+        "text": "杂交育种"
+      }
+    ],
+    "answer": "C",
+    "explanation": "把外源基因（抗虫基因）转入棉花细胞并使其表达，使棉花获得抗虫性状，属于转基因技术。",
+    "verify": "\"转基因技术\""
+  },
+  {
+    "id": "cns_j128_q3",
+    "topicId": "cns_j128",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "克隆羊多莉的遗传性状主要像提供细胞核的母羊，说明？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "细胞膜决定所有性状"
+      },
+      {
+        "key": "B",
+        "text": "细胞核控制着生物的发育和遗传"
+      },
+      {
+        "key": "C",
+        "text": "细胞质中没有遗传物质所以与遗传无关"
+      },
+      {
+        "key": "D",
+        "text": "细胞壁里有全部遗传信息"
+      }
+    ],
+    "answer": "B",
+    "explanation": "多莉的性状与供核母羊一致，说明细胞核是遗传控制中心。",
+    "verify": "\"细胞核控制着生物的发育和遗传\""
+  },
+  {
+    "id": "cns_j128_q4",
+    "topicId": "cns_j128",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "关于转基因食品，下列看法较科学的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "应通过科学评估和监管判断其安全性，并如实标注，保障消费者的知情选择"
+      },
+      {
+        "key": "B",
+        "text": "转基因食品一律有害，不能研究"
+      },
+      {
+        "key": "C",
+        "text": "转基因食品绝对安全，无需任何监管"
+      },
+      {
+        "key": "D",
+        "text": "转基因生物的基因全部来自本物种"
+      }
+    ],
+    "answer": "A",
+    "explanation": "对转基因食品既不能一概否定，也不能无条件放任，应依靠科学评估和严格监管判断其安全性，并如实标注，让消费者有知情权和选择权。转基因的特点就是转入了外源基因。",
+    "verify": "\"应通过科学评估和监管判断其安全性，并如实标注，保障消费者的知情选择\""
+  },
+  {
+    "id": "cns_j129_q1",
+    "topicId": "cns_j129",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "影响生物生活的非生物因素包括？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "只有食物链"
+      },
+      {
+        "key": "B",
+        "text": "只有捕食关系"
+      },
+      {
+        "key": "C",
+        "text": "光、温度、水和空气"
+      },
+      {
+        "key": "D",
+        "text": "分类等级"
+      }
+    ],
+    "answer": "C",
+    "explanation": "非生物因素和生物因素合称生态因素。",
+    "verify": "\"光、温度、水和空气\""
+  },
+  {
+    "id": "cns_j129_q2",
+    "topicId": "cns_j129",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "鼠妇适于生活在？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "强光干燥的地方"
+      },
+      {
+        "key": "B",
+        "text": "开水里"
+      },
+      {
+        "key": "C",
+        "text": "没有空气的密封罐"
+      },
+      {
+        "key": "D",
+        "text": "阴暗潮湿的地方"
+      }
+    ],
+    "answer": "D",
+    "explanation": "探究实验中，鼠妇较多集中在阴暗潮湿一侧。",
+    "verify": "\"阴暗潮湿的地方\""
+  },
+  {
+    "id": "cns_j129_q3",
+    "topicId": "cns_j129",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "蚯蚓在土壤中活动，能使土壤更疏松，这说明？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "生物能影响环境"
+      },
+      {
+        "key": "B",
+        "text": "环境对生物没有任何作用"
+      },
+      {
+        "key": "C",
+        "text": "生物不能适应环境"
+      },
+      {
+        "key": "D",
+        "text": "只有非生物因素起作用"
+      }
+    ],
+    "answer": "A",
+    "explanation": "生物既受环境限制，也会改变环境。",
+    "verify": "\"生物能影响环境\""
+  },
+  {
+    "id": "cns_j129_q4",
+    "topicId": "cns_j129",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "沙漠中的骆驼尿液很少、体温可以在一定范围内变化，主要说明？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "生物不需要水"
+      },
+      {
+        "key": "B",
+        "text": "生物能适应环境"
+      },
+      {
+        "key": "C",
+        "text": "环境不会影响生物"
+      },
+      {
+        "key": "D",
+        "text": "骆驼不属于生物"
+      }
+    ],
+    "answer": "B",
+    "explanation": "这些特征有利于在缺水、昼夜温差大的环境中生活。",
+    "verify": "\"生物能适应环境\""
+  },
+  {
+    "id": "cns_j130_q1",
+    "topicId": "cns_j130",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "生活在同一地点的同种生物的全部个体，叫做？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "群落"
+      },
+      {
+        "key": "B",
+        "text": "生态系统"
+      },
+      {
+        "key": "C",
+        "text": "生物圈"
+      },
+      {
+        "key": "D",
+        "text": "种群"
+      }
+    ],
+    "answer": "D",
+    "explanation": "种群是指生活在同一地点的同种生物的全部个体；多个种群构成群落，群落与无机环境构成生态系统。",
+    "verify": "\"种群\""
+  },
+  {
+    "id": "cns_j130_q2",
+    "topicId": "cns_j130",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "下列属于一个种群的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "一片草地上的全部蒲公英"
+      },
+      {
+        "key": "B",
+        "text": "一片草地上的全部植物"
+      },
+      {
+        "key": "C",
+        "text": "一个池塘中的全部鱼"
+      },
+      {
+        "key": "D",
+        "text": "一座山上的全部生物"
+      }
+    ],
+    "answer": "A",
+    "explanation": "种群要求“同种生物”“同一地点”。一片草地上的全部蒲公英是同一种生物；全部植物、全部鱼、全部生物都包含多个物种。",
+    "verify": "\"一片草地上的全部蒲公英\""
+  },
+  {
+    "id": "cns_j130_q3",
+    "topicId": "cns_j130",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "在食物、空间等资源有限的环境中，种群数量不会无限增长，主要是因为？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "个体越多，出生率越高，所以增长没有极限"
+      },
+      {
+        "key": "B",
+        "text": "资源有限，环境所能容纳的数量（环境容纳量）有限"
+      },
+      {
+        "key": "C",
+        "text": "种群内所有个体会同时死亡"
+      },
+      {
+        "key": "D",
+        "text": "非生物因素对种群数量没有影响"
+      }
+    ],
+    "answer": "B",
+    "explanation": "在资源有限的环境中，种群数量增加到一定程度后，食物、空间不足，死亡率升高、出生率下降，数量会稳定在环境容纳量附近。",
+    "verify": "\"资源有限，环境所能容纳的数量（环境容纳量）有限\""
+  },
+  {
+    "id": "cns_j130_q4",
+    "topicId": "cns_j130",
+    "difficulty": "challenge",
+    "type": "numeric",
+    "prompt": "用标志重捕法估算某草地上田鼠的数量：先捕获 50 只，做上标记后放回；一段时间后再捕获 40 只，其中有 5 只带标记。估算值 = 第一次标记数 × 第二次捕获数 ÷ 第二次捕获中的标记数。该草地上田鼠大约有多少只？（只填数值）",
+    "answer": "400",
+    "explanation": "第二次捕获中带标记的比例约等于标记个体占全部个体的比例，所以总数约为 50 × 40 ÷ 5 = 400 只。",
+    "verify": "50*40/5"
+  },
+  {
+    "id": "cns_j131_q1",
+    "topicId": "cns_j131",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "一个池塘中所有的生物构成一个？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "群落"
+      },
+      {
+        "key": "B",
+        "text": "种群"
+      },
+      {
+        "key": "C",
+        "text": "生态系统"
+      },
+      {
+        "key": "D",
+        "text": "生物圈"
+      }
+    ],
+    "answer": "A",
+    "explanation": "群落是一定区域内所有生物种群的集合。池塘中所有生物是群落；加上池塘的水、光等非生物环境，才是生态系统。",
+    "verify": "\"群落\""
+  },
+  {
+    "id": "cns_j131_q2",
+    "topicId": "cns_j131",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "狮子捕食斑马，二者的种间关系是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "竞争"
+      },
+      {
+        "key": "B",
+        "text": "捕食"
+      },
+      {
+        "key": "C",
+        "text": "互利共生"
+      },
+      {
+        "key": "D",
+        "text": "寄生"
+      }
+    ],
+    "answer": "B",
+    "explanation": "一种生物以另一种生物为食，是捕食关系。",
+    "verify": "\"捕食\""
+  },
+  {
+    "id": "cns_j131_q3",
+    "topicId": "cns_j131",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "大豆根部的根瘤菌能固氮，大豆为根瘤菌提供有机物，二者的关系是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "寄生"
+      },
+      {
+        "key": "B",
+        "text": "捕食"
+      },
+      {
+        "key": "C",
+        "text": "互利共生"
+      },
+      {
+        "key": "D",
+        "text": "竞争"
+      }
+    ],
+    "answer": "C",
+    "explanation": "两种生物生活在一起，相互依赖、彼此有利，是互利共生。",
+    "verify": "\"互利共生\""
+  },
+  {
+    "id": "cns_j131_q4",
+    "topicId": "cns_j131",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "森林中，高大乔木、灌木、草本植物和苔藓分层分布，这种现象的意义主要是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "使各种植物互不影响"
+      },
+      {
+        "key": "B",
+        "text": "使所有植物得到相同强度的光照"
+      },
+      {
+        "key": "C",
+        "text": "使森林里没有动物生存"
+      },
+      {
+        "key": "D",
+        "text": "充分利用光等环境资源"
+      }
+    ],
+    "answer": "D",
+    "explanation": "群落的垂直分层使不同高度的植物各自适应不同的光照强度，从而更充分地利用光照等资源。",
+    "verify": "\"充分利用光等环境资源\""
+  },
+  {
+    "id": "cns_j132_q1",
+    "topicId": "cns_j132",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "细菌和真菌在生态系统中主要作为？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "分解者"
+      },
+      {
+        "key": "B",
+        "text": "生产者"
+      },
+      {
+        "key": "C",
+        "text": "消费者中的最高营养级"
+      },
+      {
+        "key": "D",
+        "text": "非生物成分"
+      }
+    ],
+    "answer": "A",
+    "explanation": "分解者把动植物遗体里的有机物分解成无机物，供生产者重新利用。",
+    "verify": "\"分解者\""
+  },
+  {
+    "id": "cns_j132_q2",
+    "topicId": "cns_j132",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "生物圈是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "最小的一个细胞"
+      },
+      {
+        "key": "B",
+        "text": "地球上最大的生态系统"
+      },
+      {
+        "key": "C",
+        "text": "一种组织"
+      },
+      {
+        "key": "D",
+        "text": "一个器官"
+      }
+    ],
+    "answer": "B",
+    "explanation": "森林、草原、海洋、湿地等都是生物圈中的生态系统。",
+    "verify": "\"地球上最大的生态系统\""
+  },
+  {
+    "id": "cns_j132_q3",
+    "topicId": "cns_j132",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "在食物链“草→兔→狐”中，兔属于？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "生产者"
+      },
+      {
+        "key": "B",
+        "text": "分解者"
+      },
+      {
+        "key": "C",
+        "text": "次级消费者"
+      },
+      {
+        "key": "D",
+        "text": "初级消费者"
+      }
+    ],
+    "answer": "D",
+    "explanation": "草是生产者；直接吃草的兔是初级消费者；吃兔的狐是次级消费者。分解者不参与食物链。",
+    "verify": "\"初级消费者\""
+  },
+  {
+    "id": "cns_j132_q4",
+    "topicId": "cns_j132",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "有毒物质进入食物链后，浓度通常最高的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "生产者"
+      },
+      {
+        "key": "B",
+        "text": "空气"
+      },
+      {
+        "key": "C",
+        "text": "营养级最高的生物"
+      },
+      {
+        "key": "D",
+        "text": "分解者一定最低且不受影响"
+      }
+    ],
+    "answer": "C",
+    "explanation": "有毒物质不易分解，会沿着食物链积累。",
+    "verify": "\"营养级最高的生物\""
+  },
+  {
+    "id": "cns_j133_q1",
+    "topicId": "cns_j133",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "生态系统中能量的最终来源是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "土壤中的无机盐"
+      },
+      {
+        "key": "B",
+        "text": "空气中的氧气"
+      },
+      {
+        "key": "C",
+        "text": "太阳能"
+      },
+      {
+        "key": "D",
+        "text": "动物的呼吸作用"
+      }
+    ],
+    "answer": "C",
+    "explanation": "生产者通过光合作用把太阳能转变成有机物中的化学能，所以生态系统能量的最终来源是太阳能。",
+    "verify": "\"太阳能\""
+  },
+  {
+    "id": "cns_j133_q2",
+    "topicId": "cns_j133",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "能量沿食物链在生态系统中传递时，具有的特点是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "循环流动、逐级增加"
+      },
+      {
+        "key": "B",
+        "text": "双向流动、逐级递减"
+      },
+      {
+        "key": "C",
+        "text": "循环流动、数量不变"
+      },
+      {
+        "key": "D",
+        "text": "单向流动、逐级递减"
+      }
+    ],
+    "answer": "D",
+    "explanation": "能量沿食物链从生产者流向各级消费者，不能倒流，也不能循环；每经过一个营养级都有一部分能量损失。",
+    "verify": "\"单向流动、逐级递减\""
+  },
+  {
+    "id": "cns_j133_q3",
+    "topicId": "cns_j133",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "能量沿食物链流动时逐级递减，原因之一是各营养级的生物？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "通过呼吸作用消耗了一部分能量，并以热能形式散失"
+      },
+      {
+        "key": "B",
+        "text": "把能量全部储存起来不再利用"
+      },
+      {
+        "key": "C",
+        "text": "上一营养级的能量会被下一营养级全部吸收"
+      },
+      {
+        "key": "D",
+        "text": "能量会自动变成物质"
+      }
+    ],
+    "answer": "A",
+    "explanation": "每个营养级的生物同化的能量中，有相当一部分通过呼吸作用以热能散失，还有一部分流向分解者，所以流入下一营养级的能量越来越少。",
+    "verify": "\"通过呼吸作用消耗了一部分能量，并以热能形式散失\""
+  },
+  {
+    "id": "cns_j133_q4",
+    "topicId": "cns_j133",
+    "difficulty": "challenge",
+    "type": "numeric",
+    "prompt": "在食物链“草→兔→狐”中，相邻两个营养级之间的能量传递效率都按 10% 计算。若草固定的能量为 10000 kJ，则狐大约获得多少 kJ？（只填数值）",
+    "answer": "100",
+    "explanation": "草到兔：10000 kJ × 10% = 1000 kJ；兔到狐：1000 kJ × 10% = 100 kJ。",
+    "verify": "10000/10/10"
+  },
+  {
+    "id": "cns_j134_q1",
+    "topicId": "cns_j134",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "随意引进外来物种，可能？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "一定使本地生物全部受益"
+      },
+      {
+        "key": "B",
+        "text": "不会繁殖"
+      },
+      {
+        "key": "C",
+        "text": "挤占本地生物的生存空间"
+      },
+      {
+        "key": "D",
+        "text": "自动提高生态系统的调节能力且没有上限"
+      }
+    ],
+    "answer": "C",
+    "explanation": "缺少天敌时，外来物种可能大量繁殖，破坏原有的食物关系。",
+    "verify": "\"挤占本地生物的生存空间\""
+  },
+  {
+    "id": "cns_j134_q2",
+    "topicId": "cns_j134",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "生态系统能够在一定程度上保持相对稳定，是因为它具有？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "一定的自我调节能力"
+      },
+      {
+        "key": "B",
+        "text": "无限的自我调节能力"
+      },
+      {
+        "key": "C",
+        "text": "完全不受外界影响的能力"
+      },
+      {
+        "key": "D",
+        "text": "不需要太阳能的能力"
+      }
+    ],
+    "answer": "A",
+    "explanation": "生态系统各成分之间相互制约、相互影响，使它有一定的自我调节能力；但这种能力是有限的，超过限度就会失衡。",
+    "verify": "\"一定的自我调节能力\""
+  },
+  {
+    "id": "cns_j134_q3",
+    "topicId": "cns_j134",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "一片森林中，害虫增多后，食虫鸟随之增多，使害虫数量下降。这个例子说明？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "生态系统不会发生任何变化"
+      },
+      {
+        "key": "B",
+        "text": "生态系统具有自我调节能力"
+      },
+      {
+        "key": "C",
+        "text": "鸟类会消灭所有害虫"
+      },
+      {
+        "key": "D",
+        "text": "害虫数量与鸟类无关"
+      }
+    ],
+    "answer": "B",
+    "explanation": "害虫增多为食虫鸟提供了更多食物，鸟增多又使害虫减少，生物数量相互制约、维持相对稳定，体现了生态系统的自我调节能力。",
+    "verify": "\"生态系统具有自我调节能力\""
+  },
+  {
+    "id": "cns_j134_q4",
+    "topicId": "cns_j134",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "分析「围湖造田」的影响，较合理的结论是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "湖泊调蓄洪水和净化水质的能力下降"
+      },
+      {
+        "key": "B",
+        "text": "湖泊生物一定增多"
+      },
+      {
+        "key": "C",
+        "text": "当地气候完全不受影响"
+      },
+      {
+        "key": "D",
+        "text": "围得越大，生态系统越稳定"
+      }
+    ],
+    "answer": "A",
+    "explanation": "湖泊是生态系统，缩小湖面就会削弱它的生态功能。",
+    "verify": "\"湖泊调蓄洪水和净化水质的能力下降\""
+  },
+  {
+    "id": "cns_j135_q1",
+    "topicId": "cns_j135",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "关于健康，下列说法正确的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "健康是身体、心理和社会适应方面的良好状态，而不仅是没有疾病"
+      },
+      {
+        "key": "B",
+        "text": "健康就是没有疾病"
+      },
+      {
+        "key": "C",
+        "text": "健康只指身体强壮"
+      },
+      {
+        "key": "D",
+        "text": "健康只指心理愉快"
+      }
+    ],
+    "answer": "A",
+    "explanation": "世界卫生组织指出，健康不仅是没有疾病，还包括身体、心理和社会适应等方面的良好状态。",
+    "verify": "\"健康是身体、心理和社会适应方面的良好状态，而不仅是没有疾病\""
+  },
+  {
+    "id": "cns_j135_q2",
+    "topicId": "cns_j135",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "下列属于心理健康表现的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "遇到困难就自暴自弃"
+      },
+      {
+        "key": "B",
+        "text": "能正确面对挫折，保持乐观的情绪"
+      },
+      {
+        "key": "C",
+        "text": "总是回避与他人交往"
+      },
+      {
+        "key": "D",
+        "text": "长期情绪低落又不愿求助"
+      }
+    ],
+    "answer": "B",
+    "explanation": "心理健康的人能够调节情绪、面对挫折，并能与他人正常交往。",
+    "verify": "\"能正确面对挫折，保持乐观的情绪\""
+  },
+  {
+    "id": "cns_j135_q3",
+    "topicId": "cns_j135",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "一个人没有明显的疾病，但长期情绪低落、不愿与人交往。关于他的健康状况，较准确的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "没有疾病就是完全健康"
+      },
+      {
+        "key": "B",
+        "text": "只要身体检查正常，就不需要关注心理"
+      },
+      {
+        "key": "C",
+        "text": "身体可能没病，但心理和社会适应方面存在问题，不能算完全健康"
+      },
+      {
+        "key": "D",
+        "text": "心理问题不属于健康的范畴"
+      }
+    ],
+    "answer": "C",
+    "explanation": "健康包括身体、心理和社会适应三个方面，只要其中一个方面存在问题，就不能算完全健康。",
+    "verify": "\"身体可能没病，但心理和社会适应方面存在问题，不能算完全健康\""
+  },
+  {
+    "id": "cns_j135_q4",
+    "topicId": "cns_j135",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "两个人的遗传基础相似，其中一人长期吸烟、很少运动，另一人不吸烟、经常运动，多年后两人的健康状况差别明显。这个例子主要说明？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "健康完全由遗传决定"
+      },
+      {
+        "key": "B",
+        "text": "环境和生活方式对健康没有影响"
+      },
+      {
+        "key": "C",
+        "text": "吸烟只影响心理，不影响身体"
+      },
+      {
+        "key": "D",
+        "text": "生活方式对健康有重要影响"
+      }
+    ],
+    "answer": "D",
+    "explanation": "在遗传基础相近的情况下，健康状况的差异主要来自不同的生活方式，说明生活方式对健康有重要影响。",
+    "verify": "\"生活方式对健康有重要影响\""
+  },
+  {
+    "id": "cns_j136_q1",
+    "topicId": "cns_j136",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "传染病流行必须同时具备？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "只有易感人群"
+      },
+      {
+        "key": "B",
+        "text": "只有病原体、没有传染源"
+      },
+      {
+        "key": "C",
+        "text": "传染源、传播途径和易感人群"
+      },
+      {
+        "key": "D",
+        "text": "健康的生活环境就一定会流行"
+      }
+    ],
+    "answer": "C",
+    "explanation": "三个环节缺少任何一个，传染病就不能在人群中流行。",
+    "verify": "\"传染源、传播途径和易感人群\""
+  },
+  {
+    "id": "cns_j136_q2",
+    "topicId": "cns_j136",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "对患传染病的人进行隔离治疗，属于？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "切断传播途径"
+      },
+      {
+        "key": "B",
+        "text": "保护易感人群"
+      },
+      {
+        "key": "C",
+        "text": "增加易感者"
+      },
+      {
+        "key": "D",
+        "text": "控制传染源"
+      }
+    ],
+    "answer": "D",
+    "explanation": "传染源是能够散播病原体的人或动物；隔离是为了控制传染源。",
+    "verify": "\"控制传染源\""
+  },
+  {
+    "id": "cns_j136_q3",
+    "topicId": "cns_j136",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "开窗通风、食物器具消毒，主要是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "切断传播途径"
+      },
+      {
+        "key": "B",
+        "text": "控制全部易感人群的遗传物质"
+      },
+      {
+        "key": "C",
+        "text": "消灭所有人体细胞"
+      },
+      {
+        "key": "D",
+        "text": "代替接种疫苗"
+      }
+    ],
+    "answer": "A",
+    "explanation": "这些做法减少病原体从传染源到达健康人的机会。",
+    "verify": "\"切断传播途径\""
+  },
+  {
+    "id": "cns_j136_q4",
+    "topicId": "cns_j136",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "艾滋病病毒主要不会通过哪一方式传播？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "输入含病毒的血液"
+      },
+      {
+        "key": "B",
+        "text": "一起进餐和握手"
+      },
+      {
+        "key": "C",
+        "text": "不安全性行为"
+      },
+      {
+        "key": "D",
+        "text": "母婴传播"
+      }
+    ],
+    "answer": "B",
+    "explanation": "艾滋病通过血液、性接触和母婴传播；一般握手、共同进餐不会感染。",
+    "verify": "\"一起进餐和握手\""
+  },
+  {
+    "id": "cns_j137_q1",
+    "topicId": "cns_j137",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "皮肤和黏膜阻挡病原体，属于？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "第三道防线"
+      },
+      {
+        "key": "B",
+        "text": "特异性免疫"
+      },
+      {
+        "key": "C",
+        "text": "免疫规划"
+      },
+      {
+        "key": "D",
+        "text": "第一道防线"
+      }
+    ],
+    "answer": "D",
+    "explanation": "第一道防线是皮肤和黏膜；体液中的杀菌物质和吞噬细胞是第二道防线。",
+    "verify": "\"第一道防线\""
+  },
+  {
+    "id": "cns_j137_q2",
+    "topicId": "cns_j137",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "体液中的吞噬细胞吞噬病原体，属于人体的？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "第一道防线"
+      },
+      {
+        "key": "B",
+        "text": "第三道防线"
+      },
+      {
+        "key": "C",
+        "text": "不属于任何防线"
+      },
+      {
+        "key": "D",
+        "text": "第二道防线"
+      }
+    ],
+    "answer": "D",
+    "explanation": "皮肤和黏膜是第一道防线；体液中的杀菌物质和吞噬细胞是第二道防线；免疫器官和免疫细胞组成第三道防线。",
+    "verify": "\"第二道防线\""
+  },
+  {
+    "id": "cns_j137_q3",
+    "topicId": "cns_j137",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "下列关于人体三道防线的叙述，正确的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "第一、二道防线对多种病原体都有防御作用，属于非特异性免疫"
+      },
+      {
+        "key": "B",
+        "text": "第三道防线对所有病原体都起同样的作用"
+      },
+      {
+        "key": "C",
+        "text": "三道防线都只针对一种特定的病原体"
+      },
+      {
+        "key": "D",
+        "text": "只有第三道防线才能抵抗病原体"
+      }
+    ],
+    "answer": "A",
+    "explanation": "第一、二道防线生来就有，对多种病原体都有防御作用，是非特异性免疫；第三道防线针对特定病原体起作用，是特异性免疫。",
+    "verify": "\"第一、二道防线对多种病原体都有防御作用，属于非特异性免疫\""
+  },
+  {
+    "id": "cns_j137_q4",
+    "topicId": "cns_j137",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "免疫的功能不包括？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "抵抗抗原的侵入"
+      },
+      {
+        "key": "B",
+        "text": "清除体内衰老、死亡的细胞"
+      },
+      {
+        "key": "C",
+        "text": "制造病原体让疾病流行"
+      },
+      {
+        "key": "D",
+        "text": "监视并清除异常细胞"
+      }
+    ],
+    "answer": "C",
+    "explanation": "免疫有防御、自稳和监视功能；免疫过强可能引起过敏或自身免疫病。",
+    "verify": "\"制造病原体让疾病流行\""
+  },
+  {
+    "id": "cns_j138_q1",
+    "topicId": "cns_j138",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "接种疫苗后产生抗体，这种免疫是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "特异性免疫"
+      },
+      {
+        "key": "B",
+        "text": "第一道防线"
+      },
+      {
+        "key": "C",
+        "text": "生来就有、对所有病原体完全相同的非特异性免疫"
+      },
+      {
+        "key": "D",
+        "text": "只由皮肤完成"
+      }
+    ],
+    "answer": "A",
+    "explanation": "疫苗相当于抗原，促使淋巴细胞产生相应抗体，只针对特定病原体。",
+    "verify": "\"特异性免疫\""
+  },
+  {
+    "id": "cns_j138_q2",
+    "topicId": "cns_j138",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "能引起人体产生抗体的物质（如病原体）叫做？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "抗原"
+      },
+      {
+        "key": "B",
+        "text": "抗体"
+      },
+      {
+        "key": "C",
+        "text": "抗生素"
+      },
+      {
+        "key": "D",
+        "text": "激素"
+      }
+    ],
+    "answer": "A",
+    "explanation": "抗原是能引起人体产生抗体的物质；抗体是人体产生的、能与相应抗原结合的蛋白质。",
+    "verify": "\"抗原\""
+  },
+  {
+    "id": "cns_j138_q3",
+    "topicId": "cns_j138",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "按规定有计划地接种疫苗，叫做？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "控制传染源的隔离"
+      },
+      {
+        "key": "B",
+        "text": "免疫规划"
+      },
+      {
+        "key": "C",
+        "text": "非处方药治疗"
+      },
+      {
+        "key": "D",
+        "text": "反射弧"
+      }
+    ],
+    "answer": "B",
+    "explanation": "免疫规划是保护易感人群的重要措施。",
+    "verify": "\"免疫规划\""
+  },
+  {
+    "id": "cns_j138_q4",
+    "topicId": "cns_j138",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "接种某种疫苗后，人体不容易再患相应的传染病，但仍可能患其他传染病。对此较合理的解释是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "疫苗会杀死体内所有的病原体"
+      },
+      {
+        "key": "B",
+        "text": "疫苗使人永远不会患任何疾病"
+      },
+      {
+        "key": "C",
+        "text": "疫苗刺激人体产生的抗体具有特异性，只针对相应的病原体"
+      },
+      {
+        "key": "D",
+        "text": "抗体可以对所有病原体起作用"
+      }
+    ],
+    "answer": "C",
+    "explanation": "疫苗相当于经过处理的抗原，使人体产生针对该病原体的抗体和记忆；抗体只与相应抗原结合，所以对其他病原体没有保护作用。",
+    "verify": "\"疫苗刺激人体产生的抗体具有特异性，只针对相应的病原体\""
+  },
+  {
+    "id": "cns_j139_q1",
+    "topicId": "cns_j139",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "下列疾病中，不属于传染病的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "糖尿病"
+      },
+      {
+        "key": "B",
+        "text": "流行性感冒"
+      },
+      {
+        "key": "C",
+        "text": "肺结核"
+      },
+      {
+        "key": "D",
+        "text": "甲型肝炎"
+      }
+    ],
+    "answer": "A",
+    "explanation": "流行性感冒、肺结核、甲型肝炎都由病原体引起并能在人群中传播，是传染病；糖尿病是非传染性疾病。",
+    "verify": "\"糖尿病\""
+  },
+  {
+    "id": "cns_j139_q2",
+    "topicId": "cns_j139",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "糖尿病主要是由于哪种激素分泌不足引起的？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "生长激素"
+      },
+      {
+        "key": "B",
+        "text": "胰岛素"
+      },
+      {
+        "key": "C",
+        "text": "甲状腺激素"
+      },
+      {
+        "key": "D",
+        "text": "性激素"
+      }
+    ],
+    "answer": "B",
+    "explanation": "胰岛素由胰岛分泌，能调节血糖浓度；胰岛素分泌不足会使血糖升高，引起糖尿病。",
+    "verify": "\"胰岛素\""
+  },
+  {
+    "id": "cns_j139_q3",
+    "topicId": "cns_j139",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "与传染病相比，非传染性疾病的特点是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "都由病毒引起"
+      },
+      {
+        "key": "B",
+        "text": "只发生在老年人，与生活方式无关"
+      },
+      {
+        "key": "C",
+        "text": "不由病原体在人群中传播，多与遗传、生活方式和环境等因素有关"
+      },
+      {
+        "key": "D",
+        "text": "可以通过空气传给他人"
+      }
+    ],
+    "answer": "C",
+    "explanation": "心血管疾病、恶性肿瘤、糖尿病等非传染性疾病不能在人与人之间传播，发病与遗传、生活方式和环境等多种因素有关。",
+    "verify": "\"不由病原体在人群中传播，多与遗传、生活方式和环境等因素有关\""
+  },
+  {
+    "id": "cns_j139_q4",
+    "topicId": "cns_j139",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "为了降低心血管疾病的风险，合适的做法是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "少吃高脂食物，经常运动，不吸烟"
+      },
+      {
+        "key": "B",
+        "text": "用静坐代替所有活动"
+      },
+      {
+        "key": "C",
+        "text": "每天大量饮酒"
+      },
+      {
+        "key": "D",
+        "text": "自行长期服用未经医生同意的激素"
+      }
+    ],
+    "answer": "A",
+    "explanation": "生活方式与心血管疾病、癌症有关，预防要从饮食、运动和戒烟做起。",
+    "verify": "\"少吃高脂食物，经常运动，不吸烟\""
+  },
+  {
+    "id": "cns_j140_q1",
+    "topicId": "cns_j140",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "健康的生活方式包括？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "用吸烟提神"
+      },
+      {
+        "key": "B",
+        "text": "均衡营养、坚持锻炼、不吸烟、不酗酒、拒绝毒品"
+      },
+      {
+        "key": "C",
+        "text": "每天只睡很少时间"
+      },
+      {
+        "key": "D",
+        "text": "靠饮料代替饮水"
+      }
+    ],
+    "answer": "B",
+    "explanation": "这些习惯能降低心血管疾病和部分癌症的风险。",
+    "verify": "\"均衡营养、坚持锻炼、不吸烟、不酗酒、拒绝毒品\""
+  },
+  {
+    "id": "cns_j140_q2",
+    "topicId": "cns_j140",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "酗酒对人体危害最大的系统之一是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "可以保护肝脏"
+      },
+      {
+        "key": "B",
+        "text": "只影响头发颜色"
+      },
+      {
+        "key": "C",
+        "text": "神经系统"
+      },
+      {
+        "key": "D",
+        "text": "使免疫力无限提高"
+      }
+    ],
+    "answer": "C",
+    "explanation": "酒精麻痹神经系统，长期饮酒还会损害肝脏和心血管。",
+    "verify": "\"神经系统\""
+  },
+  {
+    "id": "cns_j140_q3",
+    "topicId": "cns_j140",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "毒品危害健康，根本原因是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "可以代替一日三餐"
+      },
+      {
+        "key": "B",
+        "text": "能提高学习效率且没有依赖"
+      },
+      {
+        "key": "C",
+        "text": "只影响皮肤颜色"
+      },
+      {
+        "key": "D",
+        "text": "损害神经系统，而且容易成瘾"
+      }
+    ],
+    "answer": "D",
+    "explanation": "毒品会损害脑和神经系统，一旦成瘾很难戒断。",
+    "verify": "\"损害神经系统，而且容易成瘾\""
+  },
+  {
+    "id": "cns_j140_q4",
+    "topicId": "cns_j140",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "下列做法有利于健康的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "膳食多样，不偏食"
+      },
+      {
+        "key": "B",
+        "text": "只吃肉类，不吃蔬菜"
+      },
+      {
+        "key": "C",
+        "text": "用饮料代替所有饮水"
+      },
+      {
+        "key": "D",
+        "text": "把霉变食物洗一下继续吃"
+      }
+    ],
+    "answer": "A",
+    "explanation": "不同食物提供的营养不同。霉变食物可能含有有害物质，不应食用。",
+    "verify": "\"膳食多样，不偏食\""
+  },
+  {
+    "id": "cns_j141_q1",
+    "topicId": "cns_j141",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "我国面临的环境问题包括？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "只有噪声、没有其他问题"
+      },
+      {
+        "key": "B",
+        "text": "环境已经没有任何压力"
+      },
+      {
+        "key": "C",
+        "text": "大气污染、水污染、水土流失、土地荒漠化等"
+      },
+      {
+        "key": "D",
+        "text": "与人类活动无关"
+      }
+    ],
+    "answer": "C",
+    "explanation": "工业化和城市化过程中，污染和生态破坏都较突出。",
+    "verify": "\"大气污染、水污染、水土流失、土地荒漠化等\""
+  },
+  {
+    "id": "cns_j141_q2",
+    "topicId": "cns_j141",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "环境的人口承载量是指？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "某地区目前的人口总数"
+      },
+      {
+        "key": "B",
+        "text": "某地区每年新出生的人口数"
+      },
+      {
+        "key": "C",
+        "text": "某地区的人口密度"
+      },
+      {
+        "key": "D",
+        "text": "一定时期内，某一环境所能持续供养的人口数量的上限"
+      }
+    ],
+    "answer": "D",
+    "explanation": "自然环境的资源和空间有限，所能持续供养的人口数量有一个上限，这个上限就是环境的人口承载量。",
+    "verify": "\"一定时期内，某一环境所能持续供养的人口数量的上限\""
+  },
+  {
+    "id": "cns_j141_q3",
+    "topicId": "cns_j141",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "人口过多会带来的突出问题是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "耕地会自动增加"
+      },
+      {
+        "key": "B",
+        "text": "所有资源都变得取之不尽"
+      },
+      {
+        "key": "C",
+        "text": "自然灾害完全消失"
+      },
+      {
+        "key": "D",
+        "text": "就业、教育和资源环境压力增大"
+      }
+    ],
+    "answer": "D",
+    "explanation": "人口基数大，资源、环境和公共服务压力大。",
+    "verify": "\"就业、教育和资源环境压力增大\""
+  },
+  {
+    "id": "cns_j141_q4",
+    "topicId": "cns_j141",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "我国把计划生育作为基本国策后，近年来又调整生育政策，主要是为了？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "促进人口长期均衡发展"
+      },
+      {
+        "key": "B",
+        "text": "使人口无限增长"
+      },
+      {
+        "key": "C",
+        "text": "完全停止人口流动"
+      },
+      {
+        "key": "D",
+        "text": "取消所有公共服务"
+      }
+    ],
+    "answer": "A",
+    "explanation": "政策随人口形势调整，既要控制过快增长，也要应对老龄化等问题。",
+    "verify": "\"促进人口长期均衡发展\""
+  },
+  {
+    "id": "cns_j142_q1",
+    "topicId": "cns_j142",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "下列行为中，属于低碳生活方式的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "短途出行也开私家车"
+      },
+      {
+        "key": "B",
+        "text": "离开房间时不关灯"
+      },
+      {
+        "key": "C",
+        "text": "大量使用一次性用品"
+      },
+      {
+        "key": "D",
+        "text": "短途出行步行或骑自行车"
+      }
+    ],
+    "answer": "D",
+    "explanation": "低碳生活就是尽量减少二氧化碳的排放，短途出行步行或骑自行车可以减少燃油消耗和碳排放。",
+    "verify": "\"短途出行步行或骑自行车\""
+  },
+  {
+    "id": "cns_j142_q2",
+    "topicId": "cns_j142",
+    "difficulty": "basic",
+    "type": "numeric",
+    "prompt": "估算：某家庭一年用电 2400 度，假设发 1 度电平均排放二氧化碳 0.5 kg，则该家庭一年用电相当于排放二氧化碳多少 kg？（只填数值）",
+    "answer": "1200",
+    "explanation": "排放量 = 用电量 × 每度电的排放量 = 2400 × 0.5 kg = 1200 kg。题中的 0.5 kg/度是假设的数值，实际数值因电力来源不同而不同。",
+    "verify": "2400*0.5"
+  },
+  {
+    "id": "cns_j142_q3",
+    "topicId": "cns_j142",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "关于碳达峰和碳中和，下列理解正确的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "碳中和是指完全停止一切二氧化碳排放"
+      },
+      {
+        "key": "B",
+        "text": "碳达峰是二氧化碳排放量达到峰值后不再增长并逐步下降；碳中和是排放量与吸收量相互抵消"
+      },
+      {
+        "key": "C",
+        "text": "碳达峰是指大气中二氧化碳含量降为零"
+      },
+      {
+        "key": "D",
+        "text": "碳中和只靠植树就能实现，与能源无关"
+      }
+    ],
+    "answer": "B",
+    "explanation": "碳达峰是排放量达到峰值后不再增长并逐步下降；碳中和是通过节能减排、植树造林等方式，使排放量与吸收量相互抵消，并不是完全不排放。实现碳中和还必须改变能源结构。",
+    "verify": "\"碳达峰是二氧化碳排放量达到峰值后不再增长并逐步下降；碳中和是排放量与吸收量相互抵消\""
+  },
+  {
+    "id": "cns_j142_q4",
+    "topicId": "cns_j142",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "个人参与环境保护，可行的做法是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "随意丢弃废电池"
+      },
+      {
+        "key": "B",
+        "text": "节约资源、垃圾分类、绿色出行"
+      },
+      {
+        "key": "C",
+        "text": "浪费水电"
+      },
+      {
+        "key": "D",
+        "text": "焚烧秸秆和垃圾"
+      }
+    ],
+    "answer": "B",
+    "explanation": "生活方式的改变是生态文明的重要组成部分。",
+    "verify": "\"节约资源、垃圾分类、绿色出行\""
+  },
+  {
+    "id": "cns_j143_q1",
+    "topicId": "cns_j143",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "维护生态安全，较合适的做法是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "把所有野生动物都关进家里饲养"
+      },
+      {
+        "key": "B",
+        "text": "继续向河流排放污水"
+      },
+      {
+        "key": "C",
+        "text": "保护植被、治理污染、防止外来物种随意扩散"
+      },
+      {
+        "key": "D",
+        "text": "锯掉全部森林改成裸地"
+      }
+    ],
+    "answer": "C",
+    "explanation": "生态安全关心的是生态系统能否保持完整并持续提供服务。",
+    "verify": "\"保护植被、治理污染、防止外来物种随意扩散\""
+  },
+  {
+    "id": "cns_j143_q2",
+    "topicId": "cns_j143",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "保护当地的森林和湿地，属于？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "把全部生物迁到外地"
+      },
+      {
+        "key": "B",
+        "text": "只保护一种观赏植物的花色"
+      },
+      {
+        "key": "C",
+        "text": "停止一切科学观察"
+      },
+      {
+        "key": "D",
+        "text": "就地维护生态系统"
+      }
+    ],
+    "answer": "D",
+    "explanation": "保护栖息地，比把生物全部搬走更能维持原有的生态关系。",
+    "verify": "\"就地维护生态系统\""
+  },
+  {
+    "id": "cns_j143_q3",
+    "topicId": "cns_j143",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "下列做法更符合可持续发展的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "研制污染更少的生产流程，并节约能源和原料"
+      },
+      {
+        "key": "B",
+        "text": "只增加产量，不处理废水和废气"
+      },
+      {
+        "key": "C",
+        "text": "把化石能源在短期内全部烧完"
+      },
+      {
+        "key": "D",
+        "text": "新材料研制出来后不再考虑它的废弃处理"
+      }
+    ],
+    "answer": "A",
+    "explanation": "化学可以提供新材料和新流程，也要减少生产和使用中的污染。",
+    "verify": "\"研制污染更少的生产流程，并节约能源和原料\""
+  },
+  {
+    "id": "cns_j143_q4",
+    "topicId": "cns_j143",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "化学对可持续发展的作用，较全面的说法是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "化学只会制造污染"
+      },
+      {
+        "key": "B",
+        "text": "既能提供材料、能源和药物，也要控制污染并节约资源"
+      },
+      {
+        "key": "C",
+        "text": "化学产品用完后环境一定自动恢复"
+      },
+      {
+        "key": "D",
+        "text": "只要是新材料就没有缺点"
+      }
+    ],
+    "answer": "B",
+    "explanation": "化学改善了生活，同时需要绿色生产和合理使用，减少对环境的不利影响。",
+    "verify": "\"既能提供材料、能源和药物，也要控制污染并节约资源\""
+  },
+  {
     "id": "cnd_j001_q1",
     "topicId": "cnd_j001",
     "difficulty": "basic",

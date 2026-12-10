@@ -31134,6 +31134,276 @@
     "reason": "化石燃料的使用造成空气污染，先学保护我们呼吸的空气。"
   },
   {
+    "topicId": "cns_j122",
+    "prerequisiteId": "cns_j014",
+    "strength": "hard",
+    "reason": "现代宇宙学说是人类对宇宙认识的发展，先学人类对宇宙的探索。"
+  },
+  {
+    "topicId": "cns_j123",
+    "prerequisiteId": "cns_j013",
+    "strength": "hard",
+    "reason": "要解释太阳系是怎样形成的，先认识太阳系的组成与结构。"
+  },
+  {
+    "topicId": "cns_j123",
+    "prerequisiteId": "cns_j122",
+    "strength": "soft",
+    "reason": "星云是宇宙演化中形成的物质，先了解现代宇宙学说。"
+  },
+  {
+    "topicId": "cns_j124",
+    "prerequisiteId": "cns_j123",
+    "strength": "hard",
+    "reason": "恒星由星云收缩诞生，先学太阳系（恒星）是怎样形成的。"
+  },
+  {
+    "topicId": "cns_j125",
+    "prerequisiteId": "cns_j123",
+    "strength": "hard",
+    "reason": "地球是太阳系形成过程中聚集形成的行星，先学太阳系的形成。"
+  },
+  {
+    "topicId": "cns_j125",
+    "prerequisiteId": "cns_j018",
+    "strength": "soft",
+    "reason": "地球的演化包括地壳的变动，先学板块构造学说。"
+  },
+  {
+    "topicId": "cns_j126",
+    "prerequisiteId": "cns_j115",
+    "strength": "hard",
+    "reason": "人类的进化是生物进化的一部分，先学进化的证据。"
+  },
+  {
+    "topicId": "cns_j126",
+    "prerequisiteId": "cns_j116",
+    "strength": "soft",
+    "reason": "人类进化也遵循自然选择，先学自然选择与生物进化。"
+  },
+  {
+    "topicId": "cns_j127",
+    "prerequisiteId": "cns_j117",
+    "strength": "hard",
+    "reason": "DNA 是主要的遗传物质，先学遗传物质与基因。"
+  },
+  {
+    "topicId": "cns_j127",
+    "prerequisiteId": "cns_j118",
+    "strength": "soft",
+    "reason": "遗传病的遗传方式与遗传规律有关，先学遗传规律。"
+  },
+  {
+    "topicId": "cns_j128",
+    "prerequisiteId": "cns_j117",
+    "strength": "hard",
+    "reason": "转基因要把基因转入生物体，先学遗传物质与基因。"
+  },
+  {
+    "topicId": "cns_j128",
+    "prerequisiteId": "cns_j127",
+    "strength": "soft",
+    "reason": "转基因的操作对象是 DNA 片段，先学 DNA 的结构。"
+  },
+  {
+    "topicId": "cns_j128",
+    "prerequisiteId": "cns_j025",
+    "strength": "soft",
+    "reason": "克隆属于无性繁殖，与植物的无性生殖相通。"
+  },
+  {
+    "topicId": "cns_j129",
+    "prerequisiteId": "cns_p166",
+    "strength": "hard",
+    "reason": "小学已认识环境改变对生物的影响，这是学习生物与环境相互作用的基础。"
+  },
+  {
+    "topicId": "cns_j129",
+    "prerequisiteId": "cns_j011",
+    "strength": "soft",
+    "reason": "生物对环境的适应形成了生物多样性，先学生物多样性。"
+  },
+  {
+    "topicId": "cns_j130",
+    "prerequisiteId": "cns_j129",
+    "strength": "hard",
+    "reason": "种群数量的变化受环境因素影响，先学生物与环境的相互作用。"
+  },
+  {
+    "topicId": "cns_j131",
+    "prerequisiteId": "cns_j130",
+    "strength": "hard",
+    "reason": "群落由多个种群组成，先学种群。"
+  },
+  {
+    "topicId": "cns_j132",
+    "prerequisiteId": "cns_j131",
+    "strength": "hard",
+    "reason": "生态系统由群落和无机环境组成，先学生物群落。"
+  },
+  {
+    "topicId": "cns_j132",
+    "prerequisiteId": "cns_p167",
+    "strength": "hard",
+    "reason": "小学已学食物链和食物网，这是学习生态系统组成与食物网的基础。"
+  },
+  {
+    "topicId": "cns_j133",
+    "prerequisiteId": "cns_j132",
+    "strength": "hard",
+    "reason": "能量和物质沿食物链、食物网流动，先学生态系统的组成与食物网。"
+  },
+  {
+    "topicId": "cns_j133",
+    "prerequisiteId": "cns_j080",
+    "strength": "hard",
+    "reason": "物质循环以氧、碳的循环为典型，先学大气圈中氧、碳的循环。"
+  },
+  {
+    "topicId": "cns_j133",
+    "prerequisiteId": "cns_p096",
+    "strength": "soft",
+    "reason": "太阳是能量的来源，小学已学太阳光和热。"
+  },
+  {
+    "topicId": "cns_j134",
+    "prerequisiteId": "cns_j133",
+    "strength": "hard",
+    "reason": "生态平衡建立在能量流动和物质循环的基础上，先学能量流动与物质循环。"
+  },
+  {
+    "topicId": "cns_j135",
+    "prerequisiteId": "cns_p190",
+    "strength": "soft",
+    "reason": "小学已学制订健康生活计划，这是认识健康的基础。"
+  },
+  {
+    "topicId": "cns_j135",
+    "prerequisiteId": "cns_j089",
+    "strength": "soft",
+    "reason": "合理饮食是健康的基础，先学食物与营养。"
+  },
+  {
+    "topicId": "cns_j136",
+    "prerequisiteId": "cns_j026",
+    "strength": "hard",
+    "reason": "细菌是常见的病原体，先学细菌和真菌的结构与繁殖。"
+  },
+  {
+    "topicId": "cns_j136",
+    "prerequisiteId": "cns_j027",
+    "strength": "hard",
+    "reason": "病毒是常见的病原体，先学病毒的结构与增殖。"
+  },
+  {
+    "topicId": "cns_j136",
+    "prerequisiteId": "cns_j135",
+    "strength": "soft",
+    "reason": "传染病是影响健康的因素之一，先学健康的含义。"
+  },
+  {
+    "topicId": "cns_j137",
+    "prerequisiteId": "cns_j136",
+    "strength": "hard",
+    "reason": "防线是抵御病原体的，先学传染病及其预防。"
+  },
+  {
+    "topicId": "cns_j137",
+    "prerequisiteId": "cns_j091",
+    "strength": "hard",
+    "reason": "吞噬细胞和淋巴细胞属于血液中的白细胞，先学血液。"
+  },
+  {
+    "topicId": "cns_j138",
+    "prerequisiteId": "cns_j137",
+    "strength": "hard",
+    "reason": "特异性免疫是第三道防线，先学人体的三道防线。"
+  },
+  {
+    "topicId": "cns_j139",
+    "prerequisiteId": "cns_j135",
+    "strength": "hard",
+    "reason": "非传染性疾病是影响健康的另一类疾病，先学健康的含义与影响因素。"
+  },
+  {
+    "topicId": "cns_j139",
+    "prerequisiteId": "cns_j112",
+    "strength": "soft",
+    "reason": "糖尿病与胰岛素这类激素有关，先学人体的激素调节。"
+  },
+  {
+    "topicId": "cns_j140",
+    "prerequisiteId": "cns_j135",
+    "strength": "hard",
+    "reason": "生活方式是影响健康的重要因素，先学健康的含义与影响因素。"
+  },
+  {
+    "topicId": "cns_j140",
+    "prerequisiteId": "cns_j089",
+    "strength": "hard",
+    "reason": "均衡饮食是健康生活方式的内容，先学食物与营养。"
+  },
+  {
+    "topicId": "cns_j140",
+    "prerequisiteId": "cns_j139",
+    "strength": "soft",
+    "reason": "健康的生活方式能预防非传染性疾病，先学非传染性疾病。"
+  },
+  {
+    "topicId": "cns_j141",
+    "prerequisiteId": "cns_p176",
+    "strength": "hard",
+    "reason": "小学已学我们面临的环境问题，这是认识人口增长带来环境压力的基础。"
+  },
+  {
+    "topicId": "cns_j141",
+    "prerequisiteId": "cns_j041",
+    "strength": "soft",
+    "reason": "人口增长加剧土壤污染，先学土壤污染及其防治。"
+  },
+  {
+    "topicId": "cns_j141",
+    "prerequisiteId": "cns_j042",
+    "strength": "soft",
+    "reason": "人口增长加剧水土流失，先学水土流失与土壤保护。"
+  },
+  {
+    "topicId": "cns_j142",
+    "prerequisiteId": "cns_j081",
+    "strength": "hard",
+    "reason": "碳排放影响气候变化，先学大气与气候的演变。"
+  },
+  {
+    "topicId": "cns_j142",
+    "prerequisiteId": "cns_j141",
+    "strength": "soft",
+    "reason": "人口和能源消耗增长使碳排放增加，先学人口增长与环境压力。"
+  },
+  {
+    "topicId": "cns_j143",
+    "prerequisiteId": "cns_j141",
+    "strength": "hard",
+    "reason": "可持续发展是为解决人口与资源环境矛盾提出的，先学人口增长与环境压力。"
+  },
+  {
+    "topicId": "cns_j143",
+    "prerequisiteId": "cns_j142",
+    "strength": "hard",
+    "reason": "低碳生活是实现可持续发展的重要途径，先学低碳生活。"
+  },
+  {
+    "topicId": "cns_j143",
+    "prerequisiteId": "cns_j121",
+    "strength": "soft",
+    "reason": "能源的合理利用是可持续发展的内容，先学能源的利用与开发。"
+  },
+  {
+    "topicId": "cns_j143",
+    "prerequisiteId": "cns_j134",
+    "strength": "soft",
+    "reason": "维护生态平衡是可持续发展的基础，先学生态系统的稳定性。"
+  },
+  {
     "topicId": "cne_j062",
     "prerequisiteId": "cne_j010",
     "strength": "soft",

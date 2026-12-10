@@ -94138,6 +94138,575 @@
     ]
   },
   {
+    "id": "cns_j122",
+    "name": "现代宇宙学说",
+    "domain": "地球与宇宙科学",
+    "grade": 9,
+    "semester": "下",
+    "chapter": "九年级下册 第1章 演化的自然",
+    "type": "conceptual",
+    "description": "知道大爆炸宇宙论的主要观点，知道星系谱线红移说明宇宙在膨胀，了解宇宙从高温高密度状态演化而来的大致过程。（本点只含现代宇宙学说；古代宇宙观、地心说和日心说见「人类对宇宙的探索」。）",
+    "mastery_criteria": [
+      "能描述地球或天体的基本特征和变化",
+      "能用模型或观测记录解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "目前被广泛接受的宇宙起源学说是？",
+      "answer": "大爆炸宇宙论"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.DQ.03",
+        "confidence": "inferred",
+        "note": "浙教版 2013 旧版该节的常见教学内容；课标对应按节名和 2022 课标 7~9 学段内容要求推断，未读到节内正文（旧版九下，新版未上平台）。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j123",
+    "name": "太阳系的形成",
+    "domain": "地球与宇宙科学",
+    "grade": 9,
+    "semester": "下",
+    "chapter": "九年级下册 第1章 演化的自然",
+    "type": "conceptual",
+    "description": "知道太阳系由一团星云（星际气体和尘埃）在引力作用下收缩形成的观点，知道中心形成原始太阳、盘内物质聚集形成行星的大致过程。",
+    "mastery_criteria": [
+      "能描述地球或天体的基本特征和变化",
+      "能用模型或观测记录解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "关于太阳系的形成，目前较普遍接受的观点是？",
+      "answer": "太阳系由一团星云（星际气体和尘埃）在引力作用下收缩形成"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.DQ.03",
+        "confidence": "inferred",
+        "note": "浙教版 2013 旧版该节的常见教学内容；课标对应按节名和 2022 课标 7~9 学段内容要求推断，未读到节内正文（旧版九下，新版未上平台）。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j124",
+    "name": "恒星的演化",
+    "domain": "地球与宇宙科学",
+    "grade": 9,
+    "semester": "下",
+    "chapter": "九年级下册 第1章 演化的自然",
+    "type": "conceptual",
+    "description": "知道恒星靠内部的核聚变长期发光发热，知道恒星有诞生、稳定发光、膨胀为红巨星和衰亡的过程，知道质量不同的恒星最终演化为白矮星、中子星或黑洞。",
+    "mastery_criteria": [
+      "能描述地球或天体的基本特征和变化",
+      "能用模型或观测记录解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "恒星能够长期发光发热，主要是因为其内部发生了？",
+      "answer": "核聚变反应"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.DQ.03",
+        "confidence": "inferred",
+        "note": "浙教版 2013 旧版该节的常见教学内容；课标对应按节名和 2022 课标 7~9 学段内容要求推断，未读到节内正文（旧版九下，新版未上平台）。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j125",
+    "name": "地球的演化与地质年代",
+    "domain": "地球与宇宙科学",
+    "grade": 9,
+    "semester": "下",
+    "chapter": "九年级下册 第1章 演化的自然",
+    "type": "conceptual",
+    "description": "知道地球约在 46 亿年前形成，知道地球由熔融状态逐步冷却、分出圈层的大致过程，知道地层的先后顺序和地质年代的划分依据。（本点只含地球的演化与地质年代；生命起源见「生命的起源」。）",
+    "mastery_criteria": [
+      "能描述地球或天体的基本特征和变化",
+      "能用模型或观测记录解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "科学家估计，地球大约形成于？",
+      "answer": "46 亿年前"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": []
+  },
+  {
+    "id": "cns_j126",
+    "name": "人类的起源与进化",
+    "domain": "生命科学",
+    "grade": 9,
+    "semester": "下",
+    "chapter": "九年级下册 第1章 演化的自然",
+    "type": "conceptual",
+    "description": "知道人类和现代类人猿有共同的祖先森林古猿，知道直立行走、制造和使用工具、语言在人类进化中的作用。（本点只含人类的起源与进化；化石证据、自然选择见「进化的证据」「自然选择与生物进化」。）",
+    "mastery_criteria": [
+      "能说出生物的主要特征或生命活动",
+      "能把特征和生活环境、功能联系起来"
+    ],
+    "diagnostic_question": {
+      "question": "现代类人猿和人类的共同祖先是？",
+      "answer": "森林古猿"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.SM.23",
+        "confidence": "inferred",
+        "note": "浙教版 2013 旧版该节的常见教学内容；课标对应按节名和 2022 课标 7~9 学段内容要求推断，未读到节内正文（旧版九下，新版未上平台）。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j127",
+    "name": "DNA的结构与遗传病",
+    "domain": "生命科学",
+    "grade": 9,
+    "semester": "下",
+    "chapter": "九年级下册 第1章 演化的自然",
+    "type": "conceptual",
+    "description": "知道 DNA 分子呈双螺旋结构，知道碱基互补配对（A 与 T、G 与 C）的规律，知道遗传病由遗传物质改变引起，知道近亲结婚的危害。（本点只含 DNA 的结构与遗传病；基因、遗传规律见「遗传物质与基因」「遗传规律」。）",
+    "mastery_criteria": [
+      "能说出生物的主要特征或生命活动",
+      "能把特征和生活环境、功能联系起来"
+    ],
+    "diagnostic_question": {
+      "question": "DNA 分子的空间结构呈？",
+      "answer": "双螺旋"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.SM.22",
+        "confidence": "inferred",
+        "note": "浙教版 2013 旧版该节的常见教学内容；课标对应按节名和 2022 课标 7~9 学段内容要求推断，未读到节内正文（旧版九下，新版未上平台）。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j128",
+    "name": "克隆与转基因技术",
+    "domain": "生命科学",
+    "grade": 9,
+    "semester": "下",
+    "chapter": "九年级下册 第1章 演化的自然",
+    "type": "application",
+    "description": "知道克隆（体细胞核移植）的基本过程和意义，知道转基因技术是把外源基因转入生物体使其获得新性状，了解这两项技术的应用和安全性问题。",
+    "mastery_criteria": [
+      "能说出生物的主要特征或生命活动",
+      "能把特征和生活环境、功能联系起来"
+    ],
+    "diagnostic_question": {
+      "question": "克隆羊多莉是通过哪一类技术获得的？",
+      "answer": "体细胞核移植"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.SM.22",
+        "confidence": "inferred",
+        "note": "浙教版 2013 旧版该节的常见教学内容；课标对应按节名和 2022 课标 7~9 学段内容要求推断，未读到节内正文（旧版九下，新版未上平台）。条目是公开转述，不是逐页核对的原文。"
+      },
+      {
+        "id": "css-2022:4.SM.07",
+        "confidence": "inferred",
+        "note": "浙教版 2013 旧版该节的常见教学内容；课标对应按节名和 2022 课标 7~9 学段内容要求推断，未读到节内正文（旧版九下，新版未上平台）。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j129",
+    "name": "生物与环境的相互作用",
+    "domain": "生命科学",
+    "grade": 9,
+    "semester": "下",
+    "chapter": "九年级下册 第2章 生物与环境",
+    "type": "conceptual",
+    "description": "知道影响生物生活的环境因素包括非生物因素（光、温度、水、空气等）和生物因素，知道生物既能适应环境，也能影响环境。",
+    "mastery_criteria": [
+      "能说出生物的主要特征或生命活动",
+      "能把特征和生活环境、功能联系起来"
+    ],
+    "diagnostic_question": {
+      "question": "影响生物生活的非生物因素包括？",
+      "answer": "光、温度、水和空气"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": []
+  },
+  {
+    "id": "cns_j130",
+    "name": "种群",
+    "domain": "生命科学",
+    "grade": 9,
+    "semester": "下",
+    "chapter": "九年级下册 第2章 生物与环境",
+    "type": "conceptual",
+    "description": "知道种群是生活在同一地点的同种生物的全部个体，知道出生率、死亡率、迁入和迁出影响种群数量，知道环境容纳量，会用标志重捕法估算种群数量。",
+    "mastery_criteria": [
+      "能说出生物的主要特征或生命活动",
+      "能把特征和生活环境、功能联系起来"
+    ],
+    "diagnostic_question": {
+      "question": "生活在同一地点的同种生物的全部个体，叫做？",
+      "answer": "种群"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": []
+  },
+  {
+    "id": "cns_j131",
+    "name": "生物群落",
+    "domain": "生命科学",
+    "grade": 9,
+    "semester": "下",
+    "chapter": "九年级下册 第2章 生物与环境",
+    "type": "conceptual",
+    "description": "知道群落是一定区域内各种生物种群的集合，知道群落中生物之间有捕食、竞争、互利共生、寄生等关系，知道群落的垂直结构及其意义。",
+    "mastery_criteria": [
+      "能说出生物的主要特征或生命活动",
+      "能把特征和生活环境、功能联系起来"
+    ],
+    "diagnostic_question": {
+      "question": "一个池塘中所有的生物构成一个？",
+      "answer": "群落"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": []
+  },
+  {
+    "id": "cns_j132",
+    "name": "生态系统的组成与食物网",
+    "domain": "生命科学",
+    "grade": 9,
+    "semester": "下",
+    "chapter": "九年级下册 第2章 生物与环境",
+    "type": "conceptual",
+    "description": "知道生态系统由非生物成分和生产者、消费者、分解者组成，能写出食物链，知道食物网中各营养级的关系，知道有毒物质沿食物链富集。",
+    "mastery_criteria": [
+      "能说出生物的主要特征或生命活动",
+      "能把特征和生活环境、功能联系起来"
+    ],
+    "diagnostic_question": {
+      "question": "细菌和真菌在生态系统中主要作为？",
+      "answer": "分解者"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.SM.25",
+        "confidence": "inferred",
+        "note": "浙教版 2013 旧版该节的常见教学内容；课标对应按节名和 2022 课标 7~9 学段内容要求推断，未读到节内正文（旧版九下，新版未上平台）。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j133",
+    "name": "生态系统的能量流动与物质循环",
+    "domain": "生命科学",
+    "grade": 9,
+    "semester": "下",
+    "chapter": "九年级下册 第2章 生物与环境",
+    "type": "reasoning",
+    "description": "知道生态系统的能量最终来自太阳能，沿食物链单向流动、逐级递减，知道碳等物质在生物与无机环境之间循环往复。",
+    "mastery_criteria": [
+      "能说出生物的主要特征或生命活动",
+      "能把特征和生活环境、功能联系起来"
+    ],
+    "diagnostic_question": {
+      "question": "生态系统中能量的最终来源是？",
+      "answer": "太阳能"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.SM.25",
+        "confidence": "inferred",
+        "note": "浙教版 2013 旧版该节的常见教学内容；课标对应按节名和 2022 课标 7~9 学段内容要求推断，未读到节内正文（旧版九下，新版未上平台）。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j134",
+    "name": "生态系统的稳定性",
+    "domain": "生命科学",
+    "grade": 9,
+    "semester": "下",
+    "chapter": "九年级下册 第2章 生物与环境",
+    "type": "reasoning",
+    "description": "知道生态系统具有一定的自我调节能力，知道生态平衡的含义，知道自我调节能力有限以及人类活动对生态平衡的影响。",
+    "mastery_criteria": [
+      "能说出生物的主要特征或生命活动",
+      "能把特征和生活环境、功能联系起来"
+    ],
+    "diagnostic_question": {
+      "question": "随意引进外来物种，可能？",
+      "answer": "挤占本地生物的生存空间"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.SM.25",
+        "confidence": "inferred",
+        "note": "浙教版 2013 旧版该节的常见教学内容；课标对应按节名和 2022 课标 7~9 学段内容要求推断，未读到节内正文（旧版九下，新版未上平台）。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j135",
+    "name": "健康的含义与影响因素",
+    "domain": "生命科学",
+    "grade": 9,
+    "semester": "下",
+    "chapter": "九年级下册 第3章 人的健康",
+    "type": "conceptual",
+    "description": "知道健康是身体、心理和社会适应等方面的良好状态，不仅仅是没有疾病，知道遗传、环境和生活方式等因素都会影响健康。",
+    "mastery_criteria": [
+      "能说出生物的主要特征或生命活动",
+      "能把特征和生活环境、功能联系起来"
+    ],
+    "diagnostic_question": {
+      "question": "关于健康，下列说法正确的是？",
+      "answer": "健康是身体、心理和社会适应方面的良好状态，而不仅是没有疾病"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.SM.26",
+        "confidence": "inferred",
+        "note": "浙教版 2013 旧版该节的常见教学内容；课标对应按节名和 2022 课标 7~9 学段内容要求推断，未读到节内正文（旧版九下，新版未上平台）。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j136",
+    "name": "传染病及其预防",
+    "domain": "生命科学",
+    "grade": 9,
+    "semester": "下",
+    "chapter": "九年级下册 第3章 人的健康",
+    "type": "application",
+    "description": "知道传染病由病原体引起，具有传染性和流行性，知道传染病流行的三个环节（传染源、传播途径、易感人群）和相应的预防措施。",
+    "mastery_criteria": [
+      "能说出生物的主要特征或生命活动",
+      "能把特征和生活环境、功能联系起来"
+    ],
+    "diagnostic_question": {
+      "question": "传染病流行必须同时具备？",
+      "answer": "传染源、传播途径和易感人群"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.SM.28",
+        "confidence": "inferred",
+        "note": "浙教版 2013 旧版该节的常见教学内容；课标对应按节名和 2022 课标 7~9 学段内容要求推断，未读到节内正文（旧版九下，新版未上平台）。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j137",
+    "name": "人体的三道防线",
+    "domain": "生命科学",
+    "grade": 9,
+    "semester": "下",
+    "chapter": "九年级下册 第3章 人的健康",
+    "type": "conceptual",
+    "description": "知道皮肤和黏膜是第一道防线，体液中的杀菌物质和吞噬细胞是第二道防线，免疫器官和免疫细胞是第三道防线，知道非特异性免疫和特异性免疫。",
+    "mastery_criteria": [
+      "能说出生物的主要特征或生命活动",
+      "能把特征和生活环境、功能联系起来"
+    ],
+    "diagnostic_question": {
+      "question": "皮肤和黏膜阻挡病原体，属于？",
+      "answer": "第一道防线"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.SM.29",
+        "confidence": "inferred",
+        "note": "浙教版 2013 旧版该节的常见教学内容；课标对应按节名和 2022 课标 7~9 学段内容要求推断，未读到节内正文（旧版九下，新版未上平台）。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j138",
+    "name": "特异性免疫与免疫接种",
+    "domain": "生命科学",
+    "grade": 9,
+    "semester": "下",
+    "chapter": "九年级下册 第3章 人的健康",
+    "type": "application",
+    "description": "知道抗原和抗体的概念，知道特异性免疫的特点，知道接种疫苗预防传染病的原理，知道计划免疫。",
+    "mastery_criteria": [
+      "能说出生物的主要特征或生命活动",
+      "能把特征和生活环境、功能联系起来"
+    ],
+    "diagnostic_question": {
+      "question": "接种疫苗后产生抗体，这种免疫是？",
+      "answer": "特异性免疫"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.SM.29",
+        "confidence": "inferred",
+        "note": "浙教版 2013 旧版该节的常见教学内容；课标对应按节名和 2022 课标 7~9 学段内容要求推断，未读到节内正文（旧版九下，新版未上平台）。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j139",
+    "name": "非传染性疾病",
+    "domain": "生命科学",
+    "grade": 9,
+    "semester": "下",
+    "chapter": "九年级下册 第3章 人的健康",
+    "type": "conceptual",
+    "description": "知道心血管疾病、恶性肿瘤、糖尿病等常见非传染性疾病的特点，知道这类疾病与遗传、生活方式和环境有关，知道基本的预防措施。",
+    "mastery_criteria": [
+      "能说出生物的主要特征或生命活动",
+      "能把特征和生活环境、功能联系起来"
+    ],
+    "diagnostic_question": {
+      "question": "下列疾病中，不属于传染病的是？",
+      "answer": "糖尿病"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.SM.27",
+        "confidence": "inferred",
+        "note": "浙教版 2013 旧版该节的常见教学内容；课标对应按节名和 2022 课标 7~9 学段内容要求推断，未读到节内正文（旧版九下，新版未上平台）。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j140",
+    "name": "健康的生活方式",
+    "domain": "生命科学",
+    "grade": 9,
+    "semester": "下",
+    "chapter": "九年级下册 第3章 人的健康",
+    "type": "application",
+    "description": "知道均衡营养、坚持锻炼、规律作息的意义，知道吸烟、酗酒、吸毒对人体的危害，能选择有利于健康的生活方式。",
+    "mastery_criteria": [
+      "能说出生物的主要特征或生命活动",
+      "能把特征和生活环境、功能联系起来"
+    ],
+    "diagnostic_question": {
+      "question": "健康的生活方式包括？",
+      "answer": "均衡营养、坚持锻炼、不吸烟、不酗酒、拒绝毒品"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.SM.26",
+        "confidence": "inferred",
+        "note": "浙教版 2013 旧版该节的常见教学内容；课标对应按节名和 2022 课标 7~9 学段内容要求推断，未读到节内正文（旧版九下，新版未上平台）。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j141",
+    "name": "人口增长与环境压力",
+    "domain": "地球与宇宙科学",
+    "grade": 9,
+    "semester": "下",
+    "chapter": "九年级下册 第4章 可持续发展",
+    "type": "conceptual",
+    "description": "知道世界人口的增长趋势，知道自然环境的人口承载量，能说明人口增长对资源和环境造成的压力。（本点只含人口增长与环境压力；土壤污染、水土流失、温室效应、生物多样性见相应已有知识点。）",
+    "mastery_criteria": [
+      "能描述地球或天体的基本特征和变化",
+      "能用模型或观测记录解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "我国面临的环境问题包括？",
+      "answer": "大气污染、水污染、水土流失、土地荒漠化等"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.DQ.15",
+        "confidence": "inferred",
+        "note": "浙教版 2013 旧版该节的常见教学内容；课标对应按节名和 2022 课标 7~9 学段内容要求推断，未读到节内正文（旧版九下，新版未上平台）。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j142",
+    "name": "低碳生活与碳排放",
+    "domain": "地球与宇宙科学",
+    "grade": 9,
+    "semester": "下",
+    "chapter": "九年级下册 第4章 可持续发展",
+    "type": "application",
+    "description": "知道碳排放与化石能源使用的关系，知道碳达峰和碳中和的含义，会估算简单的碳排放量，能列举低碳生活的做法。（本点只含碳排放、碳达峰与碳中和及低碳做法；大气与气候的演变见「大气与气候的演变」。）",
+    "mastery_criteria": [
+      "能描述地球或天体的基本特征和变化",
+      "能用模型或观测记录解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "下列行为中，属于低碳生活方式的是？",
+      "answer": "短途出行步行或骑自行车"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.DQ.14",
+        "confidence": "inferred",
+        "note": "浙教版 2013 旧版该节的常见教学内容；课标对应按节名和 2022 课标 7~9 学段内容要求推断，未读到节内正文（旧版九下，新版未上平台）。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j143",
+    "name": "可持续发展",
+    "domain": "地球与宇宙科学",
+    "grade": 9,
+    "semester": "下",
+    "chapter": "九年级下册 第4章 可持续发展",
+    "type": "reasoning",
+    "description": "知道可持续发展的含义是既满足当代人的需要，又不损害后代人满足需要的能力，知道实现可持续发展的主要途径。",
+    "mastery_criteria": [
+      "能描述地球或天体的基本特征和变化",
+      "能用模型或观测记录解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "维护生态安全，较合适的做法是？",
+      "answer": "保护植被、治理污染、防止外来物种随意扩散"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": []
+  },
+  {
     "id": "cnd_j001",
     "name": "把初中安排写成可执行计划",
     "domain": "生命安全与健康教育",
