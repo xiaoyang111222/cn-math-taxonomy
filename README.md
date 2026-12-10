@@ -4,7 +4,7 @@
 
 ## 数据快速开始
 
-当前数据版本：**v2026.11.27**（2026-11-27）——[下载数据包（zip，约 5.4 MB）](https://github.com/xiaoyang111222/cn-math-taxonomy/releases/download/v2026.11.27/cn-math-taxonomy-data-v2026.11.27.zip) · [全部版本](https://github.com/xiaoyang111222/cn-math-taxonomy/releases)。版本号即打包日期，包内附《数据说明.md》；`main` 分支是最新数据，可能比最新 Release 略新。
+当前数据版本：**v2026.12.10**（2026-12-10）——[下载数据包（zip，约 5.5 MB）](https://github.com/xiaoyang111222/cn-math-taxonomy/releases/download/v2026.12.10/cn-math-taxonomy-data-v2026.12.10.zip) · [全部版本](https://github.com/xiaoyang111222/cn-math-taxonomy/releases)。版本号即打包日期，包内附《数据说明.md》；`main` 分支是最新数据，可能比最新 Release 略新。
 
 | 文件 | 内容 | 字段说明 |
 | --- | --- | --- |
