@@ -1,0 +1,82 @@
+{
+  "note": "人工智能素养与其他学科知识点的跨学科关联，只作关联，不是先修边，诊断不沿这些关联回溯。validate.py 只允许物理和科学知识点带 mathLinks，且只能指向数学，所以这些关联不写进 topics.json，单独放在本文件。",
+  "links": [
+    {
+      "aiTopicId": "cna_j002",
+      "linkedTopicId": "cng_j045",
+      "linkedSubject": "地理",
+      "linkedName": "环境保护与发展",
+      "relation": "cross_subject_link（非先修边）"
+    },
+    {
+      "aiTopicId": "cna_j002",
+      "linkedTopicId": "cnm_101",
+      "linkedSubject": "数学",
+      "linkedName": "综合与实践：低碳生活",
+      "relation": "cross_subject_link（非先修边）"
+    },
+    {
+      "aiTopicId": "cna_j002",
+      "linkedTopicId": "cnc_j103",
+      "linkedSubject": "语文",
+      "linkedName": "专题：绿水青山，低碳生活",
+      "relation": "cross_subject_link（非先修边）"
+    },
+    {
+      "aiTopicId": "cna_j004",
+      "linkedTopicId": "cng_j045",
+      "linkedSubject": "地理",
+      "linkedName": "环境保护与发展",
+      "relation": "cross_subject_link（非先修边）"
+    },
+    {
+      "aiTopicId": "cna_j009",
+      "linkedTopicId": "cnm_292",
+      "linkedSubject": "数学",
+      "linkedName": "数据收集的方法：问卷调查、实验与查阅资料",
+      "relation": "cross_subject_link（非先修边）"
+    },
+    {
+      "aiTopicId": "cna_j009",
+      "linkedTopicId": "cnm_300",
+      "linkedSubject": "数学",
+      "linkedName": "统计活动的基本过程",
+      "relation": "cross_subject_link（非先修边）"
+    },
+    {
+      "aiTopicId": "cna_j007",
+      "linkedTopicId": "cnm_296",
+      "linkedSubject": "数学",
+      "linkedName": "统计图的误导与偏差辨识",
+      "relation": "cross_subject_link（非先修边）"
+    },
+    {
+      "aiTopicId": "cna_j011",
+      "linkedTopicId": "cnm_296",
+      "linkedSubject": "数学",
+      "linkedName": "统计图的误导与偏差辨识",
+      "relation": "cross_subject_link（非先修边）"
+    },
+    {
+      "aiTopicId": "cna_j011",
+      "linkedTopicId": "cnc_j061",
+      "linkedSubject": "语文",
+      "linkedName": "新闻阅读五则",
+      "relation": "cross_subject_link（非先修边）"
+    },
+    {
+      "aiTopicId": "cna_j011",
+      "linkedTopicId": "cnc_j062",
+      "linkedSubject": "语文",
+      "linkedName": "新闻采访",
+      "relation": "cross_subject_link（非先修边）"
+    },
+    {
+      "aiTopicId": "cna_j006",
+      "linkedTopicId": "cnc_j135",
+      "linkedSubject": "语文",
+      "linkedName": "写作：观点要明确",
+      "relation": "cross_subject_link（非先修边）"
+    }
+  ]
+}

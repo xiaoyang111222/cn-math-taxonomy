@@ -152,6 +152,8 @@ POL_DOMAINS = (
     "当代国际政治与经济", "法律与生活", "逻辑与思维",
 )
 POL_HS_STD_ID_RE = re.compile(r"^czs-hs-2017:(B[1-4]|S[1-3])\.(\d{2,})$")
+# 中小学生人工智能素养框架（2026年版）：cals-2026:<P 小学|J 初中|H 高中>.<NN>，按框架四个维度、12 个指标在学段内编号。编号是本图谱编的。
+AI_STD_ID_RE = re.compile(r"^cals-2026:([PJH])\.(\d{2,})$")
 POL_HS_BOOK = {
     10: "必修一", 11: "必修二", 12: "必修三", 13: "必修四",
     14: "选必一", 15: "选必二", 16: "选必三",
@@ -173,7 +175,15 @@ CORE_FIELDS = ["id", "name", "domain", "grade", "semester", "chapter", "type",
 EXT_FIELDS = ["id", "name", "domain", "grade", "description", "external"]
 # cnm_001 初中正式；cnm_p001 小学正式；cnm_h001 高中正式。cne_p001 小学英语，cne_j001 初中英语，cne_h001 高中英语。
 # cnp_001 初中物理；cnp_h001 高中物理（必修一至选必三，grade 10–15）。cnc_p001 小学语文，cnc_j001 初中语文，cnc_h001 高中语文（10 必修上、11 必修下、12 选必上、13 选必中、14 选必下）；cns_p001 小学科学，cns_j001 初中科学（浙教版，按册推进，目前七上至九上）；cnd_p001 小学道德与法治，cnd_j001 初中道德与法治；cnh_j001 初中历史，cnh_h001 高中历史；cng_j001 初中地理，cng_h001 高中地理；cnb_j001 初中生物，cnb_h001 高中生物（三科高中点 grade 10 必修一、11 必修二、12 选必一、13 选必二、14 选必三）；cnk_j001 初中化学；cnk_h001 高中化学（grade 10 必修一、11 必修二、12 选必一、13 选必二、14 选必三）。cnz_h001 高中思想政治（仅高中：10–13 必修一至四，14–16 选必一至三）。
-ID_RE = re.compile(r"^(?:cnm_(?:p|h)?|cne_[pjh]|cnp_h?|cnc_[pjh]|cns_[pj]|cnd_[pj]|cnh_[jh]|cng_[jh]|cnb_[jh]|cnk_[jh]|cnz_h)\d{3,}$")
+ID_RE = re.compile(r"^(?:cnm_(?:p|h)?|cne_[pjh]|cnp_h?|cnc_[pjh]|cns_[pj]|cnd_[pj]|cnh_[jh]|cng_[jh]|cnb_[jh]|cnk_[jh]|cnz_h|cna_[pjh])\d{3,}$")
+# 人工智能素养：cna_p 小学学段、cna_j 初中学段、cna_h 高中学段（按《中小学生人工智能素养框架（2026年版）》的学段编排，目前只入库初中）。
+# 框架按学段而非年级、册次编排，所以 grade 只记学段起点（小学 1、初中 7、高中 10），semester 一律「全」，chapter 写「<学段>学段 · <阶段>」。
+AI_LITERACY_DOMAINS = {"价值观", "知识", "技能", "思维"}
+AI_LITERACY_STAGE = {
+    "cna_p": ("小学", 1, "小学学段 · "),
+    "cna_j": ("初中", 7, "初中学段 · 理解应用"),
+    "cna_h": ("高中", 10, "高中学段 · "),
+}
 # 10、11 是必修第一、二册；12、13、14 是选择性必修第一、二、三册，不是教学年份。
 GRADES = (1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14)
 ALIASES_PATH = os.path.join(ROOT, "data", "id-aliases.json")
@@ -298,7 +308,14 @@ def is_politics_id(tid):
     return str(tid).startswith("cnz_h")
 
 
+def is_ai_literacy_id(tid):
+    """人工智能素养：cna_p 小学学段、cna_j 初中学段、cna_h 高中学段。"""
+    return str(tid).startswith(("cna_p", "cna_j", "cna_h"))
+
+
 def topic_subject(tid):
+    if is_ai_literacy_id(tid):
+        return "ai_literacy"
     if is_english_id(tid):
         return "english"
     if is_physics_id(tid):
@@ -714,6 +731,13 @@ def check_topics(topics):
                 err("%s 高中思想政治章节格式不对：%r" % (where, ch))
             elif pg in POL_HS_BOOK and not ch.startswith(POL_HS_BOOK[pg] + " "):
                 err("%s 高中思想政治册名与 grade 不一致：%r" % (where, ch))
+        elif subj == "ai_literacy":
+            if marked != "ai_literacy":
+                err("%s 人工智能素养知识点的 subject 必须是 ai_literacy" % where)
+            if t.get("domain") not in AI_LITERACY_DOMAINS:
+                err("%s 人工智能素养 domain 取值非法：%r（应为 价值观 / 知识 / 技能 / 思维）" % (where, t.get("domain")))
+            if "mathLinks" in t:
+                err("%s 只有物理和科学知识点可以带 mathLinks" % where)
         elif subj == "chinese":
             if marked != "chinese":
                 err("%s 语文知识点的 subject 必须是 chinese" % where)
@@ -746,6 +770,17 @@ def check_topics(topics):
         elif subj == "politics" and is_politics_id(tid):
             if g not in POL_HS_BOOK:
                 err("%s 高中思想政治 grade 必须是 10–16（10–13 必修一至四，14–16 选必一至三）" % where)
+        elif subj == "ai_literacy":
+            stage = AI_LITERACY_STAGE.get(str(tid)[:5])
+            if stage is None or g != stage[1]:
+                err("%s 人工智能素养按学段编排，grade 只记学段起点（cna_p 小学 1、cna_j 初中 7、cna_h 高中 10）" % where)
+            ch = t.get("chapter") or ""
+            if stage is not None:
+                if str(tid).startswith("cna_j"):
+                    if ch != stage[2]:
+                        err("%s 初中人工智能素养 chapter 必须是「%s」" % (where, stage[2]))
+                elif not ch.startswith(stage[2]):
+                    err("%s 人工智能素养 chapter 必须以「%s」开头" % (where, stage[2]))
         elif g not in GRADES:
             err("%s grade 必须是 1–14 的整数（10、11 为必修两册，12–14 为选择性必修三册）" % where)
         if subj == "science" and str(tid).startswith("cns_p") and g not in (1, 2, 3, 4, 5, 6):
@@ -806,6 +841,9 @@ def check_topics(topics):
         sem = t.get("semester")
         if subj == "physics":
             pass
+        elif subj == "ai_literacy":
+            if sem != "全":
+                err("%s 人工智能素养按学段编排、不分上下册，semester 必须是 全" % where)
         elif subj == "english" and t.get("grade") == 9:
             if sem not in ("上", "全"):
                 err("%s 九年级英语 semester 必须是 上（新版九上）或 全（旧版全一册，新版九下未出）" % where)
@@ -823,7 +861,7 @@ def check_topics(topics):
             err("%s diagnostic_question 必须含非空 question 与 answer" % where)
         if "root_reason" in t and not nonempty_str(t["root_reason"]):
             err("%s root_reason 为空" % where)
-        if subj in ("english", "chinese", "science", "morality", "history", "geography", "biology", "chemistry", "politics") and isinstance(t.get("diagnostic_question"), dict):
+        if subj in ("english", "chinese", "science", "morality", "history", "geography", "biology", "chemistry", "politics", "ai_literacy") and isinstance(t.get("diagnostic_question"), dict):
             problem = english_prompt_problem(t["diagnostic_question"].get("question"))
             if problem:
                 err("%s 诊断题%s" % (where, problem))
@@ -985,8 +1023,9 @@ def report(ids, prereqs, dependents, n_hard, n_soft, n_en_hard, n_en_soft):
     chem_core = [t for t in core if is_chemistry_id(t.get("id"))]
     pol_core = [t for t in core if is_politics_id(t.get("id"))]
     print("知识点总数：%d（正式 %d，小学外部 %d）" % (len(ids), len(core), len(ext)))
-    print("其中数学 %d，语文 %d，英语 %d，物理 %d，科学 %d，道德与法治 %d，历史 %d，地理 %d，生物 %d，化学 %d，思想政治 %d" % (
-        len(math_core), len(zh_core), len(en_core), len(phy_core), len(sci_core), len(mor_core), len(his_core), len(geo_core), len(bio_core), len(chem_core), len(pol_core)))
+    ai_core = [t for t in core if is_ai_literacy_id(t.get("id"))]
+    print("其中数学 %d，语文 %d，英语 %d，物理 %d，科学 %d，道德与法治 %d，历史 %d，地理 %d，生物 %d，化学 %d，思想政治 %d，人工智能素养 %d" % (
+        len(math_core), len(zh_core), len(en_core), len(phy_core), len(sci_core), len(mor_core), len(his_core), len(geo_core), len(bio_core), len(chem_core), len(pol_core), len(ai_core)))
     print("\n按 domain（数学正式知识点）：")
     for k, v in sorted(Counter(t["domain"] for t in math_core).items(), key=lambda x: -x[1]):
         print("  %-8s %d" % (k, v))
@@ -1165,6 +1204,7 @@ def check_standards_file(std):
     saw_chemistry = False
     saw_chemistry_senior = False
     saw_politics = False
+    saw_ai_literacy = False
     saw_senior3 = set()
     for i, it in enumerate(items):
         where = "standards.items[%d]" % i
@@ -1194,6 +1234,7 @@ def check_standards_file(std):
         chemmhs = CHEM_HS_STD_ID_RE.match(sid)
         sr3 = next(((subj3, rx.match(sid)) for subj3, rx in SENIOR3_STD_RE.items() if rx.match(sid)), None)
         polm = POL_HS_STD_ID_RE.match(sid)
+        aim = AI_STD_ID_RE.match(sid)
         pm = PHY_STD_ID_RE.match(sid)
         phm = PHY_HS_STD_ID_RE.match(sid)
         if sr3:
@@ -1460,8 +1501,19 @@ def check_standards_file(std):
                     err("%s 高中思想政治课标 page_or_ref 必须是「待核」或「课标印刷页码 N」（跨页写 N–M）" % where)
                 if "2026-11-22" not in str(it.get("text_status") or ""):
                     err("%s 高中思想政治课标 text_status 必须记下 2026-11-22 的核对" % where)
+        elif aim:
+            saw_ai_literacy = True
+            stage, num = aim.group(1), int(aim.group(2))
+            if it.get("domain") not in AI_LITERACY_DOMAINS:
+                err("%s 人工智能素养框架 domain 取值非法：%r（应为 价值观 / 知识 / 技能 / 思维）" % (where, it.get("domain")))
+            key = ("cals", stage)
+            if num != last.get(key, 0) + 1:
+                err("%s 编号在学段内不连续（上一条为 %02d）" % (where, last.get(key, 0)))
+            last[key] = num
+            if it.get("verbatim") is not False:
+                err("%s 人工智能素养框架条目必须显式标 verbatim:false（转载文本抄录，未与教育部官网附件逐字核对）" % where)
         else:
-            err("%s id 格式不合法（应为 cms-2022:<学段>.<NA|GG|SP|IP>.<NN>、cms-2017:H.<PRE|FUN|GA|PS|MI>.<NN>、ces-2022:<1|2|3>.<PH|VO|GR|FU|RW>.<NN> 、ces-2017:H.<B|S>.<PH|VO|GR|FU|RW>.<NN> 、ccs-2022:<1|2|3|4>.<PY|SZ|CY|JZ|YD|GS|XZ|WY|MZ>.<NN> 、css-2022:<1|2|3|4>.<WZ|SM|DQ|JG>.<NN> 、cds-2022:<1|2|3>.<LS|XX|JT|SH|GM|ZR>.<NN> 或 cds-2022:4.<JK|FZ|WH|GY|GQ>.<NN> 、chs-2022:<CA|CN|CM|WA|WN|WM>.<NN> 、cgs-2022:<EM|WG|CG>.<NN> 、cbs-2022:<BS|BD|BE|BP|BH|BG|BX>.<NN> 、chs-hs-2017/cgs-hs-2017/cbs-hs-2017:<B1|B2|S1|S2|S3>.<NN> 、cks-2022:<SQ|SP|SC|SR|SS>.<NN> 、cks-hs-2017:<B1|B2|S1|S2|S3>.<EX|IN|ST|OR|SO|TH|DR|AQ|EL|AT|MO|CR|OS|HY|BM|PM>.<NN> 、cps-2022:<1-5>.<二级>.<序号> 或 cps-hs-2017:<B|S><1-3>.<1-4|X>.<序号> 、czs-hs-2017:<B1|B2|B3|B4|S1|S2|S3>.<NN>）" % where)
+            err("%s id 格式不合法（应为 cms-2022:<学段>.<NA|GG|SP|IP>.<NN>、cms-2017:H.<PRE|FUN|GA|PS|MI>.<NN>、ces-2022:<1|2|3>.<PH|VO|GR|FU|RW>.<NN> 、ces-2017:H.<B|S>.<PH|VO|GR|FU|RW>.<NN> 、ccs-2022:<1|2|3|4>.<PY|SZ|CY|JZ|YD|GS|XZ|WY|MZ>.<NN> 、css-2022:<1|2|3|4>.<WZ|SM|DQ|JG>.<NN> 、cds-2022:<1|2|3>.<LS|XX|JT|SH|GM|ZR>.<NN> 或 cds-2022:4.<JK|FZ|WH|GY|GQ>.<NN> 、chs-2022:<CA|CN|CM|WA|WN|WM>.<NN> 、cgs-2022:<EM|WG|CG>.<NN> 、cbs-2022:<BS|BD|BE|BP|BH|BG|BX>.<NN> 、chs-hs-2017/cgs-hs-2017/cbs-hs-2017:<B1|B2|S1|S2|S3>.<NN> 、cks-2022:<SQ|SP|SC|SR|SS>.<NN> 、cks-hs-2017:<B1|B2|S1|S2|S3>.<EX|IN|ST|OR|SO|TH|DR|AQ|EL|AT|MO|CR|OS|HY|BM|PM>.<NN> 、cps-2022:<1-5>.<二级>.<序号> 或 cps-hs-2017:<B|S><1-3>.<1-4|X>.<序号> 、czs-hs-2017:<B1|B2|B3|B4|S1|S2|S3>.<NN> 、cals-2026:<P|J|H>.<NN>）" % where)
         for f in ("domain", "section", "text"):
             if not nonempty_str(it.get(f)):
                 err("%s 字段 %s 缺失或为空" % (where, f))
@@ -1633,6 +1685,18 @@ def check_standards_file(std):
                 err("politics_senior.title 必须是「普通高中思想政治课程标准（2017年版2020年修订）」")
             if obj.get("year") != 2017:
                 err("politics_senior.year 必须是 2017")
+    if saw_ai_literacy:
+        ai = std.get("ai_literacy")
+        if not isinstance(ai, dict):
+            err("有人工智能素养框架条目，但缺少 ai_literacy 对象")
+        else:
+            for f in ("title", "issuer", "stage", "note"):
+                if not nonempty_str(ai.get(f)):
+                    err("ai_literacy.%s 缺失或为空" % f)
+            if ai.get("title") != "中小学生人工智能素养框架（2026年版）":
+                err("ai_literacy.title 必须是「中小学生人工智能素养框架（2026年版）」")
+            if ai.get("year") != 2026:
+                err("ai_literacy.year 必须是 2026")
     if saw_chemistry_senior:
         chs = std.get("chemistry_senior")
         if not isinstance(chs, dict):
@@ -1723,6 +1787,8 @@ def check_topic_standards(ids, std_items):
                     str(sid).startswith("cks-hs-2017:") or str(sid).startswith("cks-2022:")
                 ):
                     err("%s 高中化学主引用是 cks-hs-2017，额外参考才可以是 cks-2022：%s" % (sw, sid))
+                if is_ai_literacy_id(tid) != str(sid).startswith("cals-2026:"):
+                    err("%s 人工智能素养只能引用 cals-2026，其他学科不能引用人工智能素养框架：%s" % (sw, sid))
             if s.get("confidence") not in CONFIDENCES:
                 err("%s confidence 只能是 exact 或 inferred：%r" % (sw, s.get("confidence")))
             if "note" in s and not nonempty_str(s["note"]):
@@ -1791,7 +1857,7 @@ PURE_ARITH_CHOICE_RE = re.compile(
     r"^\d+(?:\.\d+)?(?:\s*[＋+\-－×*÷]\s*\d+(?:\.\d+)?)+ 的得数是哪一个？$"
 )
 CHALLENGE_BARE_CALC_RE = re.compile(r"^计算：.*＝？")
-Q_ID_RE = re.compile(r"^((?:cnm_(?:p|h)?|cne_[pjh]|cnp_h?|cnc_[pjh]|cns_[pj]|cnd_[pj]|cnh_[jh]|cng_[jh]|cnb_[jh]|cnk_[jh]|cnz_h)\d{3,})_q([1-9]\d*)$")
+Q_ID_RE = re.compile(r"^((?:cnm_(?:p|h)?|cne_[pjh]|cnp_h?|cnc_[pjh]|cns_[pj]|cnd_[pj]|cnh_[jh]|cng_[jh]|cnb_[jh]|cnk_[jh]|cnz_h|cna_[pjh])\d{3,})_q([1-9]\d*)$")
 NUM_RE = re.compile(r"^-?\d+(?:\.\d+)?(?:/\d+(?:\.\d+)?)?$")
 MIN_QUESTIONS_PER_TOPIC = 3
 MIN_AUTO_SHARE = 0.60
@@ -1852,7 +1918,7 @@ def question_errors(questions, topics_by_id, require_coverage=True):
         for f in ("difficulty", "type", "prompt", "answer", "explanation"):
             if not nonempty_str(q.get(f)):
                 errs.append("%s 字段 %s 缺失或为空（answer 必须是字符串）" % (w, f))
-        if is_english_id(tid) or is_chinese_id(tid) or is_science_id(tid) or is_morality_id(tid) or is_history_id(tid) or is_geography_id(tid) or is_biology_id(tid) or is_chemistry_id(tid) or is_politics_id(tid):
+        if is_english_id(tid) or is_chinese_id(tid) or is_science_id(tid) or is_morality_id(tid) or is_history_id(tid) or is_geography_id(tid) or is_biology_id(tid) or is_chemistry_id(tid) or is_politics_id(tid) or is_ai_literacy_id(tid):
             problem = english_prompt_problem(q.get("prompt"))
             if problem:
                 errs.append("%s %s" % (w, problem))
@@ -2048,6 +2114,50 @@ def check_g2b_yard_split(ids, deps, questions):
         err("cnc_p494 没有考查作者白居易")
 
 
+
+AI_CROSS_LINKS_PATH = os.path.join(ROOT, "data", "ai-literacy-cross-links.json")
+AI_CROSS_LINK_FIELDS = {"aiTopicId", "linkedTopicId", "linkedSubject", "linkedName", "relation"}
+AI_CROSS_LINK_SUBJECTS = {"数学": "cnm_", "语文": "cnc_", "地理": "cng_"}
+
+
+def check_ai_cross_links(ids):
+    """人工智能素养跨学科关联（data/ai-literacy-cross-links.json，可选文件）：只作关联，不是先修边。"""
+    if not os.path.exists(AI_CROSS_LINKS_PATH):
+        return 0
+    data = load(AI_CROSS_LINKS_PATH)
+    if not isinstance(data, dict) or not isinstance(data.get("links"), list):
+        err("ai-literacy-cross-links.json 顶层必须是含 links 数组的对象")
+        return 0
+    seen = set()
+    for i, lk in enumerate(data["links"]):
+        where = "ai-literacy-cross-links[%d]" % i
+        if not isinstance(lk, dict):
+            err("%s 不是对象" % where)
+            continue
+        unknown = set(lk) - AI_CROSS_LINK_FIELDS
+        if unknown:
+            err("%s 含未知字段：%s" % (where, "、".join(sorted(unknown))))
+        a, b = lk.get("aiTopicId"), lk.get("linkedTopicId")
+        if not is_ai_literacy_id(a) or a not in ids:
+            err("%s aiTopicId 必须是已入库的人工智能素养知识点：%r" % (where, a))
+        if b not in ids:
+            err("%s linkedTopicId 不存在：%r" % (where, b))
+        elif is_ai_literacy_id(b):
+            err("%s linkedTopicId 不能是人工智能素养知识点（学科内部关系写进 dependencies.json）：%r" % (where, b))
+        subj = lk.get("linkedSubject")
+        prefix = AI_CROSS_LINK_SUBJECTS.get(subj)
+        if prefix is None:
+            err("%s linkedSubject 取值非法：%r（应为 数学 / 语文 / 地理）" % (where, subj))
+        elif not str(b).startswith(prefix):
+            err("%s linkedSubject %s 与 linkedTopicId %r 的学科不一致" % (where, subj, b))
+        if b in ids and lk.get("linkedName") != ids[b].get("name"):
+            err("%s linkedName 与 topics.json 中 %s 的名称不一致：%r" % (where, b, lk.get("linkedName")))
+        key = (a, b)
+        if key in seen:
+            err("%s 重复关联：%s -> %s" % (where, a, b))
+        seen.add(key)
+    return len(data["links"])
+
 def main():
     topics = load(TOPICS_PATH)
     deps = load(DEPS_PATH)
@@ -2075,6 +2185,9 @@ def main():
     qs_for_split = load(QUESTIONS_PATH) if os.path.exists(QUESTIONS_PATH) else None
     check_g2b_yard_split(ids, deps, qs_for_split)
     check_graph(ids, prereqs, dependents)
+    n_ai_cross = check_ai_cross_links(ids)
+    if n_ai_cross:
+        print("人工智能素养跨学科关联（非先修边）：%d 条" % n_ai_cross)
     std_items = None
     if os.path.exists(STANDARDS_PATH):
         std_items = check_standards_file(load(STANDARDS_PATH))

@@ -1,6 +1,6 @@
-# 中小学·高中知识图谱（数学 + 语文 + 科学 + 英语 + 物理 + 历史 + 地理 + 生物 + 化学 + 道德与法治 + 思想政治）
+# 中小学·高中知识图谱（数学 + 语文 + 科学 + 英语 + 物理 + 历史 + 地理 + 生物 + 化学 + 道德与法治 + 思想政治 + 人工智能素养）
 
-11 个学科的知识图谱：4,376 个知识点、7,008 条先修关系、17,672 道题，按国家课程标准逐条核对，附自适应前置诊断与题库。[在线试用 math.pansgo.com](https://math.pansgo.com/)。
+12 个学科的知识图谱：4,388 个知识点、7,020 条先修关系、17,720 道题，按国家课程标准逐条核对，附自适应前置诊断与题库。[在线试用 math.pansgo.com](https://math.pansgo.com/)。
 
 ## 数据快速开始
 
@@ -76,7 +76,7 @@ print([topics[p]["name"] for p in pre])  # 「配方法」的先修知识点
 | 初中语文（7–9 年级） | 189 | 243（hard 59，soft 184；其中 19 条硬边指向小学语文） | 12（2022 语文第四学段，转述；人教社电子书印刷页 14–16，未对教育部 PDF） | 756 |
 | 高中语文（必修上、下，选必上、中、下） | 144 | 249（hard 135，soft 114；其中 63 条指向初中语文，3 条指向小学语文） | 20（2017 高中，本图谱自编号 ccs-hs-2017，2026-11-22 已逐条对照课标 PDF，19 条记课标印刷页码、1 条课标无对应仍待核） | 576 |
 
-上表是数学、英语、物理、语文四科的分学段明细；另有道德与法治 269 个知识点、科学 404 个、历史 254 个、生物 201 个、地理 178 个、化学 147 个、思想政治 153 个，明细见下文各学科章节。全站合计：4,376 个知识点、7,008 条先修边、17,672 道题、1,116 条课程标准条目（实测口径见「仓库结构」）。
+上表是数学、英语、物理、语文四科的分学段明细；另有道德与法治 269 个知识点、科学 404 个、历史 254 个、生物 201 个、地理 178 个、化学 147 个、思想政治 153 个、人工智能素养（初中学段）12 个，明细见下文各学科章节。全站合计：4,388 个知识点、7,020 条先修边、17,720 道题、1,134 条课程标准条目（实测口径见「仓库结构」）。
 
 数据格式参考 [Marble os-taxonomy](https://github.com/withmarbleapp/os-taxonomy)（`topics` + `dependencies`）。
 
@@ -170,7 +170,7 @@ print([topics[p]["name"] for p in pre])  # 「配方法」的先修知识点
 
 ### 数据规模
 
-全站 **4,376** 个知识点、**7,008** 条先修边（hard 3,797，soft 3,211）、**17,672** 道题、**11** 个学科，课程标准条目 **1,122** 条。分学科如下：
+全站 **4,388** 个知识点、**7,020** 条先修边（hard 3,799，soft 3,221）、**17,720** 道题、**12** 个学科，课程标准条目 **1,134** 条。分学科如下：
 
 | 学科 | 知识点 | 题 |
 | --- | ---: | ---: |
@@ -185,7 +185,8 @@ print([topics[p]["name"] for p in pre])  # 「配方法」的先修知识点
 | 地理 | 178 | 712 |
 | 思想政治 | 153 | 612 |
 | 化学 | 147 | 588 |
-| 合计 | 4,376 | 17,672 |
+| 人工智能素养 | 12 | 48 |
+| 合计 | 4,388 | 17,720 |
 
 数字取自 `data/topics.json`、`data/dependencies.json`、`data/questions/index.json` 的条数和 `python3 scripts/validate.py` 的输出，数据更新后会变，以文件为准。
 
@@ -193,9 +194,10 @@ print([topics[p]["name"] for p in pre])  # 「配方法」的先修知识点
 
 - `topics.json`：知识点节点（JSON 数组），字段见下文「topics.json 字段」。
 - `dependencies.json`：先修边（JSON 数组），字段见下文「dependencies.json 字段」。
-- `questions.json`：题库全量。`questions/` 是它按学科拆分的版本（11 个学科文件加 `index.json`，后者记各科题数），由 `scripts/split_questions.py` 从 `questions.json` 生成，改题后必须重跑；站点读取拆分版。格式、核验方法与局限见 [docs/questions.md](docs/questions.md)。
+- `questions.json`：题库全量。`questions/` 是它按学科拆分的版本（12 个学科文件加 `index.json`，后者记各科题数），由 `scripts/split_questions.py` 从 `questions.json` 生成，改题后必须重跑；站点读取拆分版。格式、核验方法与局限见 [docs/questions.md](docs/questions.md)。
 - `cn-curriculum-standards.json`：课程标准条目，来源、映射规则与覆盖率见 [docs/standards-mapping.md](docs/standards-mapping.md)。内容构成：课标（数学 314 + 英语 116 + 物理 197（初中 89 + 高中 108，高中 108 条已于 2026-11-21 逐条核对）+ 语文 32 条 ccs-2022（小学 20 + 初中第四学段 12）+ 高中 20 条 ccs-hs-2017（2026-11-22 已对照课标 PDF，1 条仍待核），另有科学、道德与法治，以及历史 19 条 chs-2022、地理 22 条 cgs-2022、生物 18 条 cbs-2022；高中地理 29 条 cgs-hs-2017（25 条已核、4 条待核）、高中生物 34 条 cbs-hs-2017、高中历史 34 条 chs-hs-2017（生物、历史已于 2026-11-21 对照课标 PDF 逐条核对）；高中数学已记人教社转载的 2020 年修订版 PDF 印刷页，条文仍是转述。英语语音、词汇、语法已记人教社印刷页或转载 PDF，日常表达和读写已于 2026-11-22 对照课标（9 条课标无对应、仍待核）。义教历史、地理、生物学、化学、科学、道德与法治已于 2026-11-22 对照人教社电子书 2022 年版课标并记课标印刷页码，仍待核 5 条（地理 1、生物 1、化学 2、科学 1）。语文 ccs-2022 记人教社电子书印刷页，条文仍是转述；高中思想政治 67 条 czs-hs-2017，2026-11-22 已对照人教社转载课标 PDF 核对印刷页码，verbatim 仍为 false，无待核）
 - `id-aliases.json`：旧 id 别名，共 25 条：旧的 `cnm_ext_001`…`018`（18 条，映射到小学正式知识点，方案 b，节点已删除）和科学里已合并或删除的 7 个编号。
+- `ai-literacy-cross-links.json`：人工智能素养与数学、语文、地理知识点的跨学科关联，共 11 条。只作关联，不是先修边，诊断不沿这些关联回溯。
 - `english/days.json`：英语每日一句句子表，共 30 天，每天一句，含译文、逐词释义、提示和变体句。
 - `mappings/`：教材版本映射，共 6 个文件。
   - `hujiao-math.json`：沪教版小学数学映射，195 条，状态 draft；站点运行时读取它，方案与格式见 [docs/hujiao-mapping-plan.md](docs/hujiao-mapping-plan.md)。
@@ -219,7 +221,7 @@ print([topics[p]["name"] for p in pre])  # 「配方法」的先修知识点
 |---|---|
 | `id` | 稳定 id。初中 `cnm_001` …；小学 `cnm_p001` 起；高中 `cnm_h001` 起（必修到 `cnm_h143`，选择性必修从 `cnm_h144` 起。数学三套 id 不混用）。英语小学 `cne_p001` 起，初中 `cne_j001` 起，高中 `cne_h001` 起 |
 | `name` | 中文名称 |
-| `subject` | 学科代码：`chinese` `english` `physics` `chemistry` `biology` `history` `geography` `morality` `science` `politics`。**数学知识点没有这个字段**（缺省即数学） |
+| `subject` | 学科代码：`chinese` `english` `physics` `chemistry` `biology` `history` `geography` `morality` `science` `politics` `ai_literacy`。**数学知识点没有这个字段**（缺省即数学） |
 | `domain` | 因学科而异，是各学科自己的领域划分。数学为 数与代数 / 图形与几何 / 统计与概率 / 综合与实践；其他学科各用本学科的分类（如物理的 物质 / 能量 / 运动和相互作用，历史的 中国古代史 / 世界近代史 等），以 `data/topics.json` 里实际取值为准 |
 | `grade` | 1–16 的整数。1–9 为小学一年级到初中九年级；10 起为高中，按册次顺排（各册对应的数值见各学科章节） |
 | `semester` | "上"、"下"，或 "全"（全一册等整册合编的教材） |
@@ -535,6 +537,18 @@ print([topics[p]["name"] for p in pre])  # 「配方法」的先修知识点
 - 题库 **708** 题，每个知识点 4 题（choice 440、numeric 268；basic 354，standard 284，advanced 70），全部有 `verify` 且自动核验 708/708（纯概念选择题的 `verify` 只是登记正确选项文字，没有独立核验）。每个知识点至少有两道 basic，第一道（诊断题）一定是 basic。`verify_questions.py` 的单位表加了 m/s²、rad/s、N·s、kg·m/s、V/m、T、Wb、eV、MeV 等。题目由 AI 撰写后，另有一轮独立审校逐题重算并改了约 70 处（解析写错、缺条件导致答案不唯一、干扰项凑数、先修边缺漏等）；没有教师审核。
 - 页面：首页物理多了 6 张高中册卡片（必修一至选必三）；知识图谱「物理」的年级筛选和学段 tab（全部 / 初中 / 高中）可选到高中各册；诊断的「按年级整体诊断」可选必修一至选必三，URL 如 `diagnose/?subject=physics&grade=必修一`、`grade=选必二`。
 - 生成脚本：`phy_hs_plan.py`（知识点 key、名称、章节、分工）、`phy_hs_std.py`（课标条文）、`phy_hs_lib.py`（登记函数）、`phy_hs_a01.py`–`phy_hs_a11.py`（内容）、`phy_hs_check.py`（单个草稿文件的检查）、`phy_hs_build.py`（编译）、`phy_hs_doc.py`（生成映射文档）。**运行顺序**：`python3 scripts/phy_build.py`（初中 + 高中一起重建；`--junior-only` / `--senior-only` 只重建一部分，另一部分原样保留），再 `python3 scripts/phy_hs_doc.py`，然后 `python3 scripts/validate.py`。
+
+## 人工智能素养（初中学段，2026-12-10）
+
+依据《中小学生人工智能素养框架（2026年版）》（教育部办公厅 教基厅〔2026〕2号）。人工智能素养不是一门单独的学科课程，框架按四个维度（价值观、知识、技能、思维）和 12 个指标，分小学、初中、高中三个学段给出具体要求。本批只入库**初中学段**，小学、高中学段待后续起草。
+
+- 知识点 12 个：`cna_j001`–`cna_j012`，`subject: ai_literacy`。`domain` 用框架四个维度：价值观 2（以人为本、可持续发展）、知识 2（人工智能基本原理、人工智能与社会发展）、技能 4（问题界定与拆解能力、人机交互与引导能力、内容甄别与评估能力、实践反思与优化能力）、思维 4（计算思维、系统思维、批判性思维、创新发展思维）。一个指标一个知识点，`description` 是框架初中学段要求的条文。
+- **grade / semester 口径**：框架按学段编排，不分年级和上下册。为不把初中学段误写成某一个年级，`grade` 只记初中学段的起点 **7**（不表示七年级；小学学段预留 1、高中学段预留 10），`semester` 一律 **「全」**（不分上下册），`chapter` 写 **「初中学段 · 理解应用」**。`validate.py` 对 `cna_[pjh]` 单独校验这三个字段。
+- 条文：新增 `cals-2026:J.01`–`J.12` 12 条，来源说明在 `cn-curriculum-standards.json` 的 `ai_literacy` 对象。条文 2026-12-10 对照教育部通知的转载文本抄录，未直接取得教育部官网附件，`verbatim: false`；知识点引用 `confidence: inferred`。编号 `cals-2026` 是本图谱编的，P、H 预留给小学、高中学段。
+- 先修边 12 条（hard 2、soft 10），全部在人工智能素养内部。hard：人工智能基本原理 → 计算思维，问题界定与拆解能力 → 人机交互与引导能力。`cna_j002` 可持续发展、`cna_j003` 人工智能基本原理没有先修，各写了 `root_reason`。
+- 跨学科关联 11 条，放在 `data/ai-literacy-cross-links.json`，连到数学、语文、地理的已有知识点（如可持续发展 → 地理 `cng_j045`「环境保护与发展」，批判性思维 → 数学 `cnm_296`「统计图的误导与偏差辨识」）。它们只作关联，不写进 `dependencies.json`，诊断不沿这些关联回溯。`validate.py` 只允许物理和科学知识点带 `mathLinks`、且只能指向数学，所以没有放在知识点上。
+- 题库 48 题，每点 4 道（2 basic、1 standard、1 challenge），全部是 choice 题并带 `verify`（登记正确选项文字）。每点 `_q1` 沿用已审阅草稿，`_q2`–`_q4` 为新出。题目与答案由 AI 生成，未经教师审核。
+- 校验：`scripts/validate.py` 的 id 规则放开到 `cna_[pjh]`，新增 `ai_literacy` 学科判定、四个维度的 domain 校验、`cals-2026` 条目格式与来源对象校验，以及跨学科关联文件的校验；`scripts/split_questions.py` 增加 `ai_literacy` 拆分文件 `data/questions/ai_literacy.json`。
 
 ## 建设日志
 

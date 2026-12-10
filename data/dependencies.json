@@ -42046,5 +42046,77 @@
     "prerequisiteId": "cnm_p268",
     "strength": "hard",
     "reason": "学习「表内乘、除法综合运用」需要先掌握「解决连续两问的问题」。"
+  },
+  {
+    "topicId": "cna_j001",
+    "prerequisiteId": "cna_j003",
+    "strength": "soft",
+    "reason": "理解人应保持主导，需要先了解人工智能如何通过数据和模型完成任务及其能力边界。"
+  },
+  {
+    "topicId": "cna_j005",
+    "prerequisiteId": "cna_j003",
+    "strength": "soft",
+    "reason": "判断哪些环节适合借助人工智能，需要先了解人工智能完成任务的基本流程。"
+  },
+  {
+    "topicId": "cna_j009",
+    "prerequisiteId": "cna_j003",
+    "strength": "hard",
+    "reason": "用数据、规则或模型表示问题、分析人工智能工作逻辑，需要先了解数据采集、模型训练、结果推理与效果评估的流程。"
+  },
+  {
+    "topicId": "cna_j006",
+    "prerequisiteId": "cna_j005",
+    "strength": "hard",
+    "reason": "调整提示与交互策略之前，需要先把模糊需求拆成明确的任务步骤。"
+  },
+  {
+    "topicId": "cna_j008",
+    "prerequisiteId": "cna_j006",
+    "strength": "soft",
+    "reason": "复盘交互策略是否有效，需要先有调整提示与交互的实践。"
+  },
+  {
+    "topicId": "cna_j007",
+    "prerequisiteId": "cna_j003",
+    "strength": "soft",
+    "reason": "判断生成内容的真实性和准确性，需要知道人工智能依据数据生成结果、存在能力边界。"
+  },
+  {
+    "topicId": "cna_j011",
+    "prerequisiteId": "cna_j007",
+    "strength": "soft",
+    "reason": "批判性分析生成内容，建立在能判断其真实性、准确性的基础上。"
+  },
+  {
+    "topicId": "cna_j011",
+    "prerequisiteId": "cna_j001",
+    "strength": "soft",
+    "reason": "依据事实和规则判断人工智能内容，需要先树立人保持主导、审慎判断的意识。"
+  },
+  {
+    "topicId": "cna_j004",
+    "prerequisiteId": "cna_j002",
+    "strength": "soft",
+    "reason": "理解人工智能的环境成本与社会影响，与关注虚假信息、数字鸿沟、能耗等问题相衔接。"
+  },
+  {
+    "topicId": "cna_j010",
+    "prerequisiteId": "cna_j004",
+    "strength": "soft",
+    "reason": "分析人工智能系统各要素及其短期影响，需要先理解人工智能对学习、工作和社会的影响。"
+  },
+  {
+    "topicId": "cna_j012",
+    "prerequisiteId": "cna_j004",
+    "strength": "soft",
+    "reason": "思考人工智能发展趋势与创新设想，需要先理解人工智能与社会发展的关系。"
+  },
+  {
+    "topicId": "cna_j012",
+    "prerequisiteId": "cna_j008",
+    "strength": "soft",
+    "reason": "提出创新设想并持续改进，需要先能对实践进行复盘和优化。"
   }
 ]
