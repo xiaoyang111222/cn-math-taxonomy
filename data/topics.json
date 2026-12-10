@@ -92050,6 +92050,744 @@
     ]
   },
   {
+    "id": "cns_j045",
+    "name": "感觉世界",
+    "domain": "生命科学",
+    "grade": 8,
+    "semester": "上",
+    "chapter": "八年级上册 第1章 对环境的察觉",
+    "type": "conceptual",
+    "description": "知道眼、耳、鼻、舌、皮肤是人体主要的感觉器官，知道感受器接受刺激后，经神经传到大脑形成感觉。",
+    "mastery_criteria": [
+      "能说出生物的主要特征或生命活动",
+      "能把特征和生活环境、功能联系起来"
+    ],
+    "diagnostic_question": {
+      "question": "外界物体反射来的光线，在眼球里成像的部位是？",
+      "answer": "视网膜"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.SM.10",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j046",
+    "name": "声与听觉",
+    "domain": "物质科学",
+    "grade": 8,
+    "semester": "上",
+    "chapter": "八年级上册 第1章 对环境的察觉",
+    "type": "conceptual",
+    "description": "知道声音由物体振动产生、传播需要介质，知道声音在不同介质中的传播速度不同，了解人耳怎样听到声音。",
+    "mastery_criteria": [
+      "能说出物体或现象的主要特征",
+      "能用观察或实验的结果解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "宇航员在太空舱外不能直接对话，原因是什么？",
+      "answer": "真空不能传声"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.WZ.15",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j047",
+    "name": "声音的特性与应用",
+    "domain": "物质科学",
+    "grade": 8,
+    "semester": "上",
+    "chapter": "八年级上册 第1章 对环境的察觉",
+    "type": "conceptual",
+    "description": "知道响度、音调、音色三个特性，知道噪声的控制方法和声传递信息、传递能量的应用。",
+    "mastery_criteria": [
+      "能说出物体或现象的主要特征",
+      "能用观察或实验的结果解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "“闻其声而知其人”，主要是根据声音的哪个特性？",
+      "answer": "音色"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.WZ.16",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j048",
+    "name": "光的直线传播与反射",
+    "domain": "物质科学",
+    "grade": 8,
+    "semester": "上",
+    "chapter": "八年级上册 第1章 对环境的察觉",
+    "type": "reasoning",
+    "description": "知道光沿直线传播并能解释小孔成像，知道光的反射定律和镜面反射、漫反射，知道平面镜成像的特点。",
+    "mastery_criteria": [
+      "能说出物体或现象的主要特征",
+      "能用观察或实验的结果解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "入射光线与法线的夹角是 40°，反射角是多少？",
+      "answer": "40°"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.WZ.17",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j049",
+    "name": "光的折射与色散",
+    "domain": "物质科学",
+    "grade": 8,
+    "semester": "上",
+    "chapter": "八年级上册 第1章 对环境的察觉",
+    "type": "reasoning",
+    "description": "知道光从一种介质斜射入另一种介质时传播方向发生偏折，能解释水中物体变浅等现象，知道白光由多种色光组成。",
+    "mastery_criteria": [
+      "能说出物体或现象的主要特征",
+      "能用观察或实验的结果解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "光从空气斜射入水中时，折射角与入射角相比怎样？",
+      "answer": "折射角小于入射角"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.WZ.17",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j050",
+    "name": "透镜与凸透镜成像",
+    "domain": "物质科学",
+    "grade": 8,
+    "semester": "上",
+    "chapter": "八年级上册 第1章 对环境的察觉",
+    "type": "reasoning",
+    "description": "认识凸透镜和凹透镜对光的作用，知道焦点和焦距，知道凸透镜成像的特点与物距的关系。",
+    "mastery_criteria": [
+      "能说出物体或现象的主要特征",
+      "能用观察或实验的结果解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "中间厚、边缘薄的透镜叫什么？",
+      "answer": "凸透镜"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.WZ.18",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j051",
+    "name": "眼睛和视力矫正",
+    "domain": "物质科学",
+    "grade": 8,
+    "semester": "上",
+    "chapter": "八年级上册 第1章 对环境的察觉",
+    "type": "application",
+    "description": "知道眼球的主要结构及其成像原理，说出近视眼、远视眼的成因和矫正方法，形成保护视力的意识。",
+    "mastery_criteria": [
+      "能说出物体或现象的主要特征",
+      "能用观察或实验的结果解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "物体在正常眼睛的视网膜上成什么像？",
+      "answer": "倒立、缩小的实像"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.WZ.18",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      },
+      {
+        "id": "css-2022:4.SM.10",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j052",
+    "name": "力",
+    "domain": "物质科学",
+    "grade": 8,
+    "semester": "上",
+    "chapter": "八年级上册 第2章 力与空间探索",
+    "type": "conceptual",
+    "description": "知道力是物体对物体的作用，认识重力、弹力、摩擦力等常见的力，会用弹簧测力计测量力的大小。",
+    "mastery_criteria": [
+      "能说出物体或现象的主要特征",
+      "能用观察或实验的结果解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "游泳时人向后划水，人却向前进，说明了什么？",
+      "answer": "物体间力的作用是相互的"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.WZ.07",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j053",
+    "name": "运动与相互作用",
+    "domain": "物质科学",
+    "grade": 8,
+    "semester": "上",
+    "chapter": "八年级上册 第2章 力与空间探索",
+    "type": "reasoning",
+    "description": "描述牛顿第一定律，用惯性解释常见现象，知道二力平衡的条件，知道力是物体运动状态变化的原因。",
+    "mastery_criteria": [
+      "能说出物体或现象的主要特征",
+      "能用观察或实验的结果解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "一切物体在没有受到力的作用时，总保持什么状态？",
+      "answer": "静止状态或匀速直线运动状态"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.WZ.08",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j054",
+    "name": "压强",
+    "domain": "物质科学",
+    "grade": 8,
+    "semester": "上",
+    "chapter": "八年级上册 第2章 力与空间探索",
+    "type": "application",
+    "description": "理解压强的含义，知道增大和减小压强的方法，知道液体内部有压强，知道大气压强的存在及其应用。",
+    "mastery_criteria": [
+      "能说出物体或现象的主要特征",
+      "能用观察或实验的结果解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "下列做法中，为了增大压强的是哪一个？",
+      "answer": "菜刀的刀刃磨得很薄"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.WZ.09",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j055",
+    "name": "人造卫星与航天器",
+    "domain": "地球与宇宙科学",
+    "grade": 8,
+    "semester": "上",
+    "chapter": "八年级上册 第2章 力与空间探索",
+    "type": "conceptual",
+    "description": "知道人造地球卫星的主要类型和应用，知道运载火箭把航天器送入太空的原理。",
+    "mastery_criteria": [
+      "能描述地球或天体的基本特征和变化",
+      "能用模型或观测记录解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "气象卫星的主要作用是？",
+      "answer": "观测云图等气象信息，用于天气预报"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.DQ.03",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j056",
+    "name": "载人航天与深空探测",
+    "domain": "地球与宇宙科学",
+    "grade": 8,
+    "semester": "上",
+    "chapter": "八年级上册 第2章 力与空间探索",
+    "type": "conceptual",
+    "description": "了解我国空间站、探月和火星探测等航天成就，知道航天员在空间站里处于失重状态。",
+    "mastery_criteria": [
+      "能描述地球或天体的基本特征和变化",
+      "能用模型或观测记录解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "我国的载人空间站叫什么名字？",
+      "answer": "天宫空间站"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.DQ.03",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j057",
+    "name": "摩擦起电与电荷",
+    "domain": "物质科学",
+    "grade": 8,
+    "semester": "上",
+    "chapter": "八年级上册 第3章 电路探秘",
+    "type": "conceptual",
+    "description": "知道摩擦起电现象，知道两种电荷以及电荷间的相互作用，知道验电器的原理。",
+    "mastery_criteria": [
+      "能说出物体或现象的主要特征",
+      "能用观察或实验的结果解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "电荷间的相互作用规律是什么？",
+      "answer": "同种电荷相互排斥，异种电荷相互吸引"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.WZ.11",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j058",
+    "name": "电流与电路",
+    "domain": "物质科学",
+    "grade": 8,
+    "semester": "上",
+    "chapter": "八年级上册 第3章 电路探秘",
+    "type": "procedural",
+    "description": "知道电流的形成和方向，知道电路的基本组成，会辨别串联和并联，会用电流表测量电流，知道串、并联电路的电流规律。",
+    "mastery_criteria": [
+      "能说出物体或现象的主要特征",
+      "能用观察或实验的结果解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "一个完整的电路，至少由哪几部分组成？",
+      "answer": "电源、用电器、开关和导线"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.WZ.12",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j059",
+    "name": "物质的导电性",
+    "domain": "物质科学",
+    "grade": 8,
+    "semester": "上",
+    "chapter": "八年级上册 第3章 电路探秘",
+    "type": "conceptual",
+    "description": "区分导体和绝缘体，知道电阻是导体对电流的阻碍作用，知道决定电阻大小的因素，会用滑动变阻器改变电阻。",
+    "mastery_criteria": [
+      "能说出物体或现象的主要特征",
+      "能用观察或实验的结果解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "导体的电阻与下列哪个因素无关？",
+      "answer": "导体两端的电压"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.WZ.13",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j060",
+    "name": "电压及其测量",
+    "domain": "物质科学",
+    "grade": 8,
+    "semester": "上",
+    "chapter": "八年级上册 第3章 电路探秘",
+    "type": "procedural",
+    "description": "知道电压是使电路中形成电流的原因，会用电压表测量电压，知道串、并联电路的电压规律。",
+    "mastery_criteria": [
+      "能说出物体或现象的主要特征",
+      "能用观察或实验的结果解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "电压表应怎样接入电路？",
+      "answer": "并联在被测电路两端"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.WZ.12",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j061",
+    "name": "欧姆定律",
+    "domain": "物质科学",
+    "grade": 8,
+    "semester": "上",
+    "chapter": "八年级上册 第3章 电路探秘",
+    "type": "reasoning",
+    "description": "知道导体中的电流与电压成正比、与电阻成反比，理解欧姆定律 I = U/R 并会简单计算。",
+    "mastery_criteria": [
+      "能说出物体或现象的主要特征",
+      "能用观察或实验的结果解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "在电阻一定时，通过导体的电流与导体两端的电压是什么关系？",
+      "answer": "成正比"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.WZ.14",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j062",
+    "name": "欧姆定律的应用",
+    "domain": "物质科学",
+    "grade": 8,
+    "semester": "上",
+    "chapter": "八年级上册 第3章 电路探秘",
+    "type": "application",
+    "description": "会用伏安法测电阻，会用欧姆定律解决串联、并联电路中的简单电学问题，知道串、并联电路电阻的规律。",
+    "mastery_criteria": [
+      "能说出物体或现象的主要特征",
+      "能用观察或实验的结果解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "伏安法测电阻的原理是什么？",
+      "answer": "R = U/I"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.WZ.14",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j063",
+    "name": "人类家园中的水",
+    "domain": "地球与宇宙科学",
+    "grade": 8,
+    "semester": "上",
+    "chapter": "八年级上册 第4章 水与人类",
+    "type": "conceptual",
+    "description": "知道地球上水的分布和各类水体所占的比重，描述水在陆地、海洋和大气之间的循环。",
+    "mastery_criteria": [
+      "能描述地球或天体的基本特征和变化",
+      "能用模型或观测记录解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "地球上的水中，数量最多的是？",
+      "answer": "海洋水"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.DQ.08",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      },
+      {
+        "id": "css-2022:4.DQ.09",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j064",
+    "name": "生活中的水溶液",
+    "domain": "物质科学",
+    "grade": 8,
+    "semester": "上",
+    "chapter": "八年级上册 第4章 水与人类",
+    "type": "conceptual",
+    "description": "知道溶液的组成和特征，区分溶液、悬浊液和乳浊液，知道饱和溶液和溶解度的含义，会进行溶质质量分数的简单计算。",
+    "mastery_criteria": [
+      "能说出物体或现象的主要特征",
+      "能用观察或实验的结果解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "溶液的特征是？",
+      "answer": "均一、稳定的混合物"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.WZ.19",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j065",
+    "name": "海洋的探索",
+    "domain": "地球与宇宙科学",
+    "grade": 8,
+    "semester": "上",
+    "chapter": "八年级上册 第4章 水与人类",
+    "type": "conceptual",
+    "description": "知道海水的主要成分、海洋资源和深海探测面临的困难，知道要合理开发和保护海洋。",
+    "mastery_criteria": [
+      "能描述地球或天体的基本特征和变化",
+      "能用模型或观测记录解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "海水又苦又咸，主要是因为海水中溶有大量的？",
+      "answer": "盐类（如氯化钠）"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": []
+  },
+  {
+    "id": "cns_j066",
+    "name": "浮力与阿基米德原理",
+    "domain": "物质科学",
+    "grade": 8,
+    "semester": "上",
+    "chapter": "八年级上册 第4章 水与人类",
+    "type": "reasoning",
+    "description": "知道浮力的方向和产生，会用称重法测浮力，理解阿基米德原理并会进行简单计算。",
+    "mastery_criteria": [
+      "能说出物体或现象的主要特征",
+      "能用观察或实验的结果解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "浮力的方向是怎样的？",
+      "answer": "竖直向上"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.WZ.10",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j067",
+    "name": "物体的浮沉条件及应用",
+    "domain": "物质科学",
+    "grade": 8,
+    "semester": "上",
+    "chapter": "八年级上册 第4章 水与人类",
+    "type": "application",
+    "description": "知道物体浮沉取决于浮力与重力或密度的大小关系，能解释轮船、潜水艇等的浮沉。",
+    "mastery_criteria": [
+      "能说出物体或现象的主要特征",
+      "能用观察或实验的结果解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "实心物体的密度小于液体密度时，放入液体中最终会怎样？",
+      "answer": "漂浮"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.WZ.10",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j068",
+    "name": "水资源的利用和保护",
+    "domain": "地球与宇宙科学",
+    "grade": 8,
+    "semester": "上",
+    "chapter": "八年级上册 第4章 水与人类",
+    "type": "application",
+    "description": "认识淡水资源的有限性，知道水污染的主要原因和防治措施，知道节约用水、保护水资源的做法。",
+    "mastery_criteria": [
+      "能描述地球或天体的基本特征和变化",
+      "能用模型或观测记录解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "地球上可供人类直接利用的淡水只占很小的一部分，这说明？",
+      "answer": "淡水资源有限，要节约用水、保护水资源"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.DQ.09",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      },
+      {
+        "id": "css-2022:4.DQ.10",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j069",
+    "name": "建筑结构与功能",
+    "domain": "技术与工程",
+    "grade": 8,
+    "semester": "上",
+    "chapter": "八年级上册 第5章 建筑结构与工程",
+    "type": "conceptual",
+    "description": "知道建筑要根据使用功能、受力和环境来设计结构，认识承重结构，知道结构的形状会影响承重能力。",
+    "mastery_criteria": [
+      "能说出工具、结构或作品要解决的问题",
+      "能按设计、制作、测试、改进的顺序完成任务"
+    ],
+    "diagnostic_question": {
+      "question": "建筑的承重结构的主要作用是？",
+      "answer": "承受并传递建筑的重量，使建筑保持稳固"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.JG.01",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j070",
+    "name": "桥梁的结构与制作",
+    "domain": "技术与工程",
+    "grade": 8,
+    "semester": "上",
+    "chapter": "八年级上册 第5章 建筑结构与工程",
+    "type": "application",
+    "description": "认识拱桥、梁桥、悬索桥等常见桥梁的结构特点，能设计、制作并测试简单的桥梁模型。",
+    "mastery_criteria": [
+      "能说出工具、结构或作品要解决的问题",
+      "能按设计、制作、测试、改进的顺序完成任务"
+    ],
+    "diagnostic_question": {
+      "question": "桥身呈拱形，桥上的重量主要由拱传到两端桥台上的桥是？",
+      "answer": "拱桥"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.JG.02",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j071",
+    "name": "搭建一座简易人行浮桥",
+    "domain": "技术与工程",
+    "grade": 8,
+    "semester": "上",
+    "chapter": "八年级上册 第5章 建筑结构与工程",
+    "type": "modeling",
+    "description": "能利用浮力原理设计、搭建并测试简易的人行浮桥模型，根据测试结果改进方案。",
+    "mastery_criteria": [
+      "能说出工具、结构或作品要解决的问题",
+      "能按设计、制作、测试、改进的顺序完成任务"
+    ],
+    "diagnostic_question": {
+      "question": "浮桥能漂在水面上并承载行人，主要是利用了？",
+      "answer": "浮筒（浮体）受到的浮力"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.JG.02",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
     "id": "cnd_j001",
     "name": "把初中安排写成可执行计划",
     "domain": "生命安全与健康教育",

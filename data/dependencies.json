@@ -29964,6 +29964,378 @@
     "reason": "制作中要用到明确问题、设计、制作、检验和改进的工程实践过程。"
   },
   {
+    "topicId": "cns_j045",
+    "prerequisiteId": "cns_p012",
+    "strength": "hard",
+    "reason": "小学已学过用感官去发现事物，这是认识感觉器官的结构与功能的基础。"
+  },
+  {
+    "topicId": "cns_j045",
+    "prerequisiteId": "cns_p015",
+    "strength": "soft",
+    "reason": "小学已知道要保护眼、耳等感官，这是认识感觉器官功能的基础。"
+  },
+  {
+    "topicId": "cns_j045",
+    "prerequisiteId": "cns_j022",
+    "strength": "soft",
+    "reason": "感觉器官是人体的器官，先认识生物体由细胞、组织、器官、系统构成。"
+  },
+  {
+    "topicId": "cns_j046",
+    "prerequisiteId": "cns_p114",
+    "strength": "hard",
+    "reason": "小学已探究声音是怎样产生的，知道声音由振动产生，这是学习声音产生条件的基础。"
+  },
+  {
+    "topicId": "cns_j046",
+    "prerequisiteId": "cns_p118",
+    "strength": "hard",
+    "reason": "小学已探究声音的传播，知道声音靠物质传播，这是学习声音传播条件的基础。"
+  },
+  {
+    "topicId": "cns_j046",
+    "prerequisiteId": "cns_j045",
+    "strength": "soft",
+    "reason": "耳是听觉的感觉器官，先认识感觉器官和感觉的形成。"
+  },
+  {
+    "topicId": "cns_j047",
+    "prerequisiteId": "cns_j046",
+    "strength": "hard",
+    "reason": "声音的特性由声源的振动决定，先学声音的产生和传播。"
+  },
+  {
+    "topicId": "cns_j047",
+    "prerequisiteId": "cns_p115",
+    "strength": "hard",
+    "reason": "小学已探究声音的强弱与振动的关系，这是学习响度的基础。"
+  },
+  {
+    "topicId": "cns_j047",
+    "prerequisiteId": "cns_p116",
+    "strength": "hard",
+    "reason": "小学已探究声音的高低与振动的关系，这是学习音调的基础。"
+  },
+  {
+    "topicId": "cns_j047",
+    "prerequisiteId": "cns_p119",
+    "strength": "soft",
+    "reason": "小学已知道噪声会损害听力、要保护听力，这是学习噪声控制的基础。"
+  },
+  {
+    "topicId": "cns_j048",
+    "prerequisiteId": "cns_p194",
+    "strength": "hard",
+    "reason": "小学已认识光的反射现象，这是学习光的反射定律的基础。"
+  },
+  {
+    "topicId": "cns_j049",
+    "prerequisiteId": "cns_j048",
+    "strength": "hard",
+    "reason": "折射要与反射、直线传播对比着学，先学光的直线传播与反射。"
+  },
+  {
+    "topicId": "cns_j049",
+    "prerequisiteId": "cns_p196",
+    "strength": "hard",
+    "reason": "小学已制造彩虹，知道白光可以分成多种色光，这是学习色散的基础。"
+  },
+  {
+    "topicId": "cns_j050",
+    "prerequisiteId": "cns_j049",
+    "strength": "hard",
+    "reason": "透镜对光的作用是光的折射造成的，先学光的折射。"
+  },
+  {
+    "topicId": "cns_j050",
+    "prerequisiteId": "cns_p138",
+    "strength": "hard",
+    "reason": "小学已研究放大镜，知道放大镜能把物体放大，这是学习凸透镜的基础。"
+  },
+  {
+    "topicId": "cns_j051",
+    "prerequisiteId": "cns_j050",
+    "strength": "hard",
+    "reason": "眼睛相当于凸透镜成像系统，先学凸透镜成像的特点。"
+  },
+  {
+    "topicId": "cns_j051",
+    "prerequisiteId": "cns_j045",
+    "strength": "hard",
+    "reason": "眼是视觉的感觉器官，先认识感觉器官和感觉的形成。"
+  },
+  {
+    "topicId": "cns_j052",
+    "prerequisiteId": "cns_p153",
+    "strength": "hard",
+    "reason": "小学已学过测量力的大小，这是学习力的测量和力的三要素的基础。"
+  },
+  {
+    "topicId": "cns_j052",
+    "prerequisiteId": "cns_p154",
+    "strength": "soft",
+    "reason": "小学已比较过摩擦力的大小，这是认识摩擦力的基础。"
+  },
+  {
+    "topicId": "cns_j052",
+    "prerequisiteId": "cns_p055",
+    "strength": "soft",
+    "reason": "小学已比较过磁力的大小，对力有大小之分有初步经验。"
+  },
+  {
+    "topicId": "cns_j052",
+    "prerequisiteId": "cns_j015",
+    "strength": "soft",
+    "reason": "力是改变物体运动状态的原因，先学会描述物体的机械运动。"
+  },
+  {
+    "topicId": "cns_j053",
+    "prerequisiteId": "cns_j052",
+    "strength": "hard",
+    "reason": "运动状态的变化是力作用的结果，先认识力的概念和常见的力。"
+  },
+  {
+    "topicId": "cns_j053",
+    "prerequisiteId": "cns_j015",
+    "strength": "hard",
+    "reason": "要判断运动状态是否改变，先会描述物体的运动与静止。"
+  },
+  {
+    "topicId": "cns_j054",
+    "prerequisiteId": "cns_j052",
+    "strength": "hard",
+    "reason": "压强由压力和受力面积决定，先认识力的概念。"
+  },
+  {
+    "topicId": "cns_j054",
+    "prerequisiteId": "cns_j033",
+    "strength": "soft",
+    "reason": "液体压强的计算用到液体的密度，先理解密度。"
+  },
+  {
+    "topicId": "cns_j055",
+    "prerequisiteId": "cns_j014",
+    "strength": "hard",
+    "reason": "人造卫星是人类探索宇宙的成果，先了解人类认识宇宙和航天探测的历程。"
+  },
+  {
+    "topicId": "cns_j055",
+    "prerequisiteId": "cns_j052",
+    "strength": "soft",
+    "reason": "火箭的升空要用到力的作用是相互的，先学力。"
+  },
+  {
+    "topicId": "cns_j056",
+    "prerequisiteId": "cns_j055",
+    "strength": "hard",
+    "reason": "空间站和探测器都是航天器，先认识人造卫星与航天器的基本原理。"
+  },
+  {
+    "topicId": "cns_j057",
+    "prerequisiteId": "cns_j030",
+    "strength": "soft",
+    "reason": "摩擦起电是电子的转移，先认识原子由原子核和核外电子构成。"
+  },
+  {
+    "topicId": "cns_j057",
+    "prerequisiteId": "cns_p127",
+    "strength": "soft",
+    "reason": "小学已认识电与生活的关系，这是进一步认识电荷与电流的起点。"
+  },
+  {
+    "topicId": "cns_j058",
+    "prerequisiteId": "cns_j057",
+    "strength": "hard",
+    "reason": "电流是电荷的定向移动，先认识电荷。"
+  },
+  {
+    "topicId": "cns_j058",
+    "prerequisiteId": "cns_p129",
+    "strength": "hard",
+    "reason": "小学已连接过简易电路，这是学习串联和并联电路的基础。"
+  },
+  {
+    "topicId": "cns_j058",
+    "prerequisiteId": "cns_p132",
+    "strength": "soft",
+    "reason": "小学已探究过用电器内部是怎样连接的，对串联、并联有初步认识。"
+  },
+  {
+    "topicId": "cns_j059",
+    "prerequisiteId": "cns_p131",
+    "strength": "hard",
+    "reason": "小学已区分导体和绝缘体，这是学习物质导电性和电阻的基础。"
+  },
+  {
+    "topicId": "cns_j059",
+    "prerequisiteId": "cns_j058",
+    "strength": "hard",
+    "reason": "电阻是对电流的阻碍作用，先学电流和电路。"
+  },
+  {
+    "topicId": "cns_j060",
+    "prerequisiteId": "cns_j058",
+    "strength": "hard",
+    "reason": "电压表的接法和电压规律都要和电流表、电路的连接对照着学，先学电流与电路。"
+  },
+  {
+    "topicId": "cns_j061",
+    "prerequisiteId": "cns_j060",
+    "strength": "hard",
+    "reason": "欧姆定律把电流、电压和电阻联系起来，先学电压及其测量。"
+  },
+  {
+    "topicId": "cns_j061",
+    "prerequisiteId": "cns_j059",
+    "strength": "hard",
+    "reason": "欧姆定律中的电阻来自导体对电流的阻碍作用，先学物质的导电性。"
+  },
+  {
+    "topicId": "cns_j062",
+    "prerequisiteId": "cns_j061",
+    "strength": "hard",
+    "reason": "伏安法测电阻和串并联电路的计算都用到欧姆定律，先学欧姆定律。"
+  },
+  {
+    "topicId": "cns_j063",
+    "prerequisiteId": "cns_p094",
+    "strength": "hard",
+    "reason": "小学已知道地球是水的星球、水分布在海洋陆地等处，这是学习水的分布和比重的基础。"
+  },
+  {
+    "topicId": "cns_j063",
+    "prerequisiteId": "cns_p067",
+    "strength": "hard",
+    "reason": "小学已探究水到哪里去了，知道水会蒸发，这是学习水循环的基础。"
+  },
+  {
+    "topicId": "cns_j063",
+    "prerequisiteId": "cns_j035",
+    "strength": "soft",
+    "reason": "水循环中的蒸发、凝结涉及汽化和液化，先学物态变化。"
+  },
+  {
+    "topicId": "cns_j064",
+    "prerequisiteId": "cns_p073",
+    "strength": "hard",
+    "reason": "小学已探究水能溶解多少物质，这是学习饱和溶液和溶解度的基础。"
+  },
+  {
+    "topicId": "cns_j064",
+    "prerequisiteId": "cns_p074",
+    "strength": "soft",
+    "reason": "小学已探究加快溶解的方法，对影响溶解的因素有初步认识。"
+  },
+  {
+    "topicId": "cns_j064",
+    "prerequisiteId": "cns_j029",
+    "strength": "soft",
+    "reason": "物质溶解要用分子的运动和分子间有间隔来解释，先建立分子模型。"
+  },
+  {
+    "topicId": "cns_j065",
+    "prerequisiteId": "cns_j063",
+    "strength": "hard",
+    "reason": "海洋是水圈的主体，先认识地球上水的分布和水循环。"
+  },
+  {
+    "topicId": "cns_j065",
+    "prerequisiteId": "cns_j038",
+    "strength": "soft",
+    "reason": "海底地形与陆地地形相对应，先认识地球表面的海陆分布和地形。"
+  },
+  {
+    "topicId": "cns_j066",
+    "prerequisiteId": "cns_j054",
+    "strength": "hard",
+    "reason": "浮力来源于液体对物体上下表面的压力差，先学压强和液体压强。"
+  },
+  {
+    "topicId": "cns_j066",
+    "prerequisiteId": "cns_p170",
+    "strength": "soft",
+    "reason": "小学已研究过用浮的材料造船，对物体在水中的浮沉有初步经验。"
+  },
+  {
+    "topicId": "cns_j067",
+    "prerequisiteId": "cns_j066",
+    "strength": "hard",
+    "reason": "浮沉由浮力与重力的大小关系决定，先学浮力和阿基米德原理。"
+  },
+  {
+    "topicId": "cns_j067",
+    "prerequisiteId": "cns_j033",
+    "strength": "hard",
+    "reason": "用密度比较判断浮沉，先理解密度。"
+  },
+  {
+    "topicId": "cns_j067",
+    "prerequisiteId": "cns_j053",
+    "strength": "soft",
+    "reason": "漂浮和悬浮时重力与浮力是一对平衡力，先学二力平衡。"
+  },
+  {
+    "topicId": "cns_j067",
+    "prerequisiteId": "cns_p171",
+    "strength": "soft",
+    "reason": "小学已研究用沉的材料造船，知道船要增大排开水的体积才能浮起来。"
+  },
+  {
+    "topicId": "cns_j068",
+    "prerequisiteId": "cns_j063",
+    "strength": "hard",
+    "reason": "认识淡水的有限性，先认识地球上水的分布和各类水体的比重。"
+  },
+  {
+    "topicId": "cns_j068",
+    "prerequisiteId": "cns_p177",
+    "strength": "hard",
+    "reason": "小学已学过珍惜水资源，这是学习水资源的利用和保护的基础。"
+  },
+  {
+    "topicId": "cns_j069",
+    "prerequisiteId": "cns_j021",
+    "strength": "hard",
+    "reason": "建筑结构的设计属于工程实践，先学工程实践的基本过程。"
+  },
+  {
+    "topicId": "cns_j069",
+    "prerequisiteId": "cns_p206",
+    "strength": "hard",
+    "reason": "小学已了解住房的结构和功能，这是学习建筑结构与功能的基础。"
+  },
+  {
+    "topicId": "cns_j069",
+    "prerequisiteId": "cns_j052",
+    "strength": "soft",
+    "reason": "结构的承重涉及受力分析，先认识力。"
+  },
+  {
+    "topicId": "cns_j070",
+    "prerequisiteId": "cns_j069",
+    "strength": "hard",
+    "reason": "桥梁是一种特殊的建筑结构，先学建筑结构与功能。"
+  },
+  {
+    "topicId": "cns_j071",
+    "prerequisiteId": "cns_j070",
+    "strength": "hard",
+    "reason": "浮桥是桥梁的一种，先学桥梁的结构与制作。"
+  },
+  {
+    "topicId": "cns_j071",
+    "prerequisiteId": "cns_j067",
+    "strength": "hard",
+    "reason": "浮桥靠浮力托起桥面，先学物体的浮沉条件及应用。"
+  },
+  {
+    "topicId": "cns_j071",
+    "prerequisiteId": "cns_p238",
+    "strength": "soft",
+    "reason": "小学已制作并测试过小船，对浮力和载重有初步经验。"
+  },
+  {
     "topicId": "cne_j062",
     "prerequisiteId": "cne_j010",
     "strength": "soft",

@@ -1,11 +1,14 @@
 # -*- coding: utf-8 -*-
-"""初中科学（浙教版）数据的登记接口。由 scripts/sci_j_build.py 调用，内容在 sci_j_g7a.py（七上）/ sci_j_g7b.py（七下）。
+"""初中科学（浙教版）数据的登记接口。由 scripts/sci_j_build.py 调用，内容在 sci_j_g7a.py（七上）/ sci_j_g7b.py（七下）/ sci_j_g8a.py（八上）。
 
 目录依据：2026-12-09 直读国家中小学智慧教育平台公开预览图（「（根据2022年版课程标准修订）义务教育教科书·科学七年级上册」，
 浙江教育出版社，封面印「国家教材委员会专家委员会审核通过 2024」），目录页共 5 章 17 节，只列到节一级，没有读到节内小标题。
 七下目录依据：2026-12-10 直读同一平台「（根据2022年版课程标准修订）义务教育教科书·科学七年级下册」公开预览图，5 章 18 节，
 同样只列到节一级（见 docs/science-zhejiao-g7b-catalog-20261210.md）。
-课标依据：《义务教育科学课程标准（2022年版）》第四学段（7~9 年级）内容要求，抄自教育部官网 PDF 机读文本，页码未核。
+八上目录依据：2026-12-10 直读同一平台「（根据2022年版课程标准修订）义务教育教科书·科学八年级上册」公开预览图，5 章 21 节，
+同样只列到节一级（见 docs/science-zhejiao-g8a-catalog-20261210.md）。
+课标依据：《义务教育科学课程标准（2022年版）》第四学段（7~9 年级）内容要求，抄自教育部官网 PDF；
+七上条款 2026-12-09 抄录，七下、八上条款 2026-12-10 对照 PDF 页面图逐条抄录（该 PDF 无文字层），页码未核。
 """
 
 TOPICS = []
@@ -23,6 +26,11 @@ UNITS = {
     (7, "下", 3): ("物质的特性", "物质科学"),
     (7, "下", 4): ("我们生活的大地", "地球与宇宙科学"),
     (7, "下", 5): ("制造技术与工程", "技术与工程"),
+    (8, "上", 1): ("对环境的察觉", "生命科学"),
+    (8, "上", 2): ("力与空间探索", "物质科学"),
+    (8, "上", 3): ("电路探秘", "物质科学"),
+    (8, "上", 4): ("水与人类", "地球与宇宙科学"),
+    (8, "上", 5): ("建筑结构与工程", "技术与工程"),
 }
 DOMAINS = ("物质科学", "生命科学", "地球与宇宙科学", "技术与工程")
 TYPES = ("conceptual", "procedural", "reasoning", "application", "modeling")
@@ -44,21 +52,21 @@ def std(symbol, code, section, text):
     STD_ROWS.append((symbol, code, section, text))
 
 
-def T(key, name, unit, typ, desc, qs, stds=(), root=None, domain=None, vol="上"):
-    if (7, vol, unit) not in UNITS:
-        raise SystemExit("%s 章未登记：七%s 第%s章" % (key, vol, unit))
+def T(key, name, unit, typ, desc, qs, stds=(), root=None, domain=None, vol="上", grade=7):
+    if (grade, vol, unit) not in UNITS:
+        raise SystemExit("%s 章未登记：%s年级%s 第%s章" % (key, grade, vol, unit))
     if typ not in TYPES:
         raise SystemExit("%s type 非法：%s" % (key, typ))
     if len(qs) != 4:
         raise SystemExit("%s 需要恰好 4 题" % key)
     if any(t["key"] == key for t in TOPICS):
         raise SystemExit("key 重复：%s" % key)
-    _u, dom = UNITS[(7, vol, unit)]
+    _u, dom = UNITS[(grade, vol, unit)]
     dom = domain or dom
     if dom not in DOMAINS:
         raise SystemExit("%s 领域非法：%s" % (key, dom))
     TOPICS.append({"key": key, "name": name, "unit": unit, "domain": dom, "type": typ,
-                   "vol": vol, "description": desc, "mastery_criteria": list(CRIT[dom]),
+                   "vol": vol, "grade": grade, "description": desc, "mastery_criteria": list(CRIT[dom]),
                    "stds": list(stds), "root": root, "qs": qs})
 
 

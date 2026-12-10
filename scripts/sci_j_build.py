@@ -20,16 +20,18 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 import sci_j_g7a  # noqa: E402,F401
 import sci_j_g7b  # noqa: E402,F401
+import sci_j_g8a  # noqa: E402,F401
 from sci_j_lib import CODE_OF, EDGES, NOTE, STD_ROWS, TOPICS, UNITS  # noqa: E402
 from verify_questions import verify_all  # noqa: E402
 
+GRADE_WORD = {7: "七", 8: "八"}
 CHAPTER_UNIT_NO = {1: "第1章", 2: "第2章", 3: "第3章", 4: "第4章", 5: "第5章"}
-STD_TEXT_STATUS = ("摘自教育部官网公布的《义务教育科学课程标准（2022年版）》PDF 中第四学段（7~9年级）内容要求条款（七上条款 2026-12-09 抄自机读文本，"
-                   "七下条款 2026-12-10 对照 PDF 页面图抄录），按条款逐字抄录，条款前【】内为课标小节名；印刷页码未核。"
+STD_TEXT_STATUS = ("摘自教育部官网公布的《义务教育科学课程标准（2022年版）》PDF 中第四学段（7~9年级）内容要求条款（七上条款 2026-12-09 抄录，"
+                   "七下、八上条款 2026-12-10 对照 PDF 页面图抄录，该 PDF 无文字层），按条款逐字抄录，条款前【】内为课标小节名；印刷页码未核。"
                    "verbatim 仍为 false（库存按条款摘编，非整段原文）。")
 SCIENCE_STAGE = "第一至第四学段（1–2、3–4、5–6、7–9年级）"
-SCIENCE_NOTE_TAIL = ("第四学段（7~9年级）条目 css-2022:4.* 于 2026-12-09（七上）、2026-12-10（七下）补入，抄自教育部官网课标 PDF，页码待核；"
-                     "初中科学按浙教版《科学》七年级上册（2024 审定新版，5 章 17 节）、七年级下册（5 章 18 节）编排，目录来自国家中小学智慧教育平台公开预览图。")
+SCIENCE_NOTE_TAIL = ("第四学段（7~9年级）条目 css-2022:4.* 于 2026-12-09（七上）、2026-12-10（七下、八上）补入，抄自教育部官网课标 PDF，页码待核；"
+                     "初中科学按浙教版《科学》七年级上册（2024 审定新版，5 章 17 节）、七年级下册（5 章 18 节）、八年级上册（2025 版，5 章 21 节）编排，目录来自国家中小学智慧教育平台公开预览图。")
 BANNED_START = re.compile(r"^(同一|上题|该题|同上)")
 BANNED_META = re.compile(r"本知识点|课标|是否要求")
 SUBJECT_WORDS = re.compile(r"物理课|化学课|生物课|地理课|教材|本节|本课|课本")
@@ -195,9 +197,10 @@ def main():
             return 1
         diag = next(c["text"] for c in q1["choices"] if c["key"] == q1["answer"])
         vol = spec["vol"]
-        ch = "七年级%s册 %s %s" % (vol, CHAPTER_UNIT_NO[spec["unit"]], UNITS[(7, vol, spec["unit"])][0])
+        gr = spec["grade"]
+        ch = "%s年级%s册 %s %s" % (GRADE_WORD[gr], vol, CHAPTER_UNIT_NO[spec["unit"]], UNITS[(gr, vol, spec["unit"])][0])
         topic = {
-            "id": tid, "name": spec["name"], "domain": spec["domain"], "grade": 7, "semester": vol,
+            "id": tid, "name": spec["name"], "domain": spec["domain"], "grade": gr, "semester": vol,
             "chapter": ch, "type": spec["type"], "description": spec["description"],
             "mastery_criteria": spec["mastery_criteria"],
             "diagnostic_question": {"question": q1["prompt"], "answer": diag},

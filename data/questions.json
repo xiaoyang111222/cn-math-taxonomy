@@ -331127,6 +331127,2751 @@
     "verify": "\"查找原因，如车轮是否对称、车轴是否装歪，改进后再测试\""
   },
   {
+    "id": "cns_j045_q1",
+    "topicId": "cns_j045",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "外界物体反射来的光线，在眼球里成像的部位是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "晶状体"
+      },
+      {
+        "key": "B",
+        "text": "角膜"
+      },
+      {
+        "key": "C",
+        "text": "视网膜"
+      },
+      {
+        "key": "D",
+        "text": "玻璃体"
+      }
+    ],
+    "answer": "C",
+    "explanation": "晶状体相当于镜头，视网膜相当于底片，成像在视网膜上。",
+    "verify": "\"视网膜\"",
+    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 250\"><ellipse cx=\"230\" cy=\"120\" rx=\"130\" ry=\"70\" fill=\"currentColor\" fill-opacity=\"0.04\" stroke=\"none\"/><ellipse cx=\"230\" cy=\"120\" rx=\"130\" ry=\"70\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M 120 78 Q 78 120 120 162\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"150\" cy=\"120\" rx=\"16\" ry=\"28\" fill=\"currentColor\" fill-opacity=\"0.1\" stroke=\"none\"/><ellipse cx=\"150\" cy=\"120\" rx=\"16\" ry=\"28\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M 250 62 Q 340 120 250 178\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"348\" y=\"108\" width=\"46\" height=\"24\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"78\" y=\"124\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"13\" text-anchor=\"end\">瞳孔</text><text x=\"400\" y=\"100\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"13\" text-anchor=\"middle\">视神经</text><line x1=\"310\" y1=\"120\" x2=\"300\" y2=\"48\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><circle cx=\"310\" cy=\"120\" r=\"2.5\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"none\"/><circle cx=\"300\" cy=\"48\" r=\"11\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"300\" y=\"53\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"16\" text-anchor=\"middle\">?</text><text x=\"240\" y=\"22\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"15\" text-anchor=\"middle\">眼球</text><text x=\"240\" y=\"238\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"12\" text-anchor=\"middle\">示意图</text></svg>"
+  },
+  {
+    "id": "cns_j045_q2",
+    "topicId": "cns_j045",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "听觉感受器位于？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "鼓膜"
+      },
+      {
+        "key": "B",
+        "text": "耳郭"
+      },
+      {
+        "key": "C",
+        "text": "听小骨"
+      },
+      {
+        "key": "D",
+        "text": "耳蜗"
+      }
+    ],
+    "answer": "D",
+    "explanation": "声波经外耳道、鼓膜和听小骨传到内耳，刺激耳蜗内的感受器。",
+    "verify": "\"耳蜗\""
+  },
+  {
+    "id": "cns_j045_q3",
+    "topicId": "cns_j045",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "人看到物体、听到声音，这些感觉最终是在身体的哪个部位形成的？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "大脑皮层的相应区域"
+      },
+      {
+        "key": "B",
+        "text": "眼球和耳朵"
+      },
+      {
+        "key": "C",
+        "text": "感受器"
+      },
+      {
+        "key": "D",
+        "text": "传入神经"
+      }
+    ],
+    "answer": "A",
+    "explanation": "感受器接受刺激产生神经冲动，经传入神经传到大脑皮层的相应区域，才形成视觉、听觉等感觉；眼和耳只是接受刺激的器官。",
+    "verify": "\"大脑皮层的相应区域\""
+  },
+  {
+    "id": "cns_j045_q4",
+    "topicId": "cns_j045",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "用手摸到烫的杯子会立刻感到「烫」，接受这个刺激的是皮肤中的什么？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "汗腺"
+      },
+      {
+        "key": "B",
+        "text": "感受冷热的感受器"
+      },
+      {
+        "key": "C",
+        "text": "皮脂腺"
+      },
+      {
+        "key": "D",
+        "text": "表皮的角质层"
+      }
+    ],
+    "answer": "B",
+    "explanation": "皮肤中分布着感受冷、热、触、痛等刺激的感受器，它们接受刺激后产生神经冲动；汗腺和皮脂腺是分泌结构。",
+    "verify": "\"感受冷热的感受器\""
+  },
+  {
+    "id": "cns_j046_q1",
+    "topicId": "cns_j046",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "宇航员在太空舱外不能直接对话，原因是什么？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "太空太冷"
+      },
+      {
+        "key": "B",
+        "text": "真空不能传声"
+      },
+      {
+        "key": "C",
+        "text": "声音传得太快"
+      },
+      {
+        "key": "D",
+        "text": "宇航员发声太小"
+      }
+    ],
+    "answer": "B",
+    "explanation": "声音的传播需要介质，太空中接近真空，所以要用无线电交流。",
+    "verify": "\"真空不能传声\""
+  },
+  {
+    "id": "cns_j046_q2",
+    "topicId": "cns_j046",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "一般情况下，声音在下列哪种介质中传播得最快？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "钢铁"
+      },
+      {
+        "key": "B",
+        "text": "空气"
+      },
+      {
+        "key": "C",
+        "text": "水"
+      },
+      {
+        "key": "D",
+        "text": "真空"
+      }
+    ],
+    "answer": "A",
+    "explanation": "一般情况下声速 v固 > v液 > v气，真空不能传声。",
+    "verify": "\"钢铁\""
+  },
+  {
+    "id": "cns_j046_q3",
+    "topicId": "cns_j046",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "敲鼓时在鼓面上放些纸屑，纸屑跳动。这个实验运用了什么方法？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "转换法"
+      },
+      {
+        "key": "B",
+        "text": "控制变量法"
+      },
+      {
+        "key": "C",
+        "text": "等效替代法"
+      },
+      {
+        "key": "D",
+        "text": "理想模型法"
+      }
+    ],
+    "answer": "A",
+    "explanation": "鼓面振动不易直接看到，用纸屑跳动把微小振动显示出来，这是转换法。",
+    "verify": "\"转换法\""
+  },
+  {
+    "id": "cns_j046_q4",
+    "topicId": "cns_j046",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "声波经外耳道传到鼓膜，鼓膜的振动再通过什么结构传到内耳？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "耳郭"
+      },
+      {
+        "key": "B",
+        "text": "咽鼓管"
+      },
+      {
+        "key": "C",
+        "text": "听小骨"
+      },
+      {
+        "key": "D",
+        "text": "半规管"
+      }
+    ],
+    "answer": "C",
+    "explanation": "声波使鼓膜振动，听小骨把振动传到内耳，刺激耳蜗内的听觉感受器，再经听神经传到大脑形成听觉；耳郭只收集声波。",
+    "verify": "\"听小骨\""
+  },
+  {
+    "id": "cns_j047_q1",
+    "topicId": "cns_j047",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "“闻其声而知其人”，主要是根据声音的哪个特性？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "音色"
+      },
+      {
+        "key": "B",
+        "text": "音调"
+      },
+      {
+        "key": "C",
+        "text": "响度"
+      },
+      {
+        "key": "D",
+        "text": "频率"
+      }
+    ],
+    "answer": "A",
+    "explanation": "不同人的声带结构不同，发出声音的音色不同。",
+    "verify": "\"音色\""
+  },
+  {
+    "id": "cns_j047_q2",
+    "topicId": "cns_j047",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "在道路两旁植树，是在哪里减弱噪声？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "传播过程中"
+      },
+      {
+        "key": "B",
+        "text": "声源处"
+      },
+      {
+        "key": "C",
+        "text": "人耳处"
+      },
+      {
+        "key": "D",
+        "text": "以上都不是"
+      }
+    ],
+    "answer": "A",
+    "explanation": "树木能吸收、反射声音，在传播过程中减弱噪声。",
+    "verify": "\"传播过程中\""
+  },
+  {
+    "id": "cns_j047_q3",
+    "topicId": "cns_j047",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "用相同的力拨动钢尺，伸出桌面的部分越短，声音有什么变化？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "音调越高"
+      },
+      {
+        "key": "B",
+        "text": "响度越大"
+      },
+      {
+        "key": "C",
+        "text": "音调越低"
+      },
+      {
+        "key": "D",
+        "text": "音色改变"
+      }
+    ],
+    "answer": "A",
+    "explanation": "伸出部分越短，振动越快，频率越高，音调越高。",
+    "verify": "\"音调越高\""
+  },
+  {
+    "id": "cns_j047_q4",
+    "topicId": "cns_j047",
+    "difficulty": "standard",
+    "type": "numeric",
+    "prompt": "向海底发出超声波，经 4 s 收到回波。海水中声速取 1500 m/s，海水深多少 m？（只填数值）",
+    "answer": "3000",
+    "explanation": "声波往返一次用 4 s，单程 2 s，深度 = 1500 × 2 = 3000 m。忘记除以 2 会算成 6000 m。",
+    "verify": "1500*4/2"
+  },
+  {
+    "id": "cns_j048_q1",
+    "topicId": "cns_j048",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "入射光线与法线的夹角是 40°，反射角是多少？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "50°"
+      },
+      {
+        "key": "B",
+        "text": "80°"
+      },
+      {
+        "key": "C",
+        "text": "40°"
+      },
+      {
+        "key": "D",
+        "text": "140°"
+      }
+    ],
+    "answer": "C",
+    "explanation": "反射角等于入射角，入射角是入射光线与法线的夹角，所以反射角是 40°。",
+    "verify": "'40°'"
+  },
+  {
+    "id": "cns_j048_q2",
+    "topicId": "cns_j048",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "小孔成像中，像的形状由什么决定？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "小孔的形状"
+      },
+      {
+        "key": "B",
+        "text": "光屏的形状"
+      },
+      {
+        "key": "C",
+        "text": "小孔的大小"
+      },
+      {
+        "key": "D",
+        "text": "物体的形状"
+      }
+    ],
+    "answer": "D",
+    "explanation": "小孔成像是光沿直线传播形成的倒立实像，像的形状与物体相同，与小孔形状无关。",
+    "verify": "\"物体的形状\"",
+    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 230\"><defs><marker id=\"ah5\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3.2\" orient=\"auto\"><path d=\"M0,0.4 L7,3.2 L0,6 Z\" fill=\"currentColor\"/></marker></defs><line x1=\"50\" y1=\"70\" x2=\"50\" y2=\"150\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#ah5)\"/><text x=\"50\" y=\"64\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"13\" text-anchor=\"middle\">物体</text><line x1=\"180\" y1=\"40\" x2=\"180\" y2=\"100\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"180\" y1=\"112\" x2=\"180\" y2=\"190\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"180\" y=\"210\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"13\" text-anchor=\"middle\">小孔</text><line x1=\"320\" y1=\"48\" x2=\"320\" y2=\"182\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"348\" y=\"70\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"13\" text-anchor=\"start\">光屏</text><line x1=\"50\" y1=\"70\" x2=\"180\" y2=\"106\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"50\" y1=\"150\" x2=\"180\" y2=\"106\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"180\" y1=\"106\" x2=\"320\" y2=\"70\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"180\" y1=\"106\" x2=\"320\" y2=\"150\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><text x=\"320\" y=\"44\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"13\" text-anchor=\"middle\">像</text><circle cx=\"380\" cy=\"120\" r=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"380\" y=\"125\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"16\" text-anchor=\"middle\">?</text><text x=\"210\" y=\"18\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"15\" text-anchor=\"middle\">小孔成像</text><text x=\"210\" y=\"220\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"12\" text-anchor=\"middle\">示意图</text></svg>"
+  },
+  {
+    "id": "cns_j048_q3",
+    "topicId": "cns_j048",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "我们能从各个方向看到黑板上的字，是因为光在字上发生了什么？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "镜面反射"
+      },
+      {
+        "key": "B",
+        "text": "漫反射"
+      },
+      {
+        "key": "C",
+        "text": "折射"
+      },
+      {
+        "key": "D",
+        "text": "直线传播"
+      }
+    ],
+    "answer": "B",
+    "explanation": "粗糙表面把光向各个方向反射，是漫反射。",
+    "verify": "\"漫反射\""
+  },
+  {
+    "id": "cns_j048_q4",
+    "topicId": "cns_j048",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "人站在平面镜前 2 m 处，人与镜中像的距离是多少？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "2 m"
+      },
+      {
+        "key": "B",
+        "text": "1 m"
+      },
+      {
+        "key": "C",
+        "text": "0 m"
+      },
+      {
+        "key": "D",
+        "text": "4 m"
+      }
+    ],
+    "answer": "D",
+    "explanation": "像到镜面的距离等于人到镜面的距离 2 m，人与像相距 2 + 2 = 4 m。",
+    "verify": "2*2",
+    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 230\"><line x1=\"210\" y1=\"40\" x2=\"210\" y2=\"180\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"222\" y=\"54\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"13\" text-anchor=\"start\">平面镜</text><rect x=\"70\" y=\"90\" width=\"36\" height=\"70\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"none\"/><rect x=\"70\" y=\"90\" width=\"36\" height=\"70\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"88\" y=\"129.9\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"14\" text-anchor=\"middle\">人</text><rect x=\"314\" y=\"90\" width=\"36\" height=\"70\" fill=\"currentColor\" fill-opacity=\"0.05\" stroke=\"none\"/><rect x=\"314\" y=\"90\" width=\"36\" height=\"70\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"332\" y=\"129.9\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"14\" text-anchor=\"middle\">像</text><line x1=\"314\" y1=\"90\" x2=\"350\" y2=\"90\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"314\" y1=\"160\" x2=\"350\" y2=\"160\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"350\" y1=\"90\" x2=\"350\" y2=\"160\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"106\" y1=\"200\" x2=\"210\" y2=\"200\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"106\" y1=\"194\" x2=\"106\" y2=\"206\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"210\" y1=\"194\" x2=\"210\" y2=\"206\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><text x=\"158\" y=\"216\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"14\" text-anchor=\"middle\">2 m</text><line x1=\"210\" y1=\"200\" x2=\"314\" y2=\"200\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"210\" y1=\"194\" x2=\"210\" y2=\"206\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"314\" y1=\"194\" x2=\"314\" y2=\"206\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><text x=\"262\" y=\"216\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"14\" text-anchor=\"middle\">2 m</text><circle cx=\"370\" cy=\"70\" r=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"370\" y=\"75\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"16\" text-anchor=\"middle\">?</text><text x=\"210\" y=\"18\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"15\" text-anchor=\"middle\">平面镜成像</text><text x=\"210\" y=\"220\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"12\" text-anchor=\"middle\">示意图</text></svg>"
+  },
+  {
+    "id": "cns_j049_q1",
+    "topicId": "cns_j049",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "光从空气斜射入水中时，折射角与入射角相比怎样？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "折射角大于入射角"
+      },
+      {
+        "key": "B",
+        "text": "折射角小于入射角"
+      },
+      {
+        "key": "C",
+        "text": "折射角等于入射角"
+      },
+      {
+        "key": "D",
+        "text": "折射角为 0"
+      }
+    ],
+    "answer": "B",
+    "explanation": "光从空气斜射入水或玻璃中，折射光线向法线偏折，折射角小于入射角。",
+    "verify": "\"折射角小于入射角\"",
+    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 240\"><defs><marker id=\"ah7\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3.2\" orient=\"auto\"><path d=\"M0,0.4 L7,3.2 L0,6 Z\" fill=\"currentColor\"/></marker></defs><line x1=\"40\" y1=\"120\" x2=\"360\" y2=\"120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"48\" y=\"52\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"14\" text-anchor=\"start\">空气</text><text x=\"48\" y=\"196\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"14\" text-anchor=\"start\">水</text><rect x=\"40\" y=\"120\" width=\"320\" height=\"70\" fill=\"currentColor\" fill-opacity=\"0.06\" stroke=\"none\"/><rect x=\"40\" y=\"120\" width=\"320\" height=\"70\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"0\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"40\" x2=\"200\" y2=\"200\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><text x=\"214\" y=\"52\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"13\" text-anchor=\"start\">法线</text><line x1=\"80\" y1=\"50\" x2=\"200\" y2=\"120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.3\" marker-end=\"url(#ah7)\"/><line x1=\"200\" y1=\"120\" x2=\"250\" y2=\"200\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.3\" marker-end=\"url(#ah7)\"/><text x=\"86\" y=\"46\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"13\" text-anchor=\"start\">入射</text><text x=\"262\" y=\"196\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"13\" text-anchor=\"start\">折射</text><circle cx=\"330\" cy=\"70\" r=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"330\" y=\"75\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"16\" text-anchor=\"middle\">?</text><text x=\"200\" y=\"18\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"15\" text-anchor=\"middle\">光的折射</text><text x=\"200\" y=\"230\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"12\" text-anchor=\"middle\">示意图</text></svg>"
+  },
+  {
+    "id": "cns_j049_q2",
+    "topicId": "cns_j049",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "从岸上看清澈的池水，觉得比实际浅，这是什么原因？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "光的反射"
+      },
+      {
+        "key": "B",
+        "text": "光的直线传播"
+      },
+      {
+        "key": "C",
+        "text": "光的折射"
+      },
+      {
+        "key": "D",
+        "text": "光的色散"
+      }
+    ],
+    "answer": "C",
+    "explanation": "池底反射的光从水中斜射入空气时发生折射，人看到的是变浅的虚像。",
+    "verify": "\"光的折射\""
+  },
+  {
+    "id": "cns_j049_q3",
+    "topicId": "cns_j049",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "雨后天空出现彩虹，属于什么现象？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "光的反射"
+      },
+      {
+        "key": "B",
+        "text": "光的色散"
+      },
+      {
+        "key": "C",
+        "text": "光的直线传播"
+      },
+      {
+        "key": "D",
+        "text": "平面镜成像"
+      }
+    ],
+    "answer": "B",
+    "explanation": "太阳光经过空中的小水珠折射后分解成各种色光，是色散。",
+    "verify": "\"光的色散\""
+  },
+  {
+    "id": "cns_j049_q4",
+    "topicId": "cns_j049",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "渔民用鱼叉叉鱼时，应该对准看到的鱼的哪个位置？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "看到的鱼的上方"
+      },
+      {
+        "key": "B",
+        "text": "看到的鱼的下方"
+      },
+      {
+        "key": "C",
+        "text": "正对看到的鱼"
+      },
+      {
+        "key": "D",
+        "text": "看到的鱼的左方"
+      }
+    ],
+    "answer": "B",
+    "explanation": "看到的是鱼变浅的虚像，实际的鱼在像的下方，所以要叉向下方。",
+    "verify": "\"看到的鱼的下方\"",
+    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 240\"><defs><marker id=\"ah8\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3.2\" orient=\"auto\"><path d=\"M0,0.4 L7,3.2 L0,6 Z\" fill=\"currentColor\"/></marker></defs><line x1=\"30\" y1=\"90\" x2=\"370\" y2=\"90\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"40\" y=\"50\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"13\" text-anchor=\"start\">空气</text><text x=\"40\" y=\"210\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"13\" text-anchor=\"start\">水</text><rect x=\"30\" y=\"90\" width=\"340\" height=\"110\" fill=\"currentColor\" fill-opacity=\"0.06\" stroke=\"none\"/><rect x=\"30\" y=\"90\" width=\"340\" height=\"110\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"0\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"250\" y=\"126\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"13\" text-anchor=\"middle\">看到的鱼</text><circle cx=\"250\" cy=\"132\" r=\"10\" fill=\"currentColor\" fill-opacity=\"0.08\" stroke=\"none\"/><circle cx=\"250\" cy=\"132\" r=\"10\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"250\" y1=\"142\" x2=\"250\" y2=\"176\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><circle cx=\"250\" cy=\"186\" r=\"10\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"268\" y=\"190\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"16\" text-anchor=\"start\">?</text><text x=\"80\" y=\"70\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"13\" text-anchor=\"start\">叉</text><line x1=\"90\" y1=\"70\" x2=\"160\" y2=\"90\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#ah8)\"/><circle cx=\"340\" cy=\"50\" r=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"340\" y=\"55\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"16\" text-anchor=\"middle\">?</text><text x=\"200\" y=\"18\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"15\" text-anchor=\"middle\">叉鱼</text><text x=\"200\" y=\"230\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"12\" text-anchor=\"middle\">示意图</text></svg>"
+  },
+  {
+    "id": "cns_j050_q1",
+    "topicId": "cns_j050",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "中间厚、边缘薄的透镜叫什么？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "凹透镜"
+      },
+      {
+        "key": "B",
+        "text": "凸透镜"
+      },
+      {
+        "key": "C",
+        "text": "平面镜"
+      },
+      {
+        "key": "D",
+        "text": "三棱镜"
+      }
+    ],
+    "answer": "B",
+    "explanation": "中间厚边缘薄的是凸透镜，中间薄边缘厚的是凹透镜。",
+    "verify": "\"凸透镜\""
+  },
+  {
+    "id": "cns_j050_q2",
+    "topicId": "cns_j050",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "用一个凸透镜正对太阳光，在离透镜 10 cm 处得到最小最亮的光斑，该透镜的焦距约是多少？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "10 cm"
+      },
+      {
+        "key": "B",
+        "text": "20 cm"
+      },
+      {
+        "key": "C",
+        "text": "5 cm"
+      },
+      {
+        "key": "D",
+        "text": "无法确定"
+      }
+    ],
+    "answer": "A",
+    "explanation": "最小最亮的光斑就是焦点，焦点到光心的距离是焦距，约 10 cm。",
+    "verify": "\"10 cm\"",
+    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 230\"><defs><marker id=\"ah10\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3.2\" orient=\"auto\"><path d=\"M0,0.4 L7,3.2 L0,6 Z\" fill=\"currentColor\"/></marker></defs><line x1=\"40\" y1=\"120\" x2=\"360\" y2=\"120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><path d=\"M 140 75 Q 158 120 140 165 Q 122 120 140 75 Z\" fill=\"currentColor\" fill-opacity=\"0.1\" stroke=\"none\"/><path d=\"M 140 75 Q 158 120 140 165 Q 122 120 140 75 Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"140\" y=\"44\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"13\" text-anchor=\"middle\">凸透镜</text><line x1=\"40\" y1=\"86\" x2=\"122\" y2=\"86\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" marker-end=\"url(#ah10)\"/><line x1=\"158\" y1=\"114.9\" x2=\"230\" y2=\"120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" marker-end=\"url(#ah10)\"/><line x1=\"40\" y1=\"120\" x2=\"122\" y2=\"120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" marker-end=\"url(#ah10)\"/><line x1=\"158\" y1=\"120\" x2=\"230\" y2=\"120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" marker-end=\"url(#ah10)\"/><line x1=\"40\" y1=\"154\" x2=\"122\" y2=\"154\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" marker-end=\"url(#ah10)\"/><line x1=\"158\" y1=\"125.1\" x2=\"230\" y2=\"120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" marker-end=\"url(#ah10)\"/><line x1=\"230\" y1=\"70\" x2=\"230\" y2=\"170\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"246\" y=\"86\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"13\" text-anchor=\"start\">光斑</text><line x1=\"140\" y1=\"196\" x2=\"230\" y2=\"196\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"140\" y1=\"190\" x2=\"140\" y2=\"202\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"230\" y1=\"190\" x2=\"230\" y2=\"202\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><text x=\"185\" y=\"212\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"14\" text-anchor=\"middle\">?</text><circle cx=\"330\" cy=\"70\" r=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"330\" y=\"75\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"16\" text-anchor=\"middle\">?</text><text x=\"200\" y=\"18\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"15\" text-anchor=\"middle\">测焦距</text><text x=\"200\" y=\"220\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"12\" text-anchor=\"middle\">示意图</text></svg>"
+  },
+  {
+    "id": "cns_j050_q3",
+    "topicId": "cns_j050",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "凸透镜焦距 10 cm，物体放在离透镜 15 cm 处，成什么像？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "倒立、放大的实像"
+      },
+      {
+        "key": "B",
+        "text": "倒立、缩小的实像"
+      },
+      {
+        "key": "C",
+        "text": "正立、放大的虚像"
+      },
+      {
+        "key": "D",
+        "text": "正立、缩小的实像"
+      }
+    ],
+    "answer": "A",
+    "explanation": "f < u = 15 cm < 2f，成倒立、放大的实像。",
+    "verify": "\"倒立、放大的实像\"",
+    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 230\"><defs><marker id=\"ah12\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3.2\" orient=\"auto\"><path d=\"M0,0.4 L7,3.2 L0,6 Z\" fill=\"currentColor\"/></marker></defs><line x1=\"40\" y1=\"120\" x2=\"410\" y2=\"120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><path d=\"M 200 77 Q 216 120 200 163 Q 184 120 200 77 Z\" fill=\"currentColor\" fill-opacity=\"0.1\" stroke=\"none\"/><path d=\"M 200 77 Q 216 120 200 163 Q 184 120 200 77 Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"200\" y=\"44\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"13\" text-anchor=\"middle\">凸透镜</text><circle cx=\"160\" cy=\"120\" r=\"3.2\" fill=\"currentColor\"/><text x=\"160\" y=\"142\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"13\" text-anchor=\"middle\">F</text><circle cx=\"240\" cy=\"120\" r=\"3.2\" fill=\"currentColor\"/><text x=\"240\" y=\"142\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"13\" text-anchor=\"middle\">F</text><line x1=\"80\" y1=\"70\" x2=\"80\" y2=\"170\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#ah12)\"/><text x=\"80\" y=\"62\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"13\" text-anchor=\"middle\">物</text><line x1=\"80\" y1=\"196\" x2=\"200\" y2=\"196\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"80\" y1=\"190\" x2=\"80\" y2=\"202\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"190\" x2=\"200\" y2=\"202\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><text x=\"140\" y=\"212\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"14\" text-anchor=\"middle\">15 cm</text><text x=\"290\" y=\"70\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"13\" text-anchor=\"start\">光屏</text><line x1=\"330\" y1=\"70\" x2=\"330\" y2=\"170\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"380\" cy=\"80\" r=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"380\" y=\"85\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"16\" text-anchor=\"middle\">?</text><text x=\"220\" y=\"18\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"15\" text-anchor=\"middle\">凸透镜成像</text><text x=\"220\" y=\"220\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"12\" text-anchor=\"middle\">示意图</text></svg>"
+  },
+  {
+    "id": "cns_j050_q4",
+    "topicId": "cns_j050",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "成实像时，把蜡烛向凸透镜靠近，光屏应怎样移动才能再次得到清晰的像？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "靠近透镜，像变小"
+      },
+      {
+        "key": "B",
+        "text": "远离透镜，像变小"
+      },
+      {
+        "key": "C",
+        "text": "远离透镜，像变大"
+      },
+      {
+        "key": "D",
+        "text": "不用移动"
+      }
+    ],
+    "answer": "C",
+    "explanation": "成实像时物近像远像变大。",
+    "verify": "\"远离透镜，像变大\""
+  },
+  {
+    "id": "cns_j051_q1",
+    "topicId": "cns_j051",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "物体在正常眼睛的视网膜上成什么像？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "倒立、缩小的实像"
+      },
+      {
+        "key": "B",
+        "text": "正立、缩小的实像"
+      },
+      {
+        "key": "C",
+        "text": "倒立、放大的实像"
+      },
+      {
+        "key": "D",
+        "text": "正立、放大的虚像"
+      }
+    ],
+    "answer": "A",
+    "explanation": "眼睛相当于照相机，在视网膜上成倒立、缩小的实像。",
+    "verify": "\"倒立、缩小的实像\""
+  },
+  {
+    "id": "cns_j051_q2",
+    "topicId": "cns_j051",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "近视眼应该配戴什么透镜矫正？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "凸透镜"
+      },
+      {
+        "key": "B",
+        "text": "平面镜"
+      },
+      {
+        "key": "C",
+        "text": "三棱镜"
+      },
+      {
+        "key": "D",
+        "text": "凹透镜"
+      }
+    ],
+    "answer": "D",
+    "explanation": "近视眼晶状体太厚、折光能力太强，像成在视网膜前方，用发散的凹透镜矫正。",
+    "verify": "\"凹透镜\"",
+    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 230\"><defs><marker id=\"ah13\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3.2\" orient=\"auto\"><path d=\"M0,0.4 L7,3.2 L0,6 Z\" fill=\"currentColor\"/></marker></defs><circle cx=\"150\" cy=\"120\" r=\"56\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"118\" cy=\"120\" r=\"14\" fill=\"currentColor\" fill-opacity=\"0.1\" stroke=\"none\"/><circle cx=\"118\" cy=\"120\" r=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"150\" y=\"44\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"13\" text-anchor=\"middle\">眼睛</text><line x1=\"40\" y1=\"100\" x2=\"104\" y2=\"114\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" marker-end=\"url(#ah13)\"/><line x1=\"40\" y1=\"140\" x2=\"104\" y2=\"126\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" marker-end=\"url(#ah13)\"/><circle cx=\"168\" cy=\"120\" r=\"3.4\" fill=\"currentColor\"/><text x=\"176\" y=\"112\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"13\" text-anchor=\"start\">像</text><line x1=\"206\" y1=\"80\" x2=\"206\" y2=\"160\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><text x=\"220\" y=\"92\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"13\" text-anchor=\"start\">视网膜</text><text x=\"300\" y=\"80\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"13\" text-anchor=\"middle\">矫正</text><circle cx=\"300\" cy=\"120\" r=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"300\" y=\"125\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"16\" text-anchor=\"middle\">?</text><text x=\"210\" y=\"18\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"15\" text-anchor=\"middle\">近视眼</text><text x=\"210\" y=\"220\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"12\" text-anchor=\"middle\">示意图</text></svg>"
+  },
+  {
+    "id": "cns_j051_q3",
+    "topicId": "cns_j051",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "远视眼看近处物体时，像成在什么位置？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "视网膜前方"
+      },
+      {
+        "key": "B",
+        "text": "视网膜上"
+      },
+      {
+        "key": "C",
+        "text": "视网膜后方"
+      },
+      {
+        "key": "D",
+        "text": "晶状体上"
+      }
+    ],
+    "answer": "C",
+    "explanation": "远视眼晶状体折光能力太弱，近处物体的像成在视网膜后方，用凸透镜矫正。",
+    "verify": "\"视网膜后方\"",
+    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 230\"><defs><marker id=\"ah14\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3.2\" orient=\"auto\"><path d=\"M0,0.4 L7,3.2 L0,6 Z\" fill=\"currentColor\"/></marker></defs><circle cx=\"150\" cy=\"120\" r=\"56\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"118\" cy=\"120\" r=\"14\" fill=\"currentColor\" fill-opacity=\"0.1\" stroke=\"none\"/><circle cx=\"118\" cy=\"120\" r=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"150\" y=\"44\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"13\" text-anchor=\"middle\">眼睛</text><line x1=\"40\" y1=\"92\" x2=\"108\" y2=\"112\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" marker-end=\"url(#ah14)\"/><line x1=\"40\" y1=\"148\" x2=\"108\" y2=\"128\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" marker-end=\"url(#ah14)\"/><line x1=\"206\" y1=\"80\" x2=\"206\" y2=\"160\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><text x=\"220\" y=\"92\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"13\" text-anchor=\"start\">视网膜</text><circle cx=\"250\" cy=\"120\" r=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"250\" y=\"125\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"16\" text-anchor=\"middle\">?</text><text x=\"300\" y=\"80\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"13\" text-anchor=\"middle\">像的位置</text><text x=\"210\" y=\"18\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"15\" text-anchor=\"middle\">远视眼</text><text x=\"210\" y=\"220\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"12\" text-anchor=\"middle\">示意图</text></svg>"
+  },
+  {
+    "id": "cns_j051_q4",
+    "topicId": "cns_j051",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "看近处物体时，晶状体的变化是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "曲度变大"
+      },
+      {
+        "key": "B",
+        "text": "曲度变小"
+      },
+      {
+        "key": "C",
+        "text": "完全停止调节"
+      },
+      {
+        "key": "D",
+        "text": "移到视网膜后面"
+      }
+    ],
+    "answer": "A",
+    "explanation": "睫状肌收缩，晶状体曲度变大，近处物体才能清楚成像。",
+    "verify": "\"曲度变大\""
+  },
+  {
+    "id": "cns_j052_q1",
+    "topicId": "cns_j052",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "游泳时人向后划水，人却向前进，说明了什么？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "力能改变物体的形状"
+      },
+      {
+        "key": "B",
+        "text": "物体间力的作用是相互的"
+      },
+      {
+        "key": "C",
+        "text": "力的作用效果与大小无关"
+      },
+      {
+        "key": "D",
+        "text": "人不受力也能前进"
+      }
+    ],
+    "answer": "B",
+    "explanation": "手向后推水，水同时向前推手，物体间力的作用是相互的。",
+    "verify": "\"物体间力的作用是相互的\""
+  },
+  {
+    "id": "cns_j052_q2",
+    "topicId": "cns_j052",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "弹簧测力计是根据什么原理制成的？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "在弹性限度内，弹簧的伸长量与拉力成正比"
+      },
+      {
+        "key": "B",
+        "text": "弹簧的长度与拉力成正比"
+      },
+      {
+        "key": "C",
+        "text": "弹簧的质量与拉力成正比"
+      },
+      {
+        "key": "D",
+        "text": "弹簧越长弹力越小"
+      }
+    ],
+    "answer": "A",
+    "explanation": "是伸长量（不是总长度）与拉力成正比。",
+    "verify": "\"在弹性限度内，弹簧的伸长量与拉力成正比\""
+  },
+  {
+    "id": "cns_j052_q3",
+    "topicId": "cns_j052",
+    "difficulty": "basic",
+    "type": "numeric",
+    "prompt": "质量为 50 kg 的同学，受到的重力是多少 N？（g 取 10 N/kg，只填数值）",
+    "answer": "500",
+    "explanation": "G = mg = 50 kg × 10 N/kg = 500 N。",
+    "verify": "50*10"
+  },
+  {
+    "id": "cns_j052_q4",
+    "topicId": "cns_j052",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "下列做法中，属于减小摩擦的是哪一个？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "冬天在结冰的路面上撒沙子"
+      },
+      {
+        "key": "B",
+        "text": "用力捏自行车车闸"
+      },
+      {
+        "key": "C",
+        "text": "鞋底做出花纹"
+      },
+      {
+        "key": "D",
+        "text": "给门轴加润滑油"
+      }
+    ],
+    "answer": "D",
+    "explanation": "加润滑油使接触面分离，减小摩擦；其余都是增大摩擦。",
+    "verify": "\"给门轴加润滑油\""
+  },
+  {
+    "id": "cns_j053_q1",
+    "topicId": "cns_j053",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "一切物体在没有受到力的作用时，总保持什么状态？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "静止状态或匀速直线运动状态"
+      },
+      {
+        "key": "B",
+        "text": "静止状态"
+      },
+      {
+        "key": "C",
+        "text": "匀速直线运动状态"
+      },
+      {
+        "key": "D",
+        "text": "慢慢停下来"
+      }
+    ],
+    "answer": "A",
+    "explanation": "这是牛顿第一定律：原来静止的保持静止，原来运动的保持匀速直线运动。",
+    "verify": "\"静止状态或匀速直线运动状态\""
+  },
+  {
+    "id": "cns_j053_q2",
+    "topicId": "cns_j053",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "下列关于惯性的说法正确的是哪一个？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "运动的物体才有惯性"
+      },
+      {
+        "key": "B",
+        "text": "速度越大惯性越大"
+      },
+      {
+        "key": "C",
+        "text": "系安全带可以减小惯性"
+      },
+      {
+        "key": "D",
+        "text": "一切物体都有惯性"
+      }
+    ],
+    "answer": "D",
+    "explanation": "惯性是物体的属性，大小只与质量有关，与速度无关；安全带减小的是惯性带来的危害。",
+    "verify": "\"一切物体都有惯性\""
+  },
+  {
+    "id": "cns_j053_q3",
+    "topicId": "cns_j053",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "用 20 N 的水平力推着木箱在水平地面上匀速直线运动，木箱受到的摩擦力是多少？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "0 N"
+      },
+      {
+        "key": "B",
+        "text": "20 N"
+      },
+      {
+        "key": "C",
+        "text": "大于 20 N"
+      },
+      {
+        "key": "D",
+        "text": "小于 20 N"
+      }
+    ],
+    "answer": "B",
+    "explanation": "匀速直线运动是平衡状态，推力和摩擦力是一对平衡力，摩擦力等于 20 N。",
+    "verify": "20"
+  },
+  {
+    "id": "cns_j053_q4",
+    "topicId": "cns_j053",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "下列物体中处于平衡状态的是哪一个？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "正在加速起飞的飞机"
+      },
+      {
+        "key": "B",
+        "text": "在弯道上匀速转弯的汽车"
+      },
+      {
+        "key": "C",
+        "text": "竖直上抛到最高点的小球"
+      },
+      {
+        "key": "D",
+        "text": "在平直公路上匀速直线行驶的汽车"
+      }
+    ],
+    "answer": "D",
+    "explanation": "平衡状态是静止或匀速直线运动；转弯时方向在变，最高点小球只受重力，都不是平衡状态。",
+    "verify": "\"在平直公路上匀速直线行驶的汽车\""
+  },
+  {
+    "id": "cns_j054_q1",
+    "topicId": "cns_j054",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "下列做法中，为了增大压强的是哪一个？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "书包带做得较宽"
+      },
+      {
+        "key": "B",
+        "text": "菜刀的刀刃磨得很薄"
+      },
+      {
+        "key": "C",
+        "text": "铁轨下铺枕木"
+      },
+      {
+        "key": "D",
+        "text": "坦克装有宽大的履带"
+      }
+    ],
+    "answer": "B",
+    "explanation": "压力一定时，减小受力面积可以增大压强；其余三项都是增大受力面积、减小压强。",
+    "verify": "\"菜刀的刀刃磨得很薄\""
+  },
+  {
+    "id": "cns_j054_q2",
+    "topicId": "cns_j054",
+    "difficulty": "standard",
+    "type": "numeric",
+    "prompt": "一个重 600 N 的人双脚站在水平地面上，每只脚与地面的接触面积为 0.02 m²，他对地面的压强是多少 Pa？（只填数值）",
+    "answer": "15000",
+    "explanation": "受力面积 S = 2 × 0.02 = 0.04 m²，p = F/S = 600 ÷ 0.04 = 15000 Pa。只算一只脚会得到 30000 Pa。",
+    "verify": "600/(2*0.02)"
+  },
+  {
+    "id": "cns_j054_q3",
+    "topicId": "cns_j054",
+    "difficulty": "basic",
+    "type": "numeric",
+    "prompt": "水深 2 m 处，水产生的压强是多少 Pa？（ρ水 = 1.0×10³ kg/m³，g 取 10 N/kg，只填数值）",
+    "answer": "20000",
+    "explanation": "p = ρgh = 1000 × 10 × 2 = 20000 Pa。",
+    "verify": "1000*10*2"
+  },
+  {
+    "id": "cns_j054_q4",
+    "topicId": "cns_j054",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "用吸管吸饮料，饮料是被什么压进嘴里的？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "嘴的吸力"
+      },
+      {
+        "key": "B",
+        "text": "饮料的重力"
+      },
+      {
+        "key": "C",
+        "text": "吸管的弹力"
+      },
+      {
+        "key": "D",
+        "text": "大气压"
+      }
+    ],
+    "answer": "D",
+    "explanation": "吸气使管内气压减小，外界大气压把饮料压进嘴里。",
+    "verify": "\"大气压\""
+  },
+  {
+    "id": "cns_j055_q1",
+    "topicId": "cns_j055",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "气象卫星的主要作用是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "观测云图等气象信息，用于天气预报"
+      },
+      {
+        "key": "B",
+        "text": "运送航天员往返空间站"
+      },
+      {
+        "key": "C",
+        "text": "探测火星表面的土壤"
+      },
+      {
+        "key": "D",
+        "text": "为舰船提供动力"
+      }
+    ],
+    "answer": "A",
+    "explanation": "气象卫星在太空中拍摄云图、监测大气变化，为天气预报提供资料；载人往返用飞船，探测火星用火星探测器。",
+    "verify": "\"观测云图等气象信息，用于天气预报\""
+  },
+  {
+    "id": "cns_j055_q2",
+    "topicId": "cns_j055",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "运载火箭向后喷出高温燃气，自己却向前飞行，这主要利用了什么原理？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "大气压强的作用"
+      },
+      {
+        "key": "B",
+        "text": "物体间力的作用是相互的"
+      },
+      {
+        "key": "C",
+        "text": "液体的浮力"
+      },
+      {
+        "key": "D",
+        "text": "摩擦力的作用"
+      }
+    ],
+    "answer": "B",
+    "explanation": "火箭向后喷出燃气，燃气同时给火箭一个向前的推力，是力的作用相互的；火箭在高空稀薄大气中也能飞行，并不靠空气的支持。",
+    "verify": "\"物体间力的作用是相互的\""
+  },
+  {
+    "id": "cns_j055_q3",
+    "topicId": "cns_j055",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "北斗卫星导航系统的主要用途是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "专门探测月球背面"
+      },
+      {
+        "key": "B",
+        "text": "为空间站提供动力"
+      },
+      {
+        "key": "C",
+        "text": "为用户提供定位、导航和授时服务"
+      },
+      {
+        "key": "D",
+        "text": "拍摄太阳表面的黑子"
+      }
+    ],
+    "answer": "C",
+    "explanation": "北斗卫星导航系统通过多颗卫星向地面发送信号，为用户提供定位、导航和授时服务。",
+    "verify": "\"为用户提供定位、导航和授时服务\""
+  },
+  {
+    "id": "cns_j055_q4",
+    "topicId": "cns_j055",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "地球同步卫星相对地面看起来是静止的，主要是因为？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "它不受地球引力的作用"
+      },
+      {
+        "key": "B",
+        "text": "它停在空中一动不动"
+      },
+      {
+        "key": "C",
+        "text": "它在地球的大气层里随风飘动"
+      },
+      {
+        "key": "D",
+        "text": "它绕地球转动的周期和方向与地球自转相同"
+      }
+    ],
+    "answer": "D",
+    "explanation": "同步卫星绕地球运行的周期与地球自转周期相同、方向也相同，所以从地面看总在天空的同一位置。",
+    "verify": "\"它绕地球转动的周期和方向与地球自转相同\""
+  },
+  {
+    "id": "cns_j056_q1",
+    "topicId": "cns_j056",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "我国的载人空间站叫什么名字？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "嫦娥空间站"
+      },
+      {
+        "key": "B",
+        "text": "天宫空间站"
+      },
+      {
+        "key": "C",
+        "text": "天问空间站"
+      },
+      {
+        "key": "D",
+        "text": "北斗空间站"
+      }
+    ],
+    "answer": "B",
+    "explanation": "我国的载人空间站是天宫空间站；嫦娥系列用于探月，天问系列用于探测火星，北斗是导航卫星系统。",
+    "verify": "\"天宫空间站\""
+  },
+  {
+    "id": "cns_j056_q2",
+    "topicId": "cns_j056",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "2019 年，我国首次实现月球背面软着陆和巡视探测的探测器是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "嫦娥一号"
+      },
+      {
+        "key": "B",
+        "text": "天问一号"
+      },
+      {
+        "key": "C",
+        "text": "嫦娥四号"
+      },
+      {
+        "key": "D",
+        "text": "神舟五号"
+      }
+    ],
+    "answer": "C",
+    "explanation": "嫦娥四号实现了人类探测器首次在月球背面软着陆；天问一号是火星探测器，神舟五号是载人飞船。",
+    "verify": "\"嫦娥四号\""
+  },
+  {
+    "id": "cns_j056_q3",
+    "topicId": "cns_j056",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "我国的天问一号火星探测任务首次实现了？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "把火星样品带回地球"
+      },
+      {
+        "key": "B",
+        "text": "航天员登上火星表面"
+      },
+      {
+        "key": "C",
+        "text": "在火星上建成了空间站"
+      },
+      {
+        "key": "D",
+        "text": "一次任务完成火星环绕、着陆和巡视探测"
+      }
+    ],
+    "answer": "D",
+    "explanation": "天问一号一次任务就实现了对火星的环绕、着陆和巡视探测；采样返回和载人登陆都还没有实现。",
+    "verify": "\"一次任务完成火星环绕、着陆和巡视探测\""
+  },
+  {
+    "id": "cns_j056_q4",
+    "topicId": "cns_j056",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "航天员在空间站里会「飘」起来，原因是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "航天员和空间站一起绕地球运行，处于失重状态，但仍受地球引力"
+      },
+      {
+        "key": "B",
+        "text": "空间站里完全没有地球的引力"
+      },
+      {
+        "key": "C",
+        "text": "空间站里的空气浮力很大"
+      },
+      {
+        "key": "D",
+        "text": "太阳光把航天员托了起来"
+      }
+    ],
+    "answer": "A",
+    "explanation": "空间站离地球不远，航天员仍受地球引力，但引力提供了随空间站绕地球运行所需的力，对支撑物没有压力，表现为失重。",
+    "verify": "\"航天员和空间站一起绕地球运行，处于失重状态，但仍受地球引力\""
+  },
+  {
+    "id": "cns_j057_q1",
+    "topicId": "cns_j057",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "电荷间的相互作用规律是什么？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "同种电荷相互吸引，异种电荷相互排斥"
+      },
+      {
+        "key": "B",
+        "text": "所有电荷都相互吸引"
+      },
+      {
+        "key": "C",
+        "text": "同种电荷相互排斥，异种电荷相互吸引"
+      },
+      {
+        "key": "D",
+        "text": "所有电荷都相互排斥"
+      }
+    ],
+    "answer": "C",
+    "explanation": "同种电荷相互排斥，异种电荷相互吸引。",
+    "verify": "\"同种电荷相互排斥，异种电荷相互吸引\""
+  },
+  {
+    "id": "cns_j057_q2",
+    "topicId": "cns_j057",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "用丝绸摩擦过的玻璃棒带正电，是因为什么？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "玻璃棒得到了电子"
+      },
+      {
+        "key": "B",
+        "text": "玻璃棒得到了质子"
+      },
+      {
+        "key": "C",
+        "text": "摩擦创造了正电荷"
+      },
+      {
+        "key": "D",
+        "text": "玻璃棒失去了电子"
+      }
+    ],
+    "answer": "D",
+    "explanation": "摩擦起电是电子的转移，玻璃棒失去电子带正电，电荷并没有被创造。",
+    "verify": "\"玻璃棒失去了电子\""
+  },
+  {
+    "id": "cns_j057_q3",
+    "topicId": "cns_j057",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "验电器的金属箔片张开，说明什么？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "金属箔片带了同种电荷而相互排斥"
+      },
+      {
+        "key": "B",
+        "text": "金属箔片带了异种电荷"
+      },
+      {
+        "key": "C",
+        "text": "金属箔片没有带电"
+      },
+      {
+        "key": "D",
+        "text": "金属箔片受到了磁力"
+      }
+    ],
+    "answer": "A",
+    "explanation": "验电器根据同种电荷相互排斥的原理工作。",
+    "verify": "\"金属箔片带了同种电荷而相互排斥\""
+  },
+  {
+    "id": "cns_j057_q4",
+    "topicId": "cns_j057",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "用干燥的塑料梳子梳头发后，梳子能吸起小纸屑，这说明？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "梳子变成了磁铁"
+      },
+      {
+        "key": "B",
+        "text": "梳子摩擦后带了电，能吸引轻小物体"
+      },
+      {
+        "key": "C",
+        "text": "小纸屑带上了磁"
+      },
+      {
+        "key": "D",
+        "text": "梳子被摩擦加热后变轻了"
+      }
+    ],
+    "answer": "B",
+    "explanation": "摩擦起电使梳子带电，带电体能吸引轻小物体；磁铁只吸引铁、钴、镍等物质，不能吸起纸屑。",
+    "verify": "\"梳子摩擦后带了电，能吸引轻小物体\""
+  },
+  {
+    "id": "cns_j058_q1",
+    "topicId": "cns_j058",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "一个完整的电路，至少由哪几部分组成？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "电源和用电器"
+      },
+      {
+        "key": "B",
+        "text": "电源、开关和导线"
+      },
+      {
+        "key": "C",
+        "text": "电源、用电器、开关和导线"
+      },
+      {
+        "key": "D",
+        "text": "用电器、开关和导线"
+      }
+    ],
+    "answer": "C",
+    "explanation": "完整电路由电源、用电器、开关和导线组成。",
+    "verify": "\"电源、用电器、开关和导线\""
+  },
+  {
+    "id": "cns_j058_q2",
+    "topicId": "cns_j058",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "两盏灯串联，其中一盏灯的灯丝断了，另一盏灯会怎样？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "仍然亮"
+      },
+      {
+        "key": "B",
+        "text": "变得更亮"
+      },
+      {
+        "key": "C",
+        "text": "也不亮"
+      },
+      {
+        "key": "D",
+        "text": "亮度不变"
+      }
+    ],
+    "answer": "C",
+    "explanation": "串联电路只有一条电流路径，一处断开，整个电路都没有电流。",
+    "verify": "\"也不亮\""
+  },
+  {
+    "id": "cns_j058_q3",
+    "topicId": "cns_j058",
+    "difficulty": "basic",
+    "type": "numeric",
+    "prompt": "0.25 A 等于多少 mA？（只填数值）",
+    "answer": "250",
+    "explanation": "1 A = 1000 mA，0.25 A = 250 mA。",
+    "verify": "0.25*1000"
+  },
+  {
+    "id": "cns_j058_q4",
+    "topicId": "cns_j058",
+    "difficulty": "basic",
+    "type": "numeric",
+    "prompt": "两盏灯并联，通过它们的电流分别是 0.3 A 和 0.5 A，干路电流是多少 A？（只填数值）",
+    "answer": "0.8",
+    "explanation": "I = I₁ + I₂ = 0.3 + 0.5 = 0.8 A。",
+    "verify": "0.3+0.5"
+  },
+  {
+    "id": "cns_j059_q1",
+    "topicId": "cns_j059",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "导体的电阻与下列哪个因素无关？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "导体两端的电压"
+      },
+      {
+        "key": "B",
+        "text": "导体的材料"
+      },
+      {
+        "key": "C",
+        "text": "导体的长度"
+      },
+      {
+        "key": "D",
+        "text": "导体的横截面积"
+      }
+    ],
+    "answer": "A",
+    "explanation": "电阻是导体本身的性质，与是否通电、电压大小无关。",
+    "verify": "\"导体两端的电压\""
+  },
+  {
+    "id": "cns_j059_q2",
+    "topicId": "cns_j059",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "下列物体中，通常情况下属于导体的是哪一个？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "橡皮"
+      },
+      {
+        "key": "B",
+        "text": "铅笔芯"
+      },
+      {
+        "key": "C",
+        "text": "塑料尺"
+      },
+      {
+        "key": "D",
+        "text": "玻璃杯"
+      }
+    ],
+    "answer": "B",
+    "explanation": "铅笔芯主要成分是石墨，是导体。",
+    "verify": "\"铅笔芯\""
+  },
+  {
+    "id": "cns_j059_q3",
+    "topicId": "cns_j059",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "滑动变阻器铭牌上标有“20 Ω 1 A”，“20 Ω”表示什么？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "最小阻值为 20 Ω"
+      },
+      {
+        "key": "B",
+        "text": "正常工作时阻值为 20 Ω"
+      },
+      {
+        "key": "C",
+        "text": "最大阻值为 20 Ω"
+      },
+      {
+        "key": "D",
+        "text": "允许通过的电流是 20 A"
+      }
+    ],
+    "answer": "C",
+    "explanation": "20 Ω 是最大阻值，1 A 是允许通过的最大电流。",
+    "verify": "\"最大阻值为 20 Ω\""
+  },
+  {
+    "id": "cns_j059_q4",
+    "topicId": "cns_j059",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "把一根导线均匀拉长到原来的 2 倍，它的电阻怎样变化？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "变为原来的 4 倍"
+      },
+      {
+        "key": "B",
+        "text": "变为原来的 2 倍"
+      },
+      {
+        "key": "C",
+        "text": "不变"
+      },
+      {
+        "key": "D",
+        "text": "变为原来的一半"
+      }
+    ],
+    "answer": "A",
+    "explanation": "长度变为 2 倍，横截面积变为一半，两个因素都使电阻变为 2 倍，所以电阻变为 4 倍。",
+    "verify": "\"变为原来的 4 倍\""
+  },
+  {
+    "id": "cns_j060_q1",
+    "topicId": "cns_j060",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "电压表应怎样接入电路？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "串联在被测电路中"
+      },
+      {
+        "key": "B",
+        "text": "并联在被测电路两端"
+      },
+      {
+        "key": "C",
+        "text": "只能接在电源两端"
+      },
+      {
+        "key": "D",
+        "text": "与电流表的接法相同"
+      }
+    ],
+    "answer": "B",
+    "explanation": "电压表并联在被测电路两端，电流从“+”接线柱流入。",
+    "verify": "\"并联在被测电路两端\""
+  },
+  {
+    "id": "cns_j060_q2",
+    "topicId": "cns_j060",
+    "difficulty": "standard",
+    "type": "numeric",
+    "prompt": "3 节新干电池串联组成的电池组，电压是多少 V？（只填数值）",
+    "answer": "4.5",
+    "explanation": "每节 1.5 V，串联电压相加：3 × 1.5 = 4.5 V。",
+    "verify": "3*1.5"
+  },
+  {
+    "id": "cns_j060_q3",
+    "topicId": "cns_j060",
+    "difficulty": "basic",
+    "type": "numeric",
+    "prompt": "两个电阻串联在 6 V 的电源上，其中一个电阻两端的电压为 2 V，另一个电阻两端的电压是多少 V？（只填数值）",
+    "answer": "4",
+    "explanation": "U₂ = U - U₁ = 6 - 2 = 4 V。",
+    "verify": "6-2"
+  },
+  {
+    "id": "cns_j060_q4",
+    "topicId": "cns_j060",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "家里的电视和电灯同时工作，它们两端的电压有什么关系？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "电视的电压大"
+      },
+      {
+        "key": "B",
+        "text": "电灯的电压大"
+      },
+      {
+        "key": "C",
+        "text": "相等，都是 220 V"
+      },
+      {
+        "key": "D",
+        "text": "二者之和为 220 V"
+      }
+    ],
+    "answer": "C",
+    "explanation": "家用电器并联，两端电压相等，都等于 220 V。",
+    "verify": "\"相等，都是 220 V\""
+  },
+  {
+    "id": "cns_j061_q1",
+    "topicId": "cns_j061",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "在电阻一定时，通过导体的电流与导体两端的电压是什么关系？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "成反比"
+      },
+      {
+        "key": "B",
+        "text": "无关"
+      },
+      {
+        "key": "C",
+        "text": "成正比"
+      },
+      {
+        "key": "D",
+        "text": "相等"
+      }
+    ],
+    "answer": "C",
+    "explanation": "电阻一定时，电流与电压成正比。",
+    "verify": "\"成正比\""
+  },
+  {
+    "id": "cns_j061_q2",
+    "topicId": "cns_j061",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "在电压一定时，通过导体的电流与导体的电阻是什么关系？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "成正比"
+      },
+      {
+        "key": "B",
+        "text": "成反比"
+      },
+      {
+        "key": "C",
+        "text": "无关"
+      },
+      {
+        "key": "D",
+        "text": "相等"
+      }
+    ],
+    "answer": "B",
+    "explanation": "电压一定时，电流与电阻成反比。",
+    "verify": "\"成反比\""
+  },
+  {
+    "id": "cns_j061_q3",
+    "topicId": "cns_j061",
+    "difficulty": "basic",
+    "type": "numeric",
+    "prompt": "一个 10 Ω 的电阻两端电压为 3 V，通过它的电流是多少 A？（只填数值）",
+    "answer": "0.3",
+    "explanation": "I = U/R = 3 ÷ 10 = 0.3 A。",
+    "verify": "3/10"
+  },
+  {
+    "id": "cns_j061_q4",
+    "topicId": "cns_j061",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "关于 R = U/I，下列说法正确的是哪一个？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "电阻与电压成正比"
+      },
+      {
+        "key": "B",
+        "text": "电阻与电流成反比"
+      },
+      {
+        "key": "C",
+        "text": "电压为零时电阻为零"
+      },
+      {
+        "key": "D",
+        "text": "电阻是导体本身的性质，与电压、电流无关"
+      }
+    ],
+    "answer": "D",
+    "explanation": "R = U/I 只是计算电阻的方法，电阻由材料、长度、横截面积和温度决定。",
+    "verify": "\"电阻是导体本身的性质，与电压、电流无关\""
+  },
+  {
+    "id": "cns_j062_q1",
+    "topicId": "cns_j062",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "伏安法测电阻的原理是什么？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "R = U/I"
+      },
+      {
+        "key": "B",
+        "text": "P = UI"
+      },
+      {
+        "key": "C",
+        "text": "I = U + R"
+      },
+      {
+        "key": "D",
+        "text": "W = UIt"
+      }
+    ],
+    "answer": "A",
+    "explanation": "用电压表测 U、电流表测 I，由 R = U/I 求电阻。",
+    "verify": "\"R = U/I\""
+  },
+  {
+    "id": "cns_j062_q2",
+    "topicId": "cns_j062",
+    "difficulty": "basic",
+    "type": "numeric",
+    "prompt": "5 Ω 和 10 Ω 的电阻串联，总电阻是多少 Ω？（只填数值）",
+    "answer": "15",
+    "explanation": "串联总电阻 R = R₁ + R₂ = 15 Ω。",
+    "verify": "5+10"
+  },
+  {
+    "id": "cns_j062_q3",
+    "topicId": "cns_j062",
+    "difficulty": "standard",
+    "type": "numeric",
+    "prompt": "R₁ = 6 Ω 和 R₂ = 12 Ω 并联在 6 V 电源上，干路电流是多少 A？（只填数值）",
+    "answer": "1.5",
+    "explanation": "I₁ = 6 ÷ 6 = 1 A，I₂ = 6 ÷ 12 = 0.5 A，干路 I = 1.5 A。",
+    "verify": "6/6+6/12"
+  },
+  {
+    "id": "cns_j062_q4",
+    "topicId": "cns_j062",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "测小灯泡电阻时，发现不同电压下电阻不同，主要原因是什么？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "灯丝电阻随温度的升高而增大"
+      },
+      {
+        "key": "B",
+        "text": "测量误差太大"
+      },
+      {
+        "key": "C",
+        "text": "电压表坏了"
+      },
+      {
+        "key": "D",
+        "text": "灯丝的长度变了"
+      }
+    ],
+    "answer": "A",
+    "explanation": "电压越大灯丝温度越高，电阻越大，所以不能求平均值作为灯泡电阻。",
+    "verify": "\"灯丝电阻随温度的升高而增大\""
+  },
+  {
+    "id": "cns_j063_q1",
+    "topicId": "cns_j063",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "地球上的水中，数量最多的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "海洋水"
+      },
+      {
+        "key": "B",
+        "text": "河流水"
+      },
+      {
+        "key": "C",
+        "text": "湖泊水"
+      },
+      {
+        "key": "D",
+        "text": "大气中的水汽"
+      }
+    ],
+    "answer": "A",
+    "explanation": "海洋水约占地球水总量的 96% 以上，是数量最多的水体；河流、湖泊和大气中的水占比都很小。",
+    "verify": "\"海洋水\""
+  },
+  {
+    "id": "cns_j063_q2",
+    "topicId": "cns_j063",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "水循环中，海洋和陆地上的水变成水汽进入大气的环节主要是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "降水"
+      },
+      {
+        "key": "B",
+        "text": "蒸发（含植物的蒸腾）"
+      },
+      {
+        "key": "C",
+        "text": "地表径流"
+      },
+      {
+        "key": "D",
+        "text": "下渗"
+      }
+    ],
+    "answer": "B",
+    "explanation": "地表水受热蒸发，植物还通过蒸腾散失水分，水汽进入大气；降水是水回到地面，径流和下渗是水在地面和地下的流动。",
+    "verify": "\"蒸发（含植物的蒸腾）\""
+  },
+  {
+    "id": "cns_j063_q3",
+    "topicId": "cns_j063",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "海洋上空的水汽被气流带到陆地上空，这是水循环中的哪个环节？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "蒸发"
+      },
+      {
+        "key": "B",
+        "text": "降水"
+      },
+      {
+        "key": "C",
+        "text": "水汽输送"
+      },
+      {
+        "key": "D",
+        "text": "地表径流"
+      }
+    ],
+    "answer": "C",
+    "explanation": "水汽输送使海洋上空的水汽到达陆地上空，遇冷凝结后形成降水，补给陆地水。",
+    "verify": "\"水汽输送\""
+  },
+  {
+    "id": "cns_j063_q4",
+    "topicId": "cns_j063",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "地球上的淡水中，数量最多的是以什么形式储存的？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "河流水"
+      },
+      {
+        "key": "B",
+        "text": "湖泊水"
+      },
+      {
+        "key": "C",
+        "text": "大气中的水汽"
+      },
+      {
+        "key": "D",
+        "text": "冰川（冰盖）"
+      }
+    ],
+    "answer": "D",
+    "explanation": "地球上的淡水大部分以冰川和冰盖的形式储存在高山和极地，能被人类直接利用的河水、湖水和浅层地下水只占很小一部分。",
+    "verify": "\"冰川（冰盖）\""
+  },
+  {
+    "id": "cns_j064_q1",
+    "topicId": "cns_j064",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "溶液的特征是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "静置后一定会分层"
+      },
+      {
+        "key": "B",
+        "text": "一定是无色的"
+      },
+      {
+        "key": "C",
+        "text": "均一、稳定的混合物"
+      },
+      {
+        "key": "D",
+        "text": "属于纯净物"
+      }
+    ],
+    "answer": "C",
+    "explanation": "溶液各处浓度相同，稳定，不易分层。溶液可以有颜色，例如硫酸铜溶液。",
+    "verify": "\"均一、稳定的混合物\""
+  },
+  {
+    "id": "cns_j064_q2",
+    "topicId": "cns_j064",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "固体溶解度的含义是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "任何温度下都能溶解的质量"
+      },
+      {
+        "key": "B",
+        "text": "100 g 溶液里溶质的质量"
+      },
+      {
+        "key": "C",
+        "text": "溶剂的质量"
+      },
+      {
+        "key": "D",
+        "text": "一定温度下，100 g 溶剂中达到饱和时溶解的溶质质量"
+      }
+    ],
+    "answer": "D",
+    "explanation": "溶解度必须指明温度，并且是 100 g 溶剂、饱和状态。",
+    "verify": "\"一定温度下，100 g 溶剂中达到饱和时溶解的溶质质量\""
+  },
+  {
+    "id": "cns_j064_q3",
+    "topicId": "cns_j064",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "泥土放入水中搅拌后得到的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "悬浊液"
+      },
+      {
+        "key": "B",
+        "text": "溶液"
+      },
+      {
+        "key": "C",
+        "text": "纯净物"
+      },
+      {
+        "key": "D",
+        "text": "化合物"
+      }
+    ],
+    "answer": "A",
+    "explanation": "泥土的固体小颗粒悬浮在水中，静置后会下沉，是悬浊液，不是溶液。",
+    "verify": "\"悬浊液\""
+  },
+  {
+    "id": "cns_j064_q4",
+    "topicId": "cns_j064",
+    "difficulty": "standard",
+    "type": "numeric",
+    "prompt": "要配制 100 g 质量分数为 10% 的氯化钠溶液，需要氯化钠多少克？",
+    "answer": "10",
+    "explanation": "100 乘 10% 等于 10 g。其余 90 g 是水。",
+    "verify": "100*10//100"
+  },
+  {
+    "id": "cns_j065_q1",
+    "topicId": "cns_j065",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "海水又苦又咸，主要是因为海水中溶有大量的？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "泥沙"
+      },
+      {
+        "key": "B",
+        "text": "糖类"
+      },
+      {
+        "key": "C",
+        "text": "盐类（如氯化钠）"
+      },
+      {
+        "key": "D",
+        "text": "氧气"
+      }
+    ],
+    "answer": "C",
+    "explanation": "海水中溶解了氯化钠等多种盐类，所以又苦又咸；泥沙是不溶于水的杂质，不会使海水变咸。",
+    "verify": "\"盐类（如氯化钠）\""
+  },
+  {
+    "id": "cns_j065_q2",
+    "topicId": "cns_j065",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "舟山渔场成为我国最大渔场，主要因为？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "完全没有大陆架"
+      },
+      {
+        "key": "B",
+        "text": "海水终年冰冻"
+      },
+      {
+        "key": "C",
+        "text": "寒暖流交汇、长江等径流带来养分"
+      },
+      {
+        "key": "D",
+        "text": "地处内陆盆地"
+      }
+    ],
+    "answer": "C",
+    "explanation": "大陆架宽浅、饵料丰富，形成著名渔场。",
+    "verify": "\"寒暖流交汇、长江等径流带来养分\""
+  },
+  {
+    "id": "cns_j065_q3",
+    "topicId": "cns_j065",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "深海探测用的载人潜水器，必须有能承受很高压强的耐压舱，这是因为？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "海水越深，压强越大"
+      },
+      {
+        "key": "B",
+        "text": "海水越深，温度越高"
+      },
+      {
+        "key": "C",
+        "text": "海水越深，浮力越小"
+      },
+      {
+        "key": "D",
+        "text": "海水越深，海水越咸"
+      }
+    ],
+    "answer": "A",
+    "explanation": "液体内部的压强随深度的增加而增大，深海的海水压强很大，舱体必须足够坚固才能保证安全。",
+    "verify": "\"海水越深，压强越大\""
+  },
+  {
+    "id": "cns_j065_q4",
+    "topicId": "cns_j065",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "保护海洋资源的正确做法是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "合理捕捞、防治污染、保护滩涂和红树林"
+      },
+      {
+        "key": "B",
+        "text": "竭泽而渔"
+      },
+      {
+        "key": "C",
+        "text": "向海洋倾倒全部工业废水"
+      },
+      {
+        "key": "D",
+        "text": "填平所有海湾"
+      }
+    ],
+    "answer": "A",
+    "explanation": "海洋生态一旦破坏很难恢复，需要可持续利用。",
+    "verify": "\"合理捕捞、防治污染、保护滩涂和红树林\""
+  },
+  {
+    "id": "cns_j066_q1",
+    "topicId": "cns_j066",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "浮力的方向是怎样的？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "垂直向上"
+      },
+      {
+        "key": "B",
+        "text": "竖直向上"
+      },
+      {
+        "key": "C",
+        "text": "与重力方向相同"
+      },
+      {
+        "key": "D",
+        "text": "指向液体流动方向"
+      }
+    ],
+    "answer": "B",
+    "explanation": "浮力方向总是竖直向上。",
+    "verify": "\"竖直向上\""
+  },
+  {
+    "id": "cns_j066_q2",
+    "topicId": "cns_j066",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "物体浸没在水中后继续往下移动（未触底），它受到的浮力怎样变化？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "变大"
+      },
+      {
+        "key": "B",
+        "text": "变小"
+      },
+      {
+        "key": "C",
+        "text": "先变大后变小"
+      },
+      {
+        "key": "D",
+        "text": "不变"
+      }
+    ],
+    "answer": "D",
+    "explanation": "浸没后排开水的体积不变，浮力不变，浮力与浸没的深度无关。",
+    "verify": "\"不变\""
+  },
+  {
+    "id": "cns_j066_q3",
+    "topicId": "cns_j066",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "根据阿基米德原理，物体受到的浮力大小等于什么？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "物体所受的重力"
+      },
+      {
+        "key": "B",
+        "text": "物体的质量"
+      },
+      {
+        "key": "C",
+        "text": "它排开的液体所受的重力"
+      },
+      {
+        "key": "D",
+        "text": "液体的总重力"
+      }
+    ],
+    "answer": "C",
+    "explanation": "F浮 = G排，是排开液体的重力，不是物体自身的重力。",
+    "verify": "\"它排开的液体所受的重力\""
+  },
+  {
+    "id": "cns_j066_q4",
+    "topicId": "cns_j066",
+    "difficulty": "standard",
+    "type": "numeric",
+    "prompt": "体积为 2×10⁻⁴ m³ 的铁块浸没在水中，受到的浮力是多少 N？（g 取 10 N/kg，只填数值）",
+    "answer": "2",
+    "explanation": "F浮 = ρ水 g V排 = 1000 × 10 × 2×10⁻⁴ = 2 N。",
+    "verify": "1000*10*2e-4"
+  },
+  {
+    "id": "cns_j067_q1",
+    "topicId": "cns_j067",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "实心物体的密度小于液体密度时，放入液体中最终会怎样？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "下沉"
+      },
+      {
+        "key": "B",
+        "text": "悬浮"
+      },
+      {
+        "key": "C",
+        "text": "漂浮"
+      },
+      {
+        "key": "D",
+        "text": "沉底"
+      }
+    ],
+    "answer": "C",
+    "explanation": "ρ物 < ρ液 时上浮，最终漂浮；ρ物 = ρ液 时悬浮；ρ物 > ρ液 时下沉。",
+    "verify": "\"漂浮\""
+  },
+  {
+    "id": "cns_j067_q2",
+    "topicId": "cns_j067",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "潜水艇是靠改变什么来实现上浮和下沉的？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "受到的浮力"
+      },
+      {
+        "key": "B",
+        "text": "海水的密度"
+      },
+      {
+        "key": "C",
+        "text": "自身的重力"
+      },
+      {
+        "key": "D",
+        "text": "自身的体积"
+      }
+    ],
+    "answer": "C",
+    "explanation": "潜水艇浸没时浮力不变，通过向水舱充水或排水改变自身重力。",
+    "verify": "\"自身的重力\""
+  },
+  {
+    "id": "cns_j067_q3",
+    "topicId": "cns_j067",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "一艘轮船从长江驶入大海，它受到的浮力怎样变化？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "变大"
+      },
+      {
+        "key": "B",
+        "text": "不变"
+      },
+      {
+        "key": "C",
+        "text": "变小"
+      },
+      {
+        "key": "D",
+        "text": "无法判断"
+      }
+    ],
+    "answer": "B",
+    "explanation": "轮船始终漂浮，F浮 = G船，重力不变，浮力不变；海水密度大，船会上浮一些。",
+    "verify": "\"不变\""
+  },
+  {
+    "id": "cns_j067_q4",
+    "topicId": "cns_j067",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "一个重 6 N 的木块漂浮在水面上，它受到的浮力是多少？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "大于 6 N"
+      },
+      {
+        "key": "B",
+        "text": "小于 6 N"
+      },
+      {
+        "key": "C",
+        "text": "6 N"
+      },
+      {
+        "key": "D",
+        "text": "0 N"
+      }
+    ],
+    "answer": "C",
+    "explanation": "漂浮时浮力等于重力，F浮 = 6 N。",
+    "verify": "6"
+  },
+  {
+    "id": "cns_j068_q1",
+    "topicId": "cns_j068",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "地球上可供人类直接利用的淡水只占很小的一部分，这说明？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "淡水取之不尽，可以随便使用"
+      },
+      {
+        "key": "B",
+        "text": "淡水资源有限，要节约用水、保护水资源"
+      },
+      {
+        "key": "C",
+        "text": "海水可以直接饮用"
+      },
+      {
+        "key": "D",
+        "text": "只有北方地区才缺水"
+      }
+    ],
+    "answer": "B",
+    "explanation": "能被人类直接利用的淡水只占地球水总量的很小一部分，淡水资源是有限的，必须合理利用、节约和保护。",
+    "verify": "\"淡水资源有限，要节约用水、保护水资源\""
+  },
+  {
+    "id": "cns_j068_q2",
+    "topicId": "cns_j068",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "活性炭在净水中的主要作用是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "把海水全部变成蒸馏水"
+      },
+      {
+        "key": "B",
+        "text": "使水发生分解反应"
+      },
+      {
+        "key": "C",
+        "text": "吸附色素和异味"
+      },
+      {
+        "key": "D",
+        "text": "增加水中的泥沙"
+      }
+    ],
+    "answer": "C",
+    "explanation": "活性炭有吸附性，能去掉一些色素和异味，不能把所有可溶杂质都变成沉淀。",
+    "verify": "\"吸附色素和异味\""
+  },
+  {
+    "id": "cns_j068_q3",
+    "topicId": "cns_j068",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "下列做法有利于保护水资源的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "用完的电池扔进池塘"
+      },
+      {
+        "key": "B",
+        "text": "工业废水不经处理直接排放"
+      },
+      {
+        "key": "C",
+        "text": "觉得水取之不尽而长流水"
+      },
+      {
+        "key": "D",
+        "text": "用完水后拧紧水龙头，不把废液倒进河中"
+      }
+    ],
+    "answer": "D",
+    "explanation": "节约用水、不随意排放废水，才能保护有限的淡水。",
+    "verify": "\"用完水后拧紧水龙头，不把废液倒进河中\""
+  },
+  {
+    "id": "cns_j068_q4",
+    "topicId": "cns_j068",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "解决水资源问题，除了调水和兴修水利，还必须？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "鼓励浪费水"
+      },
+      {
+        "key": "B",
+        "text": "把所有河流填平"
+      },
+      {
+        "key": "C",
+        "text": "节约用水、防治水污染"
+      },
+      {
+        "key": "D",
+        "text": "停止一切农业生产"
+      }
+    ],
+    "answer": "C",
+    "explanation": "开源与节流并重，保护水质同样重要。",
+    "verify": "\"节约用水、防治水污染\""
+  },
+  {
+    "id": "cns_j069_q1",
+    "topicId": "cns_j069",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "建筑的承重结构的主要作用是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "美化建筑的外观"
+      },
+      {
+        "key": "B",
+        "text": "隔绝室外的声音"
+      },
+      {
+        "key": "C",
+        "text": "承受并传递建筑的重量，使建筑保持稳固"
+      },
+      {
+        "key": "D",
+        "text": "方便室内通风"
+      }
+    ],
+    "answer": "C",
+    "explanation": "承重结构承受建筑自身和使用时的重量，并把它们传到地基上，保证建筑稳固；美观、隔音、通风是其他结构要考虑的功能。",
+    "verify": "\"承受并传递建筑的重量，使建筑保持稳固\""
+  },
+  {
+    "id": "cns_j069_q2",
+    "topicId": "cns_j069",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "框架结构的房屋，上部的重量主要靠什么承担？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "门窗"
+      },
+      {
+        "key": "B",
+        "text": "墙面的涂料"
+      },
+      {
+        "key": "C",
+        "text": "屋顶的瓦片"
+      },
+      {
+        "key": "D",
+        "text": "由梁和柱组成的框架"
+      }
+    ],
+    "answer": "D",
+    "explanation": "框架结构由梁和柱组成骨架来承受重量，墙体主要起分隔和围护作用。",
+    "verify": "\"由梁和柱组成的框架\""
+  },
+  {
+    "id": "cns_j069_q3",
+    "topicId": "cns_j069",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "把一张纸折成波浪形（瓦楞状）后，比平放时更能承受压力，这说明？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "用料相同时，结构的形状会影响承重能力"
+      },
+      {
+        "key": "B",
+        "text": "颜色会影响承重能力"
+      },
+      {
+        "key": "C",
+        "text": "纸越轻承重越强"
+      },
+      {
+        "key": "D",
+        "text": "折叠后纸变厚了"
+      }
+    ],
+    "answer": "A",
+    "explanation": "纸的用料没有变，折成波浪形后抗弯能力增强，说明结构的形状会影响承重能力。",
+    "verify": "\"用料相同时，结构的形状会影响承重能力\""
+  },
+  {
+    "id": "cns_j069_q4",
+    "topicId": "cns_j069",
+    "difficulty": "standard",
+    "type": "numeric",
+    "prompt": "一栋楼房对地基的压力为 6×10⁶ N，基础与地面的接触面积为 200 m²，对地面的压强是多少 Pa？（只填数值）",
+    "answer": "30000",
+    "explanation": "p = F/S = 6×10⁶ N ÷ 200 m² = 3×10⁴ Pa。把基础做宽、增大受力面积，可以减小对地面的压强。",
+    "verify": "6000000/200"
+  },
+  {
+    "id": "cns_j070_q1",
+    "topicId": "cns_j070",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "桥身呈拱形，桥上的重量主要由拱传到两端桥台上的桥是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "悬索桥"
+      },
+      {
+        "key": "B",
+        "text": "斜拉桥"
+      },
+      {
+        "key": "C",
+        "text": "浮桥"
+      },
+      {
+        "key": "D",
+        "text": "拱桥"
+      }
+    ],
+    "answer": "D",
+    "explanation": "拱桥利用拱形把桥上的重量传到两端的桥台；悬索桥靠悬挂的缆索，斜拉桥靠斜拉索，浮桥靠浮体的浮力。",
+    "verify": "\"拱桥\""
+  },
+  {
+    "id": "cns_j070_q2",
+    "topicId": "cns_j070",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "悬索桥的桥面主要是靠什么悬挂起来的？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "吊索和主缆"
+      },
+      {
+        "key": "B",
+        "text": "桥面下的拱圈"
+      },
+      {
+        "key": "C",
+        "text": "桥面下密集的桥墩"
+      },
+      {
+        "key": "D",
+        "text": "桥面下的浮筒"
+      }
+    ],
+    "answer": "A",
+    "explanation": "悬索桥的桥面通过吊索挂在主缆上，主缆再把力传到两端的桥塔和锚碇。",
+    "verify": "\"吊索和主缆\""
+  },
+  {
+    "id": "cns_j070_q3",
+    "topicId": "cns_j070",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "制作桥梁模型时，把梁做成上下较厚、中间有加强筋的形状，主要目的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "让模型看上去更重"
+      },
+      {
+        "key": "B",
+        "text": "在少用材料的同时提高抗弯承重能力"
+      },
+      {
+        "key": "C",
+        "text": "使模型更容易变形"
+      },
+      {
+        "key": "D",
+        "text": "减小模型的承重"
+      }
+    ],
+    "answer": "B",
+    "explanation": "梁受力时上下边缘受力最大，加强筋和加厚的上下边能提高抗弯能力，又不必整根都加粗，节省材料。",
+    "verify": "\"在少用材料的同时提高抗弯承重能力\""
+  },
+  {
+    "id": "cns_j070_q4",
+    "topicId": "cns_j070",
+    "difficulty": "standard",
+    "type": "numeric",
+    "prompt": "测试桥梁模型时，在桥面中央逐个加 0.5 kg 的砝码，加到第 6 个时桥面断裂，断裂前桥面最多承受了多少 kg 的砝码？（只填数值）",
+    "answer": "2.5",
+    "explanation": "加到第 6 个时断裂，说明前 5 个砝码桥面还能承受，5 × 0.5 kg = 2.5 kg。",
+    "verify": "5*0.5"
+  },
+  {
+    "id": "cns_j071_q1",
+    "topicId": "cns_j071",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "浮桥能漂在水面上并承载行人，主要是利用了？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "浮筒（浮体）受到的浮力"
+      },
+      {
+        "key": "B",
+        "text": "桥墩对桥面的支撑"
+      },
+      {
+        "key": "C",
+        "text": "钢索对桥面的拉力"
+      },
+      {
+        "key": "D",
+        "text": "水对桥面的压强"
+      }
+    ],
+    "answer": "A",
+    "explanation": "浮桥靠浮筒等浮体排开水而受到的浮力托起桥面和行人，不需要桥墩。",
+    "verify": "\"浮筒（浮体）受到的浮力\""
+  },
+  {
+    "id": "cns_j071_q2",
+    "topicId": "cns_j071",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "制作浮桥模型时，最适合用来做浮体的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "实心的铁块"
+      },
+      {
+        "key": "B",
+        "text": "盖紧盖子的空塑料瓶"
+      },
+      {
+        "key": "C",
+        "text": "石块"
+      },
+      {
+        "key": "D",
+        "text": "装满水的玻璃瓶"
+      }
+    ],
+    "answer": "B",
+    "explanation": "盖紧盖子的空塑料瓶体积大、质量小，排开水后能提供较大的浮力；铁块、石块、装满水的瓶子平均密度大，容易下沉。",
+    "verify": "\"盖紧盖子的空塑料瓶\""
+  },
+  {
+    "id": "cns_j071_q3",
+    "topicId": "cns_j071",
+    "difficulty": "standard",
+    "type": "numeric",
+    "prompt": "一个浮筒浸没在水中时排开水的体积为 0.02 m³，它最多能提供多大的浮力？（ρ水 = 1.0×10³ kg/m³，g 取 10 N/kg，只填数值）",
+    "answer": "200",
+    "explanation": "F浮 = ρ水 g V排 = 1000 × 10 × 0.02 = 200 N。",
+    "verify": "round(1000*10*0.02, 6)"
+  },
+  {
+    "id": "cns_j071_q4",
+    "topicId": "cns_j071",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "浮桥上的行人增多时，浮筒浸入水中的深度会怎样变化？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "变浅，因为人的重量会使浮筒变轻"
+      },
+      {
+        "key": "B",
+        "text": "不变，因为浮力总是不变"
+      },
+      {
+        "key": "C",
+        "text": "先变浅后变深，因为浮力会时大时小"
+      },
+      {
+        "key": "D",
+        "text": "变深，因为要排开更多的水才能获得更大的浮力"
+      }
+    ],
+    "answer": "D",
+    "explanation": "浮桥漂浮，浮力等于总重力；行人增多，总重力增大，浮筒必须排开更多的水，所以浸入得更深。",
+    "verify": "\"变深，因为要排开更多的水才能获得更大的浮力\""
+  },
+  {
     "id": "cnd_j001_q1",
     "topicId": "cnd_j001",
     "difficulty": "basic",
