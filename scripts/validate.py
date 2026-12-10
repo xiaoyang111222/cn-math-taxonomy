@@ -1510,8 +1510,11 @@ def check_standards_file(std):
             if num != last.get(key, 0) + 1:
                 err("%s 编号在学段内不连续（上一条为 %02d）" % (where, last.get(key, 0)))
             last[key] = num
-            if it.get("verbatim") is not False:
-                err("%s 人工智能素养框架条目必须显式标 verbatim:false（转载文本抄录，未与教育部官网附件逐字核对）" % where)
+            if stage == "J":
+                if it.get("verbatim") is not True:
+                    err("%s 人工智能素养框架初中学段条目必须显式标 verbatim:true（2026-12-10 已对照教育部官网通知附件逐字核对）" % where)
+            elif it.get("verbatim") is not False:
+                err("%s 人工智能素养框架小学、高中学段条目必须显式标 verbatim:false（尚未对照教育部官网附件逐字核对）" % where)
         else:
             err("%s id 格式不合法（应为 cms-2022:<学段>.<NA|GG|SP|IP>.<NN>、cms-2017:H.<PRE|FUN|GA|PS|MI>.<NN>、ces-2022:<1|2|3>.<PH|VO|GR|FU|RW>.<NN> 、ces-2017:H.<B|S>.<PH|VO|GR|FU|RW>.<NN> 、ccs-2022:<1|2|3|4>.<PY|SZ|CY|JZ|YD|GS|XZ|WY|MZ>.<NN> 、css-2022:<1|2|3|4>.<WZ|SM|DQ|JG>.<NN> 、cds-2022:<1|2|3>.<LS|XX|JT|SH|GM|ZR>.<NN> 或 cds-2022:4.<JK|FZ|WH|GY|GQ>.<NN> 、chs-2022:<CA|CN|CM|WA|WN|WM>.<NN> 、cgs-2022:<EM|WG|CG>.<NN> 、cbs-2022:<BS|BD|BE|BP|BH|BG|BX>.<NN> 、chs-hs-2017/cgs-hs-2017/cbs-hs-2017:<B1|B2|S1|S2|S3>.<NN> 、cks-2022:<SQ|SP|SC|SR|SS>.<NN> 、cks-hs-2017:<B1|B2|S1|S2|S3>.<EX|IN|ST|OR|SO|TH|DR|AQ|EL|AT|MO|CR|OS|HY|BM|PM>.<NN> 、cps-2022:<1-5>.<二级>.<序号> 或 cps-hs-2017:<B|S><1-3>.<1-4|X>.<序号> 、czs-hs-2017:<B1|B2|B3|B4|S1|S2|S3>.<NN> 、cals-2026:<P|J|H>.<NN>）" % where)
         for f in ("domain", "section", "text"):
