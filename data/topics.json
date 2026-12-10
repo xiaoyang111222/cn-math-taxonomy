@@ -92788,6 +92788,690 @@
     ]
   },
   {
+    "id": "cns_j072",
+    "name": "空气的成分",
+    "domain": "物质科学",
+    "grade": 8,
+    "semester": "下",
+    "chapter": "八年级下册 第1章 我们呼吸的空气",
+    "type": "conceptual",
+    "description": "知道空气是由氮气、氧气等多种气体组成的混合物，知道氧气的主要性质和收集、检验方法。",
+    "mastery_criteria": [
+      "能说出物体或现象的主要特征",
+      "能用观察或实验的结果解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "空气中体积分数最大的气体是？",
+      "answer": "氮气"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": []
+  },
+  {
+    "id": "cns_j073",
+    "name": "燃烧的奥秘",
+    "domain": "物质科学",
+    "grade": 8,
+    "semester": "下",
+    "chapter": "八年级下册 第1章 我们呼吸的空气",
+    "type": "reasoning",
+    "description": "知道燃烧需要可燃物、氧气和达到着火点三个条件，知道灭火的原理和火灾自救的一般方法。",
+    "mastery_criteria": [
+      "能说出物体或现象的主要特征",
+      "能用观察或实验的结果解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "油锅里的油着火，较合适的做法是？",
+      "answer": "盖上锅盖"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.WZ.20",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j074",
+    "name": "化学反应中物质质量的关系",
+    "domain": "物质科学",
+    "grade": 8,
+    "semester": "下",
+    "chapter": "八年级下册 第1章 我们呼吸的空气",
+    "type": "application",
+    "description": "知道质量守恒定律并用原子的重新组合解释，知道化学方程式表示的意义，能根据化学方程式进行简单的计算。",
+    "mastery_criteria": [
+      "能说出物体或现象的主要特征",
+      "能用观察或实验的结果解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "质量守恒定律说的是？",
+      "answer": "参加反应的各物质质量总和等于生成的各物质质量总和"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.WZ.21",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j075",
+    "name": "保护我们呼吸的空气",
+    "domain": "地球与宇宙科学",
+    "grade": 8,
+    "semester": "下",
+    "chapter": "八年级下册 第1章 我们呼吸的空气",
+    "type": "application",
+    "description": "知道空气污染物的来源及其对人体健康的危害，知道防治空气污染的主要措施。",
+    "mastery_criteria": [
+      "能描述地球或天体的基本特征和变化",
+      "能用模型或观测记录解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "下列物质中，属于空气污染物的是？",
+      "answer": "二氧化硫"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.DQ.13",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j076",
+    "name": "天气",
+    "domain": "地球与宇宙科学",
+    "grade": 8,
+    "semester": "下",
+    "chapter": "八年级下册 第2章 大气与气候变化",
+    "type": "conceptual",
+    "description": "知道天气是短时间内大气的状况，知道气温、降水等天气要素及其观测，会读天气预报和气温曲线图。",
+    "mastery_criteria": [
+      "能描述地球或天体的基本特征和变化",
+      "能用模型或观测记录解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "“今天多云，明天有中雨”描述的是？",
+      "answer": "天气"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.DQ.11",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j077",
+    "name": "气候",
+    "domain": "地球与宇宙科学",
+    "grade": 8,
+    "semester": "下",
+    "chapter": "八年级下册 第2章 大气与气候变化",
+    "type": "conceptual",
+    "description": "能区别天气和气候，知道世界主要气候类型的分布和我国气候的主要特点，知道气候对生产生活的影响。",
+    "mastery_criteria": [
+      "能描述地球或天体的基本特征和变化",
+      "能用模型或观测记录解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "我国气候的显著特征之一是？",
+      "answer": "季风气候显著"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.DQ.11",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      },
+      {
+        "id": "css-2022:4.DQ.12",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j078",
+    "name": "大气压强",
+    "domain": "物质科学",
+    "grade": 8,
+    "semester": "下",
+    "chapter": "八年级下册 第2章 大气与气候变化",
+    "type": "conceptual",
+    "description": "知道大气压强的存在和测量，知道大气压随高度变化，能解释抽水机、吸盘等生活现象。",
+    "mastery_criteria": [
+      "能说出物体或现象的主要特征",
+      "能用观察或实验的结果解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "首先证明大气压存在的著名实验是什么？",
+      "answer": "马德堡半球实验"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.WZ.09",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j079",
+    "name": "大气中的二氧化碳",
+    "domain": "地球与宇宙科学",
+    "grade": 8,
+    "semester": "下",
+    "chapter": "八年级下册 第2章 大气与气候变化",
+    "type": "conceptual",
+    "description": "知道二氧化碳的主要性质和检验方法，知道大气中二氧化碳的含量变化会增强温室效应。",
+    "mastery_criteria": [
+      "能描述地球或天体的基本特征和变化",
+      "能用模型或观测记录解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "二氧化碳的物理性质是？",
+      "answer": "无色、无味气体，密度比空气大，能溶于水"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.DQ.14",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j080",
+    "name": "大气圈中氧、碳的循环",
+    "domain": "地球与宇宙科学",
+    "grade": 8,
+    "semester": "下",
+    "chapter": "八年级下册 第2章 大气与气候变化",
+    "type": "reasoning",
+    "description": "知道光合作用吸收二氧化碳、释放氧气，呼吸作用和燃烧消耗氧气、产生二氧化碳，能说明氧和碳在自然界中的循环。",
+    "mastery_criteria": [
+      "能描述地球或天体的基本特征和变化",
+      "能用模型或观测记录解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "呼吸作用产生的气体是？",
+      "answer": "二氧化碳"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.SM.11",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      },
+      {
+        "id": "css-2022:4.DQ.14",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j081",
+    "name": "大气与气候的演变",
+    "domain": "地球与宇宙科学",
+    "grade": 8,
+    "semester": "下",
+    "chapter": "八年级下册 第2章 大气与气候变化",
+    "type": "reasoning",
+    "description": "知道人类活动对大气成分和气候变化的影响，知道化石能源的使用与全球变暖的关系，了解低碳生活的意义。",
+    "mastery_criteria": [
+      "能描述地球或天体的基本特征和变化",
+      "能用模型或观测记录解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "近百年来，人类大量燃烧煤、石油等化石燃料，使大气中哪种气体的含量明显增加？",
+      "answer": "二氧化碳"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.DQ.14",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j082",
+    "name": "磁体的磁场",
+    "domain": "物质科学",
+    "grade": 8,
+    "semester": "下",
+    "chapter": "八年级下册 第3章 电磁及其应用",
+    "type": "conceptual",
+    "description": "知道磁体有磁极、同名磁极相互排斥异名磁极相互吸引，知道磁体周围存在磁场，地球也是一个大磁体。",
+    "mastery_criteria": [
+      "能说出物体或现象的主要特征",
+      "能用观察或实验的结果解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "磁极间的相互作用规律是什么？",
+      "answer": "同名磁极相互排斥，异名磁极相互吸引"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.WZ.22",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j083",
+    "name": "电流的磁场",
+    "domain": "物质科学",
+    "grade": 8,
+    "semester": "下",
+    "chapter": "八年级下册 第3章 电磁及其应用",
+    "type": "reasoning",
+    "description": "知道通电导线周围存在磁场，知道通电螺线管的磁场和磁极方向，知道电磁铁磁性强弱的影响因素。",
+    "mastery_criteria": [
+      "能说出物体或现象的主要特征",
+      "能用观察或实验的结果解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "首先发现电流周围存在磁场的科学家是谁？",
+      "answer": "奥斯特"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.WZ.23",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j084",
+    "name": "电动机及其应用",
+    "domain": "物质科学",
+    "grade": 8,
+    "semester": "下",
+    "chapter": "八年级下册 第3章 电磁及其应用",
+    "type": "conceptual",
+    "description": "知道通电导体在磁场中受到力的作用，受力方向与磁场方向和电流方向有关，知道直流电动机的工作原理和能量转化。",
+    "mastery_criteria": [
+      "能说出物体或现象的主要特征",
+      "能用观察或实验的结果解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "电动机是根据什么原理工作的？",
+      "answer": "通电导线在磁场中受到力的作用"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.WZ.24",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j085",
+    "name": "电磁感应",
+    "domain": "物质科学",
+    "grade": 8,
+    "semester": "下",
+    "chapter": "八年级下册 第3章 电磁及其应用",
+    "type": "reasoning",
+    "description": "知道闭合电路的一部分导体在磁场中做切割磁感线运动时产生感应电流，知道发电机的原理和交流电。",
+    "mastery_criteria": [
+      "能说出物体或现象的主要特征",
+      "能用观察或实验的结果解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "发现电磁感应现象的科学家是谁？",
+      "answer": "法拉第"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.WZ.25",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j086",
+    "name": "电能与电功率",
+    "domain": "物质科学",
+    "grade": 8,
+    "semester": "下",
+    "chapter": "八年级下册 第3章 电磁及其应用",
+    "type": "application",
+    "description": "知道电功是电流做的功，会计算用电器消耗的电能，知道电功率和额定功率，知道电流的热效应。",
+    "mastery_criteria": [
+      "能说出物体或现象的主要特征",
+      "能用观察或实验的结果解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "1 kW·h 等于多少焦耳？",
+      "answer": "3.6×10⁶ J"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.WZ.26",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j087",
+    "name": "家庭电路与安全用电",
+    "domain": "物质科学",
+    "grade": 8,
+    "semester": "下",
+    "chapter": "八年级下册 第3章 电磁及其应用",
+    "type": "application",
+    "description": "知道家庭电路的基本组成，知道电能表、熔断器（空气开关）的作用，知道安全用电的常识和触电的急救。",
+    "mastery_criteria": [
+      "能说出物体或现象的主要特征",
+      "能用观察或实验的结果解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "对人体安全的电压是多少？",
+      "answer": "不高于 36 V"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.WZ.27",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      },
+      {
+        "id": "css-2022:4.WZ.26",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j088",
+    "name": "运动与保健",
+    "domain": "生命科学",
+    "grade": 8,
+    "semester": "下",
+    "chapter": "八年级下册 第4章 人体的系统",
+    "type": "conceptual",
+    "description": "知道运动系统由骨、关节和骨骼肌组成，知道骨骼肌收缩牵动骨产生运动，了解运动中的保健常识。",
+    "mastery_criteria": [
+      "能说出生物的主要特征或生命活动",
+      "能把特征和生活环境、功能联系起来"
+    ],
+    "diagnostic_question": {
+      "question": "运动系统主要由哪些结构组成？",
+      "answer": "骨、关节和骨骼肌"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.SM.16",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j089",
+    "name": "食物与营养",
+    "domain": "生命科学",
+    "grade": 8,
+    "semester": "下",
+    "chapter": "八年级下册 第4章 人体的系统",
+    "type": "conceptual",
+    "description": "知道糖类、蛋白质、脂肪、维生素、无机盐和水等营养素的作用，知道合理营养和食品安全的基本常识。",
+    "mastery_criteria": [
+      "能说出生物的主要特征或生命活动",
+      "能把特征和生活环境、功能联系起来"
+    ],
+    "diagnostic_question": {
+      "question": "为人体生命活动提供能量的主要物质是？",
+      "answer": "糖类"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.SM.17",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j090",
+    "name": "消化与吸收",
+    "domain": "生命科学",
+    "grade": 8,
+    "semester": "下",
+    "chapter": "八年级下册 第4章 人体的系统",
+    "type": "conceptual",
+    "description": "知道消化系统的组成，知道食物在口腔、胃、小肠中被消化的过程，知道营养物质主要在小肠吸收。",
+    "mastery_criteria": [
+      "能说出生物的主要特征或生命活动",
+      "能把特征和生活环境、功能联系起来"
+    ],
+    "diagnostic_question": {
+      "question": "淀粉开始被消化的部位是？",
+      "answer": "口腔"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.SM.12",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j091",
+    "name": "血液",
+    "domain": "生命科学",
+    "grade": 8,
+    "semester": "下",
+    "chapter": "八年级下册 第4章 人体的系统",
+    "type": "conceptual",
+    "description": "知道血液由血浆和血细胞组成，知道红细胞、白细胞和血小板的功能，知道血型和输血应注意的事项。",
+    "mastery_criteria": [
+      "能说出生物的主要特征或生命活动",
+      "能把特征和生活环境、功能联系起来"
+    ],
+    "diagnostic_question": {
+      "question": "血液由哪两部分组成？",
+      "answer": "血浆和血细胞"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.SM.14",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j092",
+    "name": "血液循环",
+    "domain": "生命科学",
+    "grade": 8,
+    "semester": "下",
+    "chapter": "八年级下册 第4章 人体的系统",
+    "type": "conceptual",
+    "description": "知道心脏、动脉、静脉和毛细血管的结构特点，知道体循环和肺循环的途径以及动脉血与静脉血的区别。",
+    "mastery_criteria": [
+      "能说出生物的主要特征或生命活动",
+      "能把特征和生活环境、功能联系起来"
+    ],
+    "diagnostic_question": {
+      "question": "在心脏里，心房和心室之间的瓣膜保证血液？",
+      "answer": "由心房流向心室，不会倒流"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.SM.14",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j093",
+    "name": "呼吸",
+    "domain": "生命科学",
+    "grade": 8,
+    "semester": "下",
+    "chapter": "八年级下册 第4章 人体的系统",
+    "type": "conceptual",
+    "description": "知道呼吸系统的组成，知道肺与外界、肺泡与血液之间的气体交换过程，知道呼吸为人体提供能量。",
+    "mastery_criteria": [
+      "能说出生物的主要特征或生命活动",
+      "能把特征和生活环境、功能联系起来"
+    ],
+    "diagnostic_question": {
+      "question": "人体与外界进行气体交换的主要场所是？",
+      "answer": "肺"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.SM.13",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j094",
+    "name": "排泄",
+    "domain": "生命科学",
+    "grade": 8,
+    "semester": "下",
+    "chapter": "八年级下册 第4章 人体的系统",
+    "type": "conceptual",
+    "description": "知道排泄的含义和途径，知道泌尿系统的组成，知道尿液的形成和排出过程。",
+    "mastery_criteria": [
+      "能说出生物的主要特征或生命活动",
+      "能把特征和生活环境、功能联系起来"
+    ],
+    "diagnostic_question": {
+      "question": "排泄是指排出？",
+      "answer": "二氧化碳、尿素和多余的水、无机盐等代谢废物"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.SM.15",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j095",
+    "name": "自动控制系统",
+    "domain": "技术与工程",
+    "grade": 8,
+    "semester": "下",
+    "chapter": "八年级下册 第5章 控制系统与工程",
+    "type": "conceptual",
+    "description": "知道自动控制系统通常由传感器、控制器和执行器组成，知道反馈使系统能根据检测结果自动调整。",
+    "mastery_criteria": [
+      "能说出工具、结构或作品要解决的问题",
+      "能按设计、制作、测试、改进的顺序完成任务"
+    ],
+    "diagnostic_question": {
+      "question": "下列装置中，不需要人时时操作，能根据检测到的信息自动调整工作状态的是？",
+      "answer": "能根据温度自动开关加热的恒温箱"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.JG.01",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j096",
+    "name": "设计和制作控制系统",
+    "domain": "技术与工程",
+    "grade": 8,
+    "semester": "下",
+    "chapter": "八年级下册 第5章 控制系统与工程",
+    "type": "modeling",
+    "description": "能按明确问题、设计方案、制作、测试、改进的过程设计并制作简单的控制系统。",
+    "mastery_criteria": [
+      "能说出工具、结构或作品要解决的问题",
+      "能按设计、制作、测试、改进的顺序完成任务"
+    ],
+    "diagnostic_question": {
+      "question": "设计并制作一个控制系统，第一步通常是？",
+      "answer": "明确要解决的问题和需要达到的要求"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.JG.02",
+        "confidence": "inferred",
+        "note": "浙教版该节的常见教学内容；课标对应按节名和课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
     "id": "cnd_j001",
     "name": "把初中安排写成可执行计划",
     "domain": "生命安全与健康教育",

@@ -333872,6 +333872,2662 @@
     "verify": "\"变深，因为要排开更多的水才能获得更大的浮力\""
   },
   {
+    "id": "cns_j072_q1",
+    "topicId": "cns_j072",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "空气中体积分数最大的气体是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "氧气"
+      },
+      {
+        "key": "B",
+        "text": "二氧化碳"
+      },
+      {
+        "key": "C",
+        "text": "氮气"
+      },
+      {
+        "key": "D",
+        "text": "氢气"
+      }
+    ],
+    "answer": "C",
+    "explanation": "氮气约占空气体积的 78%，氧气约占 21%。",
+    "verify": "\"氮气\""
+  },
+  {
+    "id": "cns_j072_q2",
+    "topicId": "cns_j072",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "氧气的物理性质是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "通常为无色、无味气体，密度比空气略大，不易溶于水"
+      },
+      {
+        "key": "B",
+        "text": "有刺激性气味"
+      },
+      {
+        "key": "C",
+        "text": "密度比空气小得多"
+      },
+      {
+        "key": "D",
+        "text": "极易溶于水"
+      }
+    ],
+    "answer": "A",
+    "explanation": "氧气无色无味，密度比空气略大，在水中溶解得不多，所以常用排水法收集。",
+    "verify": "\"通常为无色、无味气体，密度比空气略大，不易溶于水\""
+  },
+  {
+    "id": "cns_j072_q3",
+    "topicId": "cns_j072",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "氧气可以用排水法收集，主要因为？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "氧气极易溶于水"
+      },
+      {
+        "key": "B",
+        "text": "氧气密度比空气小得多，只能用向下排空气法"
+      },
+      {
+        "key": "C",
+        "text": "氧气不易溶于水，且密度比空气略大时也可用向上排空气法"
+      },
+      {
+        "key": "D",
+        "text": "氧气能在水中燃烧"
+      }
+    ],
+    "answer": "C",
+    "explanation": "氧气不易溶于水，适合排水法；密度比空气略大，也可用向上排空气法。",
+    "verify": "\"氧气不易溶于水，且密度比空气略大时也可用向上排空气法\""
+  },
+  {
+    "id": "cns_j072_q4",
+    "topicId": "cns_j072",
+    "difficulty": "challenge",
+    "type": "numeric",
+    "prompt": "空气中氧气约占体积的 21%。100 L 这样的空气里，氧气约有多少升？",
+    "answer": "21",
+    "explanation": "100 乘 21% 等于 21 L。氮气约占 78 L，不是氧气。",
+    "verify": "100*21//100"
+  },
+  {
+    "id": "cns_j073_q1",
+    "topicId": "cns_j073",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "油锅里的油着火，较合适的做法是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "用水浇灭"
+      },
+      {
+        "key": "B",
+        "text": "把油倒进水槽"
+      },
+      {
+        "key": "C",
+        "text": "打开窗户让风把火吹旺"
+      },
+      {
+        "key": "D",
+        "text": "盖上锅盖"
+      }
+    ],
+    "answer": "D",
+    "explanation": "盖上锅盖隔绝空气。水可能使热油飞溅。",
+    "verify": "\"盖上锅盖\""
+  },
+  {
+    "id": "cns_j073_q2",
+    "topicId": "cns_j073",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "物质燃烧必须同时满足的条件是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "只要有可燃物就能燃烧"
+      },
+      {
+        "key": "B",
+        "text": "只要与氧气接触就能燃烧"
+      },
+      {
+        "key": "C",
+        "text": "只要温度足够高，不需要氧气也能燃烧"
+      },
+      {
+        "key": "D",
+        "text": "有可燃物，与氧气（空气）接触，温度达到着火点"
+      }
+    ],
+    "answer": "D",
+    "explanation": "燃烧要同时具备三个条件：可燃物、与氧气（或空气）接触、温度达到可燃物的着火点，缺少任何一个都不会燃烧。灭火就是破坏其中至少一个条件。",
+    "verify": "\"有可燃物，与氧气（空气）接触，温度达到着火点\""
+  },
+  {
+    "id": "cns_j073_q3",
+    "topicId": "cns_j073",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "红磷和白磷都是可燃物。热水中只有铜片上的白磷燃烧，是因为？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "它浸在水里"
+      },
+      {
+        "key": "B",
+        "text": "红磷的着火点更低"
+      },
+      {
+        "key": "C",
+        "text": "它与氧气接触，且温度达到了它的着火点"
+      },
+      {
+        "key": "D",
+        "text": "铜片能燃烧"
+      }
+    ],
+    "answer": "C",
+    "explanation": "白磷着火点比红磷低。题中不使用具体温度。铜片上的白磷接触空气，水中的白磷不接触氧气。",
+    "verify": "\"它与氧气接触，且温度达到了它的着火点\""
+  },
+  {
+    "id": "cns_j073_q4",
+    "topicId": "cns_j073",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "灭火的原理可以是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "必须三个条件同时加强"
+      },
+      {
+        "key": "B",
+        "text": "清除可燃物、隔绝空气或使温度降到着火点以下"
+      },
+      {
+        "key": "C",
+        "text": "只增加氧气"
+      },
+      {
+        "key": "D",
+        "text": "把着火点暂时升高到任意高温仍继续供氧"
+      }
+    ],
+    "answer": "B",
+    "explanation": "去掉燃烧条件中的任意一个，火就会熄灭。",
+    "verify": "\"清除可燃物、隔绝空气或使温度降到着火点以下\""
+  },
+  {
+    "id": "cns_j074_q1",
+    "topicId": "cns_j074",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "质量守恒定律说的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "反应前后分子个数一定相等"
+      },
+      {
+        "key": "B",
+        "text": "反应前后体积一定相等"
+      },
+      {
+        "key": "C",
+        "text": "参加反应的各物质质量总和等于生成的各物质质量总和"
+      },
+      {
+        "key": "D",
+        "text": "所有物质的质量在任何时候都不变，包括没有参加反应的"
+      }
+    ],
+    "answer": "C",
+    "explanation": "只计算实际参加反应的物质和生成的物质，两边质量相等。",
+    "verify": "\"参加反应的各物质质量总和等于生成的各物质质量总和\""
+  },
+  {
+    "id": "cns_j074_q2",
+    "topicId": "cns_j074",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "配平化学方程式时，可以改动的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "化学式前面的计量数"
+      },
+      {
+        "key": "B",
+        "text": "化学式中原子右下角的数字"
+      },
+      {
+        "key": "C",
+        "text": "元素符号里的字母"
+      },
+      {
+        "key": "D",
+        "text": "生成物的种类，使它更好配"
+      }
+    ],
+    "answer": "A",
+    "explanation": "改右下角的数字就改变了物质。只能改化学式前面的计量数。",
+    "verify": "\"化学式前面的计量数\""
+  },
+  {
+    "id": "cns_j074_q3",
+    "topicId": "cns_j074",
+    "difficulty": "standard",
+    "type": "numeric",
+    "prompt": "12 g 碳与 32 g 氧气完全反应，生成二氧化碳的质量是多少克？",
+    "answer": "44",
+    "explanation": "参加反应的碳和氧气一共 44 g，生成的二氧化碳也是 44 g。",
+    "verify": "12+32"
+  },
+  {
+    "id": "cns_j074_q4",
+    "topicId": "cns_j074",
+    "difficulty": "standard",
+    "type": "numeric",
+    "prompt": "已知氢的相对原子质量为 1，氧为 16。电解 36 g 水，理论上生成氧气多少克？",
+    "answer": "32",
+    "explanation": "2H2O 通电生成 2H2 和 O2。36 g 水对应的相对质量和是 36，氧气的相对分子质量是 32，所以生成氧气 32 g。",
+    "verify": "36*(16*2)//(2*(1*2+16))"
+  },
+  {
+    "id": "cns_j075_q1",
+    "topicId": "cns_j075",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "下列物质中，属于空气污染物的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "二氧化硫"
+      },
+      {
+        "key": "B",
+        "text": "氮气"
+      },
+      {
+        "key": "C",
+        "text": "氧气"
+      },
+      {
+        "key": "D",
+        "text": "稀有气体"
+      }
+    ],
+    "answer": "A",
+    "explanation": "二氧化硫、二氧化氮、一氧化碳、臭氧和可吸入颗粒物等都是常见的空气污染物；氮气、氧气、稀有气体是空气的正常成分，不是污染物。",
+    "verify": "\"二氧化硫\""
+  },
+  {
+    "id": "cns_j075_q2",
+    "topicId": "cns_j075",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "空气质量指数（AQI）数值越大，通常表示？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "气温越高"
+      },
+      {
+        "key": "B",
+        "text": "空气污染越重"
+      },
+      {
+        "key": "C",
+        "text": "风力越大"
+      },
+      {
+        "key": "D",
+        "text": "空气越清洁"
+      }
+    ],
+    "answer": "B",
+    "explanation": "AQI 用来表示空气质量，数值越大污染越重。",
+    "verify": "\"空气污染越重\""
+  },
+  {
+    "id": "cns_j075_q3",
+    "topicId": "cns_j075",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "燃料不完全燃烧，容易产生的有害气体是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "只有二氧化碳和水"
+      },
+      {
+        "key": "B",
+        "text": "一氧化碳"
+      },
+      {
+        "key": "C",
+        "text": "氧气"
+      },
+      {
+        "key": "D",
+        "text": "氮气"
+      }
+    ],
+    "answer": "B",
+    "explanation": "氧气不足时，碳燃烧容易生成有毒的一氧化碳。充分燃烧主要生成二氧化碳。",
+    "verify": "\"一氧化碳\""
+  },
+  {
+    "id": "cns_j075_q4",
+    "topicId": "cns_j075",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "大量燃烧化石燃料带来的主要环境问题是什么？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "臭氧增多"
+      },
+      {
+        "key": "B",
+        "text": "噪声减少"
+      },
+      {
+        "key": "C",
+        "text": "水资源增加"
+      },
+      {
+        "key": "D",
+        "text": "温室效应和大气污染"
+      }
+    ],
+    "answer": "D",
+    "explanation": "燃烧化石燃料产生大量二氧化碳和有害气体，加剧温室效应、造成大气污染。",
+    "verify": "\"温室效应和大气污染\""
+  },
+  {
+    "id": "cns_j076_q1",
+    "topicId": "cns_j076",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "“今天多云，明天有中雨”描述的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "气候"
+      },
+      {
+        "key": "B",
+        "text": "地形"
+      },
+      {
+        "key": "C",
+        "text": "洋流"
+      },
+      {
+        "key": "D",
+        "text": "天气"
+      }
+    ],
+    "answer": "D",
+    "explanation": "天气是短时间的大气状况，气候是长时间的平均状况。",
+    "verify": "\"天气\""
+  },
+  {
+    "id": "cns_j076_q2",
+    "topicId": "cns_j076",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "天气预报里，带雨点的云朵符号通常表示？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "降雨"
+      },
+      {
+        "key": "B",
+        "text": "沙尘暴"
+      },
+      {
+        "key": "C",
+        "text": "大雾"
+      },
+      {
+        "key": "D",
+        "text": "霜冻"
+      }
+    ],
+    "answer": "A",
+    "explanation": "云加雨点是降雨天气符号。",
+    "verify": "\"降雨\""
+  },
+  {
+    "id": "cns_j076_q3",
+    "topicId": "cns_j076",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "一天中，陆地最高气温通常出现在？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "午后 2 时左右"
+      },
+      {
+        "key": "B",
+        "text": "正午 12 时整"
+      },
+      {
+        "key": "C",
+        "text": "日出前后"
+      },
+      {
+        "key": "D",
+        "text": "午夜 0 时"
+      }
+    ],
+    "answer": "A",
+    "explanation": "地面热量积累到午后达到最高，陆地最高气温多在 14 时左右。",
+    "verify": "\"午后 2 时左右\""
+  },
+  {
+    "id": "cns_j076_q4",
+    "topicId": "cns_j076",
+    "difficulty": "standard",
+    "type": "numeric",
+    "prompt": "某地一天中的最高气温为 28 ℃，最低气温为 16 ℃，这一天的气温日较差是多少 ℃？（只填数值）",
+    "answer": "12",
+    "explanation": "气温日较差 = 一天中的最高气温 − 最低气温 = 28 ℃ − 16 ℃ = 12 ℃。",
+    "verify": "28-16"
+  },
+  {
+    "id": "cns_j077_q1",
+    "topicId": "cns_j077",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "我国气候的显著特征之一是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "季风气候显著"
+      },
+      {
+        "key": "B",
+        "text": "全年受西风带控制"
+      },
+      {
+        "key": "C",
+        "text": "没有季节变化"
+      },
+      {
+        "key": "D",
+        "text": "全国都是热带雨林气候"
+      }
+    ],
+    "answer": "A",
+    "explanation": "冬夏季风交替，大多数地方雨热同期。",
+    "verify": "\"季风气候显著\""
+  },
+  {
+    "id": "cns_j077_q2",
+    "topicId": "cns_j077",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "下列叙述属于气候的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "今晚有雷阵雨"
+      },
+      {
+        "key": "B",
+        "text": "明天最低气温 8℃"
+      },
+      {
+        "key": "C",
+        "text": "昆明四季如春"
+      },
+      {
+        "key": "D",
+        "text": "刚才刮起了大风"
+      }
+    ],
+    "answer": "C",
+    "explanation": "“四季如春”是长期大气状况，属于气候；其余都是短时天气。",
+    "verify": "\"昆明四季如春\""
+  },
+  {
+    "id": "cns_j077_q3",
+    "topicId": "cns_j077",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "夏季风从海洋吹向陆地，使我国东部？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "全年滴雨没有"
+      },
+      {
+        "key": "B",
+        "text": "只有冬季下雨"
+      },
+      {
+        "key": "C",
+        "text": "降水较多，且集中在夏季"
+      },
+      {
+        "key": "D",
+        "text": "降水与季风无关"
+      }
+    ],
+    "answer": "C",
+    "explanation": "夏季风带来水汽，形成雨季；冬季风来自内陆，降水少。",
+    "verify": "\"降水较多，且集中在夏季\""
+  },
+  {
+    "id": "cns_j077_q4",
+    "topicId": "cns_j077",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "温带海洋性气候主要分布在？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "赤道两侧"
+      },
+      {
+        "key": "B",
+        "text": "南北纬 40°–60°的大陆西岸"
+      },
+      {
+        "key": "C",
+        "text": "中亚内陆"
+      },
+      {
+        "key": "D",
+        "text": "南极大陆内部"
+      }
+    ],
+    "answer": "B",
+    "explanation": "这里常年受西风和暖流影响，冬暖夏凉、降水均匀。",
+    "verify": "\"南北纬 40°–60°的大陆西岸\""
+  },
+  {
+    "id": "cns_j078_q1",
+    "topicId": "cns_j078",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "首先证明大气压存在的著名实验是什么？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "托里拆利实验"
+      },
+      {
+        "key": "B",
+        "text": "伽利略斜面实验"
+      },
+      {
+        "key": "C",
+        "text": "奥斯特实验"
+      },
+      {
+        "key": "D",
+        "text": "马德堡半球实验"
+      }
+    ],
+    "answer": "D",
+    "explanation": "马德堡半球实验证明了大气压的存在；托里拆利实验测出了大气压的值。",
+    "verify": "\"马德堡半球实验\""
+  },
+  {
+    "id": "cns_j078_q2",
+    "topicId": "cns_j078",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "活塞式抽水机是利用什么把水抽上来的？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "大气压"
+      },
+      {
+        "key": "B",
+        "text": "水的重力"
+      },
+      {
+        "key": "C",
+        "text": "活塞的推力"
+      },
+      {
+        "key": "D",
+        "text": "水的浮力"
+      }
+    ],
+    "answer": "A",
+    "explanation": "活塞上提时下方气压减小，外界大气压把水压入圆筒。",
+    "verify": "\"大气压\""
+  },
+  {
+    "id": "cns_j078_q3",
+    "topicId": "cns_j078",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "登山运动员登上高山后，大气压会怎样变化？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "增大"
+      },
+      {
+        "key": "B",
+        "text": "不变"
+      },
+      {
+        "key": "C",
+        "text": "减小"
+      },
+      {
+        "key": "D",
+        "text": "先减小后增大"
+      }
+    ],
+    "answer": "C",
+    "explanation": "大气压随海拔高度增加而减小。",
+    "verify": "\"减小\""
+  },
+  {
+    "id": "cns_j078_q4",
+    "topicId": "cns_j078",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "在高原上使用同一台活塞式抽水机，最大抽水高度会怎样？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "变大"
+      },
+      {
+        "key": "B",
+        "text": "不变"
+      },
+      {
+        "key": "C",
+        "text": "变小"
+      },
+      {
+        "key": "D",
+        "text": "先变大后变小"
+      }
+    ],
+    "answer": "C",
+    "explanation": "高原上大气压较小，能支持的水柱高度变小。",
+    "verify": "\"变小\""
+  },
+  {
+    "id": "cns_j079_q1",
+    "topicId": "cns_j079",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "二氧化碳的物理性质是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "有刺激性气味"
+      },
+      {
+        "key": "B",
+        "text": "密度比空气小"
+      },
+      {
+        "key": "C",
+        "text": "不溶于水"
+      },
+      {
+        "key": "D",
+        "text": "无色、无味气体，密度比空气大，能溶于水"
+      }
+    ],
+    "answer": "D",
+    "explanation": "二氧化碳密度比空气大，可用向上排空气法收集；它能溶于水，一般不用排水法。",
+    "verify": "\"无色、无味气体，密度比空气大，能溶于水\""
+  },
+  {
+    "id": "cns_j079_q2",
+    "topicId": "cns_j079",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "检验二氧化碳的常用试剂是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "带火星的木条"
+      },
+      {
+        "key": "B",
+        "text": "紫色石蕊试纸一定变蓝"
+      },
+      {
+        "key": "C",
+        "text": "澄清石灰水"
+      },
+      {
+        "key": "D",
+        "text": "灼热的铜丝"
+      }
+    ],
+    "answer": "C",
+    "explanation": "二氧化碳使澄清石灰水变浑浊，生成碳酸钙白色沉淀。",
+    "verify": "\"澄清石灰水\""
+  },
+  {
+    "id": "cns_j079_q3",
+    "topicId": "cns_j079",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "把二氧化碳通入滴有紫色石蕊的水中，溶液变红，是因为？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "二氧化碳与水反应生成碳酸"
+      },
+      {
+        "key": "B",
+        "text": "二氧化碳本身是红色气体"
+      },
+      {
+        "key": "C",
+        "text": "石蕊把二氧化碳变成了氧气"
+      },
+      {
+        "key": "D",
+        "text": "水分解出了盐酸"
+      }
+    ],
+    "answer": "A",
+    "explanation": "碳酸使石蕊变红。二氧化碳本身是无色气体。",
+    "verify": "\"二氧化碳与水反应生成碳酸\""
+  },
+  {
+    "id": "cns_j079_q4",
+    "topicId": "cns_j079",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "下列哪一项属于大气中二氧化碳含量不断增加可能带来的影响？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "臭氧层变厚，到达地面的紫外线明显减弱"
+      },
+      {
+        "key": "B",
+        "text": "大气压强降为零"
+      },
+      {
+        "key": "C",
+        "text": "空气中氧气含量显著升高"
+      },
+      {
+        "key": "D",
+        "text": "温室效应增强，全球平均气温可能升高"
+      }
+    ],
+    "answer": "D",
+    "explanation": "二氧化碳是主要的温室气体，含量增加会增强大气的温室效应，使全球平均气温有升高的趋势；它与臭氧层厚薄、大气压强和氧气含量没有这样的直接关系。",
+    "verify": "\"温室效应增强，全球平均气温可能升高\""
+  },
+  {
+    "id": "cns_j080_q1",
+    "topicId": "cns_j080",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "呼吸作用产生的气体是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "只有氧气"
+      },
+      {
+        "key": "B",
+        "text": "只有氮气"
+      },
+      {
+        "key": "C",
+        "text": "二氧化碳"
+      },
+      {
+        "key": "D",
+        "text": "一氧化碳作为主要产物"
+      }
+    ],
+    "answer": "C",
+    "explanation": "有机物被分解成二氧化碳和水，同时释放能量。",
+    "verify": "\"二氧化碳\""
+  },
+  {
+    "id": "cns_j080_q2",
+    "topicId": "cns_j080",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "绿色植物在光照下通过光合作用，会吸收大气中的哪种气体、释放哪种气体？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "吸收氧气，释放二氧化碳"
+      },
+      {
+        "key": "B",
+        "text": "吸收氮气，释放氧气"
+      },
+      {
+        "key": "C",
+        "text": "吸收二氧化碳，释放氧气"
+      },
+      {
+        "key": "D",
+        "text": "吸收氧气，释放氮气"
+      }
+    ],
+    "answer": "C",
+    "explanation": "光合作用的原料是二氧化碳和水，产物是有机物和氧气，所以植物白天光合作用时吸收二氧化碳、释放氧气。",
+    "verify": "\"吸收二氧化碳，释放氧气\""
+  },
+  {
+    "id": "cns_j080_q3",
+    "topicId": "cns_j080",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "动物和人生命活动所需的有机物，归根到底主要来自？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "绿色植物的光合作用"
+      },
+      {
+        "key": "B",
+        "text": "土壤中的无机盐直接变成淀粉"
+      },
+      {
+        "key": "C",
+        "text": "动物自己的光合作用"
+      },
+      {
+        "key": "D",
+        "text": "空气中的氮气"
+      }
+    ],
+    "answer": "A",
+    "explanation": "植物制造的有机物沿食物关系传递，动物不能自己把无机物合成有机物。",
+    "verify": "\"绿色植物的光合作用\""
+  },
+  {
+    "id": "cns_j080_q4",
+    "topicId": "cns_j080",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "如果一个地区的森林被大面积砍伐，较可能出现的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "氧气立刻无限增加"
+      },
+      {
+        "key": "B",
+        "text": "空气中二氧化碳增多，水土流失加重"
+      },
+      {
+        "key": "C",
+        "text": "降水量一定增加且不再变化"
+      },
+      {
+        "key": "D",
+        "text": "植物的蒸腾作用增强"
+      }
+    ],
+    "answer": "B",
+    "explanation": "森林减少后，吸收二氧化碳和蒸腾散水都减弱，保持水土的能力也下降。",
+    "verify": "\"空气中二氧化碳增多，水土流失加重\""
+  },
+  {
+    "id": "cns_j081_q1",
+    "topicId": "cns_j081",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "近百年来，人类大量燃烧煤、石油等化石燃料，使大气中哪种气体的含量明显增加？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "氮气"
+      },
+      {
+        "key": "B",
+        "text": "氦气"
+      },
+      {
+        "key": "C",
+        "text": "二氧化碳"
+      },
+      {
+        "key": "D",
+        "text": "氖气"
+      }
+    ],
+    "answer": "C",
+    "explanation": "化石燃料燃烧会产生大量二氧化碳，使大气中二氧化碳的含量明显增加，这是全球气候变暖的重要原因之一。",
+    "verify": "\"二氧化碳\""
+  },
+  {
+    "id": "cns_j081_q2",
+    "topicId": "cns_j081",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "要了解几千年前甚至更早的气候状况，下列哪种自然记录可以提供线索？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "昨天的天气预报"
+      },
+      {
+        "key": "B",
+        "text": "今天的卫星云图"
+      },
+      {
+        "key": "C",
+        "text": "本月的降水量柱状图"
+      },
+      {
+        "key": "D",
+        "text": "极地冰芯、树木年轮等"
+      }
+    ],
+    "answer": "D",
+    "explanation": "冰芯、树木年轮、湖底沉积物等自然记录保留了过去气候的信息，科学家据此推断古气候；天气预报和卫星云图只反映当前或近期的天气。",
+    "verify": "\"极地冰芯、树木年轮等\""
+  },
+  {
+    "id": "cns_j081_q3",
+    "topicId": "cns_j081",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "建设美丽中国，要求走的道路是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "绿色发展、循环发展、低碳发展"
+      },
+      {
+        "key": "B",
+        "text": "先污染后治理且不必修复"
+      },
+      {
+        "key": "C",
+        "text": "放弃所有经济发展"
+      },
+      {
+        "key": "D",
+        "text": "只保护城市、不管乡村"
+      }
+    ],
+    "answer": "A",
+    "explanation": "经济发展与环境保护要统一，建设生态文明。",
+    "verify": "\"绿色发展、循环发展、低碳发展\""
+  },
+  {
+    "id": "cns_j081_q4",
+    "topicId": "cns_j081",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "下列做法符合合理利用能源的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "让煤在敞开环境中慢慢冒烟"
+      },
+      {
+        "key": "B",
+        "text": "把所有塑料都当煤烧掉"
+      },
+      {
+        "key": "C",
+        "text": "选用燃烧效率较高的炉具，并减少不必要的燃料消耗"
+      },
+      {
+        "key": "D",
+        "text": "认为化石能源用完还可以在几个月内重新生成"
+      }
+    ],
+    "answer": "C",
+    "explanation": "充分燃烧、节约使用，能减少浪费和有害气体。化石能源不能在短期内再生。",
+    "verify": "\"选用燃烧效率较高的炉具，并减少不必要的燃料消耗\""
+  },
+  {
+    "id": "cns_j082_q1",
+    "topicId": "cns_j082",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "磁极间的相互作用规律是什么？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "同名磁极相互吸引，异名磁极相互排斥"
+      },
+      {
+        "key": "B",
+        "text": "同名磁极相互排斥，异名磁极相互吸引"
+      },
+      {
+        "key": "C",
+        "text": "所有磁极都相互吸引"
+      },
+      {
+        "key": "D",
+        "text": "所有磁极都相互排斥"
+      }
+    ],
+    "answer": "B",
+    "explanation": "同名磁极相互排斥，异名磁极相互吸引。",
+    "verify": "\"同名磁极相互排斥，异名磁极相互吸引\""
+  },
+  {
+    "id": "cns_j082_q2",
+    "topicId": "cns_j082",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "把小磁针放在磁体附近，小磁针会发生偏转，这说明？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "磁体周围存在磁场"
+      },
+      {
+        "key": "B",
+        "text": "小磁针本身带电"
+      },
+      {
+        "key": "C",
+        "text": "磁体周围有空气流动"
+      },
+      {
+        "key": "D",
+        "text": "地球对小磁针没有作用"
+      }
+    ],
+    "answer": "A",
+    "explanation": "小磁针在磁体附近受到力的作用而偏转，说明磁体周围存在磁场；磁场看不见、摸不着，要靠它对小磁针等物体的作用来证明。",
+    "verify": "\"磁体周围存在磁场\""
+  },
+  {
+    "id": "cns_j082_q3",
+    "topicId": "cns_j082",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "地磁场的 N 极在地理的哪个位置附近？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "地理南极附近"
+      },
+      {
+        "key": "B",
+        "text": "地理北极附近"
+      },
+      {
+        "key": "C",
+        "text": "赤道附近"
+      },
+      {
+        "key": "D",
+        "text": "地心"
+      }
+    ],
+    "answer": "A",
+    "explanation": "地磁 N 极在地理南极附近，所以指南针的 N 极指向地理北方。",
+    "verify": "\"地理南极附近\""
+  },
+  {
+    "id": "cns_j082_q4",
+    "topicId": "cns_j082",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "下列物体中能被磁铁吸引的是哪一个？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "铜钥匙"
+      },
+      {
+        "key": "B",
+        "text": "铝勺"
+      },
+      {
+        "key": "C",
+        "text": "玻璃杯"
+      },
+      {
+        "key": "D",
+        "text": "铁钉"
+      }
+    ],
+    "answer": "D",
+    "explanation": "磁体能吸引铁、钴、镍等物质，不能吸引铜、铝。",
+    "verify": "\"铁钉\""
+  },
+  {
+    "id": "cns_j083_q1",
+    "topicId": "cns_j083",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "首先发现电流周围存在磁场的科学家是谁？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "法拉第"
+      },
+      {
+        "key": "B",
+        "text": "牛顿"
+      },
+      {
+        "key": "C",
+        "text": "欧姆"
+      },
+      {
+        "key": "D",
+        "text": "奥斯特"
+      }
+    ],
+    "answer": "D",
+    "explanation": "1820 年奥斯特发现通电导线能使小磁针偏转；法拉第发现了电磁感应。",
+    "verify": "\"奥斯特\""
+  },
+  {
+    "id": "cns_j083_q2",
+    "topicId": "cns_j083",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "通电螺线管外部的磁场与哪种磁体的磁场相似？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "蹄形磁体"
+      },
+      {
+        "key": "B",
+        "text": "条形磁体"
+      },
+      {
+        "key": "C",
+        "text": "环形磁体"
+      },
+      {
+        "key": "D",
+        "text": "没有磁场"
+      }
+    ],
+    "answer": "B",
+    "explanation": "通电螺线管外部磁场和条形磁体相似，两端是 N、S 极。",
+    "verify": "\"条形磁体\""
+  },
+  {
+    "id": "cns_j083_q3",
+    "topicId": "cns_j083",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "改变通电螺线管中的电流方向，它的磁极会怎样？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "不变"
+      },
+      {
+        "key": "B",
+        "text": "N、S 极对调"
+      },
+      {
+        "key": "C",
+        "text": "磁性消失"
+      },
+      {
+        "key": "D",
+        "text": "磁性增强"
+      }
+    ],
+    "answer": "B",
+    "explanation": "螺线管磁极与电流方向有关，电流方向改变磁极对调。",
+    "verify": "\"N、S 极对调\""
+  },
+  {
+    "id": "cns_j083_q4",
+    "topicId": "cns_j083",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "下列方法中，能增强电磁铁磁性的是哪一个？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "减小线圈中的电流"
+      },
+      {
+        "key": "B",
+        "text": "增加线圈匝数"
+      },
+      {
+        "key": "C",
+        "text": "抽出铁芯"
+      },
+      {
+        "key": "D",
+        "text": "改变电流方向"
+      }
+    ],
+    "answer": "B",
+    "explanation": "电流越大、匝数越多（有铁芯），电磁铁磁性越强；改变电流方向只改变磁极。",
+    "verify": "\"增加线圈匝数\""
+  },
+  {
+    "id": "cns_j084_q1",
+    "topicId": "cns_j084",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "电动机是根据什么原理工作的？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "电磁感应"
+      },
+      {
+        "key": "B",
+        "text": "电流的热效应"
+      },
+      {
+        "key": "C",
+        "text": "电荷间的相互作用"
+      },
+      {
+        "key": "D",
+        "text": "通电导线在磁场中受到力的作用"
+      }
+    ],
+    "answer": "D",
+    "explanation": "电动机利用通电线圈在磁场中受力转动；电磁感应是发电机原理。",
+    "verify": "\"通电导线在磁场中受到力的作用\""
+  },
+  {
+    "id": "cns_j084_q2",
+    "topicId": "cns_j084",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "电动机工作时，主要的能量转化是什么？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "机械能转化为电能"
+      },
+      {
+        "key": "B",
+        "text": "内能转化为电能"
+      },
+      {
+        "key": "C",
+        "text": "电能转化为机械能"
+      },
+      {
+        "key": "D",
+        "text": "电能转化为化学能"
+      }
+    ],
+    "answer": "C",
+    "explanation": "电动机消耗电能，输出机械能。",
+    "verify": "\"电能转化为机械能\""
+  },
+  {
+    "id": "cns_j084_q3",
+    "topicId": "cns_j084",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "要改变直流电动机的转动方向，可以怎样做？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "同时改变电流方向和磁场方向"
+      },
+      {
+        "key": "B",
+        "text": "增大电流"
+      },
+      {
+        "key": "C",
+        "text": "增加线圈匝数"
+      },
+      {
+        "key": "D",
+        "text": "只改变电流方向"
+      }
+    ],
+    "answer": "D",
+    "explanation": "受力方向与电流方向和磁场方向有关，只改变其中一个才能使转向改变。",
+    "verify": "\"只改变电流方向\""
+  },
+  {
+    "id": "cns_j084_q4",
+    "topicId": "cns_j084",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "直流电动机中换向器的作用是什么？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "改变磁场方向"
+      },
+      {
+        "key": "B",
+        "text": "增大电流"
+      },
+      {
+        "key": "C",
+        "text": "把交流电变为直流电"
+      },
+      {
+        "key": "D",
+        "text": "线圈转过平衡位置时自动改变线圈中的电流方向"
+      }
+    ],
+    "answer": "D",
+    "explanation": "换向器使线圈刚转过平衡位置时电流方向改变，线圈能持续转动。",
+    "verify": "\"线圈转过平衡位置时自动改变线圈中的电流方向\""
+  },
+  {
+    "id": "cns_j085_q1",
+    "topicId": "cns_j085",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "发现电磁感应现象的科学家是谁？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "奥斯特"
+      },
+      {
+        "key": "B",
+        "text": "安培"
+      },
+      {
+        "key": "C",
+        "text": "焦耳"
+      },
+      {
+        "key": "D",
+        "text": "法拉第"
+      }
+    ],
+    "answer": "D",
+    "explanation": "1831 年法拉第发现了电磁感应现象。",
+    "verify": "\"法拉第\""
+  },
+  {
+    "id": "cns_j085_q2",
+    "topicId": "cns_j085",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "发电机是根据什么原理制成的？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "电磁感应"
+      },
+      {
+        "key": "B",
+        "text": "通电导线在磁场中受力"
+      },
+      {
+        "key": "C",
+        "text": "电流的磁效应"
+      },
+      {
+        "key": "D",
+        "text": "电流的热效应"
+      }
+    ],
+    "answer": "A",
+    "explanation": "发电机利用电磁感应，把机械能转化为电能。",
+    "verify": "\"电磁感应\""
+  },
+  {
+    "id": "cns_j085_q3",
+    "topicId": "cns_j085",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "我国家庭电路使用的交流电，频率是多少？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "50 Hz"
+      },
+      {
+        "key": "B",
+        "text": "220 Hz"
+      },
+      {
+        "key": "C",
+        "text": "60 Hz"
+      },
+      {
+        "key": "D",
+        "text": "100 Hz"
+      }
+    ],
+    "answer": "A",
+    "explanation": "我国交流电的频率是 50 Hz，电流方向每秒改变 100 次。",
+    "verify": "50"
+  },
+  {
+    "id": "cns_j085_q4",
+    "topicId": "cns_j085",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "闭合电路的一部分导体在磁场中做切割磁感线的运动时，电路中会产生什么？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "静电"
+      },
+      {
+        "key": "B",
+        "text": "感应电流"
+      },
+      {
+        "key": "C",
+        "text": "永久磁性"
+      },
+      {
+        "key": "D",
+        "text": "电阻变为零"
+      }
+    ],
+    "answer": "B",
+    "explanation": "闭合电路的一部分导体在磁场中做切割磁感线运动时，电路中会产生电流，这个电流叫感应电流，这种现象叫电磁感应；发电机就是根据它制成的。",
+    "verify": "\"感应电流\""
+  },
+  {
+    "id": "cns_j086_q1",
+    "topicId": "cns_j086",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "1 kW·h 等于多少焦耳？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "3.6×10⁶ J"
+      },
+      {
+        "key": "B",
+        "text": "3.6×10³ J"
+      },
+      {
+        "key": "C",
+        "text": "1000 J"
+      },
+      {
+        "key": "D",
+        "text": "3600 J"
+      }
+    ],
+    "answer": "A",
+    "explanation": "1 kW·h = 1000 W × 3600 s = 3.6×10⁶ J。",
+    "verify": "\"3.6×10⁶ J\""
+  },
+  {
+    "id": "cns_j086_q2",
+    "topicId": "cns_j086",
+    "difficulty": "basic",
+    "type": "numeric",
+    "prompt": "一盏灯两端电压 220 V，通过的电流为 0.2 A，它的电功率是多少 W？（只填数值）",
+    "answer": "44",
+    "explanation": "P = UI = 220 × 0.2 = 44 W。",
+    "verify": "220*0.2"
+  },
+  {
+    "id": "cns_j086_q3",
+    "topicId": "cns_j086",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "下列用电器中，利用电流热效应工作的是哪一个？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "电风扇"
+      },
+      {
+        "key": "B",
+        "text": "电视机"
+      },
+      {
+        "key": "C",
+        "text": "电冰箱"
+      },
+      {
+        "key": "D",
+        "text": "电饭锅"
+      }
+    ],
+    "answer": "D",
+    "explanation": "电饭锅把电能主要转化为内能；电风扇主要转化为机械能。",
+    "verify": "\"电饭锅\""
+  },
+  {
+    "id": "cns_j086_q4",
+    "topicId": "cns_j086",
+    "difficulty": "standard",
+    "type": "numeric",
+    "prompt": "电压 6 V，电流 0.5 A，通电 100 s，电流做功多少 J？（只填数值）",
+    "answer": "300",
+    "explanation": "W = UIt = 6 × 0.5 × 100 = 300 J。",
+    "verify": "6*0.5*100"
+  },
+  {
+    "id": "cns_j087_q1",
+    "topicId": "cns_j087",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "对人体安全的电压是多少？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "220 V"
+      },
+      {
+        "key": "B",
+        "text": "不高于 36 V"
+      },
+      {
+        "key": "C",
+        "text": "380 V"
+      },
+      {
+        "key": "D",
+        "text": "不高于 360 V"
+      }
+    ],
+    "answer": "B",
+    "explanation": "一般情况下对人体安全的电压不高于 36 V。",
+    "verify": "\"不高于 36 V\""
+  },
+  {
+    "id": "cns_j087_q2",
+    "topicId": "cns_j087",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "用试电笔辨别火线和零线时，氖管发光的是哪一根？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "火线"
+      },
+      {
+        "key": "B",
+        "text": "零线"
+      },
+      {
+        "key": "C",
+        "text": "地线"
+      },
+      {
+        "key": "D",
+        "text": "都会发光"
+      }
+    ],
+    "answer": "A",
+    "explanation": "接触火线时氖管发光；使用时手要接触笔尾金属体。",
+    "verify": "\"火线\""
+  },
+  {
+    "id": "cns_j087_q3",
+    "topicId": "cns_j087",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "洗衣机、电冰箱等用电器要使用三线插头，目的是什么？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "使用电器更省电"
+      },
+      {
+        "key": "B",
+        "text": "使插头插得更牢"
+      },
+      {
+        "key": "C",
+        "text": "使金属外壳接地，防止外壳带电时触电"
+      },
+      {
+        "key": "D",
+        "text": "增大电流"
+      }
+    ],
+    "answer": "C",
+    "explanation": "三线插头的第三根线把金属外壳与大地相连。",
+    "verify": "\"使金属外壳接地，防止外壳带电时触电\""
+  },
+  {
+    "id": "cns_j087_q4",
+    "topicId": "cns_j087",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "为大功率空调单独设计一条线路时，下列做法合理的是哪一个？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "选用较细的导线"
+      },
+      {
+        "key": "B",
+        "text": "去掉保险装置"
+      },
+      {
+        "key": "C",
+        "text": "选用较粗的导线并加装合适的空气开关"
+      },
+      {
+        "key": "D",
+        "text": "把开关接在零线上"
+      }
+    ],
+    "answer": "C",
+    "explanation": "大功率用电器电流大，要用较粗的导线减小发热，并有保护装置。",
+    "verify": "\"选用较粗的导线并加装合适的空气开关\""
+  },
+  {
+    "id": "cns_j088_q1",
+    "topicId": "cns_j088",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "运动系统主要由哪些结构组成？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "骨、关节和骨骼肌"
+      },
+      {
+        "key": "B",
+        "text": "只有肌肉"
+      },
+      {
+        "key": "C",
+        "text": "脑、脊髓和神经"
+      },
+      {
+        "key": "D",
+        "text": "心脏和血管"
+      }
+    ],
+    "answer": "A",
+    "explanation": "骨是杠杆，关节是支点，骨骼肌提供动力。",
+    "verify": "\"骨、关节和骨骼肌\""
+  },
+  {
+    "id": "cns_j088_q2",
+    "topicId": "cns_j088",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "骨骼肌接受刺激后的反应是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "既拉长又主动推开骨"
+      },
+      {
+        "key": "B",
+        "text": "收缩"
+      },
+      {
+        "key": "C",
+        "text": "变成神经"
+      },
+      {
+        "key": "D",
+        "text": "停止血液循环"
+      }
+    ],
+    "answer": "B",
+    "explanation": "一组骨骼肌只能收缩牵拉骨，不能主动伸长把骨推开。",
+    "verify": "\"收缩\""
+  },
+  {
+    "id": "cns_j088_q3",
+    "topicId": "cns_j088",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "人做屈肘动作时，上臂前面的肱二头肌和后面的肱三头肌分别处于什么状态？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "两块肌肉同时收缩"
+      },
+      {
+        "key": "B",
+        "text": "肱二头肌舒张，肱三头肌收缩"
+      },
+      {
+        "key": "C",
+        "text": "两块肌肉同时舒张"
+      },
+      {
+        "key": "D",
+        "text": "肱二头肌收缩，肱三头肌舒张"
+      }
+    ],
+    "answer": "D",
+    "explanation": "骨骼肌只能收缩牵拉骨，不能主动推开骨。屈肘时肱二头肌收缩、肱三头肌舒张，伸肘时相反，所以一个动作要由相对的两组肌肉配合完成。",
+    "verify": "\"肱二头肌收缩，肱三头肌舒张\""
+  },
+  {
+    "id": "cns_j088_q4",
+    "topicId": "cns_j088",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "运动前做准备活动，主要目的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "使肌肉和关节活动开，减少拉伤、扭伤等运动损伤"
+      },
+      {
+        "key": "B",
+        "text": "使骨变长"
+      },
+      {
+        "key": "C",
+        "text": "使血液中的血细胞全部变成红细胞"
+      },
+      {
+        "key": "D",
+        "text": "代替运动本身，不必再做正式运动"
+      }
+    ],
+    "answer": "A",
+    "explanation": "准备活动能提高肌肉温度和关节的灵活性，使身体进入运动状态，减少运动中的拉伤、扭伤；它不能使骨变长，也不能代替运动。",
+    "verify": "\"使肌肉和关节活动开，减少拉伤、扭伤等运动损伤\""
+  },
+  {
+    "id": "cns_j089_q1",
+    "topicId": "cns_j089",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "为人体生命活动提供能量的主要物质是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "维生素"
+      },
+      {
+        "key": "B",
+        "text": "糖类"
+      },
+      {
+        "key": "C",
+        "text": "水"
+      },
+      {
+        "key": "D",
+        "text": "无机盐"
+      }
+    ],
+    "answer": "B",
+    "explanation": "糖类是主要的供能物质；脂肪是备用能源，蛋白质主要用来建造和修复身体。",
+    "verify": "\"糖类\""
+  },
+  {
+    "id": "cns_j089_q2",
+    "topicId": "cns_j089",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "儿童缺乏维生素 D 容易患？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "坏血病"
+      },
+      {
+        "key": "B",
+        "text": "夜盲症"
+      },
+      {
+        "key": "C",
+        "text": "佝偻病"
+      },
+      {
+        "key": "D",
+        "text": "脚气病"
+      }
+    ],
+    "answer": "C",
+    "explanation": "维生素 D 促进钙的吸收；缺乏维生素 A 患夜盲症，缺乏维生素 C 患坏血病，缺乏维生素 B1 患脚气病。",
+    "verify": "\"佝偻病\""
+  },
+  {
+    "id": "cns_j089_q3",
+    "topicId": "cns_j089",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "早餐只吃少量饼干就上学，上午容易能量不足。较合理的调整是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "用糖果完全代替正餐"
+      },
+      {
+        "key": "B",
+        "text": "增加谷类、蛋奶和蔬菜水果"
+      },
+      {
+        "key": "C",
+        "text": "不吃午餐把食物留到晚餐"
+      },
+      {
+        "key": "D",
+        "text": "只喝碳酸饮料"
+      }
+    ],
+    "answer": "B",
+    "explanation": "谷类提供糖类，蛋奶提供蛋白质，蔬菜水果提供维生素。",
+    "verify": "\"增加谷类、蛋奶和蔬菜水果\""
+  },
+  {
+    "id": "cns_j089_q4",
+    "topicId": "cns_j089",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "长期不吃蔬菜水果，又很少接触其他维生素 C 来源，可能引起？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "坏血病"
+      },
+      {
+        "key": "B",
+        "text": "地方性甲状腺肿"
+      },
+      {
+        "key": "C",
+        "text": "夜盲症"
+      },
+      {
+        "key": "D",
+        "text": "只与缺碘有关的呆小症"
+      }
+    ],
+    "answer": "A",
+    "explanation": "维生素 C 维持正常代谢，严重缺乏会患坏血病；呆小症与幼年甲状腺激素不足有关。",
+    "verify": "\"坏血病\""
+  },
+  {
+    "id": "cns_j090_q1",
+    "topicId": "cns_j090",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "淀粉开始被消化的部位是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "胃"
+      },
+      {
+        "key": "B",
+        "text": "大肠"
+      },
+      {
+        "key": "C",
+        "text": "口腔"
+      },
+      {
+        "key": "D",
+        "text": "肝脏"
+      }
+    ],
+    "answer": "C",
+    "explanation": "唾液淀粉酶在口腔把部分淀粉分解成麦芽糖。",
+    "verify": "\"口腔\""
+  },
+  {
+    "id": "cns_j090_q2",
+    "topicId": "cns_j090",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "人体消化食物和吸收营养物质的主要场所是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "小肠"
+      },
+      {
+        "key": "B",
+        "text": "胃"
+      },
+      {
+        "key": "C",
+        "text": "大肠"
+      },
+      {
+        "key": "D",
+        "text": "食道"
+      }
+    ],
+    "answer": "A",
+    "explanation": "小肠很长，内壁有许多皱襞和小肠绒毛，含有多种消化液，所以是消化食物和吸收营养物质的主要场所；胃只初步消化蛋白质，大肠主要吸收水分和无机盐，食道只起运送作用。",
+    "verify": "\"小肠\""
+  },
+  {
+    "id": "cns_j090_q3",
+    "topicId": "cns_j090",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "在食物的消化过程中，胆汁的作用是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "把脂肪乳化成小滴，胆汁中不含消化酶"
+      },
+      {
+        "key": "B",
+        "text": "直接把淀粉分解成葡萄糖"
+      },
+      {
+        "key": "C",
+        "text": "把蛋白质分解成氨基酸"
+      },
+      {
+        "key": "D",
+        "text": "代替胃液消化所有食物"
+      }
+    ],
+    "answer": "A",
+    "explanation": "胆汁由肝脏分泌，乳化脂肪，便于脂肪酶发挥作用。",
+    "verify": "\"把脂肪乳化成小滴，胆汁中不含消化酶\""
+  },
+  {
+    "id": "cns_j090_q4",
+    "topicId": "cns_j090",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "蛋白质开始被消化的部位是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "口腔"
+      },
+      {
+        "key": "B",
+        "text": "胃"
+      },
+      {
+        "key": "C",
+        "text": "大肠"
+      },
+      {
+        "key": "D",
+        "text": "食道"
+      }
+    ],
+    "answer": "B",
+    "explanation": "胃液中的蛋白酶把蛋白质初步分解；蛋白质在小肠才被彻底分解。",
+    "verify": "\"胃\""
+  },
+  {
+    "id": "cns_j091_q1",
+    "topicId": "cns_j091",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "血液由哪两部分组成？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "只有红细胞"
+      },
+      {
+        "key": "B",
+        "text": "血清和氧气"
+      },
+      {
+        "key": "C",
+        "text": "血浆和血细胞"
+      },
+      {
+        "key": "D",
+        "text": "淋巴和胆汁"
+      }
+    ],
+    "answer": "C",
+    "explanation": "血细胞包括红细胞、白细胞和血小板。",
+    "verify": "\"血浆和血细胞\""
+  },
+  {
+    "id": "cns_j091_q2",
+    "topicId": "cns_j091",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "血液中，运输氧气的主要是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "白细胞"
+      },
+      {
+        "key": "B",
+        "text": "红细胞中的血红蛋白"
+      },
+      {
+        "key": "C",
+        "text": "血小板"
+      },
+      {
+        "key": "D",
+        "text": "血浆中的无机盐"
+      }
+    ],
+    "answer": "B",
+    "explanation": "红细胞内含有血红蛋白，血红蛋白在氧浓度高的地方与氧结合，在氧浓度低的地方与氧分离，所以红细胞主要负责运输氧气。",
+    "verify": "\"红细胞中的血红蛋白\""
+  },
+  {
+    "id": "cns_j091_q3",
+    "topicId": "cns_j091",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "在人体内，铁是构成下列哪种物质的原料？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "甲状腺激素"
+      },
+      {
+        "key": "B",
+        "text": "维生素 C"
+      },
+      {
+        "key": "C",
+        "text": "淀粉"
+      },
+      {
+        "key": "D",
+        "text": "血红蛋白"
+      }
+    ],
+    "answer": "D",
+    "explanation": "血红蛋白含铁，运输氧；缺铁容易贫血。",
+    "verify": "\"血红蛋白\""
+  },
+  {
+    "id": "cns_j091_q4",
+    "topicId": "cns_j091",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "医生说某人贫血，通常是指？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "白细胞过多"
+      },
+      {
+        "key": "B",
+        "text": "红细胞数量过少或血红蛋白含量过低"
+      },
+      {
+        "key": "C",
+        "text": "血小板过多"
+      },
+      {
+        "key": "D",
+        "text": "血浆中水太多"
+      }
+    ],
+    "answer": "B",
+    "explanation": "血红蛋白或红细胞不足，血液运输氧的能力下降。",
+    "verify": "\"红细胞数量过少或血红蛋白含量过低\""
+  },
+  {
+    "id": "cns_j092_q1",
+    "topicId": "cns_j092",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "在心脏里，心房和心室之间的瓣膜保证血液？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "由心室流回心房"
+      },
+      {
+        "key": "B",
+        "text": "由心房流向心室，不会倒流"
+      },
+      {
+        "key": "C",
+        "text": "在四个腔里来回流动"
+      },
+      {
+        "key": "D",
+        "text": "直接从左心室进入右心室"
+      }
+    ],
+    "answer": "B",
+    "explanation": "心室与动脉之间也有瓣膜，防止血液从动脉流回心室。",
+    "verify": "\"由心房流向心室，不会倒流\""
+  },
+  {
+    "id": "cns_j092_q2",
+    "topicId": "cns_j092",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "静脉中防止血液倒流的结构是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "静脉瓣"
+      },
+      {
+        "key": "B",
+        "text": "动脉瓣位于静脉中"
+      },
+      {
+        "key": "C",
+        "text": "声带"
+      },
+      {
+        "key": "D",
+        "text": "会厌软骨"
+      }
+    ],
+    "answer": "A",
+    "explanation": "四肢静脉的内表面有静脉瓣，使血液只能流回心脏。",
+    "verify": "\"静脉瓣\""
+  },
+  {
+    "id": "cns_j092_q3",
+    "topicId": "cns_j092",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "毛细血管适于物质交换，是因为？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "管壁最厚"
+      },
+      {
+        "key": "B",
+        "text": "管壁只由一层上皮细胞构成，血流速度慢，只允许红细胞单行通过"
+      },
+      {
+        "key": "C",
+        "text": "血流速度最快"
+      },
+      {
+        "key": "D",
+        "text": "里面没有血液"
+      }
+    ],
+    "answer": "B",
+    "explanation": "营养物质和氧透过这层细胞进入组织细胞，废物和二氧化碳进入血液。",
+    "verify": "\"管壁只由一层上皮细胞构成，血流速度慢，只允许红细胞单行通过\""
+  },
+  {
+    "id": "cns_j092_q4",
+    "topicId": "cns_j092",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "经过肺循环后，血液发生的变化是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "动脉血变成静脉血"
+      },
+      {
+        "key": "B",
+        "text": "血液不再含有二氧化碳"
+      },
+      {
+        "key": "C",
+        "text": "血细胞全部留在肺泡"
+      },
+      {
+        "key": "D",
+        "text": "静脉血变成动脉血"
+      }
+    ],
+    "answer": "D",
+    "explanation": "肺循环中血液在肺部获得氧、排出二氧化碳。",
+    "verify": "\"静脉血变成动脉血\""
+  },
+  {
+    "id": "cns_j093_q1",
+    "topicId": "cns_j093",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "人体与外界进行气体交换的主要场所是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "鼻腔"
+      },
+      {
+        "key": "B",
+        "text": "肺"
+      },
+      {
+        "key": "C",
+        "text": "气管"
+      },
+      {
+        "key": "D",
+        "text": "皮肤"
+      }
+    ],
+    "answer": "B",
+    "explanation": "肺泡数量多、壁薄，外面缠着毛细血管，便于气体交换。",
+    "verify": "\"肺\""
+  },
+  {
+    "id": "cns_j093_q2",
+    "topicId": "cns_j093",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "呼吸道由上到下依次包括？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "鼻、咽、喉、气管、支气管"
+      },
+      {
+        "key": "B",
+        "text": "口、食道、胃、肠"
+      },
+      {
+        "key": "C",
+        "text": "肺、心脏、血管"
+      },
+      {
+        "key": "D",
+        "text": "鼻、食道、气管、胃"
+      }
+    ],
+    "answer": "A",
+    "explanation": "呼吸道是气体进出肺的通道，肺是气体交换的场所。",
+    "verify": "\"鼻、咽、喉、气管、支气管\""
+  },
+  {
+    "id": "cns_j093_q3",
+    "topicId": "cns_j093",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "人在平静吸气时，下列叙述正确的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "肋间肌和膈肌舒张，胸廓缩小"
+      },
+      {
+        "key": "B",
+        "text": "肺主动收缩把空气压出去"
+      },
+      {
+        "key": "C",
+        "text": "肋间肌和膈肌收缩，胸廓扩大"
+      },
+      {
+        "key": "D",
+        "text": "气管壁的肌肉把空气压进胃"
+      }
+    ],
+    "answer": "C",
+    "explanation": "胸廓扩大使肺扩张，肺内气压低于外界，空气进入肺。",
+    "verify": "\"肋间肌和膈肌收缩，胸廓扩大\""
+  },
+  {
+    "id": "cns_j093_q4",
+    "topicId": "cns_j093",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "肺泡适于气体交换的特点包括？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "数目多、壁只由一层上皮细胞构成、外面包绕毛细血管"
+      },
+      {
+        "key": "B",
+        "text": "壁很厚，外面没有血管"
+      },
+      {
+        "key": "C",
+        "text": "肺泡里充满食物"
+      },
+      {
+        "key": "D",
+        "text": "肺泡直接开口在皮肤表面"
+      }
+    ],
+    "answer": "A",
+    "explanation": "这些特点使气体经过的距离短、交换面积大。",
+    "verify": "\"数目多、壁只由一层上皮细胞构成、外面包绕毛细血管\""
+  },
+  {
+    "id": "cns_j094_q1",
+    "topicId": "cns_j094",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "排泄是指排出？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "没有消化的食物残渣"
+      },
+      {
+        "key": "B",
+        "text": "二氧化碳、尿素和多余的水、无机盐等代谢废物"
+      },
+      {
+        "key": "C",
+        "text": "全部血液"
+      },
+      {
+        "key": "D",
+        "text": "只排出粪便"
+      }
+    ],
+    "answer": "B",
+    "explanation": "粪便是排遗，不是排泄；排泄经过呼吸、泌尿和皮肤等途径。",
+    "verify": "\"二氧化碳、尿素和多余的水、无机盐等代谢废物\""
+  },
+  {
+    "id": "cns_j094_q2",
+    "topicId": "cns_j094",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "人体形成尿液的器官是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "肾脏"
+      },
+      {
+        "key": "B",
+        "text": "膀胱"
+      },
+      {
+        "key": "C",
+        "text": "输尿管"
+      },
+      {
+        "key": "D",
+        "text": "尿道"
+      }
+    ],
+    "answer": "A",
+    "explanation": "肾脏通过过滤和重吸收形成尿液；输尿管输送尿液，膀胱暂时储存尿液，尿道把尿液排出体外。",
+    "verify": "\"肾脏\""
+  },
+  {
+    "id": "cns_j094_q3",
+    "topicId": "cns_j094",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "尿液从形成到排出体外，经过的途径依次是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "肾脏→膀胱→输尿管→尿道→体外"
+      },
+      {
+        "key": "B",
+        "text": "肾脏→输尿管→膀胱→尿道→体外"
+      },
+      {
+        "key": "C",
+        "text": "肾脏→尿道→膀胱→输尿管→体外"
+      },
+      {
+        "key": "D",
+        "text": "膀胱→肾脏→输尿管→尿道→体外"
+      }
+    ],
+    "answer": "B",
+    "explanation": "尿液在肾脏中形成，经输尿管流入膀胱暂时储存，需要时再经尿道排出体外。",
+    "verify": "\"肾脏→输尿管→膀胱→尿道→体外\""
+  },
+  {
+    "id": "cns_j094_q4",
+    "topicId": "cns_j094",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "健康人原尿中的葡萄糖，经过肾小管后通常？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "被全部重吸收"
+      },
+      {
+        "key": "B",
+        "text": "全部留在尿液里"
+      },
+      {
+        "key": "C",
+        "text": "变成血细胞"
+      },
+      {
+        "key": "D",
+        "text": "直接排出体外约 180 升"
+      }
+    ],
+    "answer": "A",
+    "explanation": "肾小管重吸收全部葡萄糖、大部分水和部分无机盐；每天形成的尿液大约只有 1.5 升。",
+    "verify": "\"被全部重吸收\""
+  },
+  {
+    "id": "cns_j095_q1",
+    "topicId": "cns_j095",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "下列装置中，不需要人时时操作，能根据检测到的信息自动调整工作状态的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "能根据温度自动开关加热的恒温箱"
+      },
+      {
+        "key": "B",
+        "text": "要用手按住按钮才亮的手电筒"
+      },
+      {
+        "key": "C",
+        "text": "要人拉动绳子才能升起的旗帜"
+      },
+      {
+        "key": "D",
+        "text": "要人转动旋钮才改变水量的手动水龙头"
+      }
+    ],
+    "answer": "A",
+    "explanation": "自动控制系统能检测外界信息，由控制器判断后让执行器自动动作，如恒温箱温度低时自动加热、温度高时自动停止；其他几种都要靠人的每一次操作。",
+    "verify": "\"能根据温度自动开关加热的恒温箱\""
+  },
+  {
+    "id": "cns_j095_q2",
+    "topicId": "cns_j095",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "自动控制系统中，用来检测温度、光照等外界信息的部件是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "执行器"
+      },
+      {
+        "key": "B",
+        "text": "传感器"
+      },
+      {
+        "key": "C",
+        "text": "电源"
+      },
+      {
+        "key": "D",
+        "text": "导线"
+      }
+    ],
+    "answer": "B",
+    "explanation": "传感器负责检测温度、光照等信息并转换成控制器能处理的信号；执行器负责按控制器的指令动作，电源提供能量，导线连接各部分。",
+    "verify": "\"传感器\""
+  },
+  {
+    "id": "cns_j095_q3",
+    "topicId": "cns_j095",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "恒温箱里，温度传感器检测到箱内温度高于设定值，控制器让加热器断电，温度随后下降。这种把输出结果送回去、影响下一步控制的做法叫做？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "短路"
+      },
+      {
+        "key": "B",
+        "text": "共振"
+      },
+      {
+        "key": "C",
+        "text": "反馈"
+      },
+      {
+        "key": "D",
+        "text": "折射"
+      }
+    ],
+    "answer": "C",
+    "explanation": "把系统输出的结果（这里是箱内温度）检测出来再送回控制器，用来调整下一步的控制，叫做反馈；有了反馈，系统才能自动保持在设定值附近。",
+    "verify": "\"反馈\""
+  },
+  {
+    "id": "cns_j095_q4",
+    "topicId": "cns_j095",
+    "difficulty": "standard",
+    "type": "numeric",
+    "prompt": "某恒温箱的控制器设定：温度降到 36 ℃ 时开始加热，升到 40 ℃ 时停止加热。一次加热过程中，箱内温度要升高多少 ℃ 才会停止加热？（只填数值）",
+    "answer": "4",
+    "explanation": "加热从 36 ℃ 开始、到 40 ℃ 停止，升高的温度为 40 ℃ − 36 ℃ = 4 ℃。",
+    "verify": "40-36"
+  },
+  {
+    "id": "cns_j096_q1",
+    "topicId": "cns_j096",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "设计并制作一个控制系统，第一步通常是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "直接购买材料开始焊接"
+      },
+      {
+        "key": "B",
+        "text": "明确要解决的问题和需要达到的要求"
+      },
+      {
+        "key": "C",
+        "text": "先写好总结报告"
+      },
+      {
+        "key": "D",
+        "text": "先评选出最好的作品"
+      }
+    ],
+    "answer": "B",
+    "explanation": "工程实践通常从明确问题和要求开始，再设计方案、制作、测试和改进；没有明确要求就动手，容易做出不能用的作品。",
+    "verify": "\"明确要解决的问题和需要达到的要求\""
+  },
+  {
+    "id": "cns_j096_q2",
+    "topicId": "cns_j096",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "一个简单的自动控制系统，按信息传递的方向通常依次由哪几部分组成？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "执行器（动作）→控制器（判断）→传感器（检测）"
+      },
+      {
+        "key": "B",
+        "text": "控制器（判断）→传感器（检测）→执行器（动作）"
+      },
+      {
+        "key": "C",
+        "text": "传感器（检测）→控制器（判断）→执行器（动作）"
+      },
+      {
+        "key": "D",
+        "text": "传感器（检测）→执行器（动作）→控制器（判断）"
+      }
+    ],
+    "answer": "C",
+    "explanation": "传感器先检测信息，控制器根据设定值判断，再由执行器按指令动作，这是自动控制的基本信息流向。",
+    "verify": "\"传感器（检测）→控制器（判断）→执行器（动作）\""
+  },
+  {
+    "id": "cns_j096_q3",
+    "topicId": "cns_j096",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "测试自制的自动浇花装置时，发现水泵一直不停地抽水。下列处理最合适的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "不再检查，直接展示"
+      },
+      {
+        "key": "B",
+        "text": "把水箱换成更大的"
+      },
+      {
+        "key": "C",
+        "text": "把传感器拆掉，改成人工控制"
+      },
+      {
+        "key": "D",
+        "text": "检查传感器的检测信号和控制器的设定值，找出原因，改进后重新测试"
+      }
+    ],
+    "answer": "D",
+    "explanation": "测试发现问题时，要有依据地查找原因（检测信号、设定值、接线等），改进后再测试，这就是迭代改进；直接展示或拆掉传感器都不能解决问题。",
+    "verify": "\"检查传感器的检测信号和控制器的设定值，找出原因，改进后重新测试\""
+  },
+  {
+    "id": "cns_j096_q4",
+    "topicId": "cns_j096",
+    "difficulty": "standard",
+    "type": "numeric",
+    "prompt": "某控制系统的传感器每 0.5 s 检测一次环境数据，系统连续工作 1 min，传感器一共检测多少次？（只填数值）",
+    "answer": "120",
+    "explanation": "1 min = 60 s，每 0.5 s 检测一次，共 60 ÷ 0.5 = 120 次。",
+    "verify": "60/0.5"
+  },
+  {
     "id": "cnd_j001_q1",
     "topicId": "cnd_j001",
     "difficulty": "basic",

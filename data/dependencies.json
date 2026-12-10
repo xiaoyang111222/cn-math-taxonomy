@@ -30336,6 +30336,420 @@
     "reason": "小学已制作并测试过小船，对浮力和载重有初步经验。"
   },
   {
+    "topicId": "cns_j072",
+    "prerequisiteId": "cns_p100",
+    "strength": "hard",
+    "reason": "小学已感受空气，知道空气是一种真实存在的物质，这是认识空气成分的基础。"
+  },
+  {
+    "topicId": "cns_j072",
+    "prerequisiteId": "cns_j037",
+    "strength": "soft",
+    "reason": "氧气的性质与检验涉及物质的性质与变化，先学物质的变化与性质。"
+  },
+  {
+    "topicId": "cns_j073",
+    "prerequisiteId": "cns_j072",
+    "strength": "hard",
+    "reason": "燃烧需要氧气，先学空气的成分和氧气的性质。"
+  },
+  {
+    "topicId": "cns_j073",
+    "prerequisiteId": "cns_j037",
+    "strength": "hard",
+    "reason": "燃烧是一种化学变化，先学物质的变化与性质。"
+  },
+  {
+    "topicId": "cns_j074",
+    "prerequisiteId": "cns_j037",
+    "strength": "hard",
+    "reason": "质量守恒讨论化学变化前后的质量关系，先学物质的变化与性质。"
+  },
+  {
+    "topicId": "cns_j074",
+    "prerequisiteId": "cns_j032",
+    "strength": "hard",
+    "reason": "化学方程式要用化学式表示反应物和生成物，先学用化学式表示物质。"
+  },
+  {
+    "topicId": "cns_j074",
+    "prerequisiteId": "cns_j073",
+    "strength": "soft",
+    "reason": "燃烧是常见的化学反应，可以借它理解反应前后的质量关系。"
+  },
+  {
+    "topicId": "cns_j075",
+    "prerequisiteId": "cns_j072",
+    "strength": "hard",
+    "reason": "要判断什么是空气污染，先知道空气的正常成分。"
+  },
+  {
+    "topicId": "cns_j075",
+    "prerequisiteId": "cns_p176",
+    "strength": "hard",
+    "reason": "小学已知道空气污染等环境问题及其原因，这是学习空气污染防治的基础。"
+  },
+  {
+    "topicId": "cns_j075",
+    "prerequisiteId": "cns_j073",
+    "strength": "soft",
+    "reason": "燃料燃烧是空气污染物的重要来源，先学燃烧。"
+  },
+  {
+    "topicId": "cns_j076",
+    "prerequisiteId": "cns_p061",
+    "strength": "hard",
+    "reason": "小学已关注天气，知道天气会影响生活，这是系统学习天气的基础。"
+  },
+  {
+    "topicId": "cns_j076",
+    "prerequisiteId": "cns_p063",
+    "strength": "hard",
+    "reason": "小学已学过测量气温，这是学习气温记录与气温曲线的基础。"
+  },
+  {
+    "topicId": "cns_j076",
+    "prerequisiteId": "cns_p064",
+    "strength": "soft",
+    "reason": "小学已学过测量降水量，这是学习降水记录的基础。"
+  },
+  {
+    "topicId": "cns_j077",
+    "prerequisiteId": "cns_j076",
+    "strength": "hard",
+    "reason": "气候是多年天气的概括，先学天气的状况和观测。"
+  },
+  {
+    "topicId": "cns_j077",
+    "prerequisiteId": "cns_p261",
+    "strength": "soft",
+    "reason": "小学已知道天气对生产生活的影响，这是认识气候影响的基础。"
+  },
+  {
+    "topicId": "cns_j077",
+    "prerequisiteId": "cns_j016",
+    "strength": "soft",
+    "reason": "纬度、太阳高度与昼夜长短和地球的转动有关，影响气候的差异。"
+  },
+  {
+    "topicId": "cns_j078",
+    "prerequisiteId": "cns_j054",
+    "strength": "hard",
+    "reason": "大气压强是压强的一种，先学压强的含义和计算。"
+  },
+  {
+    "topicId": "cns_j078",
+    "prerequisiteId": "cns_p102",
+    "strength": "hard",
+    "reason": "小学已探究空气占据的空间可以改变，这是理解大气压的基础。"
+  },
+  {
+    "topicId": "cns_j078",
+    "prerequisiteId": "cns_p104",
+    "strength": "soft",
+    "reason": "小学已感受空气流动有力量，这是认识大气压作用的基础。"
+  },
+  {
+    "topicId": "cns_j078",
+    "prerequisiteId": "cns_j072",
+    "strength": "soft",
+    "reason": "大气压来自空气，先认识空气的成分与性质。"
+  },
+  {
+    "topicId": "cns_j079",
+    "prerequisiteId": "cns_j072",
+    "strength": "hard",
+    "reason": "二氧化碳是空气的组成成分之一，先学空气的成分。"
+  },
+  {
+    "topicId": "cns_j079",
+    "prerequisiteId": "cns_j037",
+    "strength": "hard",
+    "reason": "二氧化碳的检验和性质要用到化学变化的知识，先学物质的变化与性质。"
+  },
+  {
+    "topicId": "cns_j079",
+    "prerequisiteId": "cns_p222",
+    "strength": "soft",
+    "reason": "小学已认识地球家园里的化学变化，这是了解大气中二氧化碳变化的基础。"
+  },
+  {
+    "topicId": "cns_j080",
+    "prerequisiteId": "cns_j079",
+    "strength": "hard",
+    "reason": "碳循环以二氧化碳为核心，先学大气中的二氧化碳。"
+  },
+  {
+    "topicId": "cns_j080",
+    "prerequisiteId": "cns_p259",
+    "strength": "hard",
+    "reason": "小学已认识消化、呼吸和光合作用等生命活动中的化学变化，这是学习氧碳循环的基础。"
+  },
+  {
+    "topicId": "cns_j080",
+    "prerequisiteId": "cns_p167",
+    "strength": "soft",
+    "reason": "小学已学过食物链和食物网，知道物质在生物间流动，这是理解碳循环的基础。"
+  },
+  {
+    "topicId": "cns_j081",
+    "prerequisiteId": "cns_j077",
+    "strength": "hard",
+    "reason": "气候的演变要以气候的含义和类型为基础，先学气候。"
+  },
+  {
+    "topicId": "cns_j081",
+    "prerequisiteId": "cns_j079",
+    "strength": "hard",
+    "reason": "气候变化与大气中二氧化碳的变化密切相关，先学大气中的二氧化碳。"
+  },
+  {
+    "topicId": "cns_j081",
+    "prerequisiteId": "cns_j080",
+    "strength": "soft",
+    "reason": "碳循环失衡是大气成分变化的原因之一，先学氧、碳的循环。"
+  },
+  {
+    "topicId": "cns_j081",
+    "prerequisiteId": "cns_p179",
+    "strength": "soft",
+    "reason": "小学已学过合理利用能源，这是理解低碳生活的基础。"
+  },
+  {
+    "topicId": "cns_j082",
+    "prerequisiteId": "cns_p085",
+    "strength": "hard",
+    "reason": "小学已学过磁极与方向，这是学习磁极间相互作用和磁场的基础。"
+  },
+  {
+    "topicId": "cns_j082",
+    "prerequisiteId": "cns_p056",
+    "strength": "soft",
+    "reason": "小学已探究磁铁隔着物体也能吸铁，这是认识磁场作用的基础。"
+  },
+  {
+    "topicId": "cns_j083",
+    "prerequisiteId": "cns_j082",
+    "strength": "hard",
+    "reason": "电流的磁场要与磁体的磁场对比着学，先学磁体的磁场。"
+  },
+  {
+    "topicId": "cns_j083",
+    "prerequisiteId": "cns_j058",
+    "strength": "hard",
+    "reason": "要通电才有电流的磁场，先学电流与电路。"
+  },
+  {
+    "topicId": "cns_j084",
+    "prerequisiteId": "cns_j083",
+    "strength": "hard",
+    "reason": "电动机中的受力来自通电导体的磁场与外磁场的相互作用，先学电流的磁场。"
+  },
+  {
+    "topicId": "cns_j084",
+    "prerequisiteId": "cns_j052",
+    "strength": "soft",
+    "reason": "电动机的转动由受力引起，先学力的概念。"
+  },
+  {
+    "topicId": "cns_j085",
+    "prerequisiteId": "cns_j083",
+    "strength": "hard",
+    "reason": "电磁感应是磁生电，与电生磁对比着学，先学电流的磁场。"
+  },
+  {
+    "topicId": "cns_j085",
+    "prerequisiteId": "cns_j084",
+    "strength": "soft",
+    "reason": "电动机是电生动，发电机是动生电，二者对比着学。"
+  },
+  {
+    "topicId": "cns_j086",
+    "prerequisiteId": "cns_j060",
+    "strength": "hard",
+    "reason": "电功和电功率要用到电压，先学电压及其测量。"
+  },
+  {
+    "topicId": "cns_j086",
+    "prerequisiteId": "cns_j061",
+    "strength": "soft",
+    "reason": "电功率的变形计算常与欧姆定律联用，先学欧姆定律。"
+  },
+  {
+    "topicId": "cns_j086",
+    "prerequisiteId": "cns_p080",
+    "strength": "soft",
+    "reason": "小学已知道运动的物体具有能量、能量可以转化，这是理解电能转化的基础。"
+  },
+  {
+    "topicId": "cns_j086",
+    "prerequisiteId": "cns_p179",
+    "strength": "soft",
+    "reason": "小学已学过怎样节约能源，这是理解节约用电的基础。"
+  },
+  {
+    "topicId": "cns_j087",
+    "prerequisiteId": "cns_j086",
+    "strength": "hard",
+    "reason": "电能表和熔断器的作用要用到电能和电功率，先学电能与电功率。"
+  },
+  {
+    "topicId": "cns_j087",
+    "prerequisiteId": "cns_p230",
+    "strength": "soft",
+    "reason": "小学已模拟安装过照明电路，这是学习家庭电路的基础。"
+  },
+  {
+    "topicId": "cns_j088",
+    "prerequisiteId": "cns_j022",
+    "strength": "hard",
+    "reason": "运动系统由骨、关节、肌肉等器官组成，先学生物体的结构层次。"
+  },
+  {
+    "topicId": "cns_j088",
+    "prerequisiteId": "cns_p008",
+    "strength": "hard",
+    "reason": "小学已认识我们的身体，这是学习运动系统结构的基础。"
+  },
+  {
+    "topicId": "cns_j088",
+    "prerequisiteId": "cns_p113",
+    "strength": "soft",
+    "reason": "小学已养成保护器官的好习惯，这是学习运动与保健的基础。"
+  },
+  {
+    "topicId": "cns_j089",
+    "prerequisiteId": "cns_p187",
+    "strength": "hard",
+    "reason": "小学已学过食物中的营养，这是学习营养素的作用的基础。"
+  },
+  {
+    "topicId": "cns_j089",
+    "prerequisiteId": "cns_p242",
+    "strength": "soft",
+    "reason": "小学已学过营养要均衡，这是学习合理营养的基础。"
+  },
+  {
+    "topicId": "cns_j089",
+    "prerequisiteId": "cns_j022",
+    "strength": "soft",
+    "reason": "营养物质要被人体的细胞利用，先认识生物体的结构层次。"
+  },
+  {
+    "topicId": "cns_j090",
+    "prerequisiteId": "cns_j089",
+    "strength": "hard",
+    "reason": "要弄清食物怎样被消化，先认识食物中的营养物质。"
+  },
+  {
+    "topicId": "cns_j090",
+    "prerequisiteId": "cns_p110",
+    "strength": "hard",
+    "reason": "小学已学过口腔里的消化，这是学习消化过程的基础。"
+  },
+  {
+    "topicId": "cns_j090",
+    "prerequisiteId": "cns_p259",
+    "strength": "soft",
+    "reason": "小学已认识消化等生命活动中的化学变化，这是理解消化酶作用的基础。"
+  },
+  {
+    "topicId": "cns_j091",
+    "prerequisiteId": "cns_j022",
+    "strength": "hard",
+    "reason": "血液是一种结缔组织，先学生物体的结构层次。"
+  },
+  {
+    "topicId": "cns_j091",
+    "prerequisiteId": "cns_p008",
+    "strength": "soft",
+    "reason": "小学已认识我们的身体，这是认识血液的基础。"
+  },
+  {
+    "topicId": "cns_j092",
+    "prerequisiteId": "cns_j091",
+    "strength": "hard",
+    "reason": "血液在心脏和血管里循环流动，先认识血液的成分和功能。"
+  },
+  {
+    "topicId": "cns_j093",
+    "prerequisiteId": "cns_p108",
+    "strength": "hard",
+    "reason": "小学已认识呼吸器官，这是学习呼吸系统的基础。"
+  },
+  {
+    "topicId": "cns_j093",
+    "prerequisiteId": "cns_p225",
+    "strength": "soft",
+    "reason": "小学已测量过肺活量，这是学习肺的功能的基础。"
+  },
+  {
+    "topicId": "cns_j093",
+    "prerequisiteId": "cns_j092",
+    "strength": "soft",
+    "reason": "肺泡里的气体交换通过毛细血管完成，先学血液循环。"
+  },
+  {
+    "topicId": "cns_j093",
+    "prerequisiteId": "cns_j072",
+    "strength": "soft",
+    "reason": "吸入和呼出的是空气，先认识空气的成分。"
+  },
+  {
+    "topicId": "cns_j094",
+    "prerequisiteId": "cns_j092",
+    "strength": "hard",
+    "reason": "尿液由血液经肾脏过滤和重吸收形成，先学血液循环。"
+  },
+  {
+    "topicId": "cns_j094",
+    "prerequisiteId": "cns_j093",
+    "strength": "soft",
+    "reason": "呼出二氧化碳也是一种排泄方式，与呼吸系统对照着学。"
+  },
+  {
+    "topicId": "cns_j094",
+    "prerequisiteId": "cns_j090",
+    "strength": "soft",
+    "reason": "代谢废物与食物消化吸收有关，先学消化与吸收。"
+  },
+  {
+    "topicId": "cns_j095",
+    "prerequisiteId": "cns_j020",
+    "strength": "hard",
+    "reason": "自动控制系统是技术与工程的一种应用，先认识技术与工程。"
+  },
+  {
+    "topicId": "cns_j095",
+    "prerequisiteId": "cns_p229",
+    "strength": "soft",
+    "reason": "小学已认识电路中的开关，这是理解控制器如何通断电路的基础。"
+  },
+  {
+    "topicId": "cns_j095",
+    "prerequisiteId": "cns_j083",
+    "strength": "soft",
+    "reason": "电磁继电器等利用电磁铁控制电路，先学电流的磁场。"
+  },
+  {
+    "topicId": "cns_j095",
+    "prerequisiteId": "cns_j021",
+    "strength": "soft",
+    "reason": "控制系统的设计与制作要按工程实践的过程进行，先学像工程师那样实践。"
+  },
+  {
+    "topicId": "cns_j096",
+    "prerequisiteId": "cns_j095",
+    "strength": "hard",
+    "reason": "要设计控制系统，先认识自动控制系统的组成和原理。"
+  },
+  {
+    "topicId": "cns_j096",
+    "prerequisiteId": "cns_j021",
+    "strength": "hard",
+    "reason": "设计和制作要按工程实践的过程进行，先学像工程师那样实践。"
+  },
+  {
     "topicId": "cne_j062",
     "prerequisiteId": "cne_j010",
     "strength": "soft",
