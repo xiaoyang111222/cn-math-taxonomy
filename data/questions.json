@@ -331270,7 +331270,7 @@
   {
     "id": "cns_j046_q2",
     "topicId": "cns_j046",
-    "difficulty": "standard",
+    "difficulty": "basic",
     "type": "choice",
     "prompt": "一般情况下，声音在下列哪种介质中传播得最快？",
     "choices": [

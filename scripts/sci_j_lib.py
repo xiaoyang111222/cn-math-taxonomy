@@ -75,8 +75,8 @@ def E(key, prereq, strength, reason):
 
 
 # 题目条目：导入、选择、数值、简答
-def IMP(src_id, prompt=None, explanation=None):
-    return {"kind": "imp", "src": src_id, "prompt": prompt, "explanation": explanation}
+def IMP(src_id, prompt=None, explanation=None, difficulty=None):
+    return {"kind": "imp", "src": src_id, "prompt": prompt, "explanation": explanation, "difficulty": difficulty}
 
 
 def CH(difficulty, prompt, answer, wrongs, explanation):

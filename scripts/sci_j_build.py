@@ -172,6 +172,9 @@ def main():
                 if item["explanation"]:
                     changes.append("explanation")
                     q["explanation"] = item["explanation"]
+                if item.get("difficulty"):
+                    changes.append("difficulty")
+                    q["difficulty"] = item["difficulty"]
                 import_log.append((q["id"], item["src"], src["topicId"], changes))
             elif kind == "choice":
                 q = choice_question(tid, n, item, slot=i + n)
