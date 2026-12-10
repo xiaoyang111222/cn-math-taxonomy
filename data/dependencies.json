@@ -42118,5 +42118,293 @@
     "prerequisiteId": "cna_j008",
     "strength": "soft",
     "reason": "提出创新设想并持续改进，需要先能对实践进行复盘和优化。"
+  },
+  {
+    "topicId": "cna_p001",
+    "prerequisiteId": "cna_p003",
+    "strength": "soft",
+    "reason": "理解人工智能能提供帮助但不能替代人的思考、判断和选择，需要先初步认识人工智能的功能、优缺点和应用边界。"
+  },
+  {
+    "topicId": "cna_p005",
+    "prerequisiteId": "cna_p003",
+    "strength": "soft",
+    "reason": "把简单问题转化为可以向人工智能提出的明确问题，需要先初步认识人工智能的功能和应用边界。"
+  },
+  {
+    "topicId": "cna_p009",
+    "prerequisiteId": "cna_p003",
+    "strength": "soft",
+    "reason": "通过简单的人工智能应用认识“输入—处理—输出”，与了解人工智能要通过数据学习完成任务有联系；小学计算思维重在分解步骤和顺序、条件、循环，所以记 soft。"
+  },
+  {
+    "topicId": "cna_p006",
+    "prerequisiteId": "cna_p005",
+    "strength": "hard",
+    "reason": "调整提问方式、补充关键信息之前，需要先能把简单问题变成可以向人工智能提出的明确问题。"
+  },
+  {
+    "topicId": "cna_p008",
+    "prerequisiteId": "cna_p006",
+    "strength": "soft",
+    "reason": "回顾任务过程、说明哪些做法有效，需要先有使用人工智能工具、调整提问的实践。"
+  },
+  {
+    "topicId": "cna_p007",
+    "prerequisiteId": "cna_p003",
+    "strength": "soft",
+    "reason": "对生成内容作出初步判断，需要知道人工智能通过数据学习完成任务、有优缺点和应用边界。"
+  },
+  {
+    "topicId": "cna_p011",
+    "prerequisiteId": "cna_p007",
+    "strength": "soft",
+    "reason": "对生成内容保持审慎、发现不合理之处，建立在能对生成内容作出初步判断的基础上。"
+  },
+  {
+    "topicId": "cna_p011",
+    "prerequisiteId": "cna_p001",
+    "strength": "soft",
+    "reason": "不盲目采信人工智能生成的信息，需要先树立使用人工智能时保持主动、不盲目听从的意识。"
+  },
+  {
+    "topicId": "cna_p004",
+    "prerequisiteId": "cna_p002",
+    "strength": "soft",
+    "reason": "意识到技术应用可能带来隐私保护和资源消耗等问题，与认识到资源消耗、信息失真、使用机会不均等相衔接。"
+  },
+  {
+    "topicId": "cna_p010",
+    "prerequisiteId": "cna_p004",
+    "strength": "soft",
+    "reason": "描述人工智能系统的参与者、设备、数据和使用场景，需要先了解人工智能在家庭、学校和社区中的常见应用。"
+  },
+  {
+    "topicId": "cna_p012",
+    "prerequisiteId": "cna_p004",
+    "strength": "soft",
+    "reason": "想象人工智能在学习、生活和社会服务中的新用途，需要先了解它在家庭、学校和社区中的常见应用。"
+  },
+  {
+    "topicId": "cna_p012",
+    "prerequisiteId": "cna_p008",
+    "strength": "soft",
+    "reason": "通过创造和合作让技术更好地服务需求，需要先能回顾实践、说明哪些做法有效、哪里可以改进。"
+  },
+  {
+    "topicId": "cna_h001",
+    "prerequisiteId": "cna_h003",
+    "strength": "soft",
+    "reason": "理解关键事务应由人最终决策并承担责任，需要先理解人工智能的运行机制、能力边界与内在局限。"
+  },
+  {
+    "topicId": "cna_h005",
+    "prerequisiteId": "cna_h003",
+    "strength": "soft",
+    "reason": "合理设计人工智能介入的方式、范围和预期效果，需要先理解数据、算法、模型与评估优化的关系及其能力边界。"
+  },
+  {
+    "topicId": "cna_h009",
+    "prerequisiteId": "cna_h003",
+    "strength": "hard",
+    "reason": "理解模型训练、测试与优化的基本过程，需要先理解数据、算法、模型、生成结果与评估优化之间的关系。"
+  },
+  {
+    "topicId": "cna_h006",
+    "prerequisiteId": "cna_h005",
+    "strength": "hard",
+    "reason": "设计结构清晰、目标明确的提示策略之前，需要先明确任务目标、关键步骤与人机分工边界。"
+  },
+  {
+    "topicId": "cna_h008",
+    "prerequisiteId": "cna_h006",
+    "strength": "soft",
+    "reason": "从交互策略等方面系统反思，需要先有设计提示策略、通过持续反馈引导人工智能的实践。"
+  },
+  {
+    "topicId": "cna_h007",
+    "prerequisiteId": "cna_h003",
+    "strength": "soft",
+    "reason": "系统评估生成内容的可信度，需要理解生成式人工智能的运行机制及其内在局限。"
+  },
+  {
+    "topicId": "cna_h011",
+    "prerequisiteId": "cna_h007",
+    "strength": "soft",
+    "reason": "对人工智能技术和生成内容进行全面分析和审慎判断，建立在能系统评估生成内容的基础上。"
+  },
+  {
+    "topicId": "cna_h011",
+    "prerequisiteId": "cna_h001",
+    "strength": "soft",
+    "reason": "在较复杂情境中作出合理判断，需要先树立坚持人的主体地位、审慎把握伦理风险的意识。"
+  },
+  {
+    "topicId": "cna_h004",
+    "prerequisiteId": "cna_h002",
+    "strength": "soft",
+    "reason": "从国家战略与社会发展角度理解人工智能发展的复杂影响，与从社会发展、国家需求和人类未来视角分析可持续发展相衔接。"
+  },
+  {
+    "topicId": "cna_h010",
+    "prerequisiteId": "cna_h004",
+    "strength": "soft",
+    "reason": "综合分析人工智能对个人发展、社会运行和生态环境的短期与长期影响，需要先理解人工智能在国家战略中的应用和影响差异。"
+  },
+  {
+    "topicId": "cna_h012",
+    "prerequisiteId": "cna_h004",
+    "strength": "soft",
+    "reason": "结合社会需求分析技术创新方向、思考引导人工智能健康发展，需要先理解人工智能发展的复杂影响。"
+  },
+  {
+    "topicId": "cna_h012",
+    "prerequisiteId": "cna_h008",
+    "strength": "soft",
+    "reason": "思考如何通过规则完善、技术创新和实践探索引导人工智能健康发展，需要先能系统反思并形成可迁移的经验方法。"
+  },
+  {
+    "topicId": "cna_j001",
+    "prerequisiteId": "cna_p001",
+    "strength": "soft",
+    "reason": "同一指标「以人为本」的学段递进：小学学段是初中学段的前期基础。坚持人的主体地位，从小学的“不盲目听从”到初中的“人应保持主导”、高中的“关键事务由人最终决策并承担责任”，逐段加深。"
+  },
+  {
+    "topicId": "cna_j002",
+    "prerequisiteId": "cna_p002",
+    "strength": "soft",
+    "reason": "同一指标「可持续发展」的学段递进：小学学段是初中学段的前期基础。从小学认识到便利与资源消耗等问题，到初中关注虚假信息、数字鸿沟、能耗，再到高中从国家需求和人类未来视角综合分析，逐段加深。"
+  },
+  {
+    "topicId": "cna_j003",
+    "prerequisiteId": "cna_p003",
+    "strength": "soft",
+    "reason": "同一指标「人工智能基本原理」的学段递进：小学学段是初中学段的前期基础。从小学了解常见技术形态、知道要靠数据学习，到初中了解数据采集到效果评估的流程，再到高中理解生成式人工智能的运行机制，逐段加深。"
+  },
+  {
+    "topicId": "cna_j004",
+    "prerequisiteId": "cna_p004",
+    "strength": "soft",
+    "reason": "同一指标「人工智能与社会发展」的学段递进：小学学段是初中学段的前期基础。从小学了解家庭、学校、社区中的应用，到初中理解对学习、工作和社会交往的影响，再到高中理解国家战略中的应用和影响差异，逐段加深。"
+  },
+  {
+    "topicId": "cna_j005",
+    "prerequisiteId": "cna_p005",
+    "strength": "soft",
+    "reason": "同一指标「问题界定与拆解能力」的学段递进：小学学段是初中学段的前期基础。从小学在教师指导下把简单问题变成明确问题，到初中独立拆解模糊需求，再到高中构建完整的人机协同解决框架，逐段加深。"
+  },
+  {
+    "topicId": "cna_j006",
+    "prerequisiteId": "cna_p006",
+    "strength": "soft",
+    "reason": "同一指标「人机交互与引导能力」的学段递进：小学学段是初中学段的前期基础。从小学在教师指导下调整提问方式，到初中主动调整提示与交互策略，再到高中综合运用多种交互方式完成综合性任务，逐段加深。"
+  },
+  {
+    "topicId": "cna_j007",
+    "prerequisiteId": "cna_p007",
+    "strength": "soft",
+    "reason": "同一指标「内容甄别与评估能力」的学段递进：小学学段是初中学段的前期基础。从小学结合生活常识初步判断生成内容，到初中判断真实性、准确性并修正整合，再到高中基于学科知识系统评估，逐段加深。"
+  },
+  {
+    "topicId": "cna_j008",
+    "prerequisiteId": "cna_p008",
+    "strength": "soft",
+    "reason": "同一指标「实践反思与优化能力」的学段递进：小学学段是初中学段的前期基础。从小学用简要语言回顾任务过程，到初中围绕目标、过程和结果复盘，再到高中系统反思并形成可迁移的经验方法，逐段加深。"
+  },
+  {
+    "topicId": "cna_j009",
+    "prerequisiteId": "cna_p009",
+    "strength": "soft",
+    "reason": "同一指标「计算思维」的学段递进：小学学段是初中学段的前期基础。从小学分解步骤、认识顺序条件循环和“输入—处理—输出”，到初中初步抽象与特征提取，再到高中运用分解、抽象、建模分析复杂系统，逐段加深。"
+  },
+  {
+    "topicId": "cna_j010",
+    "prerequisiteId": "cna_p010",
+    "strength": "soft",
+    "reason": "同一指标「系统思维」的学段递进：小学学段是初中学段的前期基础。从小学描述系统的参与者、设备、数据和使用场景，到初中分析各要素的相互关系，再到高中综合分析短期与长期社会影响，逐段加深。"
+  },
+  {
+    "topicId": "cna_j011",
+    "prerequisiteId": "cna_p011",
+    "strength": "soft",
+    "reason": "同一指标「批判性思维」的学段递进：小学学段是初中学段的前期基础。从小学借助生活常识发现明显不合理之处，到初中从信息来源、事实依据分析偏差，再到高中综合运用事实、逻辑和价值准则辩证判断，逐段加深。"
+  },
+  {
+    "topicId": "cna_j012",
+    "prerequisiteId": "cna_p012",
+    "strength": "soft",
+    "reason": "同一指标「创新发展思维」的学段递进：小学学段是初中学段的前期基础。从小学愿意想象新用途，到初中围绕实际需求提出初步创新设想，再到高中结合社会需求思考引导人工智能健康发展，逐段加深。"
+  },
+  {
+    "topicId": "cna_h001",
+    "prerequisiteId": "cna_j001",
+    "strength": "soft",
+    "reason": "同一指标「以人为本」的学段递进：初中学段是高中学段的前期基础。坚持人的主体地位，从小学的“不盲目听从”到初中的“人应保持主导”、高中的“关键事务由人最终决策并承担责任”，逐段加深。"
+  },
+  {
+    "topicId": "cna_h002",
+    "prerequisiteId": "cna_j002",
+    "strength": "soft",
+    "reason": "同一指标「可持续发展」的学段递进：初中学段是高中学段的前期基础。从小学认识到便利与资源消耗等问题，到初中关注虚假信息、数字鸿沟、能耗，再到高中从国家需求和人类未来视角综合分析，逐段加深。"
+  },
+  {
+    "topicId": "cna_h003",
+    "prerequisiteId": "cna_j003",
+    "strength": "soft",
+    "reason": "同一指标「人工智能基本原理」的学段递进：初中学段是高中学段的前期基础。从小学了解常见技术形态、知道要靠数据学习，到初中了解数据采集到效果评估的流程，再到高中理解生成式人工智能的运行机制，逐段加深。"
+  },
+  {
+    "topicId": "cna_h004",
+    "prerequisiteId": "cna_j004",
+    "strength": "soft",
+    "reason": "同一指标「人工智能与社会发展」的学段递进：初中学段是高中学段的前期基础。从小学了解家庭、学校、社区中的应用，到初中理解对学习、工作和社会交往的影响，再到高中理解国家战略中的应用和影响差异，逐段加深。"
+  },
+  {
+    "topicId": "cna_h005",
+    "prerequisiteId": "cna_j005",
+    "strength": "soft",
+    "reason": "同一指标「问题界定与拆解能力」的学段递进：初中学段是高中学段的前期基础。从小学在教师指导下把简单问题变成明确问题，到初中独立拆解模糊需求，再到高中构建完整的人机协同解决框架，逐段加深。"
+  },
+  {
+    "topicId": "cna_h006",
+    "prerequisiteId": "cna_j006",
+    "strength": "soft",
+    "reason": "同一指标「人机交互与引导能力」的学段递进：初中学段是高中学段的前期基础。从小学在教师指导下调整提问方式，到初中主动调整提示与交互策略，再到高中综合运用多种交互方式完成综合性任务，逐段加深。"
+  },
+  {
+    "topicId": "cna_h007",
+    "prerequisiteId": "cna_j007",
+    "strength": "soft",
+    "reason": "同一指标「内容甄别与评估能力」的学段递进：初中学段是高中学段的前期基础。从小学结合生活常识初步判断生成内容，到初中判断真实性、准确性并修正整合，再到高中基于学科知识系统评估，逐段加深。"
+  },
+  {
+    "topicId": "cna_h008",
+    "prerequisiteId": "cna_j008",
+    "strength": "soft",
+    "reason": "同一指标「实践反思与优化能力」的学段递进：初中学段是高中学段的前期基础。从小学用简要语言回顾任务过程，到初中围绕目标、过程和结果复盘，再到高中系统反思并形成可迁移的经验方法，逐段加深。"
+  },
+  {
+    "topicId": "cna_h009",
+    "prerequisiteId": "cna_j009",
+    "strength": "soft",
+    "reason": "同一指标「计算思维」的学段递进：初中学段是高中学段的前期基础。从小学分解步骤、认识顺序条件循环和“输入—处理—输出”，到初中初步抽象与特征提取，再到高中运用分解、抽象、建模分析复杂系统，逐段加深。"
+  },
+  {
+    "topicId": "cna_h010",
+    "prerequisiteId": "cna_j010",
+    "strength": "soft",
+    "reason": "同一指标「系统思维」的学段递进：初中学段是高中学段的前期基础。从小学描述系统的参与者、设备、数据和使用场景，到初中分析各要素的相互关系，再到高中综合分析短期与长期社会影响，逐段加深。"
+  },
+  {
+    "topicId": "cna_h011",
+    "prerequisiteId": "cna_j011",
+    "strength": "soft",
+    "reason": "同一指标「批判性思维」的学段递进：初中学段是高中学段的前期基础。从小学借助生活常识发现明显不合理之处，到初中从信息来源、事实依据分析偏差，再到高中综合运用事实、逻辑和价值准则辩证判断，逐段加深。"
+  },
+  {
+    "topicId": "cna_h012",
+    "prerequisiteId": "cna_j012",
+    "strength": "soft",
+    "reason": "同一指标「创新发展思维」的学段递进：初中学段是高中学段的前期基础。从小学愿意想象新用途，到初中围绕实际需求提出初步创新设想，再到高中结合社会需求思考引导人工智能健康发展，逐段加深。"
   }
 ]

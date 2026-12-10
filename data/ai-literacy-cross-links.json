@@ -1,5 +1,5 @@
 {
-  "note": "人工智能素养与其他学科知识点的跨学科关联，只作关联，不是先修边，诊断不沿这些关联回溯。validate.py 只允许物理和科学知识点带 mathLinks，且只能指向数学，所以这些关联不写进 topics.json，单独放在本文件。",
+  "note": "人工智能素养与其他学科知识点的跨学科关联，只作关联，不是先修边，诊断不沿这些关联回溯。validate.py 只允许物理和科学知识点带 mathLinks，且只能指向数学，所以这些关联不写进 topics.json，单独放在本文件。linkedSubject 可以是数学、语文、地理、科学、道德与法治（科学、道德与法治是小学学段关联用到的，地理没有小学知识点）。",
   "links": [
     {
       "aiTopicId": "cna_j002",
@@ -76,6 +76,104 @@
       "linkedTopicId": "cnc_j135",
       "linkedSubject": "语文",
       "linkedName": "写作：观点要明确",
+      "relation": "cross_subject_link（非先修边）"
+    },
+    {
+      "aiTopicId": "cna_p001",
+      "linkedTopicId": "cnd_p098",
+      "linkedSubject": "道德与法治",
+      "linkedName": "安全文明上网",
+      "relation": "cross_subject_link（非先修边）"
+    },
+    {
+      "aiTopicId": "cna_p002",
+      "linkedTopicId": "cns_p176",
+      "linkedSubject": "科学",
+      "linkedName": "我们面临的环境问题",
+      "relation": "cross_subject_link（非先修边）"
+    },
+    {
+      "aiTopicId": "cna_p002",
+      "linkedTopicId": "cns_p179",
+      "linkedSubject": "科学",
+      "linkedName": "合理利用能源",
+      "relation": "cross_subject_link（非先修边）"
+    },
+    {
+      "aiTopicId": "cna_p002",
+      "linkedTopicId": "cnc_p434",
+      "linkedSubject": "语文",
+      "linkedName": "阅读《只有一个地球》",
+      "relation": "cross_subject_link（非先修边）"
+    },
+    {
+      "aiTopicId": "cna_p003",
+      "linkedTopicId": "cnm_p085",
+      "linkedSubject": "数学",
+      "linkedName": "数据的收集与整理",
+      "relation": "cross_subject_link（非先修边）"
+    },
+    {
+      "aiTopicId": "cna_p004",
+      "linkedTopicId": "cns_p149",
+      "linkedSubject": "科学",
+      "linkedName": "社会发展与工具和技术",
+      "relation": "cross_subject_link（非先修边）"
+    },
+    {
+      "aiTopicId": "cna_p008",
+      "linkedTopicId": "cnd_p152",
+      "linkedSubject": "道德与法治",
+      "linkedName": "学会反思",
+      "relation": "cross_subject_link（非先修边）"
+    },
+    {
+      "aiTopicId": "cna_p012",
+      "linkedTopicId": "cnc_p445",
+      "linkedSubject": "语文",
+      "linkedName": "阅读《他们那时候多有趣啊》",
+      "relation": "cross_subject_link（非先修边）"
+    },
+    {
+      "aiTopicId": "cna_h002",
+      "linkedTopicId": "cng_h054",
+      "linkedSubject": "地理",
+      "linkedName": "走向人地协调——可持续发展",
+      "relation": "cross_subject_link（非先修边）"
+    },
+    {
+      "aiTopicId": "cna_h002",
+      "linkedTopicId": "cng_h107",
+      "linkedSubject": "地理",
+      "linkedName": "中国的能源资源与能源安全",
+      "relation": "cross_subject_link（非先修边）"
+    },
+    {
+      "aiTopicId": "cna_h004",
+      "linkedTopicId": "cng_h107",
+      "linkedSubject": "地理",
+      "linkedName": "中国的能源资源与能源安全",
+      "relation": "cross_subject_link（非先修边）"
+    },
+    {
+      "aiTopicId": "cna_h007",
+      "linkedTopicId": "cnc_h052",
+      "linkedSubject": "语文",
+      "linkedName": "学习活动《信息时代的语文生活》",
+      "relation": "cross_subject_link（非先修边）"
+    },
+    {
+      "aiTopicId": "cna_h009",
+      "linkedTopicId": "cnm_h053",
+      "linkedSubject": "数学",
+      "linkedName": "数学建模的过程",
+      "relation": "cross_subject_link（非先修边）"
+    },
+    {
+      "aiTopicId": "cna_h011",
+      "linkedTopicId": "cnc_h087",
+      "linkedSubject": "语文",
+      "linkedName": "学习活动《逻辑的力量》",
       "relation": "cross_subject_link（非先修边）"
     }
   ]

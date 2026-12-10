@@ -176,7 +176,7 @@ EXT_FIELDS = ["id", "name", "domain", "grade", "description", "external"]
 # cnm_001 初中正式；cnm_p001 小学正式；cnm_h001 高中正式。cne_p001 小学英语，cne_j001 初中英语，cne_h001 高中英语。
 # cnp_001 初中物理；cnp_h001 高中物理（必修一至选必三，grade 10–15）。cnc_p001 小学语文，cnc_j001 初中语文，cnc_h001 高中语文（10 必修上、11 必修下、12 选必上、13 选必中、14 选必下）；cns_p001 小学科学，cns_j001 初中科学（浙教版，按册推进，目前七上至九上）；cnd_p001 小学道德与法治，cnd_j001 初中道德与法治；cnh_j001 初中历史，cnh_h001 高中历史；cng_j001 初中地理，cng_h001 高中地理；cnb_j001 初中生物，cnb_h001 高中生物（三科高中点 grade 10 必修一、11 必修二、12 选必一、13 选必二、14 选必三）；cnk_j001 初中化学；cnk_h001 高中化学（grade 10 必修一、11 必修二、12 选必一、13 选必二、14 选必三）。cnz_h001 高中思想政治（仅高中：10–13 必修一至四，14–16 选必一至三）。
 ID_RE = re.compile(r"^(?:cnm_(?:p|h)?|cne_[pjh]|cnp_h?|cnc_[pjh]|cns_[pj]|cnd_[pj]|cnh_[jh]|cng_[jh]|cnb_[jh]|cnk_[jh]|cnz_h|cna_[pjh])\d{3,}$")
-# 人工智能素养：cna_p 小学学段、cna_j 初中学段、cna_h 高中学段（按《中小学生人工智能素养框架（2026年版）》的学段编排，目前只入库初中）。
+# 人工智能素养：cna_p 小学学段、cna_j 初中学段、cna_h 高中学段（按《中小学生人工智能素养框架（2026年版）》的学段编排，三个学段均已入库）。
 # 框架按学段而非年级、册次编排，所以 grade 只记学段起点（小学 1、初中 7、高中 10），semester 一律「全」，chapter 写「<学段>学段 · <阶段>」。
 AI_LITERACY_DOMAINS = {"价值观", "知识", "技能", "思维"}
 AI_LITERACY_STAGE = {
@@ -1510,11 +1510,9 @@ def check_standards_file(std):
             if num != last.get(key, 0) + 1:
                 err("%s 编号在学段内不连续（上一条为 %02d）" % (where, last.get(key, 0)))
             last[key] = num
-            if stage == "J":
-                if it.get("verbatim") is not True:
-                    err("%s 人工智能素养框架初中学段条目必须显式标 verbatim:true（2026-12-10 已对照教育部学校规划建设发展中心转载的附件逐字核对）" % where)
-            elif it.get("verbatim") is not False:
-                err("%s 人工智能素养框架小学、高中学段条目必须显式标 verbatim:false（尚未对照教育部官网附件逐字核对）" % where)
+            # 三个学段（P 小学、J 初中、H 高中）的条文都已对照教育部学校规划建设发展中心转载的框架附件 docx 逐字核对；教育部官网附件未能完整保存，未直接比对。
+            if it.get("verbatim") is not True:
+                err("%s 人工智能素养框架条目必须显式标 verbatim:true（2026-12-10 已对照教育部学校规划建设发展中心转载的附件逐字核对）" % where)
         else:
             err("%s id 格式不合法（应为 cms-2022:<学段>.<NA|GG|SP|IP>.<NN>、cms-2017:H.<PRE|FUN|GA|PS|MI>.<NN>、ces-2022:<1|2|3>.<PH|VO|GR|FU|RW>.<NN> 、ces-2017:H.<B|S>.<PH|VO|GR|FU|RW>.<NN> 、ccs-2022:<1|2|3|4>.<PY|SZ|CY|JZ|YD|GS|XZ|WY|MZ>.<NN> 、css-2022:<1|2|3|4>.<WZ|SM|DQ|JG>.<NN> 、cds-2022:<1|2|3>.<LS|XX|JT|SH|GM|ZR>.<NN> 或 cds-2022:4.<JK|FZ|WH|GY|GQ>.<NN> 、chs-2022:<CA|CN|CM|WA|WN|WM>.<NN> 、cgs-2022:<EM|WG|CG>.<NN> 、cbs-2022:<BS|BD|BE|BP|BH|BG|BX>.<NN> 、chs-hs-2017/cgs-hs-2017/cbs-hs-2017:<B1|B2|S1|S2|S3>.<NN> 、cks-2022:<SQ|SP|SC|SR|SS>.<NN> 、cks-hs-2017:<B1|B2|S1|S2|S3>.<EX|IN|ST|OR|SO|TH|DR|AQ|EL|AT|MO|CR|OS|HY|BM|PM>.<NN> 、cps-2022:<1-5>.<二级>.<序号> 或 cps-hs-2017:<B|S><1-3>.<1-4|X>.<序号> 、czs-hs-2017:<B1|B2|B3|B4|S1|S2|S3>.<NN> 、cals-2026:<P|J|H>.<NN>）" % where)
         for f in ("domain", "section", "text"):
@@ -2120,7 +2118,7 @@ def check_g2b_yard_split(ids, deps, questions):
 
 AI_CROSS_LINKS_PATH = os.path.join(ROOT, "data", "ai-literacy-cross-links.json")
 AI_CROSS_LINK_FIELDS = {"aiTopicId", "linkedTopicId", "linkedSubject", "linkedName", "relation"}
-AI_CROSS_LINK_SUBJECTS = {"数学": "cnm_", "语文": "cnc_", "地理": "cng_"}
+AI_CROSS_LINK_SUBJECTS = {"数学": "cnm_", "语文": "cnc_", "地理": "cng_", "科学": "cns_", "道德与法治": "cnd_"}
 
 
 def check_ai_cross_links(ids):
@@ -2150,7 +2148,7 @@ def check_ai_cross_links(ids):
         subj = lk.get("linkedSubject")
         prefix = AI_CROSS_LINK_SUBJECTS.get(subj)
         if prefix is None:
-            err("%s linkedSubject 取值非法：%r（应为 数学 / 语文 / 地理）" % (where, subj))
+            err("%s linkedSubject 取值非法：%r（应为 数学 / 语文 / 地理 / 科学 / 道德与法治）" % (where, subj))
         elif not str(b).startswith(prefix):
             err("%s linkedSubject %s 与 linkedTopicId %r 的学科不一致" % (where, subj, b))
         if b in ids and lk.get("linkedName") != ids[b].get("name"):
