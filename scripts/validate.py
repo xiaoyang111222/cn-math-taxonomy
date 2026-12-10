@@ -1512,7 +1512,7 @@ def check_standards_file(std):
             last[key] = num
             if stage == "J":
                 if it.get("verbatim") is not True:
-                    err("%s 人工智能素养框架初中学段条目必须显式标 verbatim:true（2026-12-10 已对照教育部官网通知附件逐字核对）" % where)
+                    err("%s 人工智能素养框架初中学段条目必须显式标 verbatim:true（2026-12-10 已对照教育部学校规划建设发展中心转载的附件逐字核对）" % where)
             elif it.get("verbatim") is not False:
                 err("%s 人工智能素养框架小学、高中学段条目必须显式标 verbatim:false（尚未对照教育部官网附件逐字核对）" % where)
         else:
