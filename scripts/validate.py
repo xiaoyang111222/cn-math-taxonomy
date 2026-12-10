@@ -1814,6 +1814,14 @@ def parse_numeric_answer(s):
     return out
 
 
+ORDERED_PROMPT_RE = re.compile(r"依次|从小到大|从大到小|按顺序")
+
+
+def prompt_requires_order(prompt):
+    """题面要求按指定顺序写出多个答案时为真（此时 unordered 会把调换顺序的作答判对）。"""
+    return isinstance(prompt, str) and bool(ORDERED_PROMPT_RE.search(prompt))
+
+
 def question_errors(questions, topics_by_id, require_coverage=True):
     """返回 (错误列表, 统计字典)。require_coverage=False 时用于单个批次文件（不要求每个知识点 >=3 题）。"""
     errs = []
@@ -1905,6 +1913,8 @@ def question_errors(questions, topics_by_id, require_coverage=True):
                 errs.append("%s numeric 题 answer 不是可解析的数：%r" % (w, ans))
             elif len(vals) == 1 and q.get("unordered") is True:
                 errs.append("%s 只有一个答案时不应写 unordered" % w)
+            elif q.get("unordered") is True and prompt_requires_order(q.get("prompt")):
+                errs.append("%s 题面要求按顺序作答（依次/从小到大/从大到小/按顺序），不应写 unordered" % w)
         errs.extend(question_figure_problems(q))
         if isinstance(tid, str):
             by_topic[tid].append(q)
