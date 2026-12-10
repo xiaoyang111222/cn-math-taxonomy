@@ -326881,28 +326881,28 @@
     "topicId": "cns_j006",
     "difficulty": "basic",
     "type": "choice",
-    "prompt": "草履虫整个身体由几个细胞构成？",
+    "prompt": "细胞中分解有机物、为生命活动提供能量的结构是？",
     "choices": [
       {
         "key": "A",
-        "text": "2 个"
+        "text": "线粒体"
       },
       {
         "key": "B",
-        "text": "无数个、没有细胞界限"
+        "text": "细胞膜"
       },
       {
         "key": "C",
-        "text": "没有细胞"
+        "text": "细胞核"
       },
       {
         "key": "D",
-        "text": "1 个"
+        "text": "液泡"
       }
     ],
-    "answer": "D",
-    "explanation": "草履虫是单细胞生物，一个细胞就是一个个体。",
-    "verify": "\"1 个\""
+    "answer": "A",
+    "explanation": "线粒体能分解有机物、释放能量，供细胞生命活动利用；细胞膜控制物质进出细胞，细胞核储存遗传信息。",
+    "verify": "\"线粒体\""
   },
   {
     "id": "cns_j006_q3",
@@ -331478,29 +331478,28 @@
     "topicId": "cns_j048",
     "difficulty": "standard",
     "type": "choice",
-    "prompt": "小孔成像中，像的形状由什么决定？",
+    "prompt": "下列关于红外线和紫外线的说法，正确的是？",
     "choices": [
       {
         "key": "A",
-        "text": "小孔的形状"
+        "text": "紫外线的主要作用是热效应"
       },
       {
         "key": "B",
-        "text": "光屏的形状"
+        "text": "红外线能使荧光物质发光"
       },
       {
         "key": "C",
-        "text": "小孔的大小"
+        "text": "红外线能传递热量，电视遥控器就是利用红外线工作的"
       },
       {
         "key": "D",
-        "text": "物体的形状"
+        "text": "紫外线是人眼能看见的光"
       }
     ],
-    "answer": "D",
-    "explanation": "小孔成像是光沿直线传播形成的倒立实像，像的形状与物体相同，与小孔形状无关。",
-    "verify": "\"物体的形状\"",
-    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 230\"><defs><marker id=\"ah5\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3.2\" orient=\"auto\"><path d=\"M0,0.4 L7,3.2 L0,6 Z\" fill=\"currentColor\"/></marker></defs><line x1=\"50\" y1=\"70\" x2=\"50\" y2=\"150\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#ah5)\"/><text x=\"50\" y=\"64\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"13\" text-anchor=\"middle\">物体</text><line x1=\"180\" y1=\"40\" x2=\"180\" y2=\"100\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"180\" y1=\"112\" x2=\"180\" y2=\"190\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"180\" y=\"210\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"13\" text-anchor=\"middle\">小孔</text><line x1=\"320\" y1=\"48\" x2=\"320\" y2=\"182\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"348\" y=\"70\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"13\" text-anchor=\"start\">光屏</text><line x1=\"50\" y1=\"70\" x2=\"180\" y2=\"106\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"50\" y1=\"150\" x2=\"180\" y2=\"106\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"180\" y1=\"106\" x2=\"320\" y2=\"70\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"180\" y1=\"106\" x2=\"320\" y2=\"150\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><text x=\"320\" y=\"44\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"13\" text-anchor=\"middle\">像</text><circle cx=\"380\" cy=\"120\" r=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"380\" y=\"125\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"16\" text-anchor=\"middle\">?</text><text x=\"210\" y=\"18\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"15\" text-anchor=\"middle\">小孔成像</text><text x=\"210\" y=\"220\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"12\" text-anchor=\"middle\">示意图</text></svg>"
+    "answer": "C",
+    "explanation": "红外线的主要特性是热效应，能传递热量，遥控器利用红外线遥控；紫外线能使荧光物质发光；红外线和紫外线都是人眼看不见的光。",
+    "verify": "\"红外线能传递热量，电视遥控器就是利用红外线工作的\""
   },
   {
     "id": "cns_j048_q3",
@@ -332160,28 +332159,28 @@
     "topicId": "cns_j054",
     "difficulty": "basic",
     "type": "choice",
-    "prompt": "用吸管吸饮料，饮料是被什么压进嘴里的？",
+    "prompt": "在同种液体中，深度越深，液体内部的压强？",
     "choices": [
       {
         "key": "A",
-        "text": "嘴的吸力"
+        "text": "越小"
       },
       {
         "key": "B",
-        "text": "饮料的重力"
+        "text": "不变"
       },
       {
         "key": "C",
-        "text": "吸管的弹力"
+        "text": "越大"
       },
       {
         "key": "D",
-        "text": "大气压"
+        "text": "先变大后变小"
       }
     ],
-    "answer": "D",
-    "explanation": "吸气使管内气压减小，外界大气压把饮料压进嘴里。",
-    "verify": "\"大气压\""
+    "answer": "C",
+    "explanation": "液体内部的压强随深度的增加而增大；在深度相同时，液体的密度越大，压强越大。",
+    "verify": "\"越大\""
   },
   {
     "id": "cns_j055_q1",
@@ -332384,28 +332383,28 @@
     "topicId": "cns_j056",
     "difficulty": "standard",
     "type": "choice",
-    "prompt": "航天员在空间站里会「飘」起来，原因是？",
+    "prompt": "把航天员送往我国空间站的载人飞船是？",
     "choices": [
       {
         "key": "A",
-        "text": "航天员和空间站一起绕地球运行，处于失重状态，但仍受地球引力"
+        "text": "神舟系列载人飞船"
       },
       {
         "key": "B",
-        "text": "空间站里完全没有地球的引力"
+        "text": "嫦娥系列月球探测器"
       },
       {
         "key": "C",
-        "text": "空间站里的空气浮力很大"
+        "text": "天问系列火星探测器"
       },
       {
         "key": "D",
-        "text": "太阳光把航天员托了起来"
+        "text": "北斗系列导航卫星"
       }
     ],
     "answer": "A",
-    "explanation": "空间站离地球不远，航天员仍受地球引力，但引力提供了随空间站绕地球运行所需的力，对支撑物没有压力，表现为失重。",
-    "verify": "\"航天员和空间站一起绕地球运行，处于失重状态，但仍受地球引力\""
+    "explanation": "神舟系列是我国的载人飞船，负责把航天员送往空间站并安全返回；嫦娥系列用于探月，天问系列用于探测火星，北斗是导航卫星系统。",
+    "verify": "\"神舟系列载人飞船\""
   },
   {
     "id": "cns_j057_q1",
@@ -335368,82 +335367,6 @@
     "verify": "\"感应电流\""
   },
   {
-    "id": "cns_j086_q1",
-    "topicId": "cns_j086",
-    "difficulty": "basic",
-    "type": "choice",
-    "prompt": "1 kW·h 等于多少焦耳？",
-    "choices": [
-      {
-        "key": "A",
-        "text": "3.6×10⁶ J"
-      },
-      {
-        "key": "B",
-        "text": "3.6×10³ J"
-      },
-      {
-        "key": "C",
-        "text": "1000 J"
-      },
-      {
-        "key": "D",
-        "text": "3600 J"
-      }
-    ],
-    "answer": "A",
-    "explanation": "1 kW·h = 1000 W × 3600 s = 3.6×10⁶ J。",
-    "verify": "\"3.6×10⁶ J\""
-  },
-  {
-    "id": "cns_j086_q2",
-    "topicId": "cns_j086",
-    "difficulty": "basic",
-    "type": "numeric",
-    "prompt": "一盏灯两端电压 220 V，通过的电流为 0.2 A，它的电功率是多少 W？（只填数值）",
-    "answer": "44",
-    "explanation": "P = UI = 220 × 0.2 = 44 W。",
-    "verify": "220*0.2"
-  },
-  {
-    "id": "cns_j086_q3",
-    "topicId": "cns_j086",
-    "difficulty": "standard",
-    "type": "choice",
-    "prompt": "下列用电器中，利用电流热效应工作的是哪一个？",
-    "choices": [
-      {
-        "key": "A",
-        "text": "电风扇"
-      },
-      {
-        "key": "B",
-        "text": "电视机"
-      },
-      {
-        "key": "C",
-        "text": "电冰箱"
-      },
-      {
-        "key": "D",
-        "text": "电饭锅"
-      }
-    ],
-    "answer": "D",
-    "explanation": "电饭锅把电能主要转化为内能；电风扇主要转化为机械能。",
-    "verify": "\"电饭锅\""
-  },
-  {
-    "id": "cns_j086_q4",
-    "topicId": "cns_j086",
-    "difficulty": "standard",
-    "type": "numeric",
-    "prompt": "电压 6 V，电流 0.5 A，通电 100 s，电流做功多少 J？（只填数值）",
-    "answer": "300",
-    "explanation": "W = UIt = 6 × 0.5 × 100 = 300 J。",
-    "verify": "6*0.5*100"
-  },
-  {
     "id": "cns_j087_q1",
     "topicId": "cns_j087",
     "difficulty": "basic",
@@ -336980,112 +336903,112 @@
     "topicId": "cns_j101",
     "difficulty": "basic",
     "type": "choice",
-    "prompt": "盐酸与氢氧化钠反应的生成物是？",
+    "prompt": "下列化肥中，属于氮肥的是？",
     "choices": [
       {
         "key": "A",
-        "text": "只有氢气"
+        "text": "氯化钾"
       },
       {
         "key": "B",
-        "text": "碳酸钠"
+        "text": "磷酸钙"
       },
       {
         "key": "C",
-        "text": "氯化铁"
+        "text": "尿素"
       },
       {
         "key": "D",
-        "text": "氯化钠和水"
+        "text": "硫酸钾"
       }
     ],
-    "answer": "D",
-    "explanation": "HCl 与 NaOH 反应生成 NaCl 和 H2O。",
-    "verify": "\"氯化钠和水\""
+    "answer": "C",
+    "explanation": "尿素含氮元素，属于氮肥，能促进农作物茎叶生长茂盛；氯化钾、硫酸钾是钾肥，磷酸钙是磷肥。",
+    "verify": "\"尿素\""
   },
   {
     "id": "cns_j101_q2",
     "topicId": "cns_j101",
     "difficulty": "basic",
     "type": "choice",
-    "prompt": "复分解反应的特点是？",
+    "prompt": "含有氮、磷、钾三种营养元素中的两种或两种以上的化肥，称为？",
     "choices": [
       {
         "key": "A",
-        "text": "一种物质分解成两种或两种以上的物质"
+        "text": "氮肥"
       },
       {
         "key": "B",
-        "text": "一种单质和一种化合物反应，生成另一种单质和另一种化合物"
+        "text": "磷肥"
       },
       {
         "key": "C",
-        "text": "两种或两种以上的物质反应，只生成一种物质"
+        "text": "钾肥"
       },
       {
         "key": "D",
-        "text": "两种化合物互相交换成分，生成另外两种化合物"
+        "text": "复合肥"
       }
     ],
     "answer": "D",
-    "explanation": "复分解反应是两种化合物互相交换成分，生成另外两种化合物的反应，如酸和碱的中和反应；分解、置换、化合反应的特点分别是“一变多”“单质换单质”“多变一”。",
-    "verify": "\"两种化合物互相交换成分，生成另外两种化合物\""
+    "explanation": "同时含有氮、磷、钾中两种或两种以上营养元素的化肥叫复合肥，如硝酸钾、磷酸二氢铵，能同时提供多种营养元素。",
+    "verify": "\"复合肥\""
   },
   {
     "id": "cns_j101_q3",
     "topicId": "cns_j101",
     "difficulty": "challenge",
     "type": "choice",
-    "prompt": "在滴有酚酞的氢氧化钠溶液中逐滴加入稀盐酸，红色刚好消失。此时溶液中的溶质主要是？",
+    "prompt": "要鉴别稀盐酸和稀硫酸，可选用的试剂是？",
     "choices": [
       {
         "key": "A",
-        "text": "氢氧化钠"
+        "text": "氯化钡溶液"
       },
       {
         "key": "B",
-        "text": "氯化钠"
+        "text": "紫色石蕊试液"
       },
       {
         "key": "C",
-        "text": "盐酸和氢氧化钠都大量剩余"
+        "text": "无色酚酞试液"
       },
       {
         "key": "D",
-        "text": "碳酸钙"
+        "text": "pH 试纸"
       }
     ],
-    "answer": "B",
-    "explanation": "酚酞刚好变为无色，说明碱已被酸中和，生成的盐是氯化钠。",
-    "verify": "\"氯化钠\""
+    "answer": "A",
+    "explanation": "稀硫酸能与氯化钡溶液反应生成白色硫酸钡沉淀，稀盐酸不能；两者都是酸性溶液，石蕊、酚酞和 pH 试纸都不能把它们区分开。",
+    "verify": "\"氯化钡溶液\""
   },
   {
     "id": "cns_j101_q4",
     "topicId": "cns_j101",
     "difficulty": "standard",
     "type": "choice",
-    "prompt": "土壤酸性太强时，可以适量施加？",
+    "prompt": "长期过量施用化肥会带来的主要危害是？",
     "choices": [
       {
         "key": "A",
-        "text": "熟石灰"
+        "text": "农作物不再需要光合作用"
       },
       {
         "key": "B",
-        "text": "稀盐酸"
+        "text": "土壤板结、水体富营养化，污染环境"
       },
       {
         "key": "C",
-        "text": "食盐代替所有肥料"
+        "text": "土壤中的营养元素越来越均衡"
       },
       {
         "key": "D",
-        "text": "硫酸"
+        "text": "空气中的氧气含量明显下降"
       }
     ],
-    "answer": "A",
-    "explanation": "熟石灰是氢氧化钙，能中和土壤中的酸。不能用强酸去“中和”酸性土壤。",
-    "verify": "\"熟石灰\""
+    "answer": "B",
+    "explanation": "长期过量施用化肥会使土壤板结、影响土壤结构，还会造成水体富营养化、污染环境，因此要合理施用化肥，并可搭配使用有机肥。",
+    "verify": "\"土壤板结、水体富营养化，污染环境\""
   },
   {
     "id": "cns_j102_q1",
@@ -339636,7 +339559,7 @@
     "topicId": "cns_j126",
     "difficulty": "basic",
     "type": "choice",
-    "prompt": "现代类人猿和人类的共同祖先是？",
+    "prompt": "人类和现代类人猿的共同祖先是？",
     "choices": [
       {
         "key": "A",
@@ -339644,20 +339567,20 @@
       },
       {
         "key": "B",
-        "text": "森林古猿"
-      },
-      {
-        "key": "C",
         "text": "现在的长臂猿"
       },
       {
-        "key": "D",
+        "key": "C",
         "text": "恐龙"
+      },
+      {
+        "key": "D",
+        "text": "古猿"
       }
     ],
-    "answer": "B",
-    "explanation": "人类不是由现代黑猩猩或现代猴子变成的，而是和类人猿有共同的祖先。",
-    "verify": "\"森林古猿\""
+    "answer": "D",
+    "explanation": "人类不是由现代黑猩猩或现代猴子变成的，而是和现代类人猿有共同的祖先古猿，古猿已从地球上灭绝。",
+    "verify": "\"古猿\""
   },
   {
     "id": "cns_j126_q2",
@@ -339720,28 +339643,28 @@
     "topicId": "cns_j126",
     "difficulty": "challenge",
     "type": "choice",
-    "prompt": "下列说法符合人类起源证据的是？",
+    "prompt": "下列说法中，符合人类起源证据的是？",
     "choices": [
       {
         "key": "A",
-        "text": "人类和现代类人猿都起源于森林古猿"
-      },
-      {
-        "key": "B",
         "text": "人是现代猴子直接生下来的"
       },
       {
-        "key": "C",
+        "key": "B",
         "text": "世界各地的人属于不同的界"
+      },
+      {
+        "key": "C",
+        "text": "人类和现代类人猿都起源于古猿"
       },
       {
         "key": "D",
         "text": "人类没有哺乳动物的特征"
       }
     ],
-    "answer": "A",
-    "explanation": "人有毛发、胎生、哺乳，属于哺乳动物，并与类人猿亲缘关系最近。",
-    "verify": "\"人类和现代类人猿都起源于森林古猿\""
+    "answer": "C",
+    "explanation": "人有毛发、胎生、哺乳，属于哺乳动物，并与类人猿亲缘关系最近；人类和现代类人猿都由已灭绝的古猿进化而来。",
+    "verify": "\"人类和现代类人猿都起源于古猿\""
   },
   {
     "id": "cns_j127_q1",
@@ -339860,28 +339783,28 @@
     "topicId": "cns_j128",
     "difficulty": "basic",
     "type": "choice",
-    "prompt": "克隆羊多莉是通过哪一类技术获得的？",
+    "prompt": "克隆技术与选择育种相比，突出的优点是？",
     "choices": [
       {
         "key": "A",
-        "text": "杂交育种"
+        "text": "能产生全新的基因组合"
       },
       {
         "key": "B",
-        "text": "体细胞核移植"
+        "text": "能使所需要的基因稳定地传给后代"
       },
       {
         "key": "C",
-        "text": "人工授精后胚胎移植"
+        "text": "后代的性状完全由环境决定"
       },
       {
         "key": "D",
-        "text": "诱变育种"
+        "text": "能使生物产生大量可遗传的变异"
       }
     ],
     "answer": "B",
-    "explanation": "多莉是把一只羊的体细胞核移入去核的卵细胞中，发育成胚胎后植入另一只羊的子宫而诞生的，这是体细胞核移植的克隆技术。",
-    "verify": "\"体细胞核移植\""
+    "explanation": "选择育种无法控制所需要的基因一定会从亲本传给子代，克隆能解决这个问题，使所需要的基因稳定地传给后代；1997 年第一只克隆羊在英国诞生，就是克隆技术的一个实例。",
+    "verify": "\"能使所需要的基因稳定地传给后代\""
   },
   {
     "id": "cns_j128_q2",
@@ -340148,7 +340071,7 @@
       },
       {
         "key": "B",
-        "text": "资源有限，环境所能容纳的数量（环境容纳量）有限"
+        "text": "资源有限，环境所能容纳的数量有限"
       },
       {
         "key": "C",
@@ -340160,18 +340083,36 @@
       }
     ],
     "answer": "B",
-    "explanation": "在资源有限的环境中，种群数量增加到一定程度后，食物、空间不足，死亡率升高、出生率下降，数量会稳定在环境容纳量附近。",
-    "verify": "\"资源有限，环境所能容纳的数量（环境容纳量）有限\""
+    "explanation": "在资源有限的环境中，种群数量增加到一定程度后，食物、空间不足，死亡率升高、出生率下降，数量就不会再无限增长。",
+    "verify": "\"资源有限，环境所能容纳的数量有限\""
   },
   {
     "id": "cns_j130_q4",
     "topicId": "cns_j130",
     "difficulty": "challenge",
-    "type": "numeric",
-    "prompt": "用标志重捕法估算某草地上田鼠的数量：先捕获 50 只，做上标记后放回；一段时间后再捕获 40 只，其中有 5 只带标记。估算值 = 第一次标记数 × 第二次捕获数 ÷ 第二次捕获中的标记数。该草地上田鼠大约有多少只？（只填数值）",
-    "answer": "400",
-    "explanation": "第二次捕获中带标记的比例约等于标记个体占全部个体的比例，所以总数约为 50 × 40 ÷ 5 = 400 只。",
-    "verify": "50*40/5"
+    "type": "choice",
+    "prompt": "某昆虫种群的年龄结构中，幼年个体很多、老年个体很少。在今后一段时间内，这个种群的数量最可能？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "保持不变"
+      },
+      {
+        "key": "B",
+        "text": "逐渐减少"
+      },
+      {
+        "key": "C",
+        "text": "不断增长"
+      },
+      {
+        "key": "D",
+        "text": "很快灭绝"
+      }
+    ],
+    "answer": "C",
+    "explanation": "年龄结构可以预测种群数量的变化趋势：幼年个体多、老年个体少，说明出生率大于死亡率，种群数量会不断增长。",
+    "verify": "\"不断增长\""
   },
   {
     "id": "cns_j131_q1",
@@ -341419,39 +341360,57 @@
     "id": "cns_j142_q2",
     "topicId": "cns_j142",
     "difficulty": "basic",
-    "type": "numeric",
-    "prompt": "估算：某家庭一年用电 2400 度，假设发 1 度电平均排放二氧化碳 0.5 kg，则该家庭一年用电相当于排放二氧化碳多少 kg？（只填数值）",
-    "answer": "1200",
-    "explanation": "排放量 = 用电量 × 每度电的排放量 = 2400 × 0.5 kg = 1200 kg。题中的 0.5 kg/度是假设的数值，实际数值因电力来源不同而不同。",
-    "verify": "2400*0.5"
+    "type": "choice",
+    "prompt": "关于二氧化碳和温室效应，下列说法正确的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "过量排放二氧化碳会加剧温室效应"
+      },
+      {
+        "key": "B",
+        "text": "二氧化碳越多，地球表面越冷"
+      },
+      {
+        "key": "C",
+        "text": "温室效应与人类活动完全无关"
+      },
+      {
+        "key": "D",
+        "text": "植物的光合作用会排放大量二氧化碳"
+      }
+    ],
+    "answer": "A",
+    "explanation": "燃烧化石能源等人类活动排放大量二氧化碳，过量排放会加剧温室效应；植物的光合作用是吸收二氧化碳的。",
+    "verify": "\"过量排放二氧化碳会加剧温室效应\""
   },
   {
     "id": "cns_j142_q3",
     "topicId": "cns_j142",
     "difficulty": "standard",
     "type": "choice",
-    "prompt": "关于碳达峰和碳中和，下列理解正确的是？",
+    "prompt": "减少碳排放，下列措施中有效的是？",
     "choices": [
       {
         "key": "A",
-        "text": "碳中和是指完全停止一切二氧化碳排放"
+        "text": "大量燃烧煤炭来发电取暖"
       },
       {
         "key": "B",
-        "text": "碳达峰是二氧化碳排放量达到峰值后不再增长并逐步下降；碳中和是排放量与吸收量相互抵消"
+        "text": "提高能源利用效率，开发使用太阳能等清洁能源"
       },
       {
         "key": "C",
-        "text": "碳达峰是指大气中二氧化碳含量降为零"
+        "text": "砍伐森林、开垦成农田"
       },
       {
         "key": "D",
-        "text": "碳中和只靠植树就能实现，与能源无关"
+        "text": "尽量多开私家车出行"
       }
     ],
     "answer": "B",
-    "explanation": "碳达峰是排放量达到峰值后不再增长并逐步下降；碳中和是通过节能减排、植树造林等方式，使排放量与吸收量相互抵消，并不是完全不排放。实现碳中和还必须改变能源结构。",
-    "verify": "\"碳达峰是二氧化碳排放量达到峰值后不再增长并逐步下降；碳中和是排放量与吸收量相互抵消\""
+    "explanation": "提高能源利用效率、开发太阳能等清洁能源，可以减少化石能源的使用，从而减少碳排放；多烧煤、毁林和多开私家车都会增加碳排放。",
+    "verify": "\"提高能源利用效率，开发使用太阳能等清洁能源\""
   },
   {
     "id": "cns_j142_q4",

@@ -30033,7 +30033,7 @@
     "topicId": "cns_j049",
     "prerequisiteId": "cns_j048",
     "strength": "hard",
-    "reason": "折射要与反射、直线传播对比着学，先学光的直线传播与反射。"
+    "reason": "折射要与反射对比着学，先学光的反射与平面镜成像。"
   },
   {
     "topicId": "cns_j049",
@@ -30564,34 +30564,10 @@
     "reason": "电动机是电生动，发电机是动生电，二者对比着学。"
   },
   {
-    "topicId": "cns_j086",
-    "prerequisiteId": "cns_j060",
-    "strength": "hard",
-    "reason": "电功和电功率要用到电压，先学电压及其测量。"
-  },
-  {
-    "topicId": "cns_j086",
-    "prerequisiteId": "cns_j061",
-    "strength": "soft",
-    "reason": "电功率的变形计算常与欧姆定律联用，先学欧姆定律。"
-  },
-  {
-    "topicId": "cns_j086",
-    "prerequisiteId": "cns_p080",
-    "strength": "soft",
-    "reason": "小学已知道运动的物体具有能量、能量可以转化，这是理解电能转化的基础。"
-  },
-  {
-    "topicId": "cns_j086",
-    "prerequisiteId": "cns_p179",
-    "strength": "soft",
-    "reason": "小学已学过怎样节约能源，这是理解节约用电的基础。"
-  },
-  {
     "topicId": "cns_j087",
-    "prerequisiteId": "cns_j086",
+    "prerequisiteId": "cns_j058",
     "strength": "hard",
-    "reason": "电能表和熔断器的作用要用到电能和电功率，先学电能与电功率。"
+    "reason": "家庭电路是串、并联电路的实际应用，先学电流与电路。"
   },
   {
     "topicId": "cns_j087",
@@ -30795,13 +30771,13 @@
     "topicId": "cns_j101",
     "prerequisiteId": "cns_j100",
     "strength": "hard",
-    "reason": "盐的转化要以常见盐的性质为基础，先学常见的盐及其性质。"
+    "reason": "化肥大多是盐，物质的鉴别也要用到盐的性质，先学常见的盐及其性质。"
   },
   {
     "topicId": "cns_j101",
     "prerequisiteId": "cns_j074",
     "strength": "hard",
-    "reason": "写出复分解反应的化学方程式要用到化学方程式，先学化学反应中物质质量的关系。"
+    "reason": "鉴别物质时要写出反应的化学方程式，先学化学反应中物质质量的关系。"
   },
   {
     "topicId": "cns_j101",
@@ -30865,12 +30841,6 @@
   },
   {
     "topicId": "cns_j105",
-    "prerequisiteId": "cns_j086",
-    "strength": "hard",
-    "reason": "八下已学电能与电功率的基本含义，这里进一步学电功的计算和实际功率。"
-  },
-  {
-    "topicId": "cns_j105",
     "prerequisiteId": "cns_j061",
     "strength": "hard",
     "reason": "电功、电功率的变形计算要用到欧姆定律，先学欧姆定律。"
@@ -30878,8 +30848,8 @@
   {
     "topicId": "cns_j105",
     "prerequisiteId": "cns_j102",
-    "strength": "soft",
-    "reason": "电功是电流做的功，与功的含义对照着学。"
+    "strength": "hard",
+    "reason": "电功率是电流做功的快慢，计算电功和电功率要先理解功和功率的含义。"
   },
   {
     "topicId": "cns_j106",

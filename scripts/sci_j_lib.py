@@ -19,6 +19,7 @@
 
 TOPICS = []
 EDGES = []   # (key, prereq, strength, reason)；prereq 可为本册 key，或以 cns_p 开头的小学科学 id
+RETIRED = {"j_dianneng": 86}   # 退役知识点 key → 原 cns_j 编号：删点时在此登记，编号永不复用，保证其余点编号稳定
 STD_ROWS = []
 
 UNITS = {

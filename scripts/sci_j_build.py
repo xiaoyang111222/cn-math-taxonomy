@@ -24,7 +24,7 @@ import sci_j_g8a  # noqa: E402,F401
 import sci_j_g8b  # noqa: E402,F401
 import sci_j_g9a  # noqa: E402,F401
 import sci_j_g9b  # noqa: E402,F401
-from sci_j_lib import CODE_OF, EDGES, NOTE, NOTE_G9B, STD_ROWS, TOPICS, UNITS  # noqa: E402
+from sci_j_lib import CODE_OF, EDGES, NOTE, NOTE_G9B, RETIRED, STD_ROWS, TOPICS, UNITS  # noqa: E402
 from verify_questions import verify_all  # noqa: E402
 
 GRADE_WORD = {7: "七", 8: "八", 9: "九"}
@@ -147,11 +147,24 @@ def main():
         return 1
 
     # ---- 知识点与题目
-    id_of = {t["key"]: "cns_j%03d" % i for i, t in enumerate(TOPICS, start=1)}
+    _keys = [t["key"] for t in TOPICS]
+    _clash = [k for k in _keys if k in RETIRED]
+    if _clash:
+        print("退役 key 不得再登记：%s" % "、".join(_clash), file=sys.stderr)
+        return 1
+    _full = list(_keys)
+    for _rk, _rn in sorted(RETIRED.items(), key=lambda kv: kv[1]):
+        _full.insert(_rn - 1, _rk)
+    id_of = {k: "cns_j%03d" % i for i, k in enumerate(_full, start=1) if k not in RETIRED}
+    for _rk, _rn in RETIRED.items():
+        if _full[_rn - 1] != _rk:
+            print("退役编号错位：%s 应为第 %d 号" % (_rk, _rn), file=sys.stderr)
+            return 1
     new_topics, new_questions, import_log = [], [], []
     used_src = {}
     for i, spec in enumerate(TOPICS, start=1):
         tid = id_of[spec["key"]]
+        i = int(tid[5:])  # 选项位置按稳定编号算，删点后其余题的选项位置不变
         built = []
         for n, item in enumerate(spec["qs"], start=1):
             kind = item["kind"]
