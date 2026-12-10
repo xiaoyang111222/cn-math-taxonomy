@@ -37992,7 +37992,7 @@
     "topicId": "cnm_h047",
     "difficulty": "basic",
     "type": "choice",
-    "prompt": "y=log_(1/2) x 在定义域上是？",
+    "prompt": "y=log½x（底数为 1/2）在定义域上是？",
     "choices": [
       {
         "key": "A",
