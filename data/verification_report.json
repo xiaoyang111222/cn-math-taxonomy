@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-10T09:05:55",
+  "generated_at": "2026-12-10T09:40:24",
   "source": "data/questions.json",
-  "total_questions": 17488,
+  "total_questions": 17588,
   "by_type": {
-    "numeric": 3019,
-    "choice": 14438,
+    "numeric": 3027,
+    "choice": 14530,
     "self": 6,
     "short": 25
   },
   "format_errors": [],
-  "auto_verified": 16958,
+  "auto_verified": 17058,
   "mismatch": 0,
   "unverifiable": 530,
   "unverifiable_by_type": {
@@ -17,8 +17,8 @@
     "self": 6,
     "short": 25
   },
-  "numeric_choice_total": 17457,
-  "numeric_choice_auto_verified_share": 0.9714,
+  "numeric_choice_total": 17557,
+  "numeric_choice_auto_verified_share": 0.9716,
   "mismatches": [],
   "unverifiable_ids": [
     "cnm_001_q2",

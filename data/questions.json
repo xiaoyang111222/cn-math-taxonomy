@@ -336528,6 +336528,2662 @@
     "verify": "60/0.5"
   },
   {
+    "id": "cns_j097_q1",
+    "topicId": "cns_j097",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "稀盐酸中滴入紫色石蕊试液，溶液变为？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "红色"
+      },
+      {
+        "key": "B",
+        "text": "蓝色"
+      },
+      {
+        "key": "C",
+        "text": "无色后立刻变蓝"
+      },
+      {
+        "key": "D",
+        "text": "没有变化"
+      }
+    ],
+    "answer": "A",
+    "explanation": "酸溶液使石蕊变红。",
+    "verify": "\"红色\""
+  },
+  {
+    "id": "cns_j097_q2",
+    "topicId": "cns_j097",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "用 pH 试纸测得某溶液的 pH 为 3，这种溶液呈什么性？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "碱性"
+      },
+      {
+        "key": "B",
+        "text": "中性"
+      },
+      {
+        "key": "C",
+        "text": "无法判断酸碱性"
+      },
+      {
+        "key": "D",
+        "text": "酸性"
+      }
+    ],
+    "answer": "D",
+    "explanation": "pH 小于 7 的溶液呈酸性，pH 等于 7 呈中性，pH 大于 7 呈碱性；pH 越小，酸性越强。pH 为 3 的溶液呈酸性。",
+    "verify": "\"酸性\""
+  },
+  {
+    "id": "cns_j097_q3",
+    "topicId": "cns_j097",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "酚酞试液滴入氢氧化钠溶液中，现象是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "变蓝"
+      },
+      {
+        "key": "B",
+        "text": "变红"
+      },
+      {
+        "key": "C",
+        "text": "先变红再一定变蓝"
+      },
+      {
+        "key": "D",
+        "text": "没有颜色变化"
+      }
+    ],
+    "answer": "B",
+    "explanation": "氢氧化钠溶液呈碱性，酚酞变红。",
+    "verify": "\"变红\""
+  },
+  {
+    "id": "cns_j097_q4",
+    "topicId": "cns_j097",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "下列液体中，pH 最可能大于 7 的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "白醋"
+      },
+      {
+        "key": "B",
+        "text": "稀盐酸"
+      },
+      {
+        "key": "C",
+        "text": "肥皂水"
+      },
+      {
+        "key": "D",
+        "text": "食盐水"
+      }
+    ],
+    "answer": "C",
+    "explanation": "肥皂水呈碱性。白醋和稀盐酸呈酸性。食盐水接近中性。",
+    "verify": "\"肥皂水\""
+  },
+  {
+    "id": "cns_j098_q1",
+    "topicId": "cns_j098",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "铁锈的主要成分能与稀盐酸反应。反应后铁锈减少，是因为？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "盐酸把铁变成了铜"
+      },
+      {
+        "key": "B",
+        "text": "氧化铁与盐酸反应生成可溶的氯化铁"
+      },
+      {
+        "key": "C",
+        "text": "铁锈是泥沙，被过滤除去"
+      },
+      {
+        "key": "D",
+        "text": "盐酸只发生了物理溶解"
+      }
+    ],
+    "answer": "B",
+    "explanation": "氧化铁与盐酸反应生成氯化铁和水，所以锈斑被除去。",
+    "verify": "\"氧化铁与盐酸反应生成可溶的氯化铁\""
+  },
+  {
+    "id": "cns_j098_q2",
+    "topicId": "cns_j098",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "稀盐酸与氧化铜反应，溶液变为？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "红色"
+      },
+      {
+        "key": "B",
+        "text": "蓝色"
+      },
+      {
+        "key": "C",
+        "text": "仍无色且氧化铜不减少"
+      },
+      {
+        "key": "D",
+        "text": "紫色"
+      }
+    ],
+    "answer": "B",
+    "explanation": "氧化铜与盐酸反应生成氯化铜，氯化铜溶液呈蓝色。",
+    "verify": "\"蓝色\""
+  },
+  {
+    "id": "cns_j098_q3",
+    "topicId": "cns_j098",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "浓硫酸沾到皮肤上，正确的处理是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "用少量水抹一下继续实验"
+      },
+      {
+        "key": "B",
+        "text": "用碱直接在皮肤上中和而不冲洗"
+      },
+      {
+        "key": "C",
+        "text": "立即用大量水冲洗，再请医生处理"
+      },
+      {
+        "key": "D",
+        "text": "不予处理"
+      }
+    ],
+    "answer": "C",
+    "explanation": "先用大量水冲洗。稀释浓硫酸时也要把酸慢慢加入水中。",
+    "verify": "\"立即用大量水冲洗，再请医生处理\""
+  },
+  {
+    "id": "cns_j098_q4",
+    "topicId": "cns_j098",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "下列物质能与稀硫酸反应产生氢气的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "铜"
+      },
+      {
+        "key": "B",
+        "text": "银"
+      },
+      {
+        "key": "C",
+        "text": "碳"
+      },
+      {
+        "key": "D",
+        "text": "锌"
+      }
+    ],
+    "answer": "D",
+    "explanation": "锌在金属活动性顺序中位于氢前。铜和银不能置换出酸中的氢。",
+    "verify": "\"锌\""
+  },
+  {
+    "id": "cns_j099_q1",
+    "topicId": "cns_j099",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "氢氧化钠露置在空气中容易潮解，保存时应？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "敞口放在窗台"
+      },
+      {
+        "key": "B",
+        "text": "密封"
+      },
+      {
+        "key": "C",
+        "text": "配成溶液后不盖瓶塞长期放置"
+      },
+      {
+        "key": "D",
+        "text": "与酸混放在同一只敞口烧杯"
+      }
+    ],
+    "answer": "B",
+    "explanation": "氢氧化钠易潮解，还会与空气中的二氧化碳反应，必须密封保存。",
+    "verify": "\"密封\""
+  },
+  {
+    "id": "cns_j099_q2",
+    "topicId": "cns_j099",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "澄清石灰水露置在空气中变浑浊，是因为？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "水蒸发后只剩下氢氧化钠"
+      },
+      {
+        "key": "B",
+        "text": "石灰水变成了盐酸"
+      },
+      {
+        "key": "C",
+        "text": "氢氧化钙与二氧化碳反应生成碳酸钙"
+      },
+      {
+        "key": "D",
+        "text": "二氧化碳使它变成了酚酞"
+      }
+    ],
+    "answer": "C",
+    "explanation": "生成的碳酸钙难溶于水，所以变浑浊。这也是检验二氧化碳的原理。",
+    "verify": "\"氢氧化钙与二氧化碳反应生成碳酸钙\""
+  },
+  {
+    "id": "cns_j099_q3",
+    "topicId": "cns_j099",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "氢氧化钠溶液沾到手上，应？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "任其干燥"
+      },
+      {
+        "key": "B",
+        "text": "用嘴吹干"
+      },
+      {
+        "key": "C",
+        "text": "涂上浓硫酸"
+      },
+      {
+        "key": "D",
+        "text": "立即用大量水冲洗"
+      }
+    ],
+    "answer": "D",
+    "explanation": "氢氧化钠有强腐蚀性，要立刻大量冲洗。",
+    "verify": "\"立即用大量水冲洗\""
+  },
+  {
+    "id": "cns_j099_q4",
+    "topicId": "cns_j099",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "下列物质属于碱的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "氢氧化钙"
+      },
+      {
+        "key": "B",
+        "text": "氯化钠"
+      },
+      {
+        "key": "C",
+        "text": "碳酸钠"
+      },
+      {
+        "key": "D",
+        "text": "硫酸"
+      }
+    ],
+    "answer": "A",
+    "explanation": "氢氧化钙是碱。氯化钠和碳酸钠是盐，硫酸是酸。",
+    "verify": "\"氢氧化钙\""
+  },
+  {
+    "id": "cns_j100_q1",
+    "topicId": "cns_j100",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "食盐的主要成分是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "氢氧化钠"
+      },
+      {
+        "key": "B",
+        "text": "碳酸钠"
+      },
+      {
+        "key": "C",
+        "text": "硫酸"
+      },
+      {
+        "key": "D",
+        "text": "氯化钠"
+      }
+    ],
+    "answer": "D",
+    "explanation": "食盐的主要成分是氯化钠，它是盐，不是碱。",
+    "verify": "\"氯化钠\""
+  },
+  {
+    "id": "cns_j100_q2",
+    "topicId": "cns_j100",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "大理石、石灰石的主要成分是下列哪种盐？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "氯化钠"
+      },
+      {
+        "key": "B",
+        "text": "碳酸钠"
+      },
+      {
+        "key": "C",
+        "text": "碳酸钙"
+      },
+      {
+        "key": "D",
+        "text": "氢氧化钙"
+      }
+    ],
+    "answer": "C",
+    "explanation": "大理石和石灰石的主要成分是碳酸钙，它是一种难溶于水的盐，可用作建筑材料，也是实验室制取二氧化碳的原料。",
+    "verify": "\"碳酸钙\""
+  },
+  {
+    "id": "cns_j100_q3",
+    "topicId": "cns_j100",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "碳酸钠溶液滴入酚酞后变红，说明该溶液？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "呈酸性"
+      },
+      {
+        "key": "B",
+        "text": "呈碱性"
+      },
+      {
+        "key": "C",
+        "text": "是单质"
+      },
+      {
+        "key": "D",
+        "text": "不能导电"
+      }
+    ],
+    "answer": "B",
+    "explanation": "碳酸钠是盐，它的溶液呈碱性，能使酚酞变红。",
+    "verify": "\"呈碱性\""
+  },
+  {
+    "id": "cns_j100_q4",
+    "topicId": "cns_j100",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "铵态氮肥与熟石灰混合研磨，产生刺激性气味的气体。该气体是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "氧气"
+      },
+      {
+        "key": "B",
+        "text": "氢气"
+      },
+      {
+        "key": "C",
+        "text": "氨气"
+      },
+      {
+        "key": "D",
+        "text": "二氧化碳"
+      }
+    ],
+    "answer": "C",
+    "explanation": "铵盐与碱混合会放出氨气，所以铵态氮肥不要与碱性物质混合施用。",
+    "verify": "\"氨气\""
+  },
+  {
+    "id": "cns_j101_q1",
+    "topicId": "cns_j101",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "盐酸与氢氧化钠反应的生成物是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "只有氢气"
+      },
+      {
+        "key": "B",
+        "text": "碳酸钠"
+      },
+      {
+        "key": "C",
+        "text": "氯化铁"
+      },
+      {
+        "key": "D",
+        "text": "氯化钠和水"
+      }
+    ],
+    "answer": "D",
+    "explanation": "HCl 与 NaOH 反应生成 NaCl 和 H2O。",
+    "verify": "\"氯化钠和水\""
+  },
+  {
+    "id": "cns_j101_q2",
+    "topicId": "cns_j101",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "复分解反应的特点是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "一种物质分解成两种或两种以上的物质"
+      },
+      {
+        "key": "B",
+        "text": "一种单质和一种化合物反应，生成另一种单质和另一种化合物"
+      },
+      {
+        "key": "C",
+        "text": "两种或两种以上的物质反应，只生成一种物质"
+      },
+      {
+        "key": "D",
+        "text": "两种化合物互相交换成分，生成另外两种化合物"
+      }
+    ],
+    "answer": "D",
+    "explanation": "复分解反应是两种化合物互相交换成分，生成另外两种化合物的反应，如酸和碱的中和反应；分解、置换、化合反应的特点分别是“一变多”“单质换单质”“多变一”。",
+    "verify": "\"两种化合物互相交换成分，生成另外两种化合物\""
+  },
+  {
+    "id": "cns_j101_q3",
+    "topicId": "cns_j101",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "在滴有酚酞的氢氧化钠溶液中逐滴加入稀盐酸，红色刚好消失。此时溶液中的溶质主要是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "氢氧化钠"
+      },
+      {
+        "key": "B",
+        "text": "氯化钠"
+      },
+      {
+        "key": "C",
+        "text": "盐酸和氢氧化钠都大量剩余"
+      },
+      {
+        "key": "D",
+        "text": "碳酸钙"
+      }
+    ],
+    "answer": "B",
+    "explanation": "酚酞刚好变为无色，说明碱已被酸中和，生成的盐是氯化钠。",
+    "verify": "\"氯化钠\""
+  },
+  {
+    "id": "cns_j101_q4",
+    "topicId": "cns_j101",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "土壤酸性太强时，可以适量施加？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "熟石灰"
+      },
+      {
+        "key": "B",
+        "text": "稀盐酸"
+      },
+      {
+        "key": "C",
+        "text": "食盐代替所有肥料"
+      },
+      {
+        "key": "D",
+        "text": "硫酸"
+      }
+    ],
+    "answer": "A",
+    "explanation": "熟石灰是氢氧化钙，能中和土壤中的酸。不能用强酸去“中和”酸性土壤。",
+    "verify": "\"熟石灰\""
+  },
+  {
+    "id": "cns_j102_q1",
+    "topicId": "cns_j102",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "下列情况中，人对物体做了功的是哪一个？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "把箱子从地面搬到桌上"
+      },
+      {
+        "key": "B",
+        "text": "提着水桶在水平路面上匀速行走"
+      },
+      {
+        "key": "C",
+        "text": "用力推汽车，汽车没动"
+      },
+      {
+        "key": "D",
+        "text": "举着杠铃静止不动"
+      }
+    ],
+    "answer": "A",
+    "explanation": "做功要有力且在力的方向上移动距离；提桶水平走时力竖直、移动水平，不做功。",
+    "verify": "\"把箱子从地面搬到桌上\""
+  },
+  {
+    "id": "cns_j102_q2",
+    "topicId": "cns_j102",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "功率是表示什么的物理量？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "做功多少"
+      },
+      {
+        "key": "B",
+        "text": "做功快慢"
+      },
+      {
+        "key": "C",
+        "text": "力的大小"
+      },
+      {
+        "key": "D",
+        "text": "能量多少"
+      }
+    ],
+    "answer": "B",
+    "explanation": "功率表示做功的快慢，做功多不一定功率大。",
+    "verify": "\"做功快慢\""
+  },
+  {
+    "id": "cns_j102_q3",
+    "topicId": "cns_j102",
+    "difficulty": "standard",
+    "type": "numeric",
+    "prompt": "把重 20 N 的书包从地面提到 1.5 m 高的桌面上，人对书包至少做功多少 J？（只填数值）",
+    "answer": "30",
+    "explanation": "W = Gh = 20 × 1.5 = 30 J。",
+    "verify": "20*1.5"
+  },
+  {
+    "id": "cns_j102_q4",
+    "topicId": "cns_j102",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "汽车上坡时司机通常换低速挡，目的是什么？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "增大功率"
+      },
+      {
+        "key": "B",
+        "text": "节省燃油"
+      },
+      {
+        "key": "C",
+        "text": "功率一定时，减小速度来增大牵引力"
+      },
+      {
+        "key": "D",
+        "text": "增大速度"
+      }
+    ],
+    "answer": "C",
+    "explanation": "由 P = Fv，功率一定时速度越小牵引力越大。",
+    "verify": "\"功率一定时，减小速度来增大牵引力\""
+  },
+  {
+    "id": "cns_j103_q1",
+    "topicId": "cns_j103",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "动能的大小与哪些因素有关？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "质量和高度"
+      },
+      {
+        "key": "B",
+        "text": "速度和高度"
+      },
+      {
+        "key": "C",
+        "text": "只与速度有关"
+      },
+      {
+        "key": "D",
+        "text": "质量和速度"
+      }
+    ],
+    "answer": "D",
+    "explanation": "物体质量越大、速度越大，动能越大。",
+    "verify": "\"质量和速度\""
+  },
+  {
+    "id": "cns_j103_q2",
+    "topicId": "cns_j103",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "苹果从树上加速下落，能量是怎样转化的？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "重力势能转化为动能"
+      },
+      {
+        "key": "B",
+        "text": "动能转化为重力势能"
+      },
+      {
+        "key": "C",
+        "text": "动能转化为弹性势能"
+      },
+      {
+        "key": "D",
+        "text": "没有能量转化"
+      }
+    ],
+    "answer": "A",
+    "explanation": "高度减小、速度增大，重力势能转化为动能。",
+    "verify": "\"重力势能转化为动能\""
+  },
+  {
+    "id": "cns_j103_q3",
+    "topicId": "cns_j103",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "不计空气阻力，竖直上抛的小球在上升过程中机械能怎样？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "增大"
+      },
+      {
+        "key": "B",
+        "text": "减小"
+      },
+      {
+        "key": "C",
+        "text": "不变"
+      },
+      {
+        "key": "D",
+        "text": "先增大后减小"
+      }
+    ],
+    "answer": "C",
+    "explanation": "只有动能和重力势能相互转化，机械能守恒。",
+    "verify": "\"不变\""
+  },
+  {
+    "id": "cns_j103_q4",
+    "topicId": "cns_j103",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "一个皮球从高处落下，弹起的高度越来越低，说明什么？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "机械能守恒"
+      },
+      {
+        "key": "B",
+        "text": "皮球的质量变小了"
+      },
+      {
+        "key": "C",
+        "text": "皮球的重力变小了"
+      },
+      {
+        "key": "D",
+        "text": "机械能有一部分转化为内能"
+      }
+    ],
+    "answer": "D",
+    "explanation": "空气阻力和撞击时的形变使部分机械能转化为内能，机械能减小。",
+    "verify": "\"机械能有一部分转化为内能\""
+  },
+  {
+    "id": "cns_j104_q1",
+    "topicId": "cns_j104",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "冬天搓手取暖，是通过什么方式改变手的内能的？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "热传递"
+      },
+      {
+        "key": "B",
+        "text": "热辐射"
+      },
+      {
+        "key": "C",
+        "text": "分子扩散"
+      },
+      {
+        "key": "D",
+        "text": "做功"
+      }
+    ],
+    "answer": "D",
+    "explanation": "搓手时克服摩擦做功，机械能转化为内能。",
+    "verify": "\"做功\""
+  },
+  {
+    "id": "cns_j104_q2",
+    "topicId": "cns_j104",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "沿海地区昼夜温差比内陆小，主要是因为水的什么性质？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "比热容大"
+      },
+      {
+        "key": "B",
+        "text": "密度大"
+      },
+      {
+        "key": "C",
+        "text": "沸点高"
+      },
+      {
+        "key": "D",
+        "text": "热值大"
+      }
+    ],
+    "answer": "A",
+    "explanation": "水的比热容大，吸收或放出相同热量时温度变化小。",
+    "verify": "\"比热容大\""
+  },
+  {
+    "id": "cns_j104_q3",
+    "topicId": "cns_j104",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "晶体熔化时持续吸热，温度不变，它的内能怎样？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "不变"
+      },
+      {
+        "key": "B",
+        "text": "增大"
+      },
+      {
+        "key": "C",
+        "text": "减小"
+      },
+      {
+        "key": "D",
+        "text": "先减小后增大"
+      }
+    ],
+    "answer": "B",
+    "explanation": "吸热使内能增大，温度不变不代表内能不变。",
+    "verify": "\"增大\""
+  },
+  {
+    "id": "cns_j104_q4",
+    "topicId": "cns_j104",
+    "difficulty": "standard",
+    "type": "numeric",
+    "prompt": "质量为 0.5 kg 的某金属吸收 4.6×10³ J 的热量后温度升高 20 ℃，它的比热容是多少 J/(kg·℃)？（只填数值）",
+    "answer": "460",
+    "explanation": "c = Q/(mΔt) = 4600 ÷ (0.5 × 20) = 460 J/(kg·℃)。",
+    "verify": "4.6e3/(0.5*20)"
+  },
+  {
+    "id": "cns_j105_q1",
+    "topicId": "cns_j105",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "电流通过电动机做功时，电能主要转化为什么能？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "光能"
+      },
+      {
+        "key": "B",
+        "text": "化学能"
+      },
+      {
+        "key": "C",
+        "text": "机械能"
+      },
+      {
+        "key": "D",
+        "text": "核能"
+      }
+    ],
+    "answer": "C",
+    "explanation": "电流通过电动机做功，主要把电能转化为机械能，同时有少量电能转化为内能；电流做了多少功，就有多少电能转化为其他形式的能。",
+    "verify": "\"机械能\""
+  },
+  {
+    "id": "cns_j105_q2",
+    "topicId": "cns_j105",
+    "difficulty": "basic",
+    "type": "numeric",
+    "prompt": "电能表月初示数 1235.6 kW·h，月末示数 1335.6 kW·h，这个月用电多少 kW·h？（只填数值）",
+    "answer": "100",
+    "explanation": "用电量 = 月末示数 - 月初示数 = 100 kW·h。",
+    "verify": "1335.6-1235.6"
+  },
+  {
+    "id": "cns_j105_q3",
+    "topicId": "cns_j105",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "灯泡的亮暗由什么决定？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "实际功率"
+      },
+      {
+        "key": "B",
+        "text": "额定功率"
+      },
+      {
+        "key": "C",
+        "text": "额定电压"
+      },
+      {
+        "key": "D",
+        "text": "通过的电流方向"
+      }
+    ],
+    "answer": "A",
+    "explanation": "灯泡亮度由实际功率决定，实际功率越大越亮。",
+    "verify": "\"实际功率\""
+  },
+  {
+    "id": "cns_j105_q4",
+    "topicId": "cns_j105",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "电能表上标有“3000 r/(kW·h)”，表示什么？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "每小时转 3000 转"
+      },
+      {
+        "key": "B",
+        "text": "电能表允许的最大功率是 3000 W"
+      },
+      {
+        "key": "C",
+        "text": "转盘每转一圈消耗 3000 J"
+      },
+      {
+        "key": "D",
+        "text": "每消耗 1 kW·h 电能，转盘转 3000 转"
+      }
+    ],
+    "answer": "D",
+    "explanation": "3000 r/(kW·h) 表示接在这个电能表上的用电器每消耗 1 kW·h 的电能，转盘转 3000 转。",
+    "verify": "\"每消耗 1 kW·h 电能，转盘转 3000 转\""
+  },
+  {
+    "id": "cns_j106_q1",
+    "topicId": "cns_j106",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "电炉丝热得发红，与它连接的导线却不怎么热，主要原因是什么？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "导线中电流比电炉丝中小"
+      },
+      {
+        "key": "B",
+        "text": "导线电阻比电炉丝小得多"
+      },
+      {
+        "key": "C",
+        "text": "导线散热快"
+      },
+      {
+        "key": "D",
+        "text": "导线中没有电流"
+      }
+    ],
+    "answer": "B",
+    "explanation": "二者串联电流相等，由 Q = I²Rt，电阻大的电炉丝产生的热量多。",
+    "verify": "\"导线电阻比电炉丝小得多\""
+  },
+  {
+    "id": "cns_j106_q2",
+    "topicId": "cns_j106",
+    "difficulty": "basic",
+    "type": "numeric",
+    "prompt": "电流 2 A 通过 10 Ω 的电阻，通电 60 s 产生多少 J 的热量？（只填数值）",
+    "answer": "2400",
+    "explanation": "Q = I²Rt = 2² × 10 × 60 = 2400 J。",
+    "verify": "2**2*10*60"
+  },
+  {
+    "id": "cns_j106_q3",
+    "topicId": "cns_j106",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "电流不变时，把电阻丝的通电时间增加到原来的 2 倍，产生的热量变为原来的多少倍？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "2 倍"
+      },
+      {
+        "key": "B",
+        "text": "4 倍"
+      },
+      {
+        "key": "C",
+        "text": "1 倍"
+      },
+      {
+        "key": "D",
+        "text": "0.5 倍"
+      }
+    ],
+    "answer": "A",
+    "explanation": "由 Q = I²Rt，热量与时间成正比。",
+    "verify": "\"2 倍\""
+  },
+  {
+    "id": "cns_j106_q4",
+    "topicId": "cns_j106",
+    "difficulty": "standard",
+    "type": "numeric",
+    "prompt": "一只额定功率为 800 W 的电热水壶（可看作纯电阻）正常工作 5 min，电流通过电热丝产生的热量是多少 J？（只填数值）",
+    "answer": "240000",
+    "explanation": "电热水壶可看作纯电阻，电能全部转化为内能，产生的热量 Q = W = Pt = 800 W × 300 s = 2.4×10⁵ J。",
+    "verify": "800*5*60"
+  },
+  {
+    "id": "cns_j107_q1",
+    "topicId": "cns_j107",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "目前核电站获得核能的途径是什么？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "核聚变"
+      },
+      {
+        "key": "B",
+        "text": "化学反应"
+      },
+      {
+        "key": "C",
+        "text": "燃烧铀"
+      },
+      {
+        "key": "D",
+        "text": "核裂变"
+      }
+    ],
+    "answer": "D",
+    "explanation": "核电站利用可控的核裂变释放能量。",
+    "verify": "\"核裂变\""
+  },
+  {
+    "id": "cns_j107_q2",
+    "topicId": "cns_j107",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "太阳能来自太阳内部发生的什么反应？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "核裂变"
+      },
+      {
+        "key": "B",
+        "text": "燃烧"
+      },
+      {
+        "key": "C",
+        "text": "化学分解"
+      },
+      {
+        "key": "D",
+        "text": "核聚变"
+      }
+    ],
+    "answer": "D",
+    "explanation": "太阳内部氢原子核发生聚变，释放巨大能量。",
+    "verify": "\"核聚变\""
+  },
+  {
+    "id": "cns_j107_q3",
+    "topicId": "cns_j107",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "与同质量的煤相比，核燃料完全反应释放的能量如何？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "两者几乎一样多"
+      },
+      {
+        "key": "B",
+        "text": "煤释放的能量大得多"
+      },
+      {
+        "key": "C",
+        "text": "核燃料释放的能量大得多"
+      },
+      {
+        "key": "D",
+        "text": "核燃料不会释放能量"
+      }
+    ],
+    "answer": "C",
+    "explanation": "核反应释放的能量比化学反应（如燃烧）大得多，所以很少的核燃料就能提供大量能量；这也是核能被用来发电的原因。",
+    "verify": "\"核燃料释放的能量大得多\""
+  },
+  {
+    "id": "cns_j107_q4",
+    "topicId": "cns_j107",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "关于核能，下列说法正确的是哪一个？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "核废料有放射性，需要妥善处理"
+      },
+      {
+        "key": "B",
+        "text": "核能是可再生能源"
+      },
+      {
+        "key": "C",
+        "text": "核电站没有任何风险"
+      },
+      {
+        "key": "D",
+        "text": "核电站利用核聚变发电"
+      }
+    ],
+    "answer": "A",
+    "explanation": "核燃料不可再生，核电站利用核裂变；核泄漏和核废料的放射性必须严格防护。",
+    "verify": "\"核废料有放射性，需要妥善处理\""
+  },
+  {
+    "id": "cns_j108_q1",
+    "topicId": "cns_j108",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "电风扇工作时，主要的能量转化是什么？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "机械能转化为电能"
+      },
+      {
+        "key": "B",
+        "text": "内能转化为电能"
+      },
+      {
+        "key": "C",
+        "text": "电能转化为机械能"
+      },
+      {
+        "key": "D",
+        "text": "化学能转化为电能"
+      }
+    ],
+    "answer": "C",
+    "explanation": "电风扇消耗电能，扇叶转动获得机械能。",
+    "verify": "\"电能转化为机械能\""
+  },
+  {
+    "id": "cns_j108_q2",
+    "topicId": "cns_j108",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "用热水袋暖手时，发生的能量变化是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "内能从手转移到热水袋"
+      },
+      {
+        "key": "B",
+        "text": "机械能转化为内能"
+      },
+      {
+        "key": "C",
+        "text": "内能从热水袋转移到手"
+      },
+      {
+        "key": "D",
+        "text": "电能转化为内能"
+      }
+    ],
+    "answer": "C",
+    "explanation": "热量总是从高温物体传向低温物体，热水袋温度高于手，内能从热水袋转移到手，手被暖热。这是能量的转移，能量的形式没有改变。",
+    "verify": "\"内能从热水袋转移到手\""
+  },
+  {
+    "id": "cns_j108_q3",
+    "topicId": "cns_j108",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "汽车刹车时，车的动能主要转化成了什么？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "电能"
+      },
+      {
+        "key": "B",
+        "text": "化学能"
+      },
+      {
+        "key": "C",
+        "text": "内能"
+      },
+      {
+        "key": "D",
+        "text": "重力势能"
+      }
+    ],
+    "answer": "C",
+    "explanation": "刹车片与车轮摩擦生热，动能转化为内能，而且这部分能量不能自动再变回动能（能量转化有方向性）。",
+    "verify": "\"内能\""
+  },
+  {
+    "id": "cns_j108_q4",
+    "topicId": "cns_j108",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "下列哪一个现象最能说明能量的转化和转移具有方向性？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "热量总是自发地从高温物体传向低温物体，不会自发地反过来"
+      },
+      {
+        "key": "B",
+        "text": "手摇发电机转动时，机械能转化为电能"
+      },
+      {
+        "key": "C",
+        "text": "燃料燃烧时，化学能转化为内能"
+      },
+      {
+        "key": "D",
+        "text": "太阳能电池把太阳能转化为电能"
+      }
+    ],
+    "answer": "A",
+    "explanation": "能量的转化和转移具有方向性：热量能自发地从高温物体传向低温物体，却不会自发地从低温物体传向高温物体；其他三项只是说明能量可以转化，没有体现方向性。",
+    "verify": "\"热量总是自发地从高温物体传向低温物体，不会自发地反过来\""
+  },
+  {
+    "id": "cns_j109_q1",
+    "topicId": "cns_j109",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "能量守恒定律指出，在能量转化和转移的过程中，能量的总量怎样？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "逐渐减少"
+      },
+      {
+        "key": "B",
+        "text": "逐渐增加"
+      },
+      {
+        "key": "C",
+        "text": "先增后减"
+      },
+      {
+        "key": "D",
+        "text": "保持不变"
+      }
+    ],
+    "answer": "D",
+    "explanation": "能量既不会凭空消灭也不会凭空产生，总量保持不变。",
+    "verify": "\"保持不变\""
+  },
+  {
+    "id": "cns_j109_q2",
+    "topicId": "cns_j109",
+    "difficulty": "basic",
+    "type": "numeric",
+    "prompt": "某机器工作时消耗 500 J 的能量，其中 400 J 转化为有用的机械能，它的能量转化效率是百分之多少？（只填数值）",
+    "answer": "80",
+    "explanation": "效率 = 有用能量 ÷ 消耗的总能量 × 100% = 400 J ÷ 500 J × 100% = 80%。",
+    "verify": "400/500*100"
+  },
+  {
+    "id": "cns_j109_q3",
+    "topicId": "cns_j109",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "为什么“永动机”不可能制成？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "违背了能量守恒定律"
+      },
+      {
+        "key": "B",
+        "text": "材料不够结实"
+      },
+      {
+        "key": "C",
+        "text": "技术还不够先进"
+      },
+      {
+        "key": "D",
+        "text": "需要的电太多"
+      }
+    ],
+    "answer": "A",
+    "explanation": "不消耗能量却源源不断对外做功，违背能量守恒定律。",
+    "verify": "\"违背了能量守恒定律\""
+  },
+  {
+    "id": "cns_j109_q4",
+    "topicId": "cns_j109",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "下列做法中，不能提高热机效率的是哪一个？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "使燃料燃烧更充分"
+      },
+      {
+        "key": "B",
+        "text": "换用热值更大的燃料"
+      },
+      {
+        "key": "C",
+        "text": "减少各种热损失"
+      },
+      {
+        "key": "D",
+        "text": "保持良好润滑，减小摩擦"
+      }
+    ],
+    "answer": "B",
+    "explanation": "热机效率是有用能量占总能量的比例，换热值大的燃料不改变这个比例。",
+    "verify": "\"换用热值更大的燃料\""
+  },
+  {
+    "id": "cns_j110_q1",
+    "topicId": "cns_j110",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "神经系统结构和功能的基本单位是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "脊髓"
+      },
+      {
+        "key": "B",
+        "text": "神经末梢"
+      },
+      {
+        "key": "C",
+        "text": "大脑"
+      },
+      {
+        "key": "D",
+        "text": "神经元（神经细胞）"
+      }
+    ],
+    "answer": "D",
+    "explanation": "神经元由细胞体和突起构成，能接受刺激、产生并传导兴奋，是神经系统结构和功能的基本单位。",
+    "verify": "\"神经元（神经细胞）\""
+  },
+  {
+    "id": "cns_j110_q2",
+    "topicId": "cns_j110",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "人体的中枢神经系统由哪两部分组成？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "脑和脊髓"
+      },
+      {
+        "key": "B",
+        "text": "脑和脑神经"
+      },
+      {
+        "key": "C",
+        "text": "脊髓和脊神经"
+      },
+      {
+        "key": "D",
+        "text": "大脑和小脑"
+      }
+    ],
+    "answer": "A",
+    "explanation": "中枢神经系统由脑和脊髓组成；脑神经和脊神经属于周围神经系统，大脑、小脑、脑干是脑的组成部分。",
+    "verify": "\"脑和脊髓\""
+  },
+  {
+    "id": "cns_j110_q3",
+    "topicId": "cns_j110",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "人在走平衡木时能保持身体平衡，主要依靠脑的哪个部分协调运动、维持平衡？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "脑干"
+      },
+      {
+        "key": "B",
+        "text": "小脑"
+      },
+      {
+        "key": "C",
+        "text": "脊髓"
+      },
+      {
+        "key": "D",
+        "text": "大脑皮层的语言中枢"
+      }
+    ],
+    "answer": "B",
+    "explanation": "小脑的主要功能是协调运动、维持身体平衡；脑干有调节呼吸、心跳等基本生命活动的中枢；脊髓是低级中枢和传导通路；语言中枢与说话和理解语言有关。",
+    "verify": "\"小脑\""
+  },
+  {
+    "id": "cns_j110_q4",
+    "topicId": "cns_j110",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "脑干受到严重损伤时，最可能危及生命，原因是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "脑干是人体思维和语言的中枢"
+      },
+      {
+        "key": "B",
+        "text": "脑干负责协调肌肉动作、保持平衡"
+      },
+      {
+        "key": "C",
+        "text": "脑干中有调节呼吸、心跳等基本生命活动的中枢"
+      },
+      {
+        "key": "D",
+        "text": "脑干是脊髓与大脑之间唯一的血管通道"
+      }
+    ],
+    "answer": "C",
+    "explanation": "脑干中有调节呼吸、心跳、血压等基本生命活动的中枢，严重损伤会使这些基本功能无法维持；思维和语言属于大脑皮层，协调运动与平衡属于小脑。",
+    "verify": "\"脑干中有调节呼吸、心跳等基本生命活动的中枢\""
+  },
+  {
+    "id": "cns_j111_q1",
+    "topicId": "cns_j111",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "膝跳反射的神经中枢位于？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "脊髓"
+      },
+      {
+        "key": "B",
+        "text": "大脑皮层"
+      },
+      {
+        "key": "C",
+        "text": "小脑"
+      },
+      {
+        "key": "D",
+        "text": "耳蜗"
+      }
+    ],
+    "answer": "A",
+    "explanation": "膝跳反射是简单反射，神经中枢在脊髓。",
+    "verify": "\"脊髓\""
+  },
+  {
+    "id": "cns_j111_q2",
+    "topicId": "cns_j111",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "完成一个反射的神经结构叫反射弧，下列排列顺序正确的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "感受器→传出神经→神经中枢→传入神经→效应器"
+      },
+      {
+        "key": "B",
+        "text": "感受器→传入神经→神经中枢→传出神经→效应器"
+      },
+      {
+        "key": "C",
+        "text": "效应器→传入神经→神经中枢→传出神经→感受器"
+      },
+      {
+        "key": "D",
+        "text": "感受器→神经中枢→传入神经→传出神经→效应器"
+      }
+    ],
+    "answer": "B",
+    "explanation": "反射弧由感受器、传入神经、神经中枢、传出神经和效应器五部分组成，兴奋沿这个方向单向传导：感受器接受刺激，经传入神经传到神经中枢，再经传出神经传给效应器。",
+    "verify": "\"感受器→传入神经→神经中枢→传出神经→效应器\""
+  },
+  {
+    "id": "cns_j111_q3",
+    "topicId": "cns_j111",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "望梅止渴属于？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "生来就有的简单反射"
+      },
+      {
+        "key": "B",
+        "text": "复杂反射，要经过后天学习"
+      },
+      {
+        "key": "C",
+        "text": "不需要大脑皮层参与"
+      },
+      {
+        "key": "D",
+        "text": "只靠激素、不靠神经"
+      }
+    ],
+    "answer": "B",
+    "explanation": "在吃过梅的经验之后，看到梅就能分泌唾液，这是后天形成的复杂反射。",
+    "verify": "\"复杂反射，要经过后天学习\""
+  },
+  {
+    "id": "cns_j111_q4",
+    "topicId": "cns_j111",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "某人手指被针刺后，能感觉到疼痛，却不能缩手，受损的结构最可能是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "感受器"
+      },
+      {
+        "key": "B",
+        "text": "传入神经"
+      },
+      {
+        "key": "C",
+        "text": "大脑皮层的躯体感觉中枢"
+      },
+      {
+        "key": "D",
+        "text": "传出神经或效应器"
+      }
+    ],
+    "answer": "D",
+    "explanation": "能感觉到疼痛，说明感受器、传入神经和向大脑传导的通路是完好的；不能缩手，说明反射弧中完成缩手动作的部分——传出神经或效应器受损。",
+    "verify": "\"传出神经或效应器\""
+  },
+  {
+    "id": "cns_j112_q1",
+    "topicId": "cns_j112",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "幼年时期生长激素分泌不足，可能患？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "呆小症"
+      },
+      {
+        "key": "B",
+        "text": "侏儒症"
+      },
+      {
+        "key": "C",
+        "text": "糖尿病"
+      },
+      {
+        "key": "D",
+        "text": "甲亢"
+      }
+    ],
+    "answer": "B",
+    "explanation": "侏儒症智力一般正常；幼年甲状腺激素不足才会患呆小症，智力受影响。",
+    "verify": "\"侏儒症\""
+  },
+  {
+    "id": "cns_j112_q2",
+    "topicId": "cns_j112",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "胰岛素的主要作用是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "促进生长发育"
+      },
+      {
+        "key": "B",
+        "text": "提高神经系统兴奋性"
+      },
+      {
+        "key": "C",
+        "text": "降低血糖"
+      },
+      {
+        "key": "D",
+        "text": "促进生殖器官发育"
+      }
+    ],
+    "answer": "C",
+    "explanation": "胰岛素由胰岛分泌，能促进组织细胞摄取和利用葡萄糖。",
+    "verify": "\"降低血糖\""
+  },
+  {
+    "id": "cns_j112_q3",
+    "topicId": "cns_j112",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "体内缺碘，合成甲状腺激素的原料不足，可能引起？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "侏儒症"
+      },
+      {
+        "key": "B",
+        "text": "坏血病"
+      },
+      {
+        "key": "C",
+        "text": "夜盲症"
+      },
+      {
+        "key": "D",
+        "text": "地方性甲状腺肿"
+      }
+    ],
+    "answer": "D",
+    "explanation": "甲状腺激素的合成需要碘；缺碘时甲状腺会代偿性增生。",
+    "verify": "\"地方性甲状腺肿\""
+  },
+  {
+    "id": "cns_j112_q4",
+    "topicId": "cns_j112",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "神经调节和激素调节相比？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "神经调节迅速、准确，激素调节作用时间通常较长"
+      },
+      {
+        "key": "B",
+        "text": "激素调节不需要体液运输"
+      },
+      {
+        "key": "C",
+        "text": "两者不能配合"
+      },
+      {
+        "key": "D",
+        "text": "只有激素能对刺激作出反应"
+      }
+    ],
+    "answer": "A",
+    "explanation": "人体以神经调节为主，激素调节配合，共同维持稳定。",
+    "verify": "\"神经调节迅速、准确，激素调节作用时间通常较长\""
+  },
+  {
+    "id": "cns_j113_q1",
+    "topicId": "cns_j113",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "蜘蛛生来就会织网，这种行为属于？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "学习行为"
+      },
+      {
+        "key": "B",
+        "text": "社会行为"
+      },
+      {
+        "key": "C",
+        "text": "先天性行为"
+      },
+      {
+        "key": "D",
+        "text": "防御行为"
+      }
+    ],
+    "answer": "C",
+    "explanation": "蜘蛛织网是生来就有、由遗传物质决定的先天性行为（本能）；学习行为是动物在生活经验和学习中逐渐获得的行为。",
+    "verify": "\"先天性行为\""
+  },
+  {
+    "id": "cns_j113_q2",
+    "topicId": "cns_j113",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "在单侧光的照射下，植物的茎向光源方向弯曲生长，这种现象叫做？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "向地性"
+      },
+      {
+        "key": "B",
+        "text": "向水性"
+      },
+      {
+        "key": "C",
+        "text": "趋化性"
+      },
+      {
+        "key": "D",
+        "text": "向光性"
+      }
+    ],
+    "answer": "D",
+    "explanation": "植物的茎在单侧光照射下向光源方向弯曲生长，这种现象叫向光性，是植物对光刺激作出的反应。",
+    "verify": "\"向光性\""
+  },
+  {
+    "id": "cns_j113_q3",
+    "topicId": "cns_j113",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "黑猩猩把细树枝伸进蚁穴“钓”白蚁吃，这种行为主要属于？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "通过学习获得的学习行为"
+      },
+      {
+        "key": "B",
+        "text": "生来就有的先天性行为"
+      },
+      {
+        "key": "C",
+        "text": "由遗传物质直接决定、不需要经验的本能"
+      },
+      {
+        "key": "D",
+        "text": "植物的向性运动"
+      }
+    ],
+    "answer": "A",
+    "explanation": "黑猩猩“钓”白蚁需要在生活中模仿和学习才能掌握，属于学习行为；先天性行为是生来就有、不需要学习的行为。",
+    "verify": "\"通过学习获得的学习行为\""
+  },
+  {
+    "id": "cns_j113_q4",
+    "topicId": "cns_j113",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "用手轻轻触碰含羞草的叶片，叶片会很快合拢下垂。这说明？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "含羞草的叶片受到触碰后死亡"
+      },
+      {
+        "key": "B",
+        "text": "植物对外界刺激能作出反应"
+      },
+      {
+        "key": "C",
+        "text": "植物具有与动物相同的神经系统和反射弧"
+      },
+      {
+        "key": "D",
+        "text": "叶片合拢是因为气温突然升高"
+      }
+    ],
+    "answer": "B",
+    "explanation": "含羞草受到触碰后叶片合拢，是植物对外界刺激作出的反应（感应性运动）；植物没有神经系统，也没有反射弧。",
+    "verify": "\"植物对外界刺激能作出反应\""
+  },
+  {
+    "id": "cns_j114_q1",
+    "topicId": "cns_j114",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "原始生命诞生的场所，目前较普遍的认识是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "现代的陆地森林"
+      },
+      {
+        "key": "B",
+        "text": "火山口的岩石内部"
+      },
+      {
+        "key": "C",
+        "text": "原始海洋"
+      },
+      {
+        "key": "D",
+        "text": "月球"
+      }
+    ],
+    "answer": "C",
+    "explanation": "原始海洋为早期生命提供了场所。",
+    "verify": "\"原始海洋\""
+  },
+  {
+    "id": "cns_j114_q2",
+    "topicId": "cns_j114",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "米勒实验模拟原始大气放电后，得到了？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "完整的动植物"
+      },
+      {
+        "key": "B",
+        "text": "现代的细菌细胞核"
+      },
+      {
+        "key": "C",
+        "text": "氧气成为主要成分"
+      },
+      {
+        "key": "D",
+        "text": "氨基酸等有机小分子"
+      }
+    ],
+    "answer": "D",
+    "explanation": "实验说明在类似条件下，无机物可以形成有机小分子，并没有制造出生命。",
+    "verify": "\"氨基酸等有机小分子\""
+  },
+  {
+    "id": "cns_j114_q3",
+    "topicId": "cns_j114",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "关于生命起源的化学进化观点，下列叙述正确的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "原始生命直接来自现代的动植物"
+      },
+      {
+        "key": "B",
+        "text": "原始地球上的无机物先形成有机小分子，再逐步形成原始生命"
+      },
+      {
+        "key": "C",
+        "text": "原始大气中含有大量氧气，所以有机物容易形成"
+      },
+      {
+        "key": "D",
+        "text": "生命起源于陆地上的森林"
+      }
+    ],
+    "answer": "B",
+    "explanation": "化学进化观点认为：原始地球上，在原始大气（不含氧气）和能量作用下，无机物形成有机小分子，再形成有机大分子，最终在原始海洋中形成原始生命。",
+    "verify": "\"原始地球上的无机物先形成有机小分子，再逐步形成原始生命\""
+  },
+  {
+    "id": "cns_j114_q4",
+    "topicId": "cns_j114",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "研究生命起源时，化石能够？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "直接显示明天的进化结果"
+      },
+      {
+        "key": "B",
+        "text": "作为古代生物曾经生活过的证据"
+      },
+      {
+        "key": "C",
+        "text": "代替全部实验"
+      },
+      {
+        "key": "D",
+        "text": "证明每种现代生物都单独突然出现"
+      }
+    ],
+    "answer": "B",
+    "explanation": "地层中的化石记录了不同时期生物的样子，是研究进化的重要证据。",
+    "verify": "\"作为古代生物曾经生活过的证据\""
+  },
+  {
+    "id": "cns_j115_q1",
+    "topicId": "cns_j115",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "研究生物进化历程最直接的证据之一是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "现在某种动物数量的多少"
+      },
+      {
+        "key": "B",
+        "text": "生物的商品价格"
+      },
+      {
+        "key": "C",
+        "text": "地图上的国界"
+      },
+      {
+        "key": "D",
+        "text": "化石"
+      }
+    ],
+    "answer": "D",
+    "explanation": "不同地层中的化石，反映了生物出现的大致顺序。",
+    "verify": "\"化石\""
+  },
+  {
+    "id": "cns_j115_q2",
+    "topicId": "cns_j115",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "植物进化的大致历程是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "藻类植物，到苔藓植物和蕨类植物，再到种子植物"
+      },
+      {
+        "key": "B",
+        "text": "种子植物到藻类植物"
+      },
+      {
+        "key": "C",
+        "text": "只有动物进化、植物不进化"
+      },
+      {
+        "key": "D",
+        "text": "真菌到哺乳动物"
+      }
+    ],
+    "answer": "A",
+    "explanation": "总体趋势是从简单到复杂、从水生到陆生。",
+    "verify": "\"藻类植物，到苔藓植物和蕨类植物，再到种子植物\""
+  },
+  {
+    "id": "cns_j115_q3",
+    "topicId": "cns_j115",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "脊椎动物进化的大致顺序是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "哺乳类到鱼类"
+      },
+      {
+        "key": "B",
+        "text": "鱼类、两栖类、爬行类，再到鸟类和哺乳类"
+      },
+      {
+        "key": "C",
+        "text": "鸟类到爬行类再到鱼类"
+      },
+      {
+        "key": "D",
+        "text": "两栖类直接到鱼类"
+      }
+    ],
+    "answer": "B",
+    "explanation": "鸟类和哺乳类都是由古代爬行动物进化而来的，不是鸟类变成哺乳类。",
+    "verify": "\"鱼类、两栖类、爬行类，再到鸟类和哺乳类\""
+  },
+  {
+    "id": "cns_j115_q4",
+    "topicId": "cns_j115",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "生物进化的总体趋势是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "由复杂到简单"
+      },
+      {
+        "key": "B",
+        "text": "由陆生全部回到水生并停止变化"
+      },
+      {
+        "key": "C",
+        "text": "由简单到复杂，由低等到高等，由水生到陆生"
+      },
+      {
+        "key": "D",
+        "text": "每种生物都越来越大"
+      }
+    ],
+    "answer": "C",
+    "explanation": "这是总体趋势，不是说每一种现存生物都还在变成另一种。",
+    "verify": "\"由简单到复杂，由低等到高等，由水生到陆生\""
+  },
+  {
+    "id": "cns_j116_q1",
+    "topicId": "cns_j116",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "达尔文解释生物进化的学说是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "自然选择学说"
+      },
+      {
+        "key": "B",
+        "text": "用进废退是达尔文学说的核心"
+      },
+      {
+        "key": "C",
+        "text": "地球中心说"
+      },
+      {
+        "key": "D",
+        "text": "细胞学说"
+      }
+    ],
+    "answer": "A",
+    "explanation": "自然选择包括过度繁殖、遗传变异、生存斗争和适者生存。",
+    "verify": "\"自然选择学说\""
+  },
+  {
+    "id": "cns_j116_q2",
+    "topicId": "cns_j116",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "按照自然选择学说，在生存斗争中，具有有利变异的个体更容易？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "被淘汰"
+      },
+      {
+        "key": "B",
+        "text": "失去繁殖能力"
+      },
+      {
+        "key": "C",
+        "text": "生存下来并留下后代"
+      },
+      {
+        "key": "D",
+        "text": "产生不遗传的变异"
+      }
+    ],
+    "answer": "C",
+    "explanation": "自然选择学说认为：生物都有过度繁殖的倾向，个体间有变异，在生存斗争中，具有有利变异的个体更容易生存并留下后代，不利变异的个体则容易被淘汰。",
+    "verify": "\"生存下来并留下后代\""
+  },
+  {
+    "id": "cns_j116_q3",
+    "topicId": "cns_j116",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "害虫抗药性增强，原因是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "农药使每一只害虫都主动产生抗药基因"
+      },
+      {
+        "key": "B",
+        "text": "害虫喜欢农药所以变强"
+      },
+      {
+        "key": "C",
+        "text": "抗药变异个体存活并繁殖，抗药性状被选择保留"
+      },
+      {
+        "key": "D",
+        "text": "没有变异也能产生抗药性"
+      }
+    ],
+    "answer": "C",
+    "explanation": "农药杀死不抗药的个体，抗药个体把变异传给后代。",
+    "verify": "\"抗药变异个体存活并繁殖，抗药性状被选择保留\""
+  },
+  {
+    "id": "cns_j116_q4",
+    "topicId": "cns_j116",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "自然选择保留的变异是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "所有变异"
+      },
+      {
+        "key": "B",
+        "text": "只保留有害变异"
+      },
+      {
+        "key": "C",
+        "text": "环境引起、遗传物质没有改变的变异"
+      },
+      {
+        "key": "D",
+        "text": "有利于生物在当时环境中生存和繁殖的可遗传变异"
+      }
+    ],
+    "answer": "D",
+    "explanation": "不利变异的个体更容易被淘汰，有利的可遗传变异更可能积累。",
+    "verify": "\"有利于生物在当时环境中生存和繁殖的可遗传变异\""
+  },
+  {
+    "id": "cns_j117_q1",
+    "topicId": "cns_j117",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "把大鼠生长激素基因转入小鼠体内，小鼠长得很大，说明？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "性状只由食物决定，与基因无关"
+      },
+      {
+        "key": "B",
+        "text": "DNA 不是遗传物质"
+      },
+      {
+        "key": "C",
+        "text": "基因控制生物的性状"
+      },
+      {
+        "key": "D",
+        "text": "基因不能从一个细胞进入另一个细胞"
+      }
+    ],
+    "answer": "C",
+    "explanation": "转入的基因使小鼠表现出相应性状。",
+    "verify": "\"基因控制生物的性状\""
+  },
+  {
+    "id": "cns_j117_q2",
+    "topicId": "cns_j117",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "人的体细胞中染色体数目是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "23 条"
+      },
+      {
+        "key": "B",
+        "text": "46 对"
+      },
+      {
+        "key": "C",
+        "text": "23 对"
+      },
+      {
+        "key": "D",
+        "text": "92 对"
+      }
+    ],
+    "answer": "C",
+    "explanation": "体细胞中染色体成对存在，人有 23 对、46 条。",
+    "verify": "\"23 对\""
+  },
+  {
+    "id": "cns_j117_q3",
+    "topicId": "cns_j117",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "同卵双生的兄弟，一个长期锻炼、一个很少运动，肌肉发达程度不同，说明？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "基因会因为锻炼立刻全部改变"
+      },
+      {
+        "key": "B",
+        "text": "两人的基因完全不同"
+      },
+      {
+        "key": "C",
+        "text": "环境不能影响任何性状"
+      },
+      {
+        "key": "D",
+        "text": "性状还受环境的影响"
+      }
+    ],
+    "answer": "D",
+    "explanation": "基因提供了发育的可能，环境会影响性状的表现。",
+    "verify": "\"性状还受环境的影响\""
+  },
+  {
+    "id": "cns_j117_q4",
+    "topicId": "cns_j117",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "生物体内的遗传物质主要是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "DNA"
+      },
+      {
+        "key": "B",
+        "text": "脂肪"
+      },
+      {
+        "key": "C",
+        "text": "淀粉"
+      },
+      {
+        "key": "D",
+        "text": "纤维素"
+      }
+    ],
+    "answer": "A",
+    "explanation": "DNA 携带遗传信息；基因是有遗传效应的 DNA 片段。",
+    "verify": "\"DNA\""
+  },
+  {
+    "id": "cns_j118_q1",
+    "topicId": "cns_j118",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "女性体细胞中的性染色体组成是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "XX"
+      },
+      {
+        "key": "B",
+        "text": "XY"
+      },
+      {
+        "key": "C",
+        "text": "YY"
+      },
+      {
+        "key": "D",
+        "text": "XO"
+      }
+    ],
+    "answer": "A",
+    "explanation": "男性是 XY，女性是 XX。",
+    "verify": "\"XX\""
+  },
+  {
+    "id": "cns_j118_q2",
+    "topicId": "cns_j118",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "生殖细胞中的染色体数目是体细胞的？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "两倍"
+      },
+      {
+        "key": "B",
+        "text": "相同且仍然成对"
+      },
+      {
+        "key": "C",
+        "text": "四分之一"
+      },
+      {
+        "key": "D",
+        "text": "一半"
+      }
+    ],
+    "answer": "D",
+    "explanation": "形成生殖细胞时染色体数目减半，受精后才恢复成对。",
+    "verify": "\"一半\""
+  },
+  {
+    "id": "cns_j118_q3",
+    "topicId": "cns_j118",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "隐性性状的基因组成是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "一个显性基因和一个隐性基因"
+      },
+      {
+        "key": "B",
+        "text": "两个隐性基因"
+      },
+      {
+        "key": "C",
+        "text": "两个显性基因"
+      },
+      {
+        "key": "D",
+        "text": "没有基因"
+      }
+    ],
+    "answer": "B",
+    "explanation": "只有两个隐性基因在一起时，隐性性状才表现出来。",
+    "verify": "\"两个隐性基因\""
+  },
+  {
+    "id": "cns_j118_q4",
+    "topicId": "cns_j118",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "从性染色体的组合看，生男生女的机会？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "一定是男孩更多"
+      },
+      {
+        "key": "B",
+        "text": "完全由母亲决定"
+      },
+      {
+        "key": "C",
+        "text": "隔代才改变"
+      },
+      {
+        "key": "D",
+        "text": "大致相等"
+      }
+    ],
+    "answer": "D",
+    "explanation": "两种精子数量大致相当，与卵细胞结合的机会也大致相等。",
+    "verify": "\"大致相等\""
+  },
+  {
+    "id": "cns_j119_q1",
+    "topicId": "cns_j119",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "变异是指？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "只有亲代和子代完全相同"
+      },
+      {
+        "key": "B",
+        "text": "亲子代之间以及子代个体之间的差异"
+      },
+      {
+        "key": "C",
+        "text": "环境永远不变化"
+      },
+      {
+        "key": "D",
+        "text": "基因不能改变"
+      }
+    ],
+    "answer": "B",
+    "explanation": "生物界普遍存在变异，变异为进化提供了原材料。",
+    "verify": "\"亲子代之间以及子代个体之间的差异\""
+  },
+  {
+    "id": "cns_j119_q2",
+    "topicId": "cns_j119",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "花生果实有大有小，这种差异属于？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "完全没有差异的同一性状"
+      },
+      {
+        "key": "B",
+        "text": "只发生在动物身上的现象"
+      },
+      {
+        "key": "C",
+        "text": "变异"
+      },
+      {
+        "key": "D",
+        "text": "分类单位"
+      }
+    ],
+    "answer": "C",
+    "explanation": "同一性状在不同个体上的不同表现，就是变异。",
+    "verify": "\"变异\""
+  },
+  {
+    "id": "cns_j119_q3",
+    "topicId": "cns_j119",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "由遗传物质改变引起的变异？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "一定不能遗传"
+      },
+      {
+        "key": "B",
+        "text": "只改变当代、后代恢复原样"
+      },
+      {
+        "key": "C",
+        "text": "都属于不可遗传变异"
+      },
+      {
+        "key": "D",
+        "text": "可以遗传给后代"
+      }
+    ],
+    "answer": "D",
+    "explanation": "遗传物质改变引起的变异是可遗传变异。",
+    "verify": "\"可以遗传给后代\""
+  },
+  {
+    "id": "cns_j119_q4",
+    "topicId": "cns_j119",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "禁止近亲结婚，主要是为了？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "让显性基因消失"
+      },
+      {
+        "key": "B",
+        "text": "改变人的染色体数目"
+      },
+      {
+        "key": "C",
+        "text": "降低隐性致病基因相遇的机会"
+      },
+      {
+        "key": "D",
+        "text": "阻止一切变异"
+      }
+    ],
+    "answer": "C",
+    "explanation": "近亲带有相同隐性致病基因的可能性较大，后代隐性遗传病的风险更高。",
+    "verify": "\"降低隐性致病基因相遇的机会\""
+  },
+  {
+    "id": "cns_j120_q1",
+    "topicId": "cns_j120",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "下列能源中属于不可再生能源的是哪一个？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "石油"
+      },
+      {
+        "key": "B",
+        "text": "太阳能"
+      },
+      {
+        "key": "C",
+        "text": "风能"
+      },
+      {
+        "key": "D",
+        "text": "水能"
+      }
+    ],
+    "answer": "A",
+    "explanation": "煤、石油、天然气等化石能源短期内不能再生，是不可再生能源。",
+    "verify": "\"石油\""
+  },
+  {
+    "id": "cns_j120_q2",
+    "topicId": "cns_j120",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "下列能源中属于二次能源的是哪一个？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "煤"
+      },
+      {
+        "key": "B",
+        "text": "电能"
+      },
+      {
+        "key": "C",
+        "text": "太阳能"
+      },
+      {
+        "key": "D",
+        "text": "风能"
+      }
+    ],
+    "answer": "B",
+    "explanation": "电能由其他能源转化而来，是二次能源。",
+    "verify": "\"电能\""
+  },
+  {
+    "id": "cns_j120_q3",
+    "topicId": "cns_j120",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "地球上的煤、石油等化石能源，所蕴含的能量最初来自？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "地热能"
+      },
+      {
+        "key": "B",
+        "text": "核能"
+      },
+      {
+        "key": "C",
+        "text": "风能"
+      },
+      {
+        "key": "D",
+        "text": "太阳能"
+      }
+    ],
+    "answer": "D",
+    "explanation": "煤、石油是远古生物的遗体经过漫长的地质年代形成的，生物生长所需的能量最初来自太阳能，所以化石能源蕴含的能量最初来自太阳。",
+    "verify": "\"太阳能\""
+  },
+  {
+    "id": "cns_j120_q4",
+    "topicId": "cns_j120",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "能量守恒，为什么还要节约能源？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "能量会被消灭"
+      },
+      {
+        "key": "B",
+        "text": "能量总量在减少"
+      },
+      {
+        "key": "C",
+        "text": "能量的转化和转移具有方向性，可利用的能源会减少"
+      },
+      {
+        "key": "D",
+        "text": "节约能源能创造能量"
+      }
+    ],
+    "answer": "C",
+    "explanation": "能量总量不变，但转化有方向性，散失的内能难以再利用，可利用的能源会越来越少。",
+    "verify": "\"能量的转化和转移具有方向性，可利用的能源会减少\""
+  },
+  {
+    "id": "cns_j121_q1",
+    "topicId": "cns_j121",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "下列做法不符合节约能源理念的是哪一个？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "白天教室光线充足时仍开着灯"
+      },
+      {
+        "key": "B",
+        "text": "随手关灯"
+      },
+      {
+        "key": "C",
+        "text": "使用节能灯具"
+      },
+      {
+        "key": "D",
+        "text": "提倡步行和骑自行车"
+      }
+    ],
+    "answer": "A",
+    "explanation": "光线充足时开灯浪费电能。",
+    "verify": "\"白天教室光线充足时仍开着灯\""
+  },
+  {
+    "id": "cns_j121_q2",
+    "topicId": "cns_j121",
+    "difficulty": "basic",
+    "type": "numeric",
+    "prompt": "学校 50 盏 40 W 的日光灯，课间每天少开 2 h，每天可节约多少 kW·h 的电能？（只填数值）",
+    "answer": "4",
+    "explanation": "W = 50 × 0.04 kW × 2 h = 4 kW·h。",
+    "verify": "50*0.04*2"
+  },
+  {
+    "id": "cns_j121_q3",
+    "topicId": "cns_j121",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "用太阳能热水器代替电热水器，主要的好处是什么？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "利用可再生能源，减少电能消耗"
+      },
+      {
+        "key": "B",
+        "text": "水温更高"
+      },
+      {
+        "key": "C",
+        "text": "不需要任何材料"
+      },
+      {
+        "key": "D",
+        "text": "能把水变成燃料"
+      }
+    ],
+    "answer": "A",
+    "explanation": "太阳能是可再生能源，能减少对电能和化石能源的消耗。",
+    "verify": "\"利用可再生能源，减少电能消耗\""
+  },
+  {
+    "id": "cns_j121_q4",
+    "topicId": "cns_j121",
+    "difficulty": "standard",
+    "type": "numeric",
+    "prompt": "一个家庭每月用电 200 kW·h，采取节能措施后每月节约 15%，每月可节约多少 kW·h？（只填数值）",
+    "answer": "30",
+    "explanation": "200 × 15% = 30 kW·h。",
+    "verify": "200*0.15"
+  },
+  {
     "id": "cnd_j001_q1",
     "topicId": "cnd_j001",
     "difficulty": "basic",
