@@ -1,0 +1,1674 @@
+{
+  "version": "beishida",
+  "subject": "math",
+  "stage": "junior",
+  "label": "北师大版（北京师范大学出版社）数学 · 初中",
+  "status": "draft",
+  "source": "对照依据：国家中小学智慧教育平台电子教材（tch_material 目录），2026-12-12 抄录。筛选为版本标签北师大版、学段初中、学科数学，共 6 册。七年级上册、七年级下册、八年级上册、八年级下册、九年级上册 5 册书名含「根据2022年版课程标准修订」，为新版。九年级下册平台只有 2013 年旧版，按旧版保留。章名、节名和顺序抄自各册目录页（按原图大小逐册核对）。unit 写章，chapter 写节；问题解决策略、问题解决活动（☆）和综合与实践不落点。旧版九下条目 note 以「provisional：旧版依据，待新版上架后复核。」开头。二次函数在九上（新版）和九下（旧版）都有，只取新版九上。目录对不上的知识点不硬塞，清单见报告。",
+  "contributor": "自研（官方目录2026-12-12）",
+  "note": "九年级下册是 2013 年旧版，其条目为旧版依据，待新版上架后复核。平台北师大版初中没有高中映射，也没有反比例函数的单元（九上新版目录不含，九下旧版目录不含）。多边形内角和外角和不是八下第六章的一节，不落点。",
+  "entries": {
+    "cnm_001": {
+      "grade": 7,
+      "term": 1,
+      "unit": "第二章 有理数及其运算",
+      "chapter": "1 认识有理数"
+    },
+    "cnm_002": {
+      "grade": 7,
+      "term": 1,
+      "unit": "第二章 有理数及其运算",
+      "chapter": "1 认识有理数"
+    },
+    "cnm_003": {
+      "grade": 7,
+      "term": 1,
+      "unit": "第二章 有理数及其运算",
+      "chapter": "1 认识有理数"
+    },
+    "cnm_004": {
+      "grade": 7,
+      "term": 1,
+      "unit": "第二章 有理数及其运算",
+      "chapter": "1 认识有理数"
+    },
+    "cnm_005": {
+      "grade": 7,
+      "term": 1,
+      "unit": "第二章 有理数及其运算",
+      "chapter": "1 认识有理数"
+    },
+    "cnm_006": {
+      "grade": 7,
+      "term": 1,
+      "unit": "第二章 有理数及其运算",
+      "chapter": "1 认识有理数"
+    },
+    "cnm_007": {
+      "grade": 7,
+      "term": 1,
+      "unit": "第二章 有理数及其运算",
+      "chapter": "1 认识有理数"
+    },
+    "cnm_008": {
+      "grade": 7,
+      "term": 1,
+      "unit": "第二章 有理数及其运算",
+      "chapter": "1 认识有理数"
+    },
+    "cnm_009": {
+      "grade": 7,
+      "term": 1,
+      "unit": "第二章 有理数及其运算",
+      "chapter": "1 认识有理数"
+    },
+    "cnm_010": {
+      "grade": 7,
+      "term": 1,
+      "unit": "第二章 有理数及其运算",
+      "chapter": "2 有理数的加减运算"
+    },
+    "cnm_011": {
+      "grade": 7,
+      "term": 1,
+      "unit": "第二章 有理数及其运算",
+      "chapter": "2 有理数的加减运算"
+    },
+    "cnm_012": {
+      "grade": 7,
+      "term": 1,
+      "unit": "第二章 有理数及其运算",
+      "chapter": "2 有理数的加减运算"
+    },
+    "cnm_013": {
+      "grade": 7,
+      "term": 1,
+      "unit": "第二章 有理数及其运算",
+      "chapter": "2 有理数的加减运算"
+    },
+    "cnm_014": {
+      "grade": 7,
+      "term": 1,
+      "unit": "第二章 有理数及其运算",
+      "chapter": "3 有理数的乘除运算"
+    },
+    "cnm_015": {
+      "grade": 7,
+      "term": 1,
+      "unit": "第二章 有理数及其运算",
+      "chapter": "3 有理数的乘除运算"
+    },
+    "cnm_016": {
+      "grade": 7,
+      "term": 1,
+      "unit": "第二章 有理数及其运算",
+      "chapter": "3 有理数的乘除运算"
+    },
+    "cnm_017": {
+      "grade": 7,
+      "term": 1,
+      "unit": "第二章 有理数及其运算",
+      "chapter": "3 有理数的乘除运算"
+    },
+    "cnm_018": {
+      "grade": 7,
+      "term": 1,
+      "unit": "第二章 有理数及其运算",
+      "chapter": "5 有理数的混合运算"
+    },
+    "cnm_019": {
+      "grade": 7,
+      "term": 1,
+      "unit": "第二章 有理数及其运算",
+      "chapter": "4 有理数的乘方"
+    },
+    "cnm_020": {
+      "grade": 7,
+      "term": 1,
+      "unit": "第二章 有理数及其运算",
+      "chapter": "4 有理数的乘方"
+    },
+    "cnm_021": {
+      "grade": 7,
+      "term": 1,
+      "unit": "第二章 有理数及其运算",
+      "chapter": "5 有理数的混合运算"
+    },
+    "cnm_022": {
+      "grade": 7,
+      "term": 1,
+      "unit": "第二章 有理数及其运算",
+      "chapter": "4 有理数的乘方"
+    },
+    "cnm_023": {
+      "grade": 7,
+      "term": 1,
+      "unit": "第二章 有理数及其运算"
+    },
+    "cnm_025": {
+      "grade": 7,
+      "term": 1,
+      "unit": "第三章 整式及其加减",
+      "chapter": "1 代数式"
+    },
+    "cnm_026": {
+      "grade": 7,
+      "term": 1,
+      "unit": "第三章 整式及其加减",
+      "chapter": "1 代数式"
+    },
+    "cnm_027": {
+      "grade": 7,
+      "term": 1,
+      "unit": "第三章 整式及其加减",
+      "chapter": "1 代数式"
+    },
+    "cnm_028": {
+      "grade": 7,
+      "term": 1,
+      "unit": "第三章 整式及其加减",
+      "chapter": "1 代数式"
+    },
+    "cnm_029": {
+      "grade": 7,
+      "term": 1,
+      "unit": "第三章 整式及其加减",
+      "chapter": "1 代数式"
+    },
+    "cnm_030": {
+      "grade": 7,
+      "term": 1,
+      "unit": "第三章 整式及其加减",
+      "chapter": "3 探索与表达规律"
+    },
+    "cnm_031": {
+      "grade": 7,
+      "term": 1,
+      "unit": "第三章 整式及其加减",
+      "chapter": "2 整式的加减"
+    },
+    "cnm_032": {
+      "grade": 7,
+      "term": 1,
+      "unit": "第三章 整式及其加减",
+      "chapter": "2 整式的加减"
+    },
+    "cnm_033": {
+      "grade": 7,
+      "term": 1,
+      "unit": "第三章 整式及其加减",
+      "chapter": "2 整式的加减"
+    },
+    "cnm_034": {
+      "grade": 7,
+      "term": 1,
+      "unit": "第三章 整式及其加减",
+      "chapter": "2 整式的加减"
+    },
+    "cnm_035": {
+      "grade": 7,
+      "term": 1,
+      "unit": "第三章 整式及其加减",
+      "chapter": "2 整式的加减"
+    },
+    "cnm_036": {
+      "grade": 7,
+      "term": 1,
+      "unit": "第三章 整式及其加减",
+      "chapter": "2 整式的加减"
+    },
+    "cnm_037": {
+      "grade": 7,
+      "term": 1,
+      "unit": "第三章 整式及其加减",
+      "chapter": "2 整式的加减"
+    },
+    "cnm_038": {
+      "grade": 7,
+      "term": 1,
+      "unit": "第三章 整式及其加减",
+      "chapter": "2 整式的加减"
+    },
+    "cnm_039": {
+      "grade": 7,
+      "term": 1,
+      "unit": "第五章 一元一次方程",
+      "chapter": "1 认识方程"
+    },
+    "cnm_040": {
+      "grade": 7,
+      "term": 1,
+      "unit": "第五章 一元一次方程",
+      "chapter": "2 一元一次方程的解法"
+    },
+    "cnm_041": {
+      "grade": 7,
+      "term": 1,
+      "unit": "第五章 一元一次方程",
+      "chapter": "1 认识方程"
+    },
+    "cnm_042": {
+      "grade": 7,
+      "term": 1,
+      "unit": "第五章 一元一次方程",
+      "chapter": "2 一元一次方程的解法"
+    },
+    "cnm_043": {
+      "grade": 7,
+      "term": 1,
+      "unit": "第五章 一元一次方程",
+      "chapter": "2 一元一次方程的解法"
+    },
+    "cnm_044": {
+      "grade": 7,
+      "term": 1,
+      "unit": "第五章 一元一次方程",
+      "chapter": "2 一元一次方程的解法"
+    },
+    "cnm_045": {
+      "grade": 7,
+      "term": 1,
+      "unit": "第五章 一元一次方程",
+      "chapter": "3 一元一次方程的应用"
+    },
+    "cnm_046": {
+      "grade": 7,
+      "term": 1,
+      "unit": "第五章 一元一次方程",
+      "chapter": "3 一元一次方程的应用"
+    },
+    "cnm_047": {
+      "grade": 7,
+      "term": 1,
+      "unit": "第五章 一元一次方程",
+      "chapter": "3 一元一次方程的应用"
+    },
+    "cnm_048": {
+      "grade": 7,
+      "term": 1,
+      "unit": "第五章 一元一次方程",
+      "chapter": "3 一元一次方程的应用"
+    },
+    "cnm_049": {
+      "grade": 7,
+      "term": 1,
+      "unit": "第五章 一元一次方程",
+      "chapter": "3 一元一次方程的应用"
+    },
+    "cnm_050": {
+      "grade": 7,
+      "term": 1,
+      "unit": "第一章 丰富的图形世界",
+      "chapter": "1 生活中的立体图形"
+    },
+    "cnm_051": {
+      "grade": 7,
+      "term": 1,
+      "unit": "第一章 丰富的图形世界",
+      "chapter": "2 从立体图形到平面图形"
+    },
+    "cnm_052": {
+      "grade": 7,
+      "term": 1,
+      "unit": "第一章 丰富的图形世界",
+      "chapter": "1 生活中的立体图形"
+    },
+    "cnm_053": {
+      "grade": 7,
+      "term": 1,
+      "unit": "第四章 基本平面图形",
+      "chapter": "1 线段、射线、直线"
+    },
+    "cnm_054": {
+      "grade": 7,
+      "term": 1,
+      "unit": "第四章 基本平面图形",
+      "chapter": "1 线段、射线、直线"
+    },
+    "cnm_055": {
+      "grade": 7,
+      "term": 1,
+      "unit": "第四章 基本平面图形",
+      "chapter": "1 线段、射线、直线"
+    },
+    "cnm_056": {
+      "grade": 7,
+      "term": 1,
+      "unit": "第四章 基本平面图形",
+      "chapter": "2 角"
+    },
+    "cnm_057": {
+      "grade": 7,
+      "term": 1,
+      "unit": "第四章 基本平面图形",
+      "chapter": "2 角"
+    },
+    "cnm_058": {
+      "grade": 7,
+      "term": 1,
+      "unit": "第四章 基本平面图形",
+      "chapter": "2 角"
+    },
+    "cnm_059": {
+      "grade": 7,
+      "term": 2,
+      "unit": "第二章 相交线与平行线",
+      "chapter": "1 两条直线的位置关系"
+    },
+    "cnm_060": {
+      "grade": 7,
+      "term": 2,
+      "unit": "第二章 相交线与平行线",
+      "chapter": "1 两条直线的位置关系"
+    },
+    "cnm_062": {
+      "grade": 7,
+      "term": 2,
+      "unit": "第二章 相交线与平行线",
+      "chapter": "1 两条直线的位置关系"
+    },
+    "cnm_063": {
+      "grade": 7,
+      "term": 2,
+      "unit": "第二章 相交线与平行线",
+      "chapter": "1 两条直线的位置关系"
+    },
+    "cnm_064": {
+      "grade": 7,
+      "term": 2,
+      "unit": "第二章 相交线与平行线",
+      "chapter": "1 两条直线的位置关系"
+    },
+    "cnm_065": {
+      "grade": 7,
+      "term": 2,
+      "unit": "第二章 相交线与平行线",
+      "chapter": "1 两条直线的位置关系"
+    },
+    "cnm_066": {
+      "grade": 7,
+      "term": 2,
+      "unit": "第二章 相交线与平行线",
+      "chapter": "2 探索直线平行的条件"
+    },
+    "cnm_067": {
+      "grade": 7,
+      "term": 2,
+      "unit": "第二章 相交线与平行线",
+      "chapter": "2 探索直线平行的条件"
+    },
+    "cnm_068": {
+      "grade": 7,
+      "term": 2,
+      "unit": "第二章 相交线与平行线",
+      "chapter": "2 探索直线平行的条件"
+    },
+    "cnm_069": {
+      "grade": 7,
+      "term": 2,
+      "unit": "第二章 相交线与平行线",
+      "chapter": "3 平行线的性质"
+    },
+    "cnm_070": {
+      "grade": 7,
+      "term": 2,
+      "unit": "第二章 相交线与平行线",
+      "chapter": "3 平行线的性质"
+    },
+    "cnm_071": {
+      "grade": 8,
+      "term": 1,
+      "unit": "第七章 证明",
+      "chapter": "2 认识证明"
+    },
+    "cnm_072": {
+      "grade": 8,
+      "term": 2,
+      "unit": "第三章 图形的平移与旋转",
+      "chapter": "1 图形的平移"
+    },
+    "cnm_073": {
+      "grade": 8,
+      "term": 2,
+      "unit": "第三章 图形的平移与旋转",
+      "chapter": "1 图形的平移"
+    },
+    "cnm_074": {
+      "grade": 8,
+      "term": 1,
+      "unit": "第二章 实数",
+      "chapter": "2 平方根与立方根"
+    },
+    "cnm_075": {
+      "grade": 8,
+      "term": 1,
+      "unit": "第二章 实数",
+      "chapter": "2 平方根与立方根"
+    },
+    "cnm_076": {
+      "grade": 8,
+      "term": 1,
+      "unit": "第二章 实数",
+      "chapter": "2 平方根与立方根"
+    },
+    "cnm_077": {
+      "grade": 8,
+      "term": 1,
+      "unit": "第二章 实数",
+      "chapter": "1 认识实数"
+    },
+    "cnm_078": {
+      "grade": 8,
+      "term": 1,
+      "unit": "第二章 实数",
+      "chapter": "1 认识实数"
+    },
+    "cnm_079": {
+      "grade": 8,
+      "term": 1,
+      "unit": "第二章 实数",
+      "chapter": "2 平方根与立方根"
+    },
+    "cnm_080": {
+      "grade": 8,
+      "term": 1,
+      "unit": "第二章 实数",
+      "chapter": "1 认识实数"
+    },
+    "cnm_081": {
+      "grade": 8,
+      "term": 1,
+      "unit": "第三章 位置与坐标",
+      "chapter": "1 确定位置"
+    },
+    "cnm_082": {
+      "grade": 8,
+      "term": 1,
+      "unit": "第三章 位置与坐标",
+      "chapter": "2 平面直角坐标系"
+    },
+    "cnm_083": {
+      "grade": 8,
+      "term": 1,
+      "unit": "第三章 位置与坐标",
+      "chapter": "2 平面直角坐标系"
+    },
+    "cnm_084": {
+      "grade": 8,
+      "term": 1,
+      "unit": "第三章 位置与坐标",
+      "chapter": "2 平面直角坐标系"
+    },
+    "cnm_085": {
+      "grade": 8,
+      "term": 1,
+      "unit": "第三章 位置与坐标",
+      "chapter": "1 确定位置"
+    },
+    "cnm_086": {
+      "grade": 8,
+      "term": 2,
+      "unit": "第三章 图形的平移与旋转",
+      "chapter": "1 图形的平移"
+    },
+    "cnm_087": {
+      "grade": 8,
+      "term": 1,
+      "unit": "第五章 二元一次方程组",
+      "chapter": "1 认识二元一次方程组"
+    },
+    "cnm_088": {
+      "grade": 8,
+      "term": 1,
+      "unit": "第五章 二元一次方程组",
+      "chapter": "1 认识二元一次方程组"
+    },
+    "cnm_089": {
+      "grade": 8,
+      "term": 1,
+      "unit": "第五章 二元一次方程组",
+      "chapter": "2 二元一次方程组的解法"
+    },
+    "cnm_090": {
+      "grade": 8,
+      "term": 1,
+      "unit": "第五章 二元一次方程组",
+      "chapter": "2 二元一次方程组的解法"
+    },
+    "cnm_091": {
+      "grade": 8,
+      "term": 1,
+      "unit": "第五章 二元一次方程组",
+      "chapter": "3 二元一次方程组的应用"
+    },
+    "cnm_092": {
+      "grade": 8,
+      "term": 1,
+      "unit": "第五章 二元一次方程组",
+      "chapter": "3 二元一次方程组的应用"
+    },
+    "cnm_093": {
+      "grade": 8,
+      "term": 1,
+      "unit": "第五章 二元一次方程组",
+      "chapter": "5 三元一次方程组"
+    },
+    "cnm_094": {
+      "grade": 8,
+      "term": 2,
+      "unit": "第二章 不等式与不等式组",
+      "chapter": "1 不等式及其基本性质"
+    },
+    "cnm_095": {
+      "grade": 8,
+      "term": 2,
+      "unit": "第二章 不等式与不等式组",
+      "chapter": "1 不等式及其基本性质"
+    },
+    "cnm_096": {
+      "grade": 8,
+      "term": 2,
+      "unit": "第二章 不等式与不等式组",
+      "chapter": "1 不等式及其基本性质"
+    },
+    "cnm_097": {
+      "grade": 8,
+      "term": 2,
+      "unit": "第二章 不等式与不等式组",
+      "chapter": "2 一元一次不等式"
+    },
+    "cnm_098": {
+      "grade": 8,
+      "term": 2,
+      "unit": "第二章 不等式与不等式组",
+      "chapter": "2 一元一次不等式"
+    },
+    "cnm_099": {
+      "grade": 8,
+      "term": 2,
+      "unit": "第二章 不等式与不等式组",
+      "chapter": "4 一元一次不等式组"
+    },
+    "cnm_100": {
+      "grade": 8,
+      "term": 2,
+      "unit": "第二章 不等式与不等式组",
+      "chapter": "4 一元一次不等式组"
+    },
+    "cnm_102": {
+      "grade": 7,
+      "term": 1,
+      "unit": "第六章 数据的收集与整理",
+      "chapter": "2 数据的收集"
+    },
+    "cnm_103": {
+      "grade": 7,
+      "term": 1,
+      "unit": "第六章 数据的收集与整理",
+      "chapter": "2 数据的收集"
+    },
+    "cnm_104": {
+      "grade": 7,
+      "term": 1,
+      "unit": "第六章 数据的收集与整理",
+      "chapter": "2 数据的收集"
+    },
+    "cnm_105": {
+      "grade": 7,
+      "term": 1,
+      "unit": "第六章 数据的收集与整理",
+      "chapter": "3 数据的表示"
+    },
+    "cnm_110": {
+      "grade": 7,
+      "term": 2,
+      "unit": "第四章 三角形",
+      "chapter": "1 认识三角形"
+    },
+    "cnm_111": {
+      "grade": 7,
+      "term": 2,
+      "unit": "第四章 三角形",
+      "chapter": "1 认识三角形"
+    },
+    "cnm_112": {
+      "grade": 7,
+      "term": 2,
+      "unit": "第四章 三角形",
+      "chapter": "1 认识三角形"
+    },
+    "cnm_113": {
+      "grade": 7,
+      "term": 2,
+      "unit": "第四章 三角形",
+      "chapter": "1 认识三角形"
+    },
+    "cnm_114": {
+      "grade": 7,
+      "term": 2,
+      "unit": "第四章 三角形",
+      "chapter": "1 认识三角形"
+    },
+    "cnm_115": {
+      "grade": 8,
+      "term": 2,
+      "unit": "第一章 三角形的证明及其应用",
+      "chapter": "1 三角形内角和定理"
+    },
+    "cnm_116": {
+      "grade": 8,
+      "term": 2,
+      "unit": "第一章 三角形的证明及其应用",
+      "chapter": "3 直角三角形"
+    },
+    "cnm_117": {
+      "grade": 8,
+      "term": 2,
+      "unit": "第一章 三角形的证明及其应用",
+      "chapter": "1 三角形内角和定理"
+    },
+    "cnm_118": {
+      "grade": 8,
+      "term": 1,
+      "unit": "第七章 证明",
+      "chapter": "2 认识证明"
+    },
+    "cnm_120": {
+      "grade": 7,
+      "term": 2,
+      "unit": "第四章 三角形",
+      "chapter": "2 全等三角形"
+    },
+    "cnm_121": {
+      "grade": 7,
+      "term": 2,
+      "unit": "第四章 三角形",
+      "chapter": "2 全等三角形"
+    },
+    "cnm_122": {
+      "grade": 7,
+      "term": 2,
+      "unit": "第四章 三角形",
+      "chapter": "3 探索三角形全等的条件"
+    },
+    "cnm_123": {
+      "grade": 7,
+      "term": 2,
+      "unit": "第四章 三角形",
+      "chapter": "3 探索三角形全等的条件"
+    },
+    "cnm_124": {
+      "grade": 7,
+      "term": 2,
+      "unit": "第四章 三角形",
+      "chapter": "3 探索三角形全等的条件"
+    },
+    "cnm_125": {
+      "grade": 8,
+      "term": 2,
+      "unit": "第一章 三角形的证明及其应用",
+      "chapter": "3 直角三角形"
+    },
+    "cnm_126": {
+      "grade": 7,
+      "term": 2,
+      "unit": "第四章 三角形",
+      "chapter": "3 探索三角形全等的条件"
+    },
+    "cnm_128": {
+      "grade": 8,
+      "term": 2,
+      "unit": "第一章 三角形的证明及其应用",
+      "chapter": "5 角平分线"
+    },
+    "cnm_129": {
+      "grade": 8,
+      "term": 2,
+      "unit": "第一章 三角形的证明及其应用",
+      "chapter": "5 角平分线"
+    },
+    "cnm_131": {
+      "grade": 7,
+      "term": 2,
+      "unit": "第五章 图形的轴对称",
+      "chapter": "1 轴对称及其性质"
+    },
+    "cnm_132": {
+      "grade": 7,
+      "term": 2,
+      "unit": "第五章 图形的轴对称",
+      "chapter": "1 轴对称及其性质"
+    },
+    "cnm_133": {
+      "grade": 8,
+      "term": 2,
+      "unit": "第一章 三角形的证明及其应用",
+      "chapter": "4 线段的垂直平分线"
+    },
+    "cnm_134": {
+      "grade": 8,
+      "term": 2,
+      "unit": "第一章 三角形的证明及其应用",
+      "chapter": "4 线段的垂直平分线"
+    },
+    "cnm_135": {
+      "grade": 7,
+      "term": 2,
+      "unit": "第五章 图形的轴对称",
+      "chapter": "1 轴对称及其性质"
+    },
+    "cnm_136": {
+      "grade": 8,
+      "term": 1,
+      "unit": "第三章 位置与坐标",
+      "chapter": "3 轴对称与坐标变化"
+    },
+    "cnm_137": {
+      "grade": 8,
+      "term": 2,
+      "unit": "第一章 三角形的证明及其应用",
+      "chapter": "2 等腰三角形"
+    },
+    "cnm_138": {
+      "grade": 8,
+      "term": 2,
+      "unit": "第一章 三角形的证明及其应用",
+      "chapter": "2 等腰三角形"
+    },
+    "cnm_139": {
+      "grade": 8,
+      "term": 2,
+      "unit": "第一章 三角形的证明及其应用",
+      "chapter": "2 等腰三角形"
+    },
+    "cnm_140": {
+      "grade": 8,
+      "term": 2,
+      "unit": "第一章 三角形的证明及其应用",
+      "chapter": "3 直角三角形"
+    },
+    "cnm_142": {
+      "grade": 7,
+      "term": 2,
+      "unit": "第一章 整式的乘除",
+      "chapter": "1 幂的乘除"
+    },
+    "cnm_143": {
+      "grade": 7,
+      "term": 2,
+      "unit": "第一章 整式的乘除",
+      "chapter": "1 幂的乘除"
+    },
+    "cnm_144": {
+      "grade": 7,
+      "term": 2,
+      "unit": "第一章 整式的乘除",
+      "chapter": "2 整式的乘法"
+    },
+    "cnm_145": {
+      "grade": 7,
+      "term": 2,
+      "unit": "第一章 整式的乘除",
+      "chapter": "2 整式的乘法"
+    },
+    "cnm_146": {
+      "grade": 7,
+      "term": 2,
+      "unit": "第一章 整式的乘除",
+      "chapter": "2 整式的乘法"
+    },
+    "cnm_147": {
+      "grade": 7,
+      "term": 2,
+      "unit": "第一章 整式的乘除",
+      "chapter": "3 乘法公式"
+    },
+    "cnm_148": {
+      "grade": 7,
+      "term": 2,
+      "unit": "第一章 整式的乘除",
+      "chapter": "3 乘法公式"
+    },
+    "cnm_149": {
+      "grade": 7,
+      "term": 2,
+      "unit": "第一章 整式的乘除",
+      "chapter": "3 乘法公式"
+    },
+    "cnm_150": {
+      "grade": 8,
+      "term": 2,
+      "unit": "第四章 因式分解",
+      "chapter": "1 因式分解"
+    },
+    "cnm_151": {
+      "grade": 8,
+      "term": 2,
+      "unit": "第四章 因式分解",
+      "chapter": "2 提公因式法"
+    },
+    "cnm_152": {
+      "grade": 8,
+      "term": 2,
+      "unit": "第四章 因式分解",
+      "chapter": "3 公式法"
+    },
+    "cnm_153": {
+      "grade": 8,
+      "term": 2,
+      "unit": "第四章 因式分解",
+      "chapter": "3 公式法"
+    },
+    "cnm_154": {
+      "grade": 8,
+      "term": 2,
+      "unit": "第四章 因式分解",
+      "chapter": "3 公式法"
+    },
+    "cnm_155": {
+      "grade": 8,
+      "term": 2,
+      "unit": "第四章 因式分解",
+      "chapter": "1 因式分解"
+    },
+    "cnm_156": {
+      "grade": 8,
+      "term": 2,
+      "unit": "第五章 分式与分式方程",
+      "chapter": "1 分式及其基本性质"
+    },
+    "cnm_157": {
+      "grade": 8,
+      "term": 2,
+      "unit": "第五章 分式与分式方程",
+      "chapter": "1 分式及其基本性质"
+    },
+    "cnm_158": {
+      "grade": 8,
+      "term": 2,
+      "unit": "第五章 分式与分式方程",
+      "chapter": "1 分式及其基本性质"
+    },
+    "cnm_159": {
+      "grade": 8,
+      "term": 2,
+      "unit": "第五章 分式与分式方程",
+      "chapter": "1 分式及其基本性质"
+    },
+    "cnm_160": {
+      "grade": 8,
+      "term": 2,
+      "unit": "第五章 分式与分式方程",
+      "chapter": "2 分式的运算"
+    },
+    "cnm_161": {
+      "grade": 8,
+      "term": 2,
+      "unit": "第五章 分式与分式方程",
+      "chapter": "2 分式的运算"
+    },
+    "cnm_162": {
+      "grade": 8,
+      "term": 2,
+      "unit": "第五章 分式与分式方程",
+      "chapter": "2 分式的运算"
+    },
+    "cnm_163": {
+      "grade": 7,
+      "term": 2,
+      "unit": "第一章 整式的乘除",
+      "chapter": "1 幂的乘除"
+    },
+    "cnm_164": {
+      "grade": 7,
+      "term": 2,
+      "unit": "第一章 整式的乘除",
+      "chapter": "1 幂的乘除"
+    },
+    "cnm_165": {
+      "grade": 8,
+      "term": 2,
+      "unit": "第五章 分式与分式方程",
+      "chapter": "3 分式方程"
+    },
+    "cnm_166": {
+      "grade": 8,
+      "term": 2,
+      "unit": "第五章 分式与分式方程",
+      "chapter": "3 分式方程"
+    },
+    "cnm_167": {
+      "grade": 8,
+      "term": 1,
+      "unit": "第二章 实数",
+      "chapter": "3 二次根式"
+    },
+    "cnm_168": {
+      "grade": 8,
+      "term": 1,
+      "unit": "第二章 实数",
+      "chapter": "3 二次根式"
+    },
+    "cnm_169": {
+      "grade": 8,
+      "term": 1,
+      "unit": "第二章 实数",
+      "chapter": "3 二次根式"
+    },
+    "cnm_170": {
+      "grade": 8,
+      "term": 1,
+      "unit": "第二章 实数",
+      "chapter": "3 二次根式"
+    },
+    "cnm_171": {
+      "grade": 8,
+      "term": 1,
+      "unit": "第二章 实数",
+      "chapter": "3 二次根式"
+    },
+    "cnm_172": {
+      "grade": 8,
+      "term": 1,
+      "unit": "第二章 实数",
+      "chapter": "3 二次根式"
+    },
+    "cnm_173": {
+      "grade": 8,
+      "term": 1,
+      "unit": "第二章 实数",
+      "chapter": "3 二次根式"
+    },
+    "cnm_174": {
+      "grade": 8,
+      "term": 1,
+      "unit": "第一章 勾股定理",
+      "chapter": "1 探索勾股定理"
+    },
+    "cnm_175": {
+      "grade": 8,
+      "term": 1,
+      "unit": "第一章 勾股定理",
+      "chapter": "1 探索勾股定理"
+    },
+    "cnm_176": {
+      "grade": 8,
+      "term": 1,
+      "unit": "第一章 勾股定理",
+      "chapter": "3 勾股定理的应用"
+    },
+    "cnm_177": {
+      "grade": 8,
+      "term": 1,
+      "unit": "第一章 勾股定理",
+      "chapter": "2 一定是直角三角形吗"
+    },
+    "cnm_178": {
+      "grade": 8,
+      "term": 1,
+      "unit": "第一章 勾股定理",
+      "chapter": "3 勾股定理的应用"
+    },
+    "cnm_179": {
+      "grade": 8,
+      "term": 1,
+      "unit": "第一章 勾股定理",
+      "chapter": "3 勾股定理的应用"
+    },
+    "cnm_183": {
+      "grade": 8,
+      "term": 2,
+      "unit": "第六章 平行四边形",
+      "chapter": "1 平行四边形的性质"
+    },
+    "cnm_184": {
+      "grade": 8,
+      "term": 2,
+      "unit": "第六章 平行四边形",
+      "chapter": "2 平行四边形的判定"
+    },
+    "cnm_185": {
+      "grade": 8,
+      "term": 2,
+      "unit": "第六章 平行四边形",
+      "chapter": "3 三角形的中位线"
+    },
+    "cnm_186": {
+      "grade": 9,
+      "term": 1,
+      "unit": "第一章 特殊平行四边形",
+      "chapter": "3 矩形的性质与判定"
+    },
+    "cnm_187": {
+      "grade": 9,
+      "term": 1,
+      "unit": "第一章 特殊平行四边形",
+      "chapter": "3 矩形的性质与判定"
+    },
+    "cnm_188": {
+      "grade": 9,
+      "term": 1,
+      "unit": "第一章 特殊平行四边形",
+      "chapter": "3 矩形的性质与判定"
+    },
+    "cnm_189": {
+      "grade": 9,
+      "term": 1,
+      "unit": "第一章 特殊平行四边形",
+      "chapter": "2 菱形的性质与判定"
+    },
+    "cnm_190": {
+      "grade": 9,
+      "term": 1,
+      "unit": "第一章 特殊平行四边形",
+      "chapter": "2 菱形的性质与判定"
+    },
+    "cnm_191": {
+      "grade": 9,
+      "term": 1,
+      "unit": "第一章 特殊平行四边形",
+      "chapter": "4 正方形的性质与判定"
+    },
+    "cnm_193": {
+      "grade": 7,
+      "term": 2,
+      "unit": "第六章 变量之间的关系",
+      "chapter": "1 现实中的变量"
+    },
+    "cnm_194": {
+      "grade": 8,
+      "term": 1,
+      "unit": "第四章 一次函数",
+      "chapter": "1 函数"
+    },
+    "cnm_195": {
+      "grade": 8,
+      "term": 1,
+      "unit": "第四章 一次函数",
+      "chapter": "1 函数"
+    },
+    "cnm_196": {
+      "grade": 8,
+      "term": 1,
+      "unit": "第四章 一次函数",
+      "chapter": "1 函数"
+    },
+    "cnm_197": {
+      "grade": 8,
+      "term": 1,
+      "unit": "第四章 一次函数",
+      "chapter": "1 函数"
+    },
+    "cnm_198": {
+      "grade": 8,
+      "term": 1,
+      "unit": "第四章 一次函数",
+      "chapter": "1 函数"
+    },
+    "cnm_200": {
+      "grade": 8,
+      "term": 1,
+      "unit": "第四章 一次函数",
+      "chapter": "2 认识一次函数"
+    },
+    "cnm_201": {
+      "grade": 8,
+      "term": 1,
+      "unit": "第四章 一次函数",
+      "chapter": "2 认识一次函数"
+    },
+    "cnm_202": {
+      "grade": 8,
+      "term": 1,
+      "unit": "第四章 一次函数",
+      "chapter": "3 一次函数的图象"
+    },
+    "cnm_203": {
+      "grade": 8,
+      "term": 1,
+      "unit": "第四章 一次函数",
+      "chapter": "3 一次函数的图象"
+    },
+    "cnm_204": {
+      "grade": 8,
+      "term": 1,
+      "unit": "第四章 一次函数",
+      "chapter": "3 一次函数的图象"
+    },
+    "cnm_205": {
+      "grade": 8,
+      "term": 1,
+      "unit": "第四章 一次函数",
+      "chapter": "3 一次函数的图象"
+    },
+    "cnm_207": {
+      "grade": 8,
+      "term": 2,
+      "unit": "第二章 不等式与不等式组",
+      "chapter": "3 一元一次不等式与一次函数"
+    },
+    "cnm_208": {
+      "grade": 8,
+      "term": 1,
+      "unit": "第五章 二元一次方程组",
+      "chapter": "4 二元一次方程与一次函数"
+    },
+    "cnm_209": {
+      "grade": 8,
+      "term": 1,
+      "unit": "第四章 一次函数",
+      "chapter": "4 一次函数的应用"
+    },
+    "cnm_211": {
+      "grade": 8,
+      "term": 1,
+      "unit": "第六章 数据的分析",
+      "chapter": "1 平均数与方差"
+    },
+    "cnm_212": {
+      "grade": 8,
+      "term": 1,
+      "unit": "第六章 数据的分析",
+      "chapter": "1 平均数与方差"
+    },
+    "cnm_213": {
+      "grade": 8,
+      "term": 1,
+      "unit": "第六章 数据的分析",
+      "chapter": "2 中位数与箱线图"
+    },
+    "cnm_214": {
+      "grade": 8,
+      "term": 1,
+      "unit": "第六章 数据的分析",
+      "chapter": "2 中位数与箱线图"
+    },
+    "cnm_215": {
+      "grade": 8,
+      "term": 1,
+      "unit": "第六章 数据的分析",
+      "chapter": "1 平均数与方差"
+    },
+    "cnm_216": {
+      "grade": 8,
+      "term": 1,
+      "unit": "第六章 数据的分析",
+      "chapter": "2 中位数与箱线图"
+    },
+    "cnm_217": {
+      "grade": 8,
+      "term": 1,
+      "unit": "第六章 数据的分析",
+      "chapter": "1 平均数与方差"
+    },
+    "cnm_219": {
+      "grade": 9,
+      "term": 1,
+      "unit": "第二章 一元二次方程",
+      "chapter": "1 认识一元二次方程"
+    },
+    "cnm_220": {
+      "grade": 9,
+      "term": 1,
+      "unit": "第二章 一元二次方程",
+      "chapter": "2 一元二次方程的解法"
+    },
+    "cnm_221": {
+      "grade": 9,
+      "term": 1,
+      "unit": "第二章 一元二次方程",
+      "chapter": "2 一元二次方程的解法"
+    },
+    "cnm_222": {
+      "grade": 9,
+      "term": 1,
+      "unit": "第二章 一元二次方程",
+      "chapter": "2 一元二次方程的解法"
+    },
+    "cnm_223": {
+      "grade": 9,
+      "term": 1,
+      "unit": "第二章 一元二次方程",
+      "chapter": "2 一元二次方程的解法"
+    },
+    "cnm_224": {
+      "grade": 9,
+      "term": 1,
+      "unit": "第二章 一元二次方程",
+      "chapter": "2 一元二次方程的解法"
+    },
+    "cnm_225": {
+      "grade": 9,
+      "term": 1,
+      "unit": "第二章 一元二次方程",
+      "chapter": "2 一元二次方程的解法"
+    },
+    "cnm_226": {
+      "grade": 9,
+      "term": 1,
+      "unit": "第二章 一元二次方程",
+      "chapter": "3 一元二次方程的根与系数的关系"
+    },
+    "cnm_227": {
+      "grade": 9,
+      "term": 1,
+      "unit": "第二章 一元二次方程",
+      "chapter": "4 一元二次方程的应用"
+    },
+    "cnm_228": {
+      "grade": 9,
+      "term": 1,
+      "unit": "第二章 一元二次方程",
+      "chapter": "4 一元二次方程的应用"
+    },
+    "cnm_229": {
+      "grade": 9,
+      "term": 1,
+      "unit": "第五章 二次函数",
+      "chapter": "1 认识二次函数"
+    },
+    "cnm_230": {
+      "grade": 9,
+      "term": 1,
+      "unit": "第五章 二次函数",
+      "chapter": "2 二次函数的图象"
+    },
+    "cnm_231": {
+      "grade": 9,
+      "term": 1,
+      "unit": "第五章 二次函数",
+      "chapter": "2 二次函数的图象"
+    },
+    "cnm_232": {
+      "grade": 9,
+      "term": 1,
+      "unit": "第五章 二次函数",
+      "chapter": "2 二次函数的图象"
+    },
+    "cnm_233": {
+      "grade": 9,
+      "term": 1,
+      "unit": "第五章 二次函数",
+      "chapter": "2 二次函数的图象"
+    },
+    "cnm_234": {
+      "grade": 9,
+      "term": 1,
+      "unit": "第五章 二次函数",
+      "chapter": "4 二次函数与一元二次方程"
+    },
+    "cnm_235": {
+      "grade": 9,
+      "term": 1,
+      "unit": "第五章 二次函数",
+      "chapter": "3 二次函数的应用"
+    },
+    "cnm_236": {
+      "grade": 9,
+      "term": 1,
+      "unit": "第五章 二次函数",
+      "chapter": "3 二次函数的应用"
+    },
+    "cnm_244": {
+      "grade": 8,
+      "term": 2,
+      "unit": "第三章 图形的平移与旋转",
+      "chapter": "2 图形的旋转"
+    },
+    "cnm_245": {
+      "grade": 8,
+      "term": 2,
+      "unit": "第三章 图形的平移与旋转",
+      "chapter": "2 图形的旋转"
+    },
+    "cnm_246": {
+      "grade": 8,
+      "term": 2,
+      "unit": "第三章 图形的平移与旋转",
+      "chapter": "2 图形的旋转"
+    },
+    "cnm_247": {
+      "grade": 8,
+      "term": 2,
+      "unit": "第三章 图形的平移与旋转",
+      "chapter": "2 图形的旋转"
+    },
+    "cnm_250": {
+      "grade": 9,
+      "term": 2,
+      "unit": "第三章 圆",
+      "chapter": "1 圆",
+      "note": "provisional：旧版依据，待新版上架后复核。"
+    },
+    "cnm_251": {
+      "grade": 9,
+      "term": 2,
+      "unit": "第三章 圆",
+      "chapter": "3 垂径定理",
+      "note": "provisional：旧版依据，待新版上架后复核。"
+    },
+    "cnm_252": {
+      "grade": 9,
+      "term": 2,
+      "unit": "第三章 圆",
+      "chapter": "2 圆的对称性",
+      "note": "provisional：旧版依据，待新版上架后复核。"
+    },
+    "cnm_253": {
+      "grade": 9,
+      "term": 2,
+      "unit": "第三章 圆",
+      "chapter": "4 圆周角和圆心角的关系",
+      "note": "provisional：旧版依据，待新版上架后复核。"
+    },
+    "cnm_254": {
+      "grade": 9,
+      "term": 2,
+      "unit": "第三章 圆",
+      "chapter": "4 圆周角和圆心角的关系",
+      "note": "provisional：旧版依据，待新版上架后复核。"
+    },
+    "cnm_256": {
+      "grade": 9,
+      "term": 2,
+      "unit": "第三章 圆",
+      "chapter": "9 弧长及扇形的面积",
+      "note": "provisional：旧版依据，待新版上架后复核。"
+    },
+    "cnm_257": {
+      "grade": 9,
+      "term": 2,
+      "unit": "第三章 圆",
+      "chapter": "9 弧长及扇形的面积",
+      "note": "provisional：旧版依据，待新版上架后复核。"
+    },
+    "cnm_259": {
+      "grade": 9,
+      "term": 2,
+      "unit": "第三章 圆",
+      "chapter": "1 圆",
+      "note": "provisional：旧版依据，待新版上架后复核。"
+    },
+    "cnm_260": {
+      "grade": 9,
+      "term": 2,
+      "unit": "第三章 圆",
+      "chapter": "6 直线和圆的位置关系",
+      "note": "provisional：旧版依据，待新版上架后复核。"
+    },
+    "cnm_261": {
+      "grade": 9,
+      "term": 2,
+      "unit": "第三章 圆",
+      "chapter": "6 直线和圆的位置关系",
+      "note": "provisional：旧版依据，待新版上架后复核。"
+    },
+    "cnm_262": {
+      "grade": 9,
+      "term": 2,
+      "unit": "第三章 圆",
+      "chapter": "6 直线和圆的位置关系",
+      "note": "provisional：旧版依据，待新版上架后复核。"
+    },
+    "cnm_263": {
+      "grade": 9,
+      "term": 2,
+      "unit": "第三章 圆",
+      "chapter": "7 切线长定理",
+      "note": "provisional：旧版依据，待新版上架后复核。"
+    },
+    "cnm_265": {
+      "grade": 9,
+      "term": 2,
+      "unit": "第三章 圆",
+      "chapter": "5 确定圆的条件",
+      "note": "provisional：旧版依据，待新版上架后复核。"
+    },
+    "cnm_266": {
+      "grade": 9,
+      "term": 2,
+      "unit": "第三章 圆",
+      "chapter": "8 圆内接正多边形",
+      "note": "provisional：旧版依据，待新版上架后复核。"
+    },
+    "cnm_268": {
+      "grade": 9,
+      "term": 1,
+      "unit": "第三章 图形的相似",
+      "chapter": "1 相似多边形"
+    },
+    "cnm_269": {
+      "grade": 9,
+      "term": 1,
+      "unit": "第三章 图形的相似",
+      "chapter": "3 相似三角形判定定理的证明"
+    },
+    "cnm_270": {
+      "grade": 9,
+      "term": 1,
+      "unit": "第三章 图形的相似",
+      "chapter": "1 相似多边形"
+    },
+    "cnm_271": {
+      "grade": 9,
+      "term": 1,
+      "unit": "第三章 图形的相似",
+      "chapter": "2 探索三角形相似的条件"
+    },
+    "cnm_272": {
+      "grade": 9,
+      "term": 1,
+      "unit": "第三章 图形的相似",
+      "chapter": "4 相似三角形的性质"
+    },
+    "cnm_275": {
+      "grade": 9,
+      "term": 1,
+      "unit": "第三章 图形的相似",
+      "chapter": "5 图形的位似"
+    },
+    "cnm_276": {
+      "grade": 9,
+      "term": 2,
+      "unit": "第一章 直角三角形的边角关系",
+      "chapter": "1 锐角三角函数",
+      "note": "provisional：旧版依据，待新版上架后复核。"
+    },
+    "cnm_277": {
+      "grade": 9,
+      "term": 2,
+      "unit": "第一章 直角三角形的边角关系",
+      "chapter": "2 30°、45°、60°角的三角函数值",
+      "note": "provisional：旧版依据，待新版上架后复核。"
+    },
+    "cnm_278": {
+      "grade": 9,
+      "term": 2,
+      "unit": "第一章 直角三角形的边角关系",
+      "chapter": "4 解直角三角形",
+      "note": "provisional：旧版依据，待新版上架后复核。"
+    },
+    "cnm_279": {
+      "grade": 9,
+      "term": 2,
+      "unit": "第一章 直角三角形的边角关系",
+      "chapter": "5 三角函数的应用",
+      "note": "provisional：旧版依据，待新版上架后复核。"
+    },
+    "cnm_280": {
+      "grade": 9,
+      "term": 2,
+      "unit": "第一章 直角三角形的边角关系",
+      "chapter": "5 三角函数的应用",
+      "note": "provisional：旧版依据，待新版上架后复核。"
+    },
+    "cnm_281": {
+      "grade": 9,
+      "term": 1,
+      "unit": "第四章 投影与视图",
+      "chapter": "1 投影"
+    },
+    "cnm_282": {
+      "grade": 9,
+      "term": 1,
+      "unit": "第四章 投影与视图",
+      "chapter": "2 视图"
+    },
+    "cnm_283": {
+      "grade": 9,
+      "term": 1,
+      "unit": "第四章 投影与视图",
+      "chapter": "2 视图"
+    },
+    "cnm_284": {
+      "grade": 7,
+      "term": 2,
+      "unit": "第三章 概率初步",
+      "chapter": "1 感受可能性"
+    },
+    "cnm_285": {
+      "grade": 7,
+      "term": 2,
+      "unit": "第三章 概率初步",
+      "chapter": "3 等可能事件的概率"
+    },
+    "cnm_286": {
+      "grade": 7,
+      "term": 2,
+      "unit": "第三章 概率初步",
+      "chapter": "3 等可能事件的概率"
+    },
+    "cnm_287": {
+      "grade": 9,
+      "term": 1,
+      "unit": "第六章 概率的进一步认识",
+      "chapter": "1 用树状图或表格求概率"
+    },
+    "cnm_288": {
+      "grade": 9,
+      "term": 1,
+      "unit": "第六章 概率的进一步认识",
+      "chapter": "2 用频率估计概率"
+    },
+    "cnm_289": {
+      "grade": 9,
+      "term": 1,
+      "unit": "第六章 概率的进一步认识",
+      "chapter": "1 用树状图或表格求概率"
+    },
+    "cnm_292": {
+      "grade": 7,
+      "term": 1,
+      "unit": "第六章 数据的收集与整理",
+      "chapter": "2 数据的收集"
+    },
+    "cnm_293": {
+      "grade": 7,
+      "term": 1,
+      "unit": "第六章 数据的收集与整理",
+      "chapter": "3 数据的表示"
+    },
+    "cnm_294": {
+      "grade": 7,
+      "term": 1,
+      "unit": "第六章 数据的收集与整理",
+      "chapter": "3 数据的表示"
+    },
+    "cnm_295": {
+      "grade": 7,
+      "term": 1,
+      "unit": "第六章 数据的收集与整理",
+      "chapter": "3 数据的表示"
+    },
+    "cnm_296": {
+      "grade": 7,
+      "term": 1,
+      "unit": "第六章 数据的收集与整理",
+      "chapter": "3 数据的表示"
+    },
+    "cnm_298": {
+      "grade": 7,
+      "term": 1,
+      "unit": "第六章 数据的收集与整理",
+      "chapter": "2 数据的收集"
+    },
+    "cnm_299": {
+      "grade": 7,
+      "term": 1,
+      "unit": "第六章 数据的收集与整理",
+      "chapter": "2 数据的收集"
+    },
+    "cnm_302": {
+      "grade": 8,
+      "term": 1,
+      "unit": "第六章 数据的分析",
+      "chapter": "1 平均数与方差"
+    },
+    "cnm_303": {
+      "grade": 8,
+      "term": 1,
+      "unit": "第六章 数据的分析",
+      "chapter": "2 中位数与箱线图"
+    },
+    "cnm_304": {
+      "grade": 8,
+      "term": 1,
+      "unit": "第六章 数据的分析",
+      "chapter": "1 平均数与方差"
+    },
+    "cnm_305": {
+      "grade": 8,
+      "term": 1,
+      "unit": "第六章 数据的分析",
+      "chapter": "2 中位数与箱线图"
+    },
+    "cnm_306": {
+      "grade": 8,
+      "term": 1,
+      "unit": "第六章 数据的分析",
+      "chapter": "1 平均数与方差"
+    },
+    "cnm_307": {
+      "grade": 7,
+      "term": 2,
+      "unit": "第三章 概率初步",
+      "chapter": "1 感受可能性"
+    },
+    "cnm_308": {
+      "grade": 7,
+      "term": 2,
+      "unit": "第三章 概率初步",
+      "chapter": "3 等可能事件的概率"
+    },
+    "cnm_309": {
+      "grade": 7,
+      "term": 2,
+      "unit": "第三章 概率初步",
+      "chapter": "3 等可能事件的概率"
+    },
+    "cnm_310": {
+      "grade": 9,
+      "term": 1,
+      "unit": "第六章 概率的进一步认识",
+      "chapter": "1 用树状图或表格求概率"
+    },
+    "cnm_311": {
+      "grade": 9,
+      "term": 1,
+      "unit": "第六章 概率的进一步认识",
+      "chapter": "1 用树状图或表格求概率"
+    },
+    "cnm_312": {
+      "grade": 9,
+      "term": 1,
+      "unit": "第六章 概率的进一步认识",
+      "chapter": "2 用频率估计概率"
+    },
+    "cnm_313": {
+      "grade": 9,
+      "term": 1,
+      "unit": "第六章 概率的进一步认识",
+      "chapter": "1 用树状图或表格求概率"
+    }
+  }
+}
