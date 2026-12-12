@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>错题本 · 中小学知识图谱</title>
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="stylesheet" href="/assets/css/theme.css" />
+</head>
+<body>
+  <main class="page" id="app"></main>
+  <script src="/assets/js/subjects.js"></script>
+  <script src="/assets/js/storage.js"></script>
+  <script src="/assets/js/nav.js"></script>
+  <script>
+    (function () {
+      KGNav.mountNav('wrongbook');
+      const app = document.getElementById('app');
+      const children = KGStorage.getChildren();
+      const cur = KGStorage.getCurrentChildId();
+      const curChild = children.find((c) => c.id === cur);
+
+      function render() {
+        let items = KGStorage.getWrongbook();
+        if (cur) items = items.filter((x) => !x.childId || x.childId === cur);
+        app.innerHTML = `
+          <h1>错题本</h1>
+          <p class="muted">当前孩子：${curChild ? curChild.name : '未选择（显示全部）'} · <a href="/children/">管理档案</a></p>
+          <div class="cta-row">
+            <button class="btn secondary" id="clear" type="button">清空${curChild ? '当前孩子' : ''}错题</button>
+          </div>
+          <div id="list"></div>
+        `;
+        document.getElementById('clear').onclick = () => {
+          if (!confirm('确认清空？')) return;
+          KGStorage.clearWrongbook(cur || null);
+          render();
+        };
+        const box = document.getElementById('list');
+        if (!items.length) {
+          box.innerHTML = '<div class="card muted">暂无错题。完成诊断后会自动收录答错的题目。</div>';
+          return;
+        }
+        for (const it of items) {
+          const card = document.createElement('div');
+          card.className = 'card';
+          card.style.marginBottom = '10px';
+          const subj = KGSubjects.SUBJECTS[it.subjectId] || {};
+          card.innerHTML = `
+            <div class="detail-meta" style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px">
+              <span class="pill">${subj.label || it.subjectId || ''}</span>
+              <span class="pill">${it.topicId || ''}</span>
+              <span class="muted">${new Date(it.at).toLocaleString()}</span>
+            </div>
+            <div style="font-weight:600;margin-bottom:8px">${it.prompt || ''}</div>
+            <p>你的答案：<strong>${it.userAnswer || ''}</strong></p>
+            <p>参考答案：<strong>${it.answer || ''}</strong></p>
+            ${it.explanation ? `<p class="muted">${it.explanation}</p>` : ''}
+            <p><a href="${KGSubjects.withSubject('/explore/#' + (it.topicId||''), it.subjectId || 'math')}">查看知识点</a>
+            · <a href="${KGSubjects.withSubject('/diagnose/?target=' + encodeURIComponent(it.topicId||''), it.subjectId || 'math')}">再诊断</a></p>
+          `;
+          box.appendChild(card);
+        }
+      }
+      render();
+    })();
+  </script>
+</body>
+</html>
