@@ -576,6 +576,11 @@ python3 scripts/validate.py
 
 线上站点 [math.pansgo.com](https://math.pansgo.com/) 由私有仓的网站源码构建，页面源码不在本仓。站点的功能与 URL 约定、后续建议与部署说明已移入 [docs/site-features.md](docs/site-features.md)。
 
+## 作者的其他项目
+
+- [RankedAITool](https://rankedaitool.com) — AI 工具目录：每个工具都实测免费层是否真能用，入门价逐项核对官方定价页并标注确认日期。
+- [AnswerIndex](https://answerindex.org) — AI 爬虫普查：统计全球流量靠前网站对 GPTBot、CCBot 等 AI 爬虫的放行与拦截情况。
+
 ## 许可证 / License
 
 本仓库发布的内容（知识图谱数据、题库、数据脚本及文档）采用 [知识共享 署名-非商业性使用 4.0 国际许可协议（CC BY-NC 4.0）](https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hans) 授权，完整条款见 [LICENSE](LICENSE)。
