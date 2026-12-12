@@ -58,3 +58,6 @@ jobs:
 
       - name: verify 表达式精确求值
         run: python3 tests/test_verify_exact.py
+
+      - name: 对数底数写法
+        run: python3 tests/test_log_base_notation.py
