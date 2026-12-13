@@ -1,0 +1,316 @@
+{
+  "version": "beishida",
+  "subject": "english",
+  "stage": "senior",
+  "label": "北师大版（北京师范大学出版社）英语 · 高中",
+  "status": "draft",
+  "source": "对照依据：国家中小学智慧教育平台电子教材（tch_material 目录），2026-12-13 抄录。筛选为版本标签北师大版、学段高中、学科英语。平台北师大版高中英语只有一套，是 2019 年审定的普通高中教科书（北京师范大学出版社），书名为「普通高中教科书·英语必修 第X册」和「普通高中教科书·英语选择性必修 第X册」，共七册：必修三册、选择性必修四册，没有旧版册次，没有重复上架，因此没有取舍，也没有 provisional 条目。contentId：必修第一册 e37af837-2671-4018-af45-c82356546822，必修第二册 f8c5c17e-8444-4b76-ba3a-5d6a9fce30e1，必修第三册 1e2e7507-0db6-4505-af12-87baac887bc1，选择性必修第一册 f875a73c-bc44-4759-914c-6ee190f37360，选择性必修第二册 1cf7d948-dffd-4707-bef6-d044c63797ee，选择性必修第三册 e6a806b5-71b8-41f3-9ea6-ac31d07b23bd，选择性必修第四册 c8ffa10a-2847-477b-9cbb-31b1cac42a20。详情 JSON 的 chapter_tree 为空，单元名、栏目名抄自各册电子教材预览图里的 Contents 页，预览页只公开到 Contents，正文页未公开，所有落点都只按 Contents 标题对应，没有从记忆补写正文内容。",
+  "contributor": "自研（官方目录2026-12-13）",
+  "note": "平台没有给高中册标上册、下册，本文件的 grade、term 沿用沪教版高中映射的记法：必修第一册 10/1，必修第二册 10/2，必修第三册 11/1，选择性必修第一册 11/1，选择性必修第二册 11/2，选择性必修第三册 11/2，选择性必修第四册 12/1，是推断，不是书上印的学期。必修第三册与选择性必修第一册、选择性必修第二册与选择性必修第三册的 grade、term 相同，所以每条 entries 另带 volume（册名原文），网站按 volume 分册显示。unit 用 Unit 标题，chapter 用目录里的栏目名加标题（英文照书）。note 带「单元级落点」的是按单元主题或栏目标题对应的，不是语法或词表的逐点对照；没有「单元级落点」的是语法栏标题点明了该语法项。同一点在多册出现时落在最早的一册，其余册写进 note。选择性必修第二册和第四册没有落点。语音、读写、词汇和日常表达点只在单元主题或栏目标题确实相同时才落，其余不硬塞。",
+  "entries": {
+    "cne_h092": {
+      "grade": 10,
+      "term": 1,
+      "volume": "必修第一册",
+      "unit": "Unit 1 Life Choices",
+      "chapter": "Focus on Language: Infinitives",
+      "note": "语法栏标题 Infinitives 是总称，按不定式作定语、宾语对应；具体讲到哪些成分正文未公开，只按 Contents 标题对应。"
+    },
+    "cne_h093": {
+      "grade": 10,
+      "term": 1,
+      "volume": "必修第一册",
+      "unit": "Unit 1 Life Choices",
+      "chapter": "Focus on Language: Infinitives",
+      "note": "语法栏标题 Infinitives 是总称，按不定式作目的状语对应；具体讲到哪些成分正文未公开，只按 Contents 标题对应。"
+    },
+    "cne_h106": {
+      "grade": 10,
+      "term": 1,
+      "volume": "必修第一册",
+      "unit": "Unit 1 Life Choices",
+      "chapter": "Focus on Language: Infinitives",
+      "note": "语法栏标题 Infinitives 是总称，按不定式作主语、表语对应；具体讲到哪些成分正文未公开，只按 Contents 标题对应。"
+    },
+    "cne_h032": {
+      "grade": 10,
+      "term": 1,
+      "volume": "必修第一册",
+      "unit": "Unit 2 Sports and Fitness",
+      "chapter": "Focus on Language: Relative Clauses (1)",
+      "note": "语法栏标题 Relative Clauses (1)，按关系代词引导的定语从句对应。必修第二册 Relative Clauses (2)(3)、选择性必修第一册 Relative Clauses (4) 另有定语从句栏，其内容正文未公开，只按 Contents 标题对应。没有逐项对应。"
+    },
+    "cne_h023": {
+      "grade": 10,
+      "term": 1,
+      "volume": "必修第一册",
+      "unit": "Unit 2 Sports and Fitness",
+      "chapter": "Lesson 3 Reading: Running and Fitness（pp.36–39）",
+      "note": "单元级落点：单元主题 Sports and Fitness，Lesson 3 阅读标题 Running and Fitness、Reading Club 的 Martial Arts 同属运动项目。运动项目词表正文未公开，只按 Contents 标题对应。"
+    },
+    "cne_h024": {
+      "grade": 10,
+      "term": 1,
+      "volume": "必修第一册",
+      "unit": "Unit 2 Sports and Fitness",
+      "chapter": "Reading Club 2: Getting Fit（pp.44–45）",
+      "note": "单元级落点：单元主题 Sports and Fitness，Reading Club 标题 Getting Fit、Viewing Workshop 标题 Physical Fitness and Health（p.42）同属健身与健康。词表正文未公开，只按 Contents 标题对应。"
+    },
+    "cne_h082": {
+      "grade": 10,
+      "term": 1,
+      "volume": "必修第一册",
+      "unit": "Unit 3 Celebrations",
+      "chapter": "Listening: Special Occasions（pp.56–57）",
+      "note": "单元级落点：单元主题 Celebrations，Listening 标题 Special Occasions；节日词表正文未公开，只按 Contents 标题对应。"
+    },
+    "cne_h083": {
+      "grade": 10,
+      "term": 1,
+      "volume": "必修第一册",
+      "unit": "Unit 3 Celebrations",
+      "chapter": "Reading: Spring Festival（pp.52–55）",
+      "note": "单元级落点：单元主题 Celebrations，Lesson 3 阅读 Memories of Christmas（pp.58–61）、Reading Club Festival Menu、The Un-birthday Gift 同属庆祝；庆祝方式的具体词汇正文未公开，只按 Contents 标题对应。"
+    },
+    "cne_h088": {
+      "grade": 10,
+      "term": 1,
+      "volume": "必修第一册",
+      "unit": "Unit 3 Celebrations",
+      "chapter": "Reading: Spring Festival（pp.52–55）",
+      "note": "单元级落点：阅读标题 Spring Festival，对应读节日短文；文章内容正文未公开，只按 Contents 标题对应。"
+    },
+    "cne_h059": {
+      "grade": 10,
+      "term": 2,
+      "volume": "必修第二册",
+      "unit": "Unit 4 Information Technology",
+      "chapter": "Lesson 3 Reading: Internet and Friendships（pp.14–17）",
+      "note": "单元级落点：单元主题 Information Technology，Lesson 3 阅读标题含 Internet；互联网词表正文未公开，只按 Contents 标题对应。在线行为一点（cne_h060）标题未点明，不落点。"
+    },
+    "cne_h031": {
+      "grade": 10,
+      "term": 2,
+      "volume": "必修第二册",
+      "unit": "Unit 5 Humans and Nature",
+      "chapter": "Listening: Professional Rescue Team（pp.34–35）",
+      "note": "单元级落点：Listening 标题 Professional Rescue Team 是救援主题；救援词表正文未公开，只按 Contents 标题对应。自然灾害一点（cne_h030）标题未点明，不落点。"
+    },
+    "cne_h118": {
+      "grade": 10,
+      "term": 2,
+      "volume": "必修第二册",
+      "unit": "Unit 6 The Admirable",
+      "chapter": "Listening: History Makers（pp.56–57）",
+      "note": "单元级落点：单元主题 The Admirable，Listening 标题 History Makers，Lesson 3 阅读 The Superhero Behind Superman（pp.58–61）也写人物；Reading Club 的 Anne Frank and Her Diary 同。词表正文未公开，只按 Contents 标题对应。"
+    },
+    "cne_h119": {
+      "grade": 10,
+      "term": 2,
+      "volume": "必修第二册",
+      "unit": "Unit 6 The Admirable",
+      "chapter": "Reading: A Medical Pioneer（pp.52–55）",
+      "note": "单元级落点：阅读标题 A Medical Pioneer，对应科学家与贡献；科学家词表正文未公开，只按 Contents 标题对应。"
+    },
+    "cne_h123": {
+      "grade": 10,
+      "term": 2,
+      "volume": "必修第二册",
+      "unit": "Unit 6 The Admirable",
+      "chapter": "Reading: A Medical Pioneer（pp.52–55）",
+      "note": "单元级落点：阅读标题 A Medical Pioneer，对应读人物短文；文章内容正文未公开，只按 Contents 标题对应。"
+    },
+    "cne_h120": {
+      "grade": 11,
+      "term": 1,
+      "volume": "必修第三册",
+      "unit": "Unit 7 Art",
+      "chapter": "Focus on Language: Noun Clauses",
+      "note": "语法栏标题 Noun Clauses 是名词性从句总称，按 that 引导的主语从句对应；是否在这一栏里分项讲正文未公开，只按 Contents 标题对应。"
+    },
+    "cne_h121": {
+      "grade": 11,
+      "term": 1,
+      "volume": "必修第三册",
+      "unit": "Unit 7 Art",
+      "chapter": "Focus on Language: Noun Clauses",
+      "note": "语法栏标题 Noun Clauses 是总称，按 whether 引导的主语从句对应；是否分项正文未公开，只按 Contents 标题对应。"
+    },
+    "cne_h127": {
+      "grade": 11,
+      "term": 1,
+      "volume": "必修第三册",
+      "unit": "Unit 7 Art",
+      "chapter": "Focus on Language: Noun Clauses",
+      "note": "语法栏标题 Noun Clauses 是总称，按表语从句对应；是否分项正文未公开，只按 Contents 标题对应。"
+    },
+    "cne_h128": {
+      "grade": 11,
+      "term": 1,
+      "volume": "必修第三册",
+      "unit": "Unit 7 Art",
+      "chapter": "Focus on Language: Noun Clauses",
+      "note": "语法栏标题 Noun Clauses 是总称，按同位语从句对应；是否分项正文未公开，只按 Contents 标题对应。"
+    },
+    "cne_h248": {
+      "grade": 11,
+      "term": 1,
+      "volume": "必修第三册",
+      "unit": "Unit 7 Art",
+      "chapter": "Focus on Language: Noun Clauses",
+      "note": "语法栏标题 Noun Clauses 是总称，按 what 引导的名词性从句对应；是否分项正文未公开，只按 Contents 标题对应。"
+    },
+    "cne_h189": {
+      "grade": 11,
+      "term": 1,
+      "volume": "必修第三册",
+      "unit": "Unit 7 Art",
+      "chapter": "Reading: Masterpieces（pp.8–11）",
+      "note": "单元级落点：单元主题 Art，阅读标题 Masterpieces、Viewing Workshop 标题 Two Famous Paintings（p.20）；艺术词表正文未公开，只按 Contents 标题对应。"
+    },
+    "cne_h194": {
+      "grade": 11,
+      "term": 1,
+      "volume": "必修第三册",
+      "unit": "Unit 7 Art",
+      "chapter": "Reading: Masterpieces（pp.8–11）",
+      "note": "单元级落点：阅读标题 Masterpieces 在 Art 单元内，对应读艺术短文；文章内容正文未公开，只按 Contents 标题对应。"
+    },
+    "cne_h073": {
+      "grade": 11,
+      "term": 1,
+      "volume": "必修第三册",
+      "unit": "Unit 7 Art",
+      "chapter": "Lesson 3 Reading: A Musical Genius（pp.14–17）",
+      "note": "单元级落点：Lesson 3 阅读标题 A Musical Genius，Listening 标题 Beijing Opera 也在本单元；音乐词表正文未公开，只按 Contents 标题对应。"
+    },
+    "cne_h055": {
+      "grade": 11,
+      "term": 1,
+      "volume": "必修第三册",
+      "unit": "Unit 8 Green Living",
+      "chapter": "Focus on Language: Verb-ing and -ed Forms",
+      "note": "语法栏标题 Verb-ing and -ed Forms，对应过去分词和动词 -ing；选择性必修第一册 Verb-ing Form、选择性必修第三册 Verb-ed Form 另有分项栏，内容正文未公开，只按 Contents 标题对应。"
+    },
+    "cne_h068": {
+      "grade": 11,
+      "term": 1,
+      "volume": "必修第三册",
+      "unit": "Unit 8 Green Living",
+      "chapter": "Focus on Language: Verb-ing and -ed Forms",
+      "note": "语法栏标题含 -ed Forms，按过去分词作定语和表语对应；选择性必修第三册 Verb-ed Form 另有一栏，内容正文未公开，只按 Contents 标题对应。"
+    },
+    "cne_h069": {
+      "grade": 11,
+      "term": 1,
+      "volume": "必修第三册",
+      "unit": "Unit 8 Green Living",
+      "chapter": "Focus on Language: Verb-ing and -ed Forms",
+      "note": "语法栏标题含 -ed Forms，按过去分词作宾补对应；选择性必修第二册 Have / Get Something Done 与选择性必修第三册 Verb-ed Form 另有相关栏，内容正文未公开，只按 Contents 标题对应。"
+    },
+    "cne_h075": {
+      "grade": 11,
+      "term": 1,
+      "volume": "必修第三册",
+      "unit": "Unit 8 Green Living",
+      "chapter": "Focus on Language: Verb-ing and -ed Forms",
+      "note": "语法栏标题含 Verb-ing，按动词 -ing 作定语和表语对应；选择性必修第一册 Verb-ing Form 另有一栏，内容正文未公开，只按 Contents 标题对应。"
+    },
+    "cne_h076": {
+      "grade": 11,
+      "term": 1,
+      "volume": "必修第三册",
+      "unit": "Unit 8 Green Living",
+      "chapter": "Focus on Language: Verb-ing and -ed Forms",
+      "note": "语法栏标题含 Verb-ing，按动词 -ing 作状语和宾补对应；选择性必修第一册 Verb-ing Form 另有一栏，内容正文未公开，只按 Contents 标题对应。"
+    },
+    "cne_h203": {
+      "grade": 11,
+      "term": 1,
+      "volume": "必修第三册",
+      "unit": "Unit 8 Green Living",
+      "chapter": "Reading: Roots and Shoots（pp.30–33）",
+      "note": "单元级落点：单元主题 Green Living，Listening 标题 Greening the Desert、Lesson 3 阅读 \"White Bikes\" on the Road、Reading Club 的 Recycling 同属环境保护；选择性必修第一册 Unit 3 Conservation 主题相近，按最早册落此处。词表正文未公开，只按 Contents 标题对应。"
+    },
+    "cne_h047": {
+      "grade": 11,
+      "term": 1,
+      "volume": "选择性必修第一册",
+      "unit": "Unit 3 Conservation",
+      "chapter": "Focus on Language: Relative Clauses (4)—Defining and Non-defining Clauses",
+      "note": "语法栏标题点明 Non-defining Clauses，对应非限制性定语从句；正文未公开，只按 Contents 标题对应。"
+    },
+    "cne_h052": {
+      "grade": 11,
+      "term": 1,
+      "volume": "选择性必修第一册",
+      "unit": "Unit 3 Conservation",
+      "chapter": "Reading: The Sixth Extinction（pp.52–55）",
+      "note": "单元级落点：单元主题 Conservation，阅读标题 The Sixth Extinction、Viewing Workshop 标题 Crazy Bridges for Animals（p.64）同属野生动物；词表正文未公开，只按 Contents 标题对应。"
+    },
+    "cne_h045": {
+      "grade": 11,
+      "term": 1,
+      "volume": "选择性必修第一册",
+      "unit": "Unit 3 Conservation",
+      "chapter": "Reading Club 1: World Heritage Sites in China（p.65）",
+      "note": "单元级落点：Reading Club 标题 World Heritage Sites in China，对应文化遗产；世界遗产含自然遗产，只按标题落点，内容正文未公开，只按 Contents 标题对应。"
+    },
+    "cne_h050": {
+      "grade": 11,
+      "term": 1,
+      "volume": "选择性必修第一册",
+      "unit": "Unit 3 Conservation",
+      "chapter": "Reading Club 1: World Heritage Sites in China（p.65）",
+      "note": "单元级落点：Reading Club 标题 World Heritage Sites in China，对应读遗产说明；文章内容正文未公开，只按 Contents 标题对应。"
+    },
+    "cne_h252": {
+      "grade": 11,
+      "term": 2,
+      "volume": "选择性必修第三册",
+      "unit": "Unit 7 Careers",
+      "chapter": "Listening: Career Skills（pp.12–13）",
+      "note": "单元级落点：单元主题 Careers，Listening 标题 Career Skills；职业词表正文未公开，只按 Contents 标题对应。"
+    },
+    "cne_h253": {
+      "grade": 11,
+      "term": 2,
+      "volume": "选择性必修第三册",
+      "unit": "Unit 7 Careers",
+      "chapter": "Writing Workshop: A Letter of Application（pp.18–19）",
+      "note": "单元级落点：Writing Workshop 标题 A Letter of Application，对应申请材料；写作内容正文未公开，只按 Contents 标题对应。"
+    },
+    "cne_h259": {
+      "grade": 11,
+      "term": 2,
+      "volume": "选择性必修第三册",
+      "unit": "Unit 7 Careers",
+      "chapter": "Writing Workshop: A Letter of Application（pp.18–19）",
+      "note": "单元级落点：Contents 写的是 letter of application，知识点是申请邮件，文体同为申请信，按标题对应；写作内容正文未公开，只按 Contents 标题对应。"
+    },
+    "cne_h217": {
+      "grade": 11,
+      "term": 2,
+      "volume": "选择性必修第三册",
+      "unit": "Unit 8 Literature",
+      "chapter": "Listening: Poetry（pp.34–35）",
+      "note": "单元级落点：Listening 标题 Poetry；诗歌词表正文未公开，只按 Contents 标题对应。"
+    },
+    "cne_h218": {
+      "grade": 11,
+      "term": 2,
+      "volume": "选择性必修第三册",
+      "unit": "Unit 8 Literature",
+      "chapter": "Skill Builder: Understanding Poetry（pp.34–35）",
+      "note": "单元级落点：Skill Builder 标题 Understanding Poetry，对应诗歌赏析；内容正文未公开，只按 Contents 标题对应。"
+    },
+    "cne_h222": {
+      "grade": 11,
+      "term": 2,
+      "volume": "选择性必修第三册",
+      "unit": "Unit 8 Literature",
+      "chapter": "Reading Club 1: Romanticism in Poetry（p.43）",
+      "note": "单元级落点：Reading Club 标题 Romanticism in Poetry，对应读诗歌短文；文章内容正文未公开，只按 Contents 标题对应。"
+    }
+  }
+}
