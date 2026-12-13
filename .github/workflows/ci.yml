@@ -58,3 +58,6 @@ jobs:
 
       - name: verify 表达式精确求值
         run: python3 tests/test_verify_exact.py
+
+      - name: unordered 与题面顺序要求一致
+        run: python3 tests/test_unordered_prompt.py
