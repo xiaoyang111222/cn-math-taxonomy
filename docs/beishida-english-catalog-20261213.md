@@ -93,113 +93,113 @@ grade、term 按这五册的实际年级和上下册记录，不按人教版知�
 ### 七年级上册（17 点）
 
 - Starter
+  - cne_j015 be 动词一般疑问句：S2 Grammar Zone: 疑问句
   - cne_j004 be 动词 am、is、are：S3 Grammar Zone: 肯定句、否定句
   - cne_j005 问候与自我介绍（单元级）：S3 Saying Hello
-  - cne_j007 家庭成员（单元级）：S6 My Family Members
-  - cne_j009 名词复数：S10 Grammar Zone: 名词复数
   - cne_j014 形容词性物主代词：S5 Grammar Zone: 代词
-  - cne_j015 be 动词一般疑问句：S2 Grammar Zone: 疑问句
+  - cne_j007 家庭成员（单元级）：S6 My Family Members
   - cne_j019 方位介词：S7 Grammar Zone: Prepositions
   - cne_j048 日常作息（单元级）：S9 Our Day
   - cne_j051 谈论作息时间（单元级）：S9 Our Day
+  - cne_j009 名词复数：S10 Grammar Zone: 名词复数
   - cne_j075 学校场所（单元级）：S10 Our School
 - Unit 1 Family
-  - cne_j008 指示代词 this、that、these、those：Demonstrative pronouns（p37）
   - cne_j011 介绍家人（单元级）：Topic Talk
+  - cne_j008 指示代词 this、that、these、those：Demonstrative pronouns（p37）
   - cne_j246 名词所有格 's：Possessive nouns（p41）
 - Unit 2 School Life
   - cne_j023 have 与 has：Have got (1)（p57）、(2)（p59）
-- Unit 4 Interests and Abilities
-  - cne_j045 情态动词 can：Can (1)（p101）
-  - cne_j046 谈论才能与俱乐部（单元级）：Topic Talk
 - Unit 3 Home and Places
   - cne_j076 There be 句型：There be (1)（p79）
+- Unit 4 Interests and Abilities
+  - cne_j046 谈论才能与俱乐部（单元级）：Topic Talk
+  - cne_j045 情态动词 can：Can (1)（p101）
 
 ### 七年级下册（18 点）
 
 - Unit 1 Every Day
-  - cne_j024 do 与 does：Present simple (1)（p9）、(2)（p13）
   - cne_j050 频度副词：Adverbs of frequency（p7）
+  - cne_j024 do 与 does：Present simple (1)（p9）、(2)（p13）
 - Unit 2 Food and Health
   - cne_j027 食物（单元级）：Topic Talk
-  - cne_j028 可数与不可数名词：Countable and uncountable nouns（p31）
   - cne_j030 谈论食物（单元级）：Topic Talk
+  - cne_j028 可数与不可数名词：Countable and uncountable nouns（p31）
   - cne_j253 It is ... (for sb) to do：It is (not)+adj.+to do（p35）
-- Unit 6 Animals
-  - cne_j062 动物（单元级）：Topic Talk
-  - cne_j065 谈论动物（单元级）：Topic Talk
-- Unit 4 Landmarks
-  - cne_j064 描述性形容词：Adjectives (1)（p79）
-  - cne_j122 be going to 表示打算：Be going to (1)（p73）、(2)（p75）
 - Unit 3 Rain or Shine
-  - cne_j068 现在进行时的构成：Present continuous（p51）
   - cne_j071 天气（单元级）：Topic Talk
   - cne_j073 谈论天气（单元级）：Topic Talk
+  - cne_j068 现在进行时的构成：Present continuous（p51）
   - cne_j126 will 表示将来：Will/won't（p53）
+- Unit 4 Landmarks
+  - cne_j122 be going to 表示打算：Be going to (1)（p73）、(2)（p75）
+  - cne_j064 描述性形容词：Adjectives (1)（p79）
 - Unit 5 Now and Then
   - cne_j088 was 与 were：There was/were (1)（p95）、(2)（p97）
   - cne_j089 规则动词过去式：Past simple（p101）
   - cne_j094 Did 提问：Past simple（p101）
   - cne_j095 不规则动词过去式：Past simple（p101）
+- Unit 6 Animals
+  - cne_j062 动物（单元级）：Topic Talk
+  - cne_j065 谈论动物（单元级）：Topic Talk
 
 ### 八年级上册（18 点）
 
-- Unit 2 Safety
-  - cne_j059 must 与 have to：Must/mustn't, have to/don't have to（p29）
-  - cne_j143 should 表示建议：Should/shouldn't（p31）
-  - cne_j249 不定代词 something 与 anything：Indefinite pronouns（p35）
 - Unit 1 Sports
   - cne_j109 形容词比较级：Comparative adjectives/adverbs（p7）
   - cne_j110 用 than 比较：Comparative adjectives/adverbs（p7）
   - cne_j114 形容词最高级：Superlative adjectives/adverbs（p13）
   - cne_j169 比较级与最高级的选用：Superlative adjectives/adverbs（p13）
+- Unit 2 Safety
+  - cne_j059 must 与 have to：Must/mustn't, have to/don't have to（p29）
+  - cne_j143 should 表示建议：Should/shouldn't（p31）
+  - cne_j249 不定代词 something 与 anything：Indefinite pronouns（p35）
 - Unit 3 Feelings and Emotions
   - cne_j154 情绪与压力（单元级）：Topic Talk
   - cne_j159 过去进行时：Past continuous (1)（p51）、(2)（p53）
   - cne_j160 when 与 while：When and while（p57）
+- Unit 4 Role Models
+  - cne_j251 反身代词：Reflexive pronouns（p73）
+  - cne_j242 动名词与不定式：Verb + v-ing (1)（p75）
+  - cne_j201 used to 表示过去习惯：Used to（p79）
 - Unit 5 Travel
   - cne_j174 现在完成时：Present perfect (1)（p95）
   - cne_j175 already 与 yet：Present perfect (1)（p95）、(2)（p97）、(3)（p101）
   - cne_j179 ever 与 never：Present perfect (1)（p95）、(2)（p97）、(3)（p101）
   - cne_j184 for 与 since：Present perfect (1)（p95）、(2)（p97）、(3)（p101）
-- Unit 4 Role Models
-  - cne_j201 used to 表示过去习惯：Used to（p79）
-  - cne_j242 动名词与不定式：Verb + v-ing (1)（p75）
-  - cne_j251 反身代词：Reflexive pronouns（p73）
 - Unit 6 Celebrations
   - cne_j252 一般过去时与现在完成时：Present perfect (Review)（p123）
 
 ### 八年级下册（12 点）
 
-- Unit 5 Be Green
-  - cne_j072 感叹句：Exclamations（p97）
-  - cne_j221 定语从句：Relative clauses (1)（p101）
-  - cne_j236 环境保护（单元级）：Vocabulary: Environmental problems
-  - cne_j238 谈论环保做法（单元级）：Topic Talk
 - Unit 1 Lifestyles
   - cne_j139 if 条件状语从句：Conditional sentences（p13）
   - cne_j164 unless 表示除非：Conditional sentences（p13）
-- Unit 6 Learning
-  - cne_j187 学习方法（单元级）：Vocabulary: Taking notes
-  - cne_j189 交流学习方法（单元级）：Reading and Listening: Learning Strategies Make Good Learners（L1，p114）
-  - cne_j190 读学习建议（单元级）：Reading and Listening: Learning Strategies Make Good Learners（L1，p114）
 - Unit 2 Helping Hands
   - cne_j192 that 引导宾语从句：Object clauses（p35）
   - cne_j193 if 与 whether 宾语从句：Object clauses（p35）
   - cne_j197 疑问词宾语从句：Object clauses（p35）
+- Unit 5 Be Green
+  - cne_j236 环境保护（单元级）：Vocabulary: Environmental problems
+  - cne_j238 谈论环保做法（单元级）：Topic Talk
+  - cne_j072 感叹句：Exclamations（p97）
+  - cne_j221 定语从句：Relative clauses (1)（p101）
+- Unit 6 Learning
+  - cne_j187 学习方法（单元级）：Vocabulary: Taking notes
+  - cne_j189 交流学习方法（单元级）：Reading and Listening: Learning Strategies Make Good Learners（L1，p114）
+  - cne_j190 读学习建议（单元级）：Reading and Listening: Learning Strategies Make Good Learners（L1，p114）
 
 ### 九年级上册（8 点）
 
-- Unit 3 Growing Up
-  - cne_j118 不定式作宾语：Infinitives (1)（p51）、(2)（p57）
-  - cne_j147 不定式表示目的：Infinitives (1)（p51）、(2)（p57）
-  - cne_j156 用 Why don't you 提建议：Ways to give advice（p53）
-- Unit 2 Literature
-  - cne_j173 书籍与阅读（单元级）：Vocabulary: Fiction, Non-fiction
 - Unit 1 Information and Media
   - cne_j205 一般现在时被动语态：Passive voice (1)（p7）、(2)（p9）、(3)（p13）
   - cne_j209 一般过去时被动语态：Passive voice (1)（p7）、(2)（p9）、(3)（p13）
   - cne_j254 一般将来时的被动语态：Passive voice (1)（p7）、(2)（p9）、(3)（p13）
+- Unit 2 Literature
+  - cne_j173 书籍与阅读（单元级）：Vocabulary: Fiction, Non-fiction
+- Unit 3 Growing Up
+  - cne_j118 不定式作宾语：Infinitives (1)（p51）、(2)（p57）
+  - cne_j147 不定式表示目的：Infinitives (1)（p51）、(2)（p57）
+  - cne_j156 用 Why don't you 提建议：Ways to give advice（p53）
 - Unit 4 Personal Finance
   - cne_j248 选择疑问句：Or（p75）
 
@@ -248,7 +248,7 @@ grade、term 按这五册的实际年级和上下册记录，不按人教版知�
 - 日常表达（45 点，其中旧版课时 14 点）：cne_j016、cne_j020、cne_j025、cne_j034、cne_j038、cne_j042、cne_j055、cne_j060、cne_j069、cne_j077、cne_j081、cne_j085、cne_j091、cne_j096、cne_j101、cne_j105、cne_j111、cne_j115、cne_j119、cne_j123、cne_j127、cne_j131、cne_j135、cne_j140、cne_j144、cne_j148、cne_j152、cne_j161、cne_j166、cne_j170、cne_j176、cne_j181、cne_j185、cne_j194、cne_j198、cne_j202、cne_j206、cne_j210、cne_j214、cne_j218、cne_j222、cne_j226、cne_j230、cne_j234、cne_j244
 - 读写（56 点，其中旧版课时 20 点）：cne_j006、cne_j012、cne_j017、cne_j021、cne_j026、cne_j031、cne_j035、cne_j039、cne_j043、cne_j047、cne_j052、cne_j056、cne_j061、cne_j066、cne_j070、cne_j074、cne_j078、cne_j082、cne_j086、cne_j092、cne_j097、cne_j102、cne_j106、cne_j112、cne_j116、cne_j120、cne_j124、cne_j128、cne_j132、cne_j136、cne_j141、cne_j145、cne_j149、cne_j153、cne_j157、cne_j162、cne_j167、cne_j171、cne_j172、cne_j177、cne_j182、cne_j186、cne_j195、cne_j199、cne_j203、cne_j207、cne_j211、cne_j215、cne_j219、cne_j223、cne_j227、cne_j231、cne_j235、cne_j239、cne_j240、cne_j245
 
-带「旧版课时」标签、没有落点的共 60 点（含语法）；另有 5 点带旧版课时标签的点，因北师大版目录有同名语法栏或同主题单元而落点：cne_j156、cne_j201、cne_j236、cne_j238、cne_j242。
+带「旧版课时」标签、没有落点的共 60 点（含语法）；另有 5 点带旧版课时标签的点，因北师大版目录有同名语法栏或同主题单元而落点：cne_j242、cne_j201、cne_j236、cne_j238、cne_j156。
 
 ## 目录里没有知识点对应的栏目
 
