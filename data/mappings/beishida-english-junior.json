@@ -1,0 +1,523 @@
+{
+  "version": "beishida",
+  "subject": "english",
+  "stage": "junior",
+  "label": "北师大版（北京师范大学出版社）英语 · 初中",
+  "status": "draft",
+  "source": "对照依据：国家中小学智慧教育平台电子教材（tch_material 目录），2026-12-13 抄录。筛选为版本标签北师大版、学段初中、学科英语。平台北师大版初中英语只有一套，王蔷主编，北京教育科学研究院编写，2024年审定，书名含「根据2022年版课程标准修订」，是新版；共五册：七年级上册 0b5bb159-2176-678c-4723-19799c829011，七年级下册 7901c4be-a21e-49b4-afe8-793e29be5fad，八年级上册 f5985d26-222c-933d-50b2-0109cdc4e339，八年级下册 98165b99-7f4d-4534-a016-00f82526fc4d，九年级上册 4fda3b14-5955-0c46-3bc7-1990ba4d0fc3。九年级下册未上架。详情 JSON 的 chapter_tree 为空，单元名、语法栏名抄自各册电子教材预览图里的 Contents 页。预览页每册只公开 49 页，七年级上册只到 Starter 和 Unit 1 开头，其余各册到 Unit 1 和 Unit 2 开头；除 note 里写明「公开页已核对」的几条外，其余正文页未公开，只能按目录标题对应。",
+  "contributor": "自研（官方目录2026-12-13）",
+  "note": "grade 是教材年级 7–9，term 1 是上册，2 是下册，按北师大版五册的实际册次记录，不按人教版知识点本体里的年级挪。unit 用 Unit 标题或 Starter，chapter 用目录里的语法栏名（英文照书）；Starter 的语法栏名是书里的中文名，前面加课号。note 带「单元级落点」的是按单元主题或课标题对应的，不是语法或词表的逐点对照；note 写「正文未公开」的是只对上了目录标题。新版北师大版单元主题与人教版差异大，旧版课时（旧版课时标签的词汇、日常表达、读写点）、语音、应试技能、单个词汇点基本没有对应，不硬塞。全部为新版，没有旧版依据条目，因此没有 provisional 条目。九下未上架的内容不写入 entries。",
+  "entries": {
+    "cne_j004": {
+      "grade": 7,
+      "term": 1,
+      "unit": "Starter",
+      "chapter": "S3 Grammar Zone: 肯定句、否定句",
+      "note": "Starter 第 3 课语法栏讲肯定句和否定句，公开页核对过 am、is、are 的用法。"
+    },
+    "cne_j005": {
+      "grade": 7,
+      "term": 1,
+      "unit": "Starter",
+      "chapter": "S3 Saying Hello",
+      "note": "「单元级落点」本课标题是问候；自我介绍的具体句型未逐句核对。"
+    },
+    "cne_j007": {
+      "grade": 7,
+      "term": 1,
+      "unit": "Starter",
+      "chapter": "S6 My Family Members",
+      "note": "「单元级落点」本课标题是家庭成员；词表未逐词核对。"
+    },
+    "cne_j008": {
+      "grade": 7,
+      "term": 1,
+      "unit": "Unit 1 Family",
+      "chapter": "Demonstrative pronouns（p37）",
+      "note": "按语法栏标题对应；Unit 1 公开页只到开头，正文未公开。"
+    },
+    "cne_j009": {
+      "grade": 7,
+      "term": 1,
+      "unit": "Starter",
+      "chapter": "S10 Grammar Zone: 名词复数",
+      "note": "Starter 第 10 课语法栏讲名词复数，公开页已核对。Unit 2 另有 Plural nouns（p62），正文未公开。"
+    },
+    "cne_j011": {
+      "grade": 7,
+      "term": 1,
+      "unit": "Unit 1 Family",
+      "chapter": "Topic Talk",
+      "note": "「单元级落点」本单元主题是家庭；正文未公开，是否有介绍家人的口头任务未核对。"
+    },
+    "cne_j014": {
+      "grade": 7,
+      "term": 1,
+      "unit": "Starter",
+      "chapter": "S5 Grammar Zone: 代词",
+      "note": "Starter 第 5 课语法栏讲代词和物主代词，公开页核对过 my、your、his、her。Unit 1 另有 Pronouns（p34），正文未公开。"
+    },
+    "cne_j015": {
+      "grade": 7,
+      "term": 1,
+      "unit": "Starter",
+      "chapter": "S2 Grammar Zone: 疑问句",
+      "note": "Starter 第 2 课语法栏讲疑问句，公开页核对过 be 动词一般疑问句。"
+    },
+    "cne_j019": {
+      "grade": 7,
+      "term": 1,
+      "unit": "Starter",
+      "chapter": "S7 Grammar Zone: Prepositions",
+      "note": "Starter 第 7 课语法栏讲介词，公开页核对过 in、on、under、next to 一类方位词。Unit 3 另有 Prepositions of place（p81），正文未公开，in front of、behind、across from 是否出现未核对。"
+    },
+    "cne_j023": {
+      "grade": 7,
+      "term": 1,
+      "unit": "Unit 2 School Life",
+      "chapter": "Have got (1)（p57）、(2)（p59）",
+      "note": "北师大版此处讲 have got，对应 have 与 has 的主语搭配；正文未公开，是否另讲 have/has 未核对。"
+    },
+    "cne_j024": {
+      "grade": 7,
+      "term": 2,
+      "unit": "Unit 1 Every Day",
+      "chapter": "Present simple (1)（p9）、(2)（p13）",
+      "note": "按语法栏标题对应一般现在时；do、does 构成疑问句和否定句是否在此讲，正文未公开。"
+    },
+    "cne_j027": {
+      "grade": 7,
+      "term": 2,
+      "unit": "Unit 2 Food and Health",
+      "chapter": "Topic Talk",
+      "note": "「单元级落点」本单元主题是食物与健康；词表未核对。"
+    },
+    "cne_j028": {
+      "grade": 7,
+      "term": 2,
+      "unit": "Unit 2 Food and Health",
+      "chapter": "Countable and uncountable nouns（p31）",
+      "note": "按语法栏标题对应；a、an、some 的用法正文未公开。"
+    },
+    "cne_j030": {
+      "grade": 7,
+      "term": 2,
+      "unit": "Unit 2 Food and Health",
+      "chapter": "Topic Talk",
+      "note": "「单元级落点」本单元主题是食物与健康；谈论喜好的句型未核对。"
+    },
+    "cne_j045": {
+      "grade": 7,
+      "term": 1,
+      "unit": "Unit 4 Interests and Abilities",
+      "chapter": "Can (1)（p101）",
+      "note": "按语法栏标题对应；Unit 4 另有 Can (2)（p103），正文未公开。"
+    },
+    "cne_j046": {
+      "grade": 7,
+      "term": 1,
+      "unit": "Unit 4 Interests and Abilities",
+      "chapter": "Topic Talk",
+      "note": "「单元级落点」本单元主题是兴趣和能力；正文未公开，俱乐部话题未核对。"
+    },
+    "cne_j048": {
+      "grade": 7,
+      "term": 1,
+      "unit": "Starter",
+      "chapter": "S9 Our Day",
+      "note": "「单元级落点」本课标题是一天的作息；词表未逐词核对。"
+    },
+    "cne_j050": {
+      "grade": 7,
+      "term": 2,
+      "unit": "Unit 1 Every Day",
+      "chapter": "Adverbs of frequency（p7）",
+      "note": "按语法栏标题对应；七下公开页只到 Unit 1 开头，正文未公开。"
+    },
+    "cne_j051": {
+      "grade": 7,
+      "term": 1,
+      "unit": "Starter",
+      "chapter": "S9 Our Day",
+      "note": "「单元级落点」本课标题是一天的作息；谈论几点做什么的句型未逐句核对。"
+    },
+    "cne_j059": {
+      "grade": 8,
+      "term": 1,
+      "unit": "Unit 2 Safety",
+      "chapter": "Must/mustn't, have to/don't have to（p29）",
+      "note": "语法栏标题就是 must 与 have to；七下 Unit 3 另有 Have to（p57）。正文未公开。"
+    },
+    "cne_j062": {
+      "grade": 7,
+      "term": 2,
+      "unit": "Unit 6 Animals",
+      "chapter": "Topic Talk",
+      "note": "「单元级落点」本单元主题是动物；词表未核对。"
+    },
+    "cne_j064": {
+      "grade": 7,
+      "term": 2,
+      "unit": "Unit 4 Landmarks",
+      "chapter": "Adjectives (1)（p79）",
+      "note": "语法点相近：北师大版讲形容词用法，本知识点是用形容词描述动物并注意 be 动词；正文未公开，只按标题对应。"
+    },
+    "cne_j065": {
+      "grade": 7,
+      "term": 2,
+      "unit": "Unit 6 Animals",
+      "chapter": "Topic Talk",
+      "note": "「单元级落点」本单元主题是动物；询问来自哪里、喜欢什么动物的句型未核对。"
+    },
+    "cne_j068": {
+      "grade": 7,
+      "term": 2,
+      "unit": "Unit 3 Rain or Shine",
+      "chapter": "Present continuous（p51）",
+      "note": "按语法栏标题对应；正文未公开。"
+    },
+    "cne_j071": {
+      "grade": 7,
+      "term": 2,
+      "unit": "Unit 3 Rain or Shine",
+      "chapter": "Topic Talk",
+      "note": "「单元级落点」本单元标题 Rain or Shine 指天气；词表未核对。"
+    },
+    "cne_j072": {
+      "grade": 8,
+      "term": 2,
+      "unit": "Unit 5 Be Green",
+      "chapter": "Exclamations（p97）",
+      "note": "按语法栏标题对应；What 与 How 两种感叹句正文未公开。"
+    },
+    "cne_j073": {
+      "grade": 7,
+      "term": 2,
+      "unit": "Unit 3 Rain or Shine",
+      "chapter": "Topic Talk",
+      "note": "「单元级落点」本单元标题 Rain or Shine 指天气；谈论天气的句型未核对。"
+    },
+    "cne_j075": {
+      "grade": 7,
+      "term": 1,
+      "unit": "Starter",
+      "chapter": "S10 Our School",
+      "note": "「单元级落点」本课标题是我们的学校；未核对是否出现 dining hall、reading corner 这些词。"
+    },
+    "cne_j076": {
+      "grade": 7,
+      "term": 1,
+      "unit": "Unit 3 Home and Places",
+      "chapter": "There be (1)（p79）",
+      "note": "按语法栏标题对应；Unit 3 另有 There be (2)（p85），正文未公开。"
+    },
+    "cne_j088": {
+      "grade": 7,
+      "term": 2,
+      "unit": "Unit 5 Now and Then",
+      "chapter": "There was/were (1)（p95）、(2)（p97）",
+      "note": "语法点相近：北师大版从 there was/were 讲起，本知识点是 was 与 were 的选用；正文未公开。"
+    },
+    "cne_j089": {
+      "grade": 7,
+      "term": 2,
+      "unit": "Unit 5 Now and Then",
+      "chapter": "Past simple（p101）",
+      "note": "按语法栏标题对应一般过去时，规则动词变化是否在此讲未核对；正文未公开。"
+    },
+    "cne_j094": {
+      "grade": 7,
+      "term": 2,
+      "unit": "Unit 5 Now and Then",
+      "chapter": "Past simple（p101）",
+      "note": "按语法栏标题对应一般过去时，Did 提问是否在此讲未核对；正文未公开。"
+    },
+    "cne_j095": {
+      "grade": 7,
+      "term": 2,
+      "unit": "Unit 5 Now and Then",
+      "chapter": "Past simple（p101）",
+      "note": "按语法栏标题对应一般过去时；书后另有 Irregular Verbs（p174）不规则动词表，正文未公开。"
+    },
+    "cne_j109": {
+      "grade": 8,
+      "term": 1,
+      "unit": "Unit 1 Sports",
+      "chapter": "Comparative adjectives/adverbs（p7）",
+      "note": "按语法栏标题对应；Unit 1 另有 The more…, the more…（p9），正文未公开。"
+    },
+    "cne_j110": {
+      "grade": 8,
+      "term": 1,
+      "unit": "Unit 1 Sports",
+      "chapter": "Comparative adjectives/adverbs（p7）",
+      "note": "按语法栏标题对应，用 than 比较是否在此讲未核对；正文未公开。"
+    },
+    "cne_j114": {
+      "grade": 8,
+      "term": 1,
+      "unit": "Unit 1 Sports",
+      "chapter": "Superlative adjectives/adverbs（p13）",
+      "note": "按语法栏标题对应；正文未公开。"
+    },
+    "cne_j118": {
+      "grade": 9,
+      "term": 1,
+      "unit": "Unit 3 Growing Up",
+      "chapter": "Infinitives (1)（p51）、(2)（p57）",
+      "note": "按语法栏标题对应不定式；作宾语的用法在哪一节未核对；正文未公开。"
+    },
+    "cne_j122": {
+      "grade": 7,
+      "term": 2,
+      "unit": "Unit 4 Landmarks",
+      "chapter": "Be going to (1)（p73）、(2)（p75）",
+      "note": "按语法栏标题对应；正文未公开。"
+    },
+    "cne_j126": {
+      "grade": 7,
+      "term": 2,
+      "unit": "Unit 3 Rain or Shine",
+      "chapter": "Will/won't（p53）",
+      "note": "按语法栏标题对应；正文未公开。"
+    },
+    "cne_j139": {
+      "grade": 8,
+      "term": 2,
+      "unit": "Unit 1 Lifestyles",
+      "chapter": "Conditional sentences（p13）",
+      "note": "按语法栏标题对应 if 条件句；正文未公开。"
+    },
+    "cne_j143": {
+      "grade": 8,
+      "term": 1,
+      "unit": "Unit 2 Safety",
+      "chapter": "Should/shouldn't（p31）",
+      "note": "按语法栏标题对应；正文未公开。"
+    },
+    "cne_j147": {
+      "grade": 9,
+      "term": 1,
+      "unit": "Unit 3 Growing Up",
+      "chapter": "Infinitives (1)（p51）、(2)（p57）",
+      "note": "按语法栏标题对应不定式；表示目的的用法在哪一节未核对；正文未公开。"
+    },
+    "cne_j154": {
+      "grade": 8,
+      "term": 1,
+      "unit": "Unit 3 Feelings and Emotions",
+      "chapter": "Topic Talk",
+      "note": "「单元级落点」本单元主题是情绪；压力、争吵等词汇未核对。"
+    },
+    "cne_j156": {
+      "grade": 9,
+      "term": 1,
+      "unit": "Unit 3 Growing Up",
+      "chapter": "Ways to give advice（p53）",
+      "note": "本节标题是给建议的说法，Why don't you 是否出现未核对；正文未公开。"
+    },
+    "cne_j159": {
+      "grade": 8,
+      "term": 1,
+      "unit": "Unit 3 Feelings and Emotions",
+      "chapter": "Past continuous (1)（p51）、(2)（p53）",
+      "note": "按语法栏标题对应；正文未公开。"
+    },
+    "cne_j160": {
+      "grade": 8,
+      "term": 1,
+      "unit": "Unit 3 Feelings and Emotions",
+      "chapter": "When and while（p57）",
+      "note": "按语法栏标题对应；正文未公开。"
+    },
+    "cne_j164": {
+      "grade": 8,
+      "term": 2,
+      "unit": "Unit 1 Lifestyles",
+      "chapter": "Conditional sentences（p13）",
+      "note": "标题是条件句总称，unless 是否在此讲未核对；正文未公开。"
+    },
+    "cne_j169": {
+      "grade": 8,
+      "term": 1,
+      "unit": "Unit 1 Sports",
+      "chapter": "Superlative adjectives/adverbs（p13）",
+      "note": "比较级与最高级的选用，本册 Unit 1 先后讲比较级和最高级，选用对比是否单独讲未核对；正文未公开。"
+    },
+    "cne_j173": {
+      "grade": 9,
+      "term": 1,
+      "unit": "Unit 2 Literature",
+      "chapter": "Vocabulary: Fiction, Non-fiction",
+      "note": "「单元级落点」本单元主题是文学，词汇栏有小说与非小说；词表未核对。"
+    },
+    "cne_j174": {
+      "grade": 8,
+      "term": 1,
+      "unit": "Unit 5 Travel",
+      "chapter": "Present perfect (1)（p95）",
+      "note": "按语法栏标题对应；正文未公开。"
+    },
+    "cne_j175": {
+      "grade": 8,
+      "term": 1,
+      "unit": "Unit 5 Travel",
+      "chapter": "Present perfect (1)（p95）、(2)（p97）、(3)（p101）",
+      "note": "标题只给出现在完成时三节，already 与 yet 在哪一节讲未核对；正文未公开。"
+    },
+    "cne_j179": {
+      "grade": 8,
+      "term": 1,
+      "unit": "Unit 5 Travel",
+      "chapter": "Present perfect (1)（p95）、(2)（p97）、(3)（p101）",
+      "note": "标题只给出现在完成时三节，ever 与 never 在哪一节讲未核对；正文未公开。"
+    },
+    "cne_j184": {
+      "grade": 8,
+      "term": 1,
+      "unit": "Unit 5 Travel",
+      "chapter": "Present perfect (1)（p95）、(2)（p97）、(3)（p101）",
+      "note": "标题只给出现在完成时三节，for 与 since 在哪一节讲未核对；正文未公开。"
+    },
+    "cne_j187": {
+      "grade": 8,
+      "term": 2,
+      "unit": "Unit 6 Learning",
+      "chapter": "Vocabulary: Taking notes",
+      "note": "「单元级落点」本单元词汇栏有记笔记；词表未核对。"
+    },
+    "cne_j189": {
+      "grade": 8,
+      "term": 2,
+      "unit": "Unit 6 Learning",
+      "chapter": "Reading and Listening: Learning Strategies Make Good Learners（L1，p114）",
+      "note": "「单元级落点」本课标题是学习策略；正文未公开。"
+    },
+    "cne_j190": {
+      "grade": 8,
+      "term": 2,
+      "unit": "Unit 6 Learning",
+      "chapter": "Reading and Listening: Learning Strategies Make Good Learners（L1，p114）",
+      "note": "「单元级落点」本课标题是学习策略，应是学习建议类阅读；正文未公开。"
+    },
+    "cne_j192": {
+      "grade": 8,
+      "term": 2,
+      "unit": "Unit 2 Helping Hands",
+      "chapter": "Object clauses（p35）",
+      "note": "按语法栏标题对应，that 宾语从句 是否在此讲未核对；九上 Unit 4 另有 Object clauses (Review)（p79），正文未公开。"
+    },
+    "cne_j193": {
+      "grade": 8,
+      "term": 2,
+      "unit": "Unit 2 Helping Hands",
+      "chapter": "Object clauses（p35）",
+      "note": "按语法栏标题对应，if、whether 宾语从句 是否在此讲未核对；九上 Unit 4 另有 Object clauses (Review)（p79），正文未公开。"
+    },
+    "cne_j197": {
+      "grade": 8,
+      "term": 2,
+      "unit": "Unit 2 Helping Hands",
+      "chapter": "Object clauses（p35）",
+      "note": "按语法栏标题对应，疑问词宾语从句 是否在此讲未核对；九上 Unit 4 另有 Object clauses (Review)（p79），正文未公开。"
+    },
+    "cne_j201": {
+      "grade": 8,
+      "term": 1,
+      "unit": "Unit 4 Role Models",
+      "chapter": "Used to（p79）",
+      "note": "按语法栏标题对应；正文未公开。"
+    },
+    "cne_j205": {
+      "grade": 9,
+      "term": 1,
+      "unit": "Unit 1 Information and Media",
+      "chapter": "Passive voice (1)（p7）、(2)（p9）、(3)（p13）",
+      "note": "标题只给出被动语态三节，一般现在时被动在哪一节未核对；正文未公开。"
+    },
+    "cne_j209": {
+      "grade": 9,
+      "term": 1,
+      "unit": "Unit 1 Information and Media",
+      "chapter": "Passive voice (1)（p7）、(2)（p9）、(3)（p13）",
+      "note": "标题只给出被动语态三节，一般过去时被动在哪一节未核对；正文未公开。"
+    },
+    "cne_j221": {
+      "grade": 8,
+      "term": 2,
+      "unit": "Unit 5 Be Green",
+      "chapter": "Relative clauses (1)（p101）",
+      "note": "按语法栏标题对应；九上 Unit 2 另有 Relative clauses (2)（p29），正文未公开。"
+    },
+    "cne_j236": {
+      "grade": 8,
+      "term": 2,
+      "unit": "Unit 5 Be Green",
+      "chapter": "Vocabulary: Environmental problems",
+      "note": "「单元级落点」本单元词汇栏有环境问题，词表未核对。"
+    },
+    "cne_j238": {
+      "grade": 8,
+      "term": 2,
+      "unit": "Unit 5 Be Green",
+      "chapter": "Topic Talk",
+      "note": "「单元级落点」本单元主题是环保；Project 为 Something New from the Old，具体做法未核对。"
+    },
+    "cne_j242": {
+      "grade": 8,
+      "term": 1,
+      "unit": "Unit 4 Role Models",
+      "chapter": "Verb + v-ing (1)（p75）",
+      "note": "语法点相近：本册先讲动词后接 v-ing，九上 Unit 2 有 Verb + v-ing (2)，Unit 3 有 Infinitives；动名词与不定式的辨析具体在哪一节未核对。"
+    },
+    "cne_j246": {
+      "grade": 7,
+      "term": 1,
+      "unit": "Unit 1 Family",
+      "chapter": "Possessive nouns（p41）",
+      "note": "按语法栏标题对应；正文未公开。"
+    },
+    "cne_j248": {
+      "grade": 9,
+      "term": 1,
+      "unit": "Unit 4 Personal Finance",
+      "chapter": "Or（p75）",
+      "note": "语法栏标题就是 or，应讲用 or 连接选项；正文未公开，是否讲选择疑问句未核对。"
+    },
+    "cne_j249": {
+      "grade": 8,
+      "term": 1,
+      "unit": "Unit 2 Safety",
+      "chapter": "Indefinite pronouns（p35）",
+      "note": "按语法栏标题对应；正文未公开。"
+    },
+    "cne_j251": {
+      "grade": 8,
+      "term": 1,
+      "unit": "Unit 4 Role Models",
+      "chapter": "Reflexive pronouns（p73）",
+      "note": "按语法栏标题对应；正文未公开。"
+    },
+    "cne_j252": {
+      "grade": 8,
+      "term": 1,
+      "unit": "Unit 6 Celebrations",
+      "chapter": "Present perfect (Review)（p123）",
+      "note": "按复习节标题对应；一般过去时与现在完成时的辨析是否在此讲未核对；正文未公开。"
+    },
+    "cne_j253": {
+      "grade": 7,
+      "term": 2,
+      "unit": "Unit 2 Food and Health",
+      "chapter": "It is (not)+adj.+to do（p35）",
+      "note": "语法栏标题就是形式主语 it 加不定式；for sb 的用法正文未公开。"
+    },
+    "cne_j254": {
+      "grade": 9,
+      "term": 1,
+      "unit": "Unit 1 Information and Media",
+      "chapter": "Passive voice (1)（p7）、(2)（p9）、(3)（p13）",
+      "note": "标题只给出被动语态三节，一般将来时被动在哪一节未核对；正文未公开。"
+    }
+  }
+}
