@@ -1126,6 +1126,342 @@ def fig_equal_bases():
     return D.svg(400, cap + 36, "".join(body))
 
 
+
+# ---------------------------------------------------------------- 圆：切线、圆周角、内切圆、外接圆
+def _dot(p, r=3):
+    return D.circ(p[0], p[1], r, 'fill="currentColor"')
+
+
+def _out_label(p, c, s, dist=14, size=16):
+    """点名放在 p 的外侧（背离 c）。"""
+    ux, uy = D.unit(p[0] - c[0], p[1] - c[1])
+    return D.text(p[0] + ux * dist, p[1] + uy * dist + size * 0.35, s, size)
+
+
+def _side_label(a, b, s, away_from, off=14, size=15):
+    """线段 ab 的长度标在中点旁，背离 away_from 一侧。"""
+    mx, my = (a[0] + b[0]) / 2.0, (a[1] + b[1]) / 2.0
+    ux, uy = D.unit(b[0] - a[0], b[1] - a[1])
+    nx, ny = -uy, ux
+    if (mx - away_from[0]) * nx + (my - away_from[1]) * ny < 0:
+        nx, ny = -nx, -ny
+    return D.text(mx + nx * off, my + ny * off + size * 0.35, s, size)
+
+
+def _gap_line(a, b, t0, t1, attrs):
+    """a 到 b 的线段，跳过距 a 为 t0..t1 的一段（给角度标注腾位置）。"""
+    L = math.hypot(b[0] - a[0], b[1] - a[1])
+    ux, uy = D.unit(b[0] - a[0], b[1] - a[1])
+
+    def at(t):
+        return (a[0] + ux * t, a[1] + uy * t)
+    return D.line(a, at(t0), attrs) + D.line(at(t1), b, attrs)
+
+
+def _tan_pts(O, r, P):
+    dx, dy = P[0] - O[0], P[1] - O[1]
+    d = math.hypot(dx, dy)
+    th = math.acos(r / d)
+    base = math.atan2(dy, dx)
+    pts = [(O[0] + r * math.cos(base + k * th), O[1] + r * math.sin(base + k * th)) for k in (-1, 1)]
+    pts.sort(key=lambda p: p[1])
+    return pts[0], pts[1]
+
+
+def fig_two_tangents(r, d, apb=None, pa_label=None, po="none", radii=False, chord=False,
+                     o_label=True, o_dot=True, lab_r=None, lab_op=None, fill_quad=False,
+                     ang_extra=22, ang_r=16, gap=(22, 54)):
+    """P 在圆心 O 右侧，A 在上、B 在下。po: none / gap（让位给角度标注）/ full。"""
+    O = (r + 34, r + 38)
+    P = (O[0] + d, O[1])
+    A, B = _tan_pts(O, r, P)
+    if apb is not None:
+        near(D.angle_deg(A, P, B), apb, 0.3, "∠APB")
+    near(math.hypot(P[0] - A[0], P[1] - A[1]), math.hypot(P[0] - B[0], P[1] - B[1]), 0.01, "PA=PB")
+    body = []
+    if fill_quad:
+        body.append(D.poly([P, A, O, B], D.face("0.1")))
+    body.append(D.circ(O[0], O[1], r, D.edge(2.5)))
+    body.append(D.line(P, A, D.edge(2.5)))
+    body.append(D.line(P, B, D.edge(2.5)))
+    if radii:
+        body.append(D.line(O, A, D.thin(1.8)))
+        body.append(D.line(O, B, D.thin(1.8)))
+    if chord:
+        body.append(D.line(A, B, D.edge(2.5)))
+    if po == "full":
+        body.append(D.line(P, O, D.hidden(1.8)))
+    elif po == "gap":
+        body.append(_gap_line(P, O, gap[0], gap[1], D.thin(1.8)))
+    if apb is not None:
+        body.append(D.angle_arc(A, P, B, ang_r, "%s°" % apb, size=15, extra=ang_extra))
+    if o_dot:
+        body.append(_dot(O, 2.8))
+    body += [_dot(A), _dot(B), _dot(P)]
+    if o_label and o_dot:
+        body.append(D.text(O[0] - 9, O[1] + 5, "O", 16, "end"))
+    body.append(_out_label(A, O, "A", 13))
+    body.append(_out_label(B, O, "B", 13))
+    body.append(D.text(P[0] + 10, P[1] + 5, "P", 16, "start"))
+    if pa_label:
+        body.append(_side_label(P, A, pa_label, O, 14, 16))
+    if lab_r:
+        body.append(_side_label(O, A, lab_r, P, 13, 16))
+    if lab_op:
+        mx = (O[0] + P[0]) / 2.0
+        body.append(D.text(mx, O[1] + 20, lab_op, 16))
+    return D.svg(P[0] + 40, O[1] + r + 26, "".join(body))
+
+
+def fig_tangent_right(r, pa, oa_label=None, pa_label=None, op=False, ang_o=None, ang_p=None):
+    """⊙O，A 在 O 正右方，切线 PA 竖直，P 在 A 正上方。"""
+    A = (r + 34 + r, pa + 46)
+    O = (A[0] - r, A[1])
+    P = (A[0], A[1] - pa)
+    if ang_o is not None:
+        near(D.angle_deg(A, O, P), ang_o, 0.3, "∠AOP")
+    if ang_p is not None:
+        near(D.angle_deg(A, P, O), ang_p, 0.3, "∠P")
+    body = [
+        D.circ(O[0], O[1], r, D.edge(2.5)),
+        D.line((A[0], A[1] + 34), (A[0], P[1] - 18), D.edge(2.5)),
+        D.line(O, A, D.thin(1.8)),
+    ]
+    if op:
+        body.append(D.line(O, P, D.thin(1.8)))
+    if ang_o is not None:
+        body.append(D.angle_arc(A, O, P, 22, "%s°" % ang_o, size=15, extra=16))
+    if ang_p is not None:
+        body.append(D.angle_arc(A, P, O, 34, None))
+        body.append(D.text(P[0] + 10, P[1] + 44, "%s°" % ang_p, 15, "start"))
+    body += [_dot(O, 2.8), _dot(A), _dot(P)]
+    body.append(D.text(O[0] - 10, O[1] + 18, "O", 16, "end"))
+    body.append(D.text(A[0] + 9, A[1] + 18, "A", 16, "start"))
+    body.append(D.text(P[0] + 10, P[1] + 5, "P", 16, "start"))
+    if oa_label:
+        body.append(D.text((O[0] + A[0]) / 2.0, O[1] - 9, oa_label, 16))
+    if pa_label:
+        body.append(D.text(A[0] + 10, (A[1] + P[1]) / 2.0 + 5, pa_label, 16, "start"))
+    return D.svg(A[0] + 52, A[1] + r + 26, "".join(body))
+
+
+def fig_tangent_l():
+    """OA 是半径，直线 l 过 A 且垂直于 OA。"""
+    r = 70
+    O = (r + 36, 112)
+    A = (O[0] + r, O[1])
+    top = (A[0], A[1] - 96)
+    bot = (A[0], A[1] + 70)
+    body = [
+        D.circ(O[0], O[1], r, D.edge(2.5)),
+        D.line(bot, top, D.edge(2.5)),
+        D.line(O, A, D.thin(1.8)),
+        D.right_mark(A, O, top, 13),
+        _dot(O, 2.8), _dot(A),
+        D.text(O[0] - 10, O[1] + 18, "O", 16, "end"),
+        D.text(A[0] + 9, A[1] + 18, "A", 16, "start"),
+        D.text(top[0] + 10, top[1] + 8, "l", 16, "start").replace("<text ", '<text font-style="italic" ', 1),
+    ]
+    return D.svg(A[0] + 44, O[1] + r + 26, "".join(body))
+
+
+def fig_oab_13():
+    """OA=5（半径），AB=12，OB=13。AB 过 A，朝右，A 在圆的正下方。不画直角记号。"""
+    u = 12
+    r = 5 * u
+    O = (100, 22 + r)
+    A = (O[0], O[1] + r)
+    B = (A[0] + 12 * u, A[1])
+    near(math.hypot(B[0] - O[0], B[1] - O[1]), 13 * u, 0.2, "OB=13")
+    body = [
+        D.circ(O[0], O[1], r, D.edge(2.5)),
+        D.line((A[0] - 56, A[1]), (B[0] + 14, B[1]), D.edge(2.5)),
+        D.line(O, A, D.thin(1.8)),
+        D.line(O, B, D.thin(1.8)),
+        _dot(O, 2.8), _dot(A), _dot(B),
+        D.text(O[0] - 10, O[1] + 5, "O", 16, "end"),
+        D.text(A[0] - 8, A[1] + 20, "A", 16, "end"),
+        D.text(B[0] + 4, B[1] + 22, "B", 16, "start"),
+        D.text(O[0] + 10, (O[1] + A[1]) / 2.0 + 20, "5", 16, "start"),
+        D.text((A[0] + B[0]) / 2.0, A[1] + 24, "12", 16),
+        _side_label(O, B, "13", A, 14, 16),
+    ]
+    return D.svg(B[0] + 44, A[1] + 36, "".join(body))
+
+
+def fig_circle_tangent_bc():
+    """AB=AC=10，BC=12，⊙A 与 BC 相切（半径 8，不在图上标）。"""
+    u = 11
+    r = 8 * u
+    A = (r + 30, 30 + r)
+    B = (A[0] - 6 * u, A[1] + r)
+    C = (A[0] + 6 * u, A[1] + r)
+    near(math.hypot(A[0] - B[0], A[1] - B[1]), 10 * u, 0.2, "AB=10")
+    near(math.hypot(A[0] - C[0], A[1] - C[1]), 10 * u, 0.2, "AC=10")
+    body = [
+        D.poly([A, B, C], D.face("0.08")),
+        D.circ(A[0], A[1], r, D.edge(2.3)),
+        D.poly([A, B, C], D.edge(2.5)),
+        _dot(A, 2.8),
+        D.text(A[0], A[1] - 12, "A", 16),
+        D.text(B[0] - 8, B[1] + 18, "B", 16, "end"),
+        D.text(C[0] + 8, C[1] + 18, "C", 16, "start"),
+        _side_label(A, B, "10", C, 15, 16),
+        _side_label(A, C, "10", B, 15, 16),
+        D.text(A[0], B[1] + 26, "12", 16),
+    ]
+    return D.svg(A[0] + r + 30, B[1] + 40, "".join(body))
+
+
+def fig_diam(kind):
+    """AB 为直径，A 在左、B 在右，C 在上半圆。"""
+    cfg = {
+        "q1": dict(r=96, t=62),
+        "q2": dict(r=100, t=70),
+        "q3": dict(r=90, t=None),
+        "q5": dict(r=96, t=60),
+    }[kind]
+    r = cfg["r"]
+    O = (r + 34, r + 38)
+    A, B = (O[0] - r, O[1]), (O[0] + r, O[1])
+    if kind == "q3":
+        C = (A[0] + 0.6 * 6 * 18, A[1] - 0.8 * 6 * 18)
+        near(math.hypot(C[0] - A[0], C[1] - A[1]), 6 * 18, 0.01, "AC=6")
+        near(math.hypot(C[0] - O[0], C[1] - O[1]), r, 0.3, "C 在圆上")
+    else:
+        t = math.radians(cfg["t"])
+        C = (O[0] + r * math.cos(t), O[1] - r * math.sin(t))
+    body = [D.circ(O[0], O[1], r, D.edge(2.5)), D.line(A, B, D.edge(2.5)),
+            D.line(A, C, D.edge(2.5)), D.line(C, B, D.edge(2.5)),
+            _dot(O, 2.8), _dot(C, 3)]
+    body.append(D.text(A[0] - 10, A[1] + 6, "A", 16, "end"))
+    body.append(D.text(B[0] + 10, B[1] + 6, "B", 16, "start"))
+    body.append(_out_label(C, O, "C", 14))
+    if kind == "q1":
+        body.append(D.text(O[0], O[1] + 22, "O", 16))
+    elif kind == "q2":
+        near(D.angle_deg(C, A, B), 35, 0.3, "∠A")
+        body.append(D.angle_arc(C, A, B, 34, "35°", size=15, extra=42))
+        body.append(D.text(O[0], O[1] + 22, "O", 16))
+    elif kind == "q3":
+        body.append(D.text(O[0] + 12, O[1] - 8, "O", 16, "start"))
+        body.append(D.text(O[0], A[1] + 24, "10", 16))
+        body.append(_side_label(A, C, "6", (A[0] - 200, A[1]), 15, 16))
+    elif kind == "q5":
+        near(D.angle_deg(C, A, B), 30, 0.3, "∠CAB")
+        body.append(D.angle_arc(C, A, B, 34, "30°", size=15, extra=42))
+        body.append(D.text(O[0], O[1] + 22, "O", 16))
+        mid = ((B[0] + C[0]) / 2.0, (B[1] + C[1]) / 2.0)
+        ux, uy = D.unit(O[0] - mid[0], O[1] - mid[1])
+        body.append(D.text(mid[0] + ux * 13, mid[1] + uy * 13 + 5, "3", 16))
+    return D.svg(B[0] + 40, O[1] + r + 30, "".join(body))
+
+
+def _tri_from_angles(c, angA, angB):
+    """A 在左下、B 在右下，AB=c。返回 A, B, C, a, b。"""
+    angC = 180 - angA - angB
+    a = c * math.sin(math.radians(angA)) / math.sin(math.radians(angC))
+    b = c * math.sin(math.radians(angB)) / math.sin(math.radians(angC))
+    A = (36.0, 0.0)
+    B = (A[0] + c, 0.0)
+    C = (A[0] + b * math.cos(math.radians(angA)), -b * math.sin(math.radians(angA)))
+    return A, B, C, a, b
+
+
+def _incircle(A, B, C):
+    a = math.hypot(B[0] - C[0], B[1] - C[1])
+    b = math.hypot(A[0] - C[0], A[1] - C[1])
+    c = math.hypot(A[0] - B[0], A[1] - B[1])
+    s = (a + b + c) / 2.0
+    I = ((a * A[0] + b * B[0] + c * C[0]) / (a + b + c), (a * A[1] + b * B[1] + c * C[1]) / (a + b + c))
+    area = abs((B[0] - A[0]) * (C[1] - A[1]) - (C[0] - A[0]) * (B[1] - A[1])) / 2.0
+    return I, area / s
+
+
+def fig_incenter_angles():
+    """△ABC 的内心 I，∠A=50°，∠B=60°。"""
+    A, B, C, a, b = _tri_from_angles(270, 50, 60)
+    off = 48 - C[1]
+    A, B, C = [(p[0], p[1] + off + 0) for p in (A, B, C)]
+    base_y = A[1]
+    I, rin = _incircle(A, B, C)
+    near(D.angle_deg(B, A, C), 50, 0.2, "∠A")
+    near(D.angle_deg(A, B, C), 60, 0.2, "∠B")
+    lab_d = 50
+    ua = D.unit(I[0] - A[0], I[1] - A[1])
+    ub = D.unit(I[0] - B[0], I[1] - B[1])
+    body = [
+        D.poly([A, B, C], D.face("0.06")),
+        D.circ(I[0], I[1], rin, D.edge(2.2)),
+        D.poly([A, B, C], D.edge(2.5)),
+        _gap_line(A, I, lab_d - 17, lab_d + 17, D.thin(1.8)),
+        _gap_line(B, I, lab_d - 17, lab_d + 17, D.thin(1.8)),
+        D.angle_arc(B, A, C, 24, "50°", size=15, extra=lab_d - 24),
+        D.angle_arc(A, B, C, 24, "60°", size=15, extra=lab_d - 24),
+        _dot(I, 3),
+        D.text(I[0], I[1] - 11, "I", 16),
+        D.text(A[0] - 8, A[1] + 18, "A", 16, "end"),
+        D.text(B[0] + 8, B[1] + 18, "B", 16, "start"),
+        D.text(C[0], C[1] - 12, "C", 16),
+    ]
+    return D.svg(B[0] + 44, base_y + 34, "".join(body))
+
+
+def fig_incircle_tangent_e():
+    """AB=7，BC=8，CA=9，内切圆切 BC 于 E。"""
+    u = 30
+    B = (40.0, 40 + 6.708204 * u)
+    C = (B[0] + 8 * u, B[1])
+    A = (B[0] + 2 * u, B[1] - math.sqrt(45) * u)
+    near(math.hypot(A[0] - B[0], A[1] - B[1]), 7 * u, 0.05, "AB=7")
+    near(math.hypot(A[0] - C[0], A[1] - C[1]), 9 * u, 0.05, "CA=9")
+    I, rin = _incircle(A, B, C)
+    E = (I[0], B[1])
+    near(I[0] - B[0], 3 * u, 0.05, "切点 E 到 B 的距离应为 3（图上不标）")
+    near(B[1] - I[1], rin, 0.05, "内切圆切 BC")
+    body = [
+        D.poly([A, B, C], D.face("0.06")),
+        D.circ(I[0], I[1], rin, D.edge(2.2)),
+        D.poly([A, B, C], D.edge(2.5)),
+        _dot(E, 3.2),
+        D.text(A[0], A[1] - 12, "A", 16),
+        D.text(B[0] - 8, B[1] + 18, "B", 16, "end"),
+        D.text(C[0] + 8, C[1] + 18, "C", 16, "start"),
+        D.text(E[0], E[1] + 22, "E", 16),
+        _side_label(A, B, "7", C, 15, 16),
+        _side_label(A, C, "9", B, 15, 16),
+        D.text((B[0] + C[0]) / 2.0 + 24, B[1] + 42, "8", 16),
+    ]
+    return D.svg(C[0] + 44, B[1] + 52, "".join(body))
+
+
+def fig_circumcenter():
+    """锐角 △ABC 外接圆，∠A=40°（∠B=60°，∠C=80°），O 为外心，连 OB、OC。"""
+    r = 96
+    O = (r + 36, r + 40)
+
+    def pt(deg):
+        t = math.radians(deg)
+        return (O[0] + r * math.cos(t), O[1] - r * math.sin(t))
+    A, B, C = pt(100), pt(260), pt(340)
+    near(D.angle_deg(B, A, C), 40, 0.2, "∠A")
+    near(D.angle_deg(O, B, C), 50, 0.2, "∠OBC 实际值（图上不标）")
+    body = [
+        D.poly([A, B, C], D.face("0.06")),
+        D.circ(O[0], O[1], r, D.edge(2.3)),
+        D.poly([A, B, C], D.edge(2.5)),
+        D.line(O, B, D.thin(1.8)),
+        D.line(O, C, D.thin(1.8)),
+        D.angle_arc(B, A, C, 28, "40°", size=15, extra=38),
+        _dot(O, 3),
+        D.text(O[0] + 6, O[1] + 28, "O", 16, "start"),
+        _out_label(A, O, "A", 14),
+        _out_label(B, O, "B", 14),
+        _out_label(C, O, "C", 14),
+    ]
+    return D.svg(O[0] + r + 40, O[1] + r + 34, "".join(body))
+
+
 CATALOG = []
 
 
@@ -1249,6 +1585,27 @@ def build():
     add(P, "cnm_251_q1", figure=fig_chord())
     add(P, "cnm_262_q1", figure=fig_tangent())
     add(P, "cnm_280_q5", figure=fig_dam())
+    # 圆的切线、圆周角、内切圆、外接圆
+    add(P, "cnm_263_q1", figure=fig_two_tangents(70, 124, pa_label="6", o_label=False, o_dot=False))
+    add(P, "cnm_263_q2", figure=fig_two_tangents(92, 92 / math.sin(math.radians(35)), apb=70, po="gap", radii=True, ang_extra=22, gap=(22, 54)))
+    add(P, "cnm_263_q3", figure=fig_two_tangents(120 / math.sqrt(3), 120 / math.cos(math.radians(30)), apb=60,
+                                                 pa_label="6", chord=True, ang_r=24, ang_extra=26))
+    add(P, "cnm_263_q4", figure=fig_two_tangents(60, 60 / math.sin(math.radians(25)), apb=50, radii=True,
+                                                 ang_r=24, ang_extra=26))
+    add(P, "cnm_263_q5", figure=fig_two_tangents(84, 140, po="full", radii=True, lab_r="3", lab_op="5", fill_quad=True))
+    add(P, "cnm_262_q2", figure=fig_tangent_right(72, 96, oa_label="3", pa_label="4", op=True))
+    add(P, "cnm_262_q3", figure=fig_tangent_right(56, 56 * math.tan(math.radians(65)), op=True, ang_o=65))
+    add(P, "cnm_262_q5", figure=fig_tangent_right(60, 60 / math.tan(math.radians(30)), oa_label="6", op=True, ang_p=30))
+    add(P, "cnm_261_q2", figure=fig_tangent_l())
+    add(P, "cnm_261_q4", figure=fig_oab_13())
+    add(P, "cnm_261_q5", figure=fig_circle_tangent_bc())
+    add(P, "cnm_254_q1", figure=fig_diam("q1"))
+    add(P, "cnm_254_q2", figure=fig_diam("q2"))
+    add(P, "cnm_254_q3", figure=fig_diam("q3"))
+    add(P, "cnm_254_q5", figure=fig_diam("q5"))
+    add(P, "cnm_264_q4", figure=fig_incenter_angles())
+    add(P, "cnm_264_q5", figure=fig_incircle_tangent_e())
+    add(P, "cnm_265_q5", figure=fig_circumcenter())
 
     H = "高中立体"
     add(H, "cnm_h105_q1", figure=D.cuboid(120, 76, 68))
