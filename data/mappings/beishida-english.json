@@ -1,0 +1,981 @@
+{
+  "version": "beishida",
+  "subject": "english",
+  "stage": "primary",
+  "label": "北师大版（北京师范大学出版社）英语 · 小学",
+  "status": "draft",
+  "source": "对照依据：国家中小学智慧教育平台电子教材（tch_material 目录），2026-12-14 抄录。筛选为版本标签北师大版、学段小学、学科英语，共 12 条记录，是三年级至六年级上下册 8 册加重复上架。三年级上册 90e397d2-df7b-e14d-d50a-f9728d36547d（2026年度，新版；另有重复记录 463b7f17-3252-a215-f2b5-3ef2a98bc85d、6a39a134-3ddf-b8c8-4a03-236cfde8d555），三年级下册 6f91cdd6-99b8-63fd-5c1a-7ac5a56be009（2025年度，新版；重复记录 d580ae4f-d167-44ae-bd33-c842b3f0abf8），四年级上册 20cad53d-664f-d980-2937-54b738d68870（2026年度，新版；重复记录 ac9053fd-ac1e-4aad-ad21-90e69779ec69），四年级下册 6b109156-89f6-4e9d-8a73-e429f7987df5（新版），五年级上册 acc12d6c-7996-4a76-8d42-cb20b3749496（新版），五年级下册 414c33cd-2d9d-48bc-a25b-c705a1482730（旧版：书名无 2022 修订字样，封面教育部审定 2013、三年级起点，单元编号 Unit 7 至 12），六年级上册 50ca9a33-30da-45b2-9a71-f969817b2974（新版），六年级下册 997f42d2-9de3-4c33-9eb0-d841ff277bac（旧版，同五下）。没有一、二年级的册，北师大版小学英语从三年级起。详情 JSON 的 chapter_tree 为空，单元名抄自各册电子教材预览图里的 Contents 页，原图核对。预览页每册只公开 49 页，新版册到 Unit 4 第 3 课，五下到 Unit 10 第 2 课，六下到 Unit 10 Review 1 开头；三下取用记录的 Slide08、Slide09 是错误文件读不了。各册 Contents 只列到单元，没有语法栏名；三年级上册、下册各有一条较早印次（2024年度）的重复记录，其 Slide04 有按单元列出的语法栏，chapter 只取自这两页，其余各册不写 chapter。除 note 里写明「公开页已核对」的条目外，没有从记忆补写正文内容。",
+  "contributor": "自研（官方目录2026-12-14）",
+  "note": "grade 是教材年级 3–6，term 1 是上册，2 是下册，按北师大版 8 册的实际册次记录，不按知识点本体里的年级挪。unit 用 Unit 标题，旧版册沿用书上的 Unit 7 至 12 编号。chapter 只在有较早印次语法栏名时写（三年级上册、下册），栏名抄自 2024年度重复记录的 Slide04，新印次目录没有这一栏，这类条目 note 末尾有说明。note 写「公开页已核对」的是对照过公开的正文页（单元 Lesson 课文、What's new、Sounds and words 页）；带「单元级落点」的是按单元主题对应的，不是语法或词表的逐点对照；写「按目录标题对应；正文未公开」的是只对上了单元标题；写「依据较早印次」的是新印次正文未公开、只有较早印次的语法栏或词汇表可依据。同一知识点多册都有对应时只取最早一册。新版册的单元主题与人教 PEP 差异大，语音、日常表达、读写类知识点大多没有对应单元，不硬塞。五年级下册、六年级下册是旧版册，条目 note 以「provisional：旧版依据，待新版上架后复核。」开头。一、二年级无此教材，没有条目。",
+  "entries": {
+    "cne_p001": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 1 Family",
+      "note": "公开页已核对：Sounds and words 页（Slide16 看过原图）出示字母表一行 A 至 Z、a 至 z，并带 Aa ant、Bb ball、Cc car、Dd doll；本册公开页只到 A 至 D 的认读。"
+    },
+    "cne_p002": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 1 Family",
+      "note": "公开页已核对：同一页 Aa、Bb、Cc、Dd 大小写成对出示，有 Look and match 连线。"
+    },
+    "cne_p004": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 1 Family",
+      "note": "「单元级落点」同页 Bb ball 把字母 b 和开头音放在一起；本点的 bag、bed、bus、box 例词未核对。"
+    },
+    "cne_p005": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 1 Family",
+      "chapter": "Meeting and greeting",
+      "note": "公开页已核对：Lesson 1 Two families 的对话有 Hello、What's your name?，What do you know 页写 I can say hello and goodbye，Story 里有 Thank you。chapter 为较早印次语法栏名，新印次目录没有这一栏。"
+    },
+    "cne_p006": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 1 Family",
+      "chapter": "Meeting and greeting",
+      "note": "公开页已核对：Lesson 1 的 I'm Julie Smith、I'm Chen Hua 是 I am 的自我介绍；am 的填空用法正文未核对。chapter 为较早印次语法栏名，新印次目录没有这一栏。"
+    },
+    "cne_p007": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 1 Family",
+      "chapter": "Meeting and greeting",
+      "note": "公开页已核对：Lesson 1 的 Hello、What's your name? 与 What do you know 的 hello and goodbye。chapter 为较早印次语法栏名，新印次目录没有这一栏。"
+    },
+    "cne_p008": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 1 Family",
+      "note": "公开页已核对：Lesson 1 Two families 是读自我介绍的对话。"
+    },
+    "cne_p035": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 1 Family",
+      "chapter": "Introducing family members",
+      "note": "公开页已核对：Lesson 2 Max's family 的家人介绍，单元主题是 Family。chapter 为较早印次语法栏名，新印次目录没有这一栏。"
+    },
+    "cne_p036": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 1 Family",
+      "chapter": "Introducing family members",
+      "note": "公开页已核对：Lesson 2 有 Who's that? 的问答。chapter 为较早印次语法栏名，新印次目录没有这一栏。"
+    },
+    "cne_p014": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 1 Family",
+      "chapter": "Introducing family members",
+      "note": "公开页已核对：Lesson 2 有 This is my dad；That is 在 Unit 1 公开页没有核对到。chapter 为较早印次语法栏名，新印次目录没有这一栏。"
+    },
+    "cne_p037": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 1 Family",
+      "chapter": "Introducing family members",
+      "note": "公开页已核对：Lesson 2 的 This is my dad。chapter 为较早印次语法栏名，新印次目录没有这一栏。"
+    },
+    "cne_p063": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 2 Going to school",
+      "chapter": "Talking about school things",
+      "note": "公开页已核对：Story My tidy schoolbag 与 In my schoolbag 页出现 pencil case、schoolbag 等书包里的物品。chapter 为较早印次语法栏名，新印次目录没有这一栏。"
+    },
+    "cne_p064": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 2 Going to school",
+      "note": "「单元级落点」Story 里有 I put my pencil case in my schoolbag，谈书包里放了什么；本点的 What is in your schoolbag? 句型未核对到。"
+    },
+    "cne_p065": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 2 Going to school",
+      "note": "「单元级落点」Story My tidy schoolbag 是读书包里物品的短文；本点要求的颜色等细节未核对。"
+    },
+    "cne_p059": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 2 Going to school",
+      "chapter": "Introducing people, activities and places at school",
+      "note": "公开页已核对：Lesson 3 Time at school 的 Let's go to the playground!。chapter 为较早印次语法栏名，新印次目录没有这一栏。"
+    },
+    "cne_p152": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 2 Going to school",
+      "note": "公开页已核对：CLIL 页 Can you say and do these? 与 Say and do 页是指令句：Stand up. Open your book. Close your book. Draw a robot. Write your name。"
+    },
+    "cne_p248": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 2 Going to school",
+      "note": "公开页已核对：Lesson 3 Time at school 的 It's time to play.。"
+    },
+    "cne_p084": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 2 Going to school",
+      "chapter": "Introducing people, activities and places at school",
+      "note": "公开页已核对：Lesson 2 A beautiful school 与 Lesson 4 列出 garden、playground、classroom、art room。chapter 为较早印次语法栏名，新印次目录没有这一栏。"
+    },
+    "cne_p021": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 3 Learning",
+      "chapter": "Talking about school subjects and preferences",
+      "note": "公开页已核对：Lesson 1 I like Chinese 的 I like Chinese.。chapter 为较早印次语法栏名，新印次目录没有这一栏。"
+    },
+    "cne_p051": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 3 Learning",
+      "chapter": "Talking about school subjects and preferences",
+      "note": "公开页已核对：Lesson 1 的 Do you like maths? Yes, I do. No, I don't.。chapter 为较早印次语法栏名，新印次目录没有这一栏。"
+    },
+    "cne_p013": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 4 Friends",
+      "chapter": "Expressing injury",
+      "note": "公开页已核对：Lesson 1 的 big eyes、small mouth 与 Lesson 3 的 arm、foot、head、leg。chapter 为较早印次语法栏名，新印次目录没有这一栏。"
+    },
+    "cne_p016": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 4 Friends",
+      "note": "「单元级落点」Lesson 1 的课文用 eyes、mouth、hair 描述朋友；本点的 This is my face 句型未核对。"
+    },
+    "cne_p067": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 4 Friends",
+      "chapter": "Describing appearances",
+      "note": "公开页已核对：Lesson 1 Talk and find out：What does your friend look like? He has…。chapter 为较早印次语法栏名，新印次目录没有这一栏。"
+    },
+    "cne_p068": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 4 Friends",
+      "chapter": "Describing appearances",
+      "note": "公开页已核对：Lesson 1 的 She has big eyes and a small mouth、Tiantian has short hair。chapter 为较早印次语法栏名，新印次目录没有这一栏。"
+    },
+    "cne_p069": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 4 Friends",
+      "chapter": "Describing appearances",
+      "note": "公开页已核对：Lesson 1 Talk and find out 是用 He has… 介绍朋友的外貌。chapter 为较早印次语法栏名，新印次目录没有这一栏。"
+    },
+    "cne_p020": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 4 Friends",
+      "note": "「单元级落点」Lesson 2 Let's share 有 ice cream、cake、juice；本点的 bread、egg、rice、milk 未核对。"
+    },
+    "cne_p050": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 4 Friends",
+      "chapter": "Talking about preferences",
+      "note": "公开页已核对：Lesson 2 有 bananas、grapes、oranges、apples。chapter 为较早印次语法栏名，新印次目录没有这一栏。"
+    },
+    "cne_p053": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 4 Friends",
+      "chapter": "Talking about preferences",
+      "note": "公开页已核对：Lesson 2 的 Do you like bananas? Yes, I do. No, I don't. 对话。chapter 为较早印次语法栏名，新印次目录没有这一栏。"
+    },
+    "cne_p072": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 5 My home",
+      "note": "「单元级落点」本单元主题是 My home；较早印次词汇表 Unit 5 列有 Rooms，具体房间词未核对。依据较早印次（2024年度记录）；新印次正文未公开，待复核。"
+    },
+    "cne_p025": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 5 My home",
+      "chapter": "Talking about toys",
+      "note": "较早印次语法栏 Talking about toys（What's this? It's …）。依据较早印次（2024年度记录）；新印次正文未公开，待复核。chapter 为较早印次语法栏名，新印次目录没有这一栏。"
+    },
+    "cne_p044": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 5 My home",
+      "note": "较早印次词汇表 Unit 5 列有 Things in a room。依据较早印次（2024年度记录）；新印次正文未公开，待复核。"
+    },
+    "cne_p046": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 5 My home",
+      "chapter": "Talking about the location",
+      "note": "较早印次语法栏 Talking about the location（Where is …?）。依据较早印次（2024年度记录）；新印次正文未公开，待复核。chapter 为较早印次语法栏名，新印次目录没有这一栏。"
+    },
+    "cne_p009": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit 1 More about me",
+      "note": "公开页已核对：Lesson 2 I like red 列出 red、yellow、white、blue、black；本点是 red、yellow、green、blue。"
+    },
+    "cne_p011": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit 1 More about me",
+      "chapter": "Talking about preferences and hobbies",
+      "note": "「单元级落点」Lesson 2 问的是 What colour do you like?；本点的 What colour is it? 未核对到。chapter 为较早印次语法栏名，新印次目录没有这一栏。"
+    },
+    "cne_p012": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit 1 More about me",
+      "note": "「单元级落点」Lesson 4 的涂色练习按 one=red、two=yellow 对照；本点的看图读句题型未核对。"
+    },
+    "cne_p027": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit 1 More about me",
+      "chapter": "Asking about ages",
+      "note": "公开页已核对：Lesson 4 的 How old are you? I am seven. 与年龄勾选 6 至 10。chapter 为较早印次语法栏名，新印次目录没有这一栏。"
+    },
+    "cne_p024": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit 1 More about me",
+      "chapter": "Asking about ages",
+      "note": "「单元级落点」Lesson 4 用到 one、two 和 6 至 10；本点 one 至 ten 的全部数词未核对。chapter 为较早印次语法栏名，新印次目录没有这一栏。"
+    },
+    "cne_p167": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit 1 More about me",
+      "chapter": "Talking about preferences and hobbies",
+      "note": "公开页已核对：Lesson 3 I like reading 列出 reading、running、swimming、singing、dancing、playing sport。chapter 为较早印次语法栏名，新印次目录没有这一栏。"
+    },
+    "cne_p029": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit 1 More about me",
+      "note": "公开页已核对：Sounds and words 页（Slide15 看过原图）字母 a：dad、fan、map。"
+    },
+    "cne_p057": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit 1 More about me",
+      "note": "公开页已核对：同页 a_e：gate、cake、face。"
+    },
+    "cne_p080": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit 2 We are different",
+      "chapter": "Talking about family members' jobs and hobbies",
+      "note": "公开页已核对：Lesson 2 Different jobs 列出 worker、farmer、doctor、teacher、driver。chapter 为较早印次语法栏名，新印次目录没有这一栏。"
+    },
+    "cne_p081": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit 2 We are different",
+      "chapter": "Talking about family members' jobs and hobbies",
+      "note": "公开页已核对：Lesson 2 的 What does she do? She's a doctor.；本点的 What is his job? 问法未核对。chapter 为较早印次语法栏名，新印次目录没有这一栏。"
+    },
+    "cne_p082": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit 2 We are different",
+      "chapter": "Talking about family members' jobs and hobbies",
+      "note": "公开页已核对：Lesson 2 的 My mum is a teacher.。chapter 为较早印次语法栏名，新印次目录没有这一栏。"
+    },
+    "cne_p083": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit 2 We are different",
+      "chapter": "Talking about family members' jobs and hobbies",
+      "note": "公开页已核对：Lesson 4 读家人职业问答：What does he do? He's a driver.。chapter 为较早印次语法栏名，新印次目录没有这一栏。"
+    },
+    "cne_p168": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit 2 We are different",
+      "chapter": "Talking about family members' jobs and hobbies",
+      "note": "公开页已核对：Lesson 1 的 My grandpa likes… 与 Lesson 4 的 What does she like? She likes reading.。chapter 为较早印次语法栏名，新印次目录没有这一栏。"
+    },
+    "cne_p172": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit 2 We are different",
+      "chapter": "Talking about family members' jobs and hobbies",
+      "note": "公开页已核对：Lesson 4 的 What does he do? He's a driver.。chapter 为较早印次语法栏名，新印次目录没有这一栏。"
+    },
+    "cne_p175": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit 2 We are different",
+      "chapter": "Expressing feelings",
+      "note": "公开页已核对：Lesson 3 Different feelings 列出 happy、sad、angry、tired。chapter 为较早印次语法栏名，新印次目录没有这一栏。"
+    },
+    "cne_p177": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit 2 We are different",
+      "chapter": "Expressing feelings",
+      "note": "「单元级落点」Lesson 3 有 What's wrong? 和 Don't be sad.；本点的询问感受并给建议的完整句型未核对。chapter 为较早印次语法栏名，新印次目录没有这一栏。"
+    },
+    "cne_p034": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit 2 We are different",
+      "note": "公开页已核对：Sounds and words 页（Slide27 看过原图）字母 e：red、bed、pen。"
+    },
+    "cne_p076": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit 2 We are different",
+      "note": "公开页已核对：同页 e 在 we、he、she 里的读音。"
+    },
+    "cne_p096": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit 3 Going outdoors",
+      "chapter": "Asking information about a farm",
+      "note": "公开页已核对：Lesson 1 Visiting a farm。chapter 为较早印次语法栏名，新印次目录没有这一栏。"
+    },
+    "cne_p252": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit 3 Going outdoors",
+      "chapter": "Asking information about a farm",
+      "note": "公开页已核对：Lesson 1 的 What animals do you have? I have some chickens；动物部分已核对，作物未核对。chapter 为较早印次语法栏名，新印次目录没有这一栏。"
+    },
+    "cne_p017": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit 3 Going outdoors",
+      "note": "「单元级落点」Lesson 1 的动物是 chickens、sheep、cows；本点的 cat、dog、bird、duck 未核对。"
+    },
+    "cne_p028": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit 3 Going outdoors",
+      "chapter": "Asking information about a farm",
+      "note": "公开页已核对：Lesson 1 的 ten chickens、eight sheep、six cows 和 Uncle Chen has six cows。chapter 为较早印次语法栏名，新印次目录没有这一栏。"
+    },
+    "cne_p099": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit 3 Going outdoors",
+      "note": "「单元级落点」Lesson 1 是读农场情景的对话；本点要求的短文形式未核对。"
+    },
+    "cne_p137": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit 3 Going outdoors",
+      "chapter": "Talking about favourite season",
+      "note": "公开页已核对：Lesson 3 Playing outdoors 列出 spring、summer、autumn、winter。chapter 为较早印次语法栏名，新印次目录没有这一栏。"
+    },
+    "cne_p138": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit 3 Going outdoors",
+      "chapter": "Talking about favourite season",
+      "note": "公开页已核对：Lesson 3 的 What's your favourite season? Spring is my favourite season. I like flying kites.。chapter 为较早印次语法栏名，新印次目录没有这一栏。"
+    },
+    "cne_p139": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit 3 Going outdoors",
+      "chapter": "Talking about favourite season",
+      "note": "公开页已核对：Lesson 3 读谈论最喜欢的季节的对话。chapter 为较早印次语法栏名，新印次目录没有这一栏。"
+    },
+    "cne_p260": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit 3 Going outdoors",
+      "chapter": "Talking about favourite season",
+      "note": "公开页已核对：Lesson 3 的 skating、having a picnic、swimming、flying kites。chapter 为较早印次语法栏名，新印次目录没有这一栏。"
+    },
+    "cne_p220": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit 3 Going outdoors",
+      "chapter": "Talking about favourite season",
+      "note": "公开页已核对：Lesson 3 把季节和活动对应起来（spring 和 flying kites 等）。chapter 为较早印次语法栏名，新印次目录没有这一栏。"
+    },
+    "cne_p039": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit 3 Going outdoors",
+      "note": "公开页已核对：Sounds and words 页（Slide39 看过原图）字母 i：six、bin、fish。"
+    },
+    "cne_p062": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit 3 Going outdoors",
+      "note": "公开页已核对：同页 i_e：five、nine、bike。"
+    },
+    "cne_p159": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit 4 Travelling around",
+      "chapter": "Giving suggestions and reasons",
+      "note": "公开页已核对：Lesson 1 的 by bike、by bus、by car、on foot 与 Lesson 2 的 by ship、by plane、by train。chapter 为较早印次语法栏名，新印次目录没有这一栏。"
+    },
+    "cne_p161": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit 4 Travelling around",
+      "chapter": "Giving suggestions and reasons",
+      "note": "公开页已核对：Lesson 2 的 How can we go there? Why not go by plane?。chapter 为较早印次语法栏名，新印次目录没有这一栏。"
+    },
+    "cne_p156": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit 4 Travelling around",
+      "chapter": "Asking and showing the way",
+      "note": "公开页已核对：Lesson 3 Asking the way 的 walk down this street and turn right、on your left。chapter 为较早印次语法栏名，新印次目录没有这一栏。"
+    },
+    "cne_p157": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit 4 Travelling around",
+      "chapter": "Asking and showing the way",
+      "note": "公开页已核对：Lesson 3 的 Excuse me, is there a shop near here? Yes, walk down this street and turn right.。chapter 为较早印次语法栏名，新印次目录没有这一栏。"
+    },
+    "cne_p078": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit 5 I love China",
+      "chapter": "Treating guests",
+      "note": "较早印次语法栏 Treating guests（Would you like …? Yes, please.）。依据较早印次（2024年度记录）；新印次正文未公开，待复核。chapter 为较早印次语法栏名，新印次目录没有这一栏。"
+    },
+    "cne_p126": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit 1 Back to school",
+      "note": "公开页已核对：Lesson 1 What's new? 的 There's a new library! There are some new ping-pong tables.。"
+    },
+    "cne_p113": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit 1 Back to school",
+      "note": "公开页已核对：Lesson 2 A new teacher 有 Monday 至 Sunday 的课表。"
+    },
+    "cne_p114": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit 1 Back to school",
+      "note": "公开页已核对：Lesson 2 的 We have science on Monday and Wednesday.；本点写的是 on Mondays 的说法，书里是 on Monday。"
+    },
+    "cne_p117": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit 1 Back to school",
+      "note": "公开页已核对：Lesson 2 读 Monday 至 Sunday 的课程表。"
+    },
+    "cne_p026": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit 2 The animal world",
+      "note": "公开页已核对：Lesson 3 A home for turtles 的 How many babies are there now? 与 Lesson 4 的 How many fingers are there?。"
+    },
+    "cne_p054": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit 2 The animal world",
+      "note": "公开页已核对：Lesson 3 列出 eleven 至 twenty。"
+    },
+    "cne_p055": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit 2 The animal world",
+      "note": "公开页已核对：Lesson 3 的 How many babies are there now? There are nineteen.。"
+    },
+    "cne_p040": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit 2 The animal world",
+      "note": "「单元级落点」Lesson 2 的 We're big and strong；本点的 big、small、tall、short 四个词未逐个核对。"
+    },
+    "cne_p041": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit 2 The animal world",
+      "note": "公开页已核对：What's new 页（Slide28 看过原图）的 It's/They're small/cute.。"
+    },
+    "cne_p052": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit 2 The animal world",
+      "note": "公开页已核对：What's new 页（Slide28 看过原图）的 tiger - tigers、monkey - monkeys、baby - babies、deer - deer；三年级上册 Unit 4 的 bananas、oranges 等只是词的复数形式出现，没有归纳变化规则。"
+    },
+    "cne_p122": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit 2 The animal world",
+      "note": "公开页已核对：Sounds and words 页（Slide28）的 Can it fly? Can it swim?，Lesson 2 的 It can catch mice.。"
+    },
+    "cne_p148": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit 3 Playing and having fun",
+      "note": "公开页已核对：Lesson 1 的 They're playing football. The robot is dancing. 与 What's new 页的 What are you/they doing?。"
+    },
+    "cne_p268": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit 3 Playing and having fun",
+      "note": "公开页已核对：What's new 页的 play - playing、get - getting、dance - dancing。"
+    },
+    "cne_p150": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit 3 Playing and having fun",
+      "note": "公开页已核对：Lesson 1 是读正在做的事的课文。"
+    },
+    "cne_p130": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit 4 Places around us",
+      "note": "公开页已核对：Lesson 1 A new plan 的 Is there a cinema too? Are there any supermarkets? Yes, there are.；三年级下册 Unit 4 只有问路里的 Is there a shop near here?，没有按存在句型讲，所以放在这里。"
+    },
+    "cne_p155": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit 4 Places around us",
+      "note": "公开页已核对：Lesson 1 列出 school、library、cinema、bus stop、hospital、park、supermarket、zoo。"
+    },
+    "cne_p214": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit 4 Places around us",
+      "note": "「单元级落点」Lesson 1 的场所词汇是 cinema、supermarket、hospital 等；本点的社区场所词表未核对。"
+    },
+    "cne_p030": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit 1 People I love",
+      "note": "公开页已核对：Lesson 2 的 China、Russia、France。"
+    },
+    "cne_p031": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit 1 People I love",
+      "note": "公开页已核对：Lesson 2 的 He/She is from France.。"
+    },
+    "cne_p032": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit 1 People I love",
+      "note": "公开页已核对：Lesson 2 的 Where are they from?。"
+    },
+    "cne_p033": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit 1 People I love",
+      "note": "公开页已核对：Lesson 2 读来自哪里的介绍。"
+    },
+    "cne_p109": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit 1 People I love",
+      "note": "公开页已核对：Lesson 1、Lesson 2 的 tall、strong、clever、helpful、lovely、beautiful；外貌描述在三年级上册 Unit 4 已有 He has / She has，这里是性格和外貌形容词。"
+    },
+    "cne_p110": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit 1 People I love",
+      "note": "公开页已核对：Lesson 1 I love my dad 的 What's he/she like? He is tall and strong.。"
+    },
+    "cne_p101": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit 1 People I love",
+      "note": "公开页已核对：What's new 页（Slide15 看过原图）列出 Anton's favourite food、Mulan's room，Lesson 3 有 Mulan's parents' room；本点的 Whose 提问未核对到。三年级上册只在 Max's family 标题里用到 's，没有归纳。"
+    },
+    "cne_p212": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit 1 People I love",
+      "note": "公开页已核对：Lesson 2 的 clever、helpful，Story The monster on the hill 的 helpful、brave、kind。"
+    },
+    "cne_p246": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit 2 Sports",
+      "note": "公开页已核对：Lesson 3 Staying safe 的 You must/mustn't…、I mustn't ride here.；本点写的是班规情境，书里是安全提示。"
+    },
+    "cne_p121": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit 3 We can do it",
+      "note": "公开页已核对：Lesson 1 I can 的 play the drums/piano/erhu、draw pictures、sing and dance、make posters。"
+    },
+    "cne_p123": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit 3 We can do it",
+      "note": "公开页已核对：Lesson 4 的 What can you do? I can…。"
+    },
+    "cne_p124": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit 3 We can do it",
+      "note": "公开页已核对：Lesson 4 Read and match 的 He can't walk… she's good at telling stories。"
+    },
+    "cne_p071": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit 3 We can do it",
+      "note": "公开页已核对：Sounds and words 页（Slide39 看过原图）u_e：cute、June。"
+    },
+    "cne_p088": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit 4 Using the time",
+      "note": "公开页已核对：Lesson 2 的 get up、have breakfast、go to school、have lunch、go home、have dinner、go to bed。"
+    },
+    "cne_p089": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit 4 Using the time",
+      "note": "公开页已核对：Lesson 1 的 What time is it? It's eight twenty-one.。"
+    },
+    "cne_p090": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit 4 Using the time",
+      "note": "公开页已核对：Lesson 2 的 I get up at seven ten.。"
+    },
+    "cne_p091": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit 4 Using the time",
+      "note": "公开页已核对：Lesson 3 的 Xiaoli's school day 时间表。"
+    },
+    "cne_p133": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit 4 Using the time",
+      "note": "公开页已核对：Lesson 2 The story of one day 的一天活动。"
+    },
+    "cne_p134": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit 4 Using the time",
+      "note": "公开页已核对：Lesson 3 的 When do you get up? I get up at seven ten.。"
+    },
+    "cne_p135": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit 4 Using the time",
+      "note": "公开页已核对：Lesson 3 的作息问答。"
+    },
+    "cne_p136": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit 4 Using the time",
+      "note": "公开页已核对：Lesson 3 读一天的作息表。"
+    },
+    "cne_p249": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit 4 Using the time",
+      "note": "「单元级落点」Lesson 3 读作息时间表；本点的 It's time to 句型未核对。"
+    },
+    "cne_p092": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit 5 Weather and us",
+      "note": "「单元级落点」本单元标题是 Weather and us；本册公开页不到 Unit 5。按目录标题对应；正文未公开。"
+    },
+    "cne_p140": {
+      "grade": 5,
+      "term": 1,
+      "unit": "Unit 1 Welcoming seasons",
+      "note": "公开页已核对：Lesson 3 The story of the months 列出 January 至 December。"
+    },
+    "cne_p261": {
+      "grade": 5,
+      "term": 1,
+      "unit": "Unit 1 Welcoming seasons",
+      "note": "公开页已核对：Lesson 2 的 I don't like winter because it's so cold… Do you like winter? Why?。"
+    },
+    "cne_p262": {
+      "grade": 5,
+      "term": 1,
+      "unit": "Unit 1 Welcoming seasons",
+      "note": "公开页已核对：Lesson 2 Feeling the seasons 是读季节和理由的短文。"
+    },
+    "cne_p176": {
+      "grade": 5,
+      "term": 1,
+      "unit": "Unit 2 Staying healthy",
+      "note": "公开页已核对：Lesson 1 的 You should go to bed early.，Lesson 3 的 You shouldn't drink too much cola.。"
+    },
+    "cne_p178": {
+      "grade": 5,
+      "term": 1,
+      "unit": "Unit 2 Staying healthy",
+      "note": "公开页已核对：Lesson 1 I don't feel well 读 What's the matter? 与建议。"
+    },
+    "cne_p235": {
+      "grade": 5,
+      "term": 1,
+      "unit": "Unit 2 Staying healthy",
+      "note": "「单元级落点」Lesson 2、Lesson 3 是健康饮食和健康生活；本点的词表未核对。"
+    },
+    "cne_p236": {
+      "grade": 5,
+      "term": 1,
+      "unit": "Unit 2 Staying healthy",
+      "note": "公开页已核对：Lesson 2 的 You should eat a lot of vegetables…，Lesson 3 的 You shouldn't drink too much cola.。"
+    },
+    "cne_p237": {
+      "grade": 5,
+      "term": 1,
+      "unit": "Unit 2 Staying healthy",
+      "note": "「单元级落点」Reading time 页读 My grandma's sayings；本点的健康生活短文内容未逐句核对。"
+    },
+    "cne_p181": {
+      "grade": 5,
+      "term": 1,
+      "unit": "Unit 3 A better me",
+      "note": "公开页已核对：Lesson 1 I'm better 的 She runs faster than before.、My English is better.，What's new 页的 strong-stronger。"
+    },
+    "cne_p182": {
+      "grade": 5,
+      "term": 1,
+      "unit": "Unit 3 A better me",
+      "note": "公开页已核对：Lesson 4 的 A bird is smaller than a dog.。"
+    },
+    "cne_p184": {
+      "grade": 5,
+      "term": 1,
+      "unit": "Unit 3 A better me",
+      "note": "公开页已核对：Lesson 1 I'm better 是读比较的短文。"
+    },
+    "cne_p209": {
+      "grade": 5,
+      "term": 1,
+      "unit": "Unit 4 Doing chores",
+      "note": "公开页已核对：Lesson 1 的 sweep the floor、wash the dishes、clean the table、clean the windows。"
+    },
+    "cne_p210": {
+      "grade": 5,
+      "term": 1,
+      "unit": "Unit 4 Doing chores",
+      "note": "公开页已核对：Lesson 1 Helping with chores 谈论帮忙做家务。"
+    },
+    "cne_p258": {
+      "grade": 5,
+      "term": 1,
+      "unit": "Unit 4 Doing chores",
+      "note": "公开页已核对：Lesson 2 Busy Saturdays 的 always、often、sometimes、never 与 How often。"
+    },
+    "cne_p116": {
+      "grade": 5,
+      "term": 1,
+      "unit": "Unit 4 Doing chores",
+      "note": "公开页已核对：Lesson 2 的 Do you often sweep the floor on Saturdays? Yes, I do.。"
+    },
+    "cne_p215": {
+      "grade": 5,
+      "term": 1,
+      "unit": "Unit 5 Living in a community",
+      "note": "「单元级落点」本单元标题是 Living in a community；本册公开页不到 Unit 5。按目录标题对应；正文未公开。"
+    },
+    "cne_p115": {
+      "grade": 5,
+      "term": 2,
+      "unit": "Unit 7 Days of the Week",
+      "note": "provisional：旧版依据，待新版上架后复核。公开页已核对：Unit 7 的周末活动：help Mom、go shopping、visit Grandma、watch TV。"
+    },
+    "cne_p185": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 1 Growing",
+      "note": "公开页已核对：Lesson 1 My tomatoes 的 planted、watered、came up，What's new 页的 plant-planted、play-played。"
+    },
+    "cne_p189": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 1 Growing",
+      "note": "公开页已核对：Lesson 2 I am a big girl now 的 had、took、gave，What's new 页的 come-came。"
+    },
+    "cne_p193": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 1 Growing",
+      "note": "公开页已核对：What's new 页的 be (is/am)-was、be (are)-were。"
+    },
+    "cne_p144": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 1 Growing",
+      "note": "公开页已核对：Lesson 1 的日期 22nd April、6th May、9th August。"
+    },
+    "cne_p186": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 2 Changes",
+      "note": "公开页已核对：What's new 页（Slide28 看过原图）的 Did the man get to see his mum at last? Yes, he did. No, he didn't.、Did you read the story?。"
+    },
+    "cne_p192": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 2 Changes",
+      "note": "公开页已核对：Lesson 1 Now and then 与 What's new 页的 Was it always like this before?。"
+    },
+    "cne_p194": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 2 Changes",
+      "note": "公开页已核对：Lesson 2 The changes of a village 比较过去和现在。"
+    },
+    "cne_p195": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 2 Changes",
+      "note": "公开页已核对：Lesson 2 是读今昔对比的短文。"
+    },
+    "cne_p108": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 2 Changes",
+      "note": "公开页已核对：Sounds and words 页（Slide28 看过原图）是 fl、pl、bl；本点是 bl、cl、fl，页上没有 cl。"
+    },
+    "cne_p190": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 3 Into space",
+      "note": "公开页已核对：Lesson 1 的 Where did the children go yesterday?。"
+    },
+    "cne_p204": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 3 Into space",
+      "note": "公开页已核对：Lesson 1、Lesson 2 的 Space Museum、Tiangong space station、Mars、taikonaut。"
+    },
+    "cne_p206": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 3 Into space",
+      "note": "公开页已核对：Lesson 2 Space heroes 读 Yuri Gagarin、Liu Yang 的太空短文。"
+    },
+    "cne_p240": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 3 Into space",
+      "note": "公开页已核对：Lesson 4 的 Do you know a lot about space?。"
+    },
+    "cne_p191": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 4 Travelling",
+      "note": "公开页已核对：Lesson 2 Travelling around Europe 的 Dear Mum and Dad, … we visited the London Eye …。"
+    },
+    "cne_p197": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 4 Travelling",
+      "note": "「单元级落点」Lesson 2 是一封短信；本点的易混词 there、its、too 未核对。"
+    },
+    "cne_p224": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 4 Travelling",
+      "note": "公开页已核对：Lesson 2 Think and share 的 Where did you visit?，Lesson 1 的 yesterday… took a red bus to the London Eye。"
+    },
+    "cne_p225": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 4 Travelling",
+      "note": "公开页已核对：Lesson 2 Think and share 的 What did you see and do there?。"
+    },
+    "cne_p227": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 4 Travelling",
+      "note": "公开页已核对：Lesson 1 One day in London 谈论旅行。"
+    },
+    "cne_p228": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 4 Travelling",
+      "note": "公开页已核对：Lesson 1 One day in London 是读旅行经历的短文。"
+    },
+    "cne_p241": {
+      "grade": 6,
+      "term": 2,
+      "unit": "Unit 7 Vacation",
+      "note": "provisional：旧版依据，待新版上架后复核。公开页已核对：Unit 7 的 visit a friend、go swimming、read a storybook、write to Grandma。"
+    },
+    "cne_p242": {
+      "grade": 6,
+      "term": 2,
+      "unit": "Unit 7 Vacation",
+      "note": "provisional：旧版依据，待新版上架后复核。公开页已核对：Unit 7 的 Did you take any photos? Yes, I did.。"
+    },
+    "cne_p243": {
+      "grade": 6,
+      "term": 2,
+      "unit": "Unit 7 Vacation",
+      "note": "provisional：旧版依据，待新版上架后复核。公开页已核对：Unit 7 Talk Together 的 How was your weekend? It was wonderful.。"
+    },
+    "cne_p187": {
+      "grade": 6,
+      "term": 2,
+      "unit": "Unit 7 Vacation",
+      "note": "provisional：旧版依据，待新版上架后复核。公开页已核对：Unit 7 的 What did you do last weekend? I went to the park.。"
+    },
+    "cne_p223": {
+      "grade": 6,
+      "term": 2,
+      "unit": "Unit 7 Vacation",
+      "note": "provisional：旧版依据，待新版上架后复核。公开页已核对：Unit 7 的 What did you do over the winter vacation? I traveled with my parents.。"
+    },
+    "cne_p226": {
+      "grade": 6,
+      "term": 2,
+      "unit": "Unit 7 Vacation",
+      "note": "provisional：旧版依据，待新版上架后复核。公开页已核对：Unit 7 的 Who did you go with? How did you get there?。"
+    },
+    "cne_p254": {
+      "grade": 6,
+      "term": 2,
+      "unit": "Unit 8 Music",
+      "note": "provisional：旧版依据，待新版上架后复核。「单元级落点」Unit 8 的周末安排（help my mom with the housework）；本点的词表未核对。"
+    },
+    "cne_p255": {
+      "grade": 6,
+      "term": 2,
+      "unit": "Unit 8 Music",
+      "note": "provisional：旧版依据，待新版上架后复核。公开页已核对：Unit 8 的 What will you do this weekend? On Saturday I will help my mom with the housework.。"
+    },
+    "cne_p256": {
+      "grade": 6,
+      "term": 2,
+      "unit": "Unit 8 Music",
+      "note": "provisional：旧版依据，待新版上架后复核。「单元级落点」Unit 8 谈论周末安排和音乐会（What will you play at the concert?）；本点讨论精彩周末计划的完整形式未核对。"
+    },
+    "cne_p257": {
+      "grade": 6,
+      "term": 2,
+      "unit": "Unit 8 Music",
+      "note": "provisional：旧版依据，待新版上架后复核。「单元级落点」Unit 8 有周末安排的对话；本点的短文形式未核对。"
+    },
+    "cne_p205": {
+      "grade": 6,
+      "term": 2,
+      "unit": "Unit 9 The Year 2050",
+      "note": "provisional：旧版依据，待新版上架后复核。公开页已核对：Unit 9 的 Will people live on the moon in the year 2050? I think they will.；六年级上册 Unit 3 公开页用的是过去时，将来时的 will 放在这里。"
+    }
+  }
+}
