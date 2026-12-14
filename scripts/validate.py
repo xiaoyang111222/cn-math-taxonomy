@@ -9,6 +9,7 @@
 - 正式知识点 standards 为空只打印 WARNING（至多列 30 个），不影响退出码；
   设置环境变量 STRICT_STANDARDS=1 时，此类空 standards 视为错误。
 """
+import ast
 import json
 import os
 import re
@@ -1849,7 +1850,12 @@ Q_DIFFICULTIES = ("basic", "standard", "challenge")
 Q_DIFFICULTY_ALIASES = {"advanced": "challenge"}  # 旧名，与 challenge 同档
 Q_TYPES = ("numeric", "choice", "short", "self")
 Q_FIELDS = {"id", "topicId", "difficulty", "type", "prompt", "answer", "choices", "accept",
-            "explanation", "verify", "unordered", "fixed_from_source", "figure", "hideChoiceText", "percent"}
+            "explanation", "verify", "unordered", "max_items", "single_value",
+            "fixed_from_source", "figure", "hideChoiceText", "percent"}
+# 单答案题题面不得出现的多答案作答邀请（与 max_items=1 / single_value 声明矛盾）。
+SINGLE_PROMPT_FORBIDDEN_RE = re.compile(r"多个答案|用逗号隔开|有几个值就写几个|依次作答|依次写|依次填")
+# unordered 题题面不得出现的定序措辞（写了顺序就应按顺序判分，不标 unordered）。
+UNORDERED_PROMPT_FORBIDDEN_RE = re.compile(r"依次|从小到大")
 # 与知识点无关的纯整数/小数四则（不含分数写法 a/b）。
 # 一至六年级 challenge 不得直接「计算：…＝？」。低年级允许写进情境里的简单计算，
 # 但整题不能只是「计算：2＋3＝？」或「3＋2 的得数是哪一个？」。
@@ -1881,6 +1887,30 @@ def parse_numeric_answer(s):
         except (ValueError, ZeroDivisionError):
             return None
     return out
+
+
+def verify_shape(verify):
+    """静态判定 verify 表达式的答案形状，返回 (kind, 静态个数或 None)。
+
+    kind: solve2（有序二元组 x、y）/ roots2（无序两根）/ list / tuple /
+    listcomp（候选集合枚举）/ other（标量或无法静态判定）。
+    """
+    if not nonempty_str(verify):
+        return "other", None
+    try:
+        node = ast.parse(verify, mode="eval").body
+    except SyntaxError:
+        return "other", None
+    if isinstance(node, ast.Call) and isinstance(node.func, ast.Name) \
+            and node.func.id in ("solve2", "roots2"):
+        return node.func.id, 2
+    if isinstance(node, ast.List):
+        return "list", len(node.elts)
+    if isinstance(node, ast.Tuple):
+        return "tuple", len(node.elts)
+    if isinstance(node, ast.ListComp):
+        return "listcomp", None
+    return "other", None
 
 
 def question_errors(questions, topics_by_id, require_coverage=True):
@@ -1938,6 +1968,11 @@ def question_errors(questions, topics_by_id, require_coverage=True):
             errs.append("%s verify 必须是非空字符串" % w)
         if "unordered" in q and not (q["unordered"] is True and typ == "numeric"):
             errs.append("%s unordered 只能用于 numeric 题且取值为 true" % w)
+        if "max_items" in q and not (typ == "numeric" and isinstance(q["max_items"], int)
+                                     and not isinstance(q["max_items"], bool) and q["max_items"] >= 1):
+            errs.append("%s max_items 只能用于 numeric 题且为 >=1 的整数" % w)
+        if "single_value" in q and not (q["single_value"] is True and typ == "numeric"):
+            errs.append("%s single_value 只能用于 numeric 题且取值为 true" % w)
         if "percent" in q and not (q["percent"] is True and typ == "numeric" and is_physics_id(tid)):
             errs.append("%s percent 只能用于物理 numeric 题且取值为 true（answer 写百分数的数值部分）" % w)
         if "fixed_from_source" in q and not nonempty_str(q["fixed_from_source"]):
@@ -1972,8 +2007,45 @@ def question_errors(questions, topics_by_id, require_coverage=True):
             vals = parse_numeric_answer(ans)
             if vals is None:
                 errs.append("%s numeric 题 answer 不是可解析的数：%r" % (w, ans))
-            elif len(vals) == 1 and q.get("unordered") is True:
-                errs.append("%s 只有一个答案时不应写 unordered" % w)
+            else:
+                n = len(vals)
+                prompt = q.get("prompt") if nonempty_str(q.get("prompt")) else ""
+                # 答案个数声明：max_items 必填且与 answer 个数一致；
+                # single_value 是 max_items=1 的显式单值声明，多答案题不写。
+                if "max_items" not in q:
+                    errs.append("%s numeric 题缺少 max_items 声明（跑 scripts/annotate_answer_items.py）" % w)
+                elif q.get("max_items") != n:
+                    errs.append("%s max_items(%r) 与 answer 的数值个数(%d)不一致" % (w, q.get("max_items"), n))
+                if n == 1:
+                    if q.get("single_value") is not True:
+                        errs.append("%s 单答案 numeric 题应声明 single_value: true" % w)
+                    if q.get("unordered") is True:
+                        errs.append("%s 只有一个答案时不应写 unordered" % w)
+                    if SINGLE_PROMPT_FORBIDDEN_RE.search(prompt):
+                        errs.append("%s 单答案题题面不应出现多答案作答提示" % w)
+                else:
+                    if "single_value" in q:
+                        errs.append("%s 多答案题不应写 single_value" % w)
+                    if "逗号" not in prompt:
+                        errs.append("%s 多答案题题面应写明用逗号隔开" % w)
+                    if q.get("unordered") is True:
+                        if UNORDERED_PROMPT_FORBIDDEN_RE.search(prompt):
+                            errs.append("%s unordered 题题面不应出现依次/从小到大等定序措辞" % w)
+                        if len(set(vals)) != n:
+                            errs.append("%s unordered 题答案有重复值，集合式判分会塌缩" % w)
+                # unordered 与 verify 形状一致性：solve2 是有序 (x, y)，roots2 是无序两根，
+                # 元组字面量是有序对，顶层列表推导式是候选集合枚举（只用于多答案）。
+                kind, shape_n = verify_shape(q.get("verify"))
+                if shape_n is not None and shape_n != n:
+                    errs.append("%s verify 形状(%s, %d 个)与 answer 个数(%d)不一致" % (w, kind, shape_n, n))
+                if kind == "roots2" and q.get("unordered") is not True:
+                    errs.append("%s verify 用 roots2（无序两根）时应标 unordered" % w)
+                if kind == "solve2" and q.get("unordered") is True:
+                    errs.append("%s verify 用 solve2（有序 x、y）时不应标 unordered" % w)
+                if kind == "tuple" and q.get("unordered") is True:
+                    errs.append("%s verify 是元组字面量（有序）时不应标 unordered" % w)
+                if kind == "listcomp" and n == 1:
+                    errs.append("%s 单答案题 verify 不应是顶层列表推导式，写成 (...)[0]" % w)
         errs.extend(question_figure_problems(q))
         if isinstance(tid, str):
             by_topic[tid].append(q)

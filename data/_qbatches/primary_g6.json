@@ -31,7 +31,9 @@
   "explanation": "数对先写列、再写行，（6，2）表示第 6 列第 2 行。",
   "verify": "6",
   "id": "cnm_p136_q2",
-  "topicId": "cnm_p136"
+  "topicId": "cnm_p136",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -69,7 +71,9 @@
   "explanation": "向右列数增加：2＋4＝6。点 B 是（6，4）。",
   "verify": "2+4",
   "id": "cnm_p136_q4",
-  "topicId": "cnm_p136"
+  "topicId": "cnm_p136",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -79,7 +83,9 @@
   "explanation": "2/7×3＝6/7。",
   "verify": "2/7*3",
   "id": "cnm_p177_q1",
-  "topicId": "cnm_p177"
+  "topicId": "cnm_p177",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -89,7 +95,9 @@
   "explanation": "3/4×2＝6/4＝3/2。",
   "verify": "3/4*2",
   "id": "cnm_p177_q2",
-  "topicId": "cnm_p177"
+  "topicId": "cnm_p177",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -99,7 +107,9 @@
   "explanation": "求 4 个 3/5 升，用乘法：3/5×4＝12/5。",
   "verify": "3/5*4",
   "id": "cnm_p177_q3",
-  "topicId": "cnm_p177"
+  "topicId": "cnm_p177",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -109,7 +119,9 @@
   "explanation": "4/5×5＝4。",
   "verify": "4/5*5",
   "id": "cnm_p177_q4",
-  "topicId": "cnm_p177"
+  "topicId": "cnm_p177",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -119,7 +131,9 @@
   "explanation": "1/2×1/3＝1/6。",
   "verify": "1/2*1/3",
   "id": "cnm_p178_q1",
-  "topicId": "cnm_p178"
+  "topicId": "cnm_p178",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -129,7 +143,9 @@
   "explanation": "2/3×3/4＝1/2。",
   "verify": "2/3*3/4",
   "id": "cnm_p178_q2",
-  "topicId": "cnm_p178"
+  "topicId": "cnm_p178",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -139,7 +155,9 @@
   "explanation": "求 1/2 的 2/3，用乘法：1/2×2/3＝1/3。",
   "verify": "1/2*2/3",
   "id": "cnm_p178_q3",
-  "topicId": "cnm_p178"
+  "topicId": "cnm_p178",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -149,7 +167,9 @@
   "explanation": "求 3/4 的 2/5：3/4×2/5＝3/10。",
   "verify": "3/4*2/5",
   "id": "cnm_p178_q4",
-  "topicId": "cnm_p178"
+  "topicId": "cnm_p178",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -159,7 +179,9 @@
   "explanation": "20×1/4＝5。",
   "verify": "20*1/4",
   "id": "cnm_p179_q1",
-  "topicId": "cnm_p179"
+  "topicId": "cnm_p179",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -169,7 +191,9 @@
   "explanation": "求 30 的 2/5：30×2/5＝12。",
   "verify": "30*2/5",
   "id": "cnm_p179_q2",
-  "topicId": "cnm_p179"
+  "topicId": "cnm_p179",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -179,7 +203,9 @@
   "explanation": "240×3/8＝90。",
   "verify": "240*3/8",
   "id": "cnm_p179_q3",
-  "topicId": "cnm_p179"
+  "topicId": "cnm_p179",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -189,7 +215,9 @@
   "explanation": "120×3/5×1/4＝18。",
   "verify": "120*3/5*1/4",
   "id": "cnm_p179_q4",
-  "topicId": "cnm_p179"
+  "topicId": "cnm_p179",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -222,7 +250,9 @@
   "explanation": "北偏东 30 度，偏角就是 30 度。",
   "verify": "30",
   "id": "cnm_p180_q2",
-  "topicId": "cnm_p180"
+  "topicId": "cnm_p180",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -313,7 +343,9 @@
   "explanation": "两段路程相加：90＋60＝150（米）。",
   "verify": "90+60",
   "id": "cnm_p181_q2",
-  "topicId": "cnm_p181"
+  "topicId": "cnm_p181",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -323,7 +355,9 @@
   "explanation": "向东 120 米与向西 120 米抵消，只剩下向南 80 米。",
   "verify": "80",
   "id": "cnm_p181_q3",
-  "topicId": "cnm_p181"
+  "topicId": "cnm_p181",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -360,7 +394,9 @@
   "explanation": "4/5÷2＝4/5×1/2＝2/5。",
   "verify": "4/5/2",
   "id": "cnm_p182_q1",
-  "topicId": "cnm_p182"
+  "topicId": "cnm_p182",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -370,7 +406,9 @@
   "explanation": "6/7÷3＝6/7×1/3＝2/7。",
   "verify": "6/7/3",
   "id": "cnm_p182_q2",
-  "topicId": "cnm_p182"
+  "topicId": "cnm_p182",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -380,7 +418,9 @@
   "explanation": "3/4÷3＝1/4。",
   "verify": "3/4/3",
   "id": "cnm_p182_q3",
-  "topicId": "cnm_p182"
+  "topicId": "cnm_p182",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -390,7 +430,9 @@
   "explanation": "5/6÷4＝5/6×1/4＝5/24。",
   "verify": "5/6/4",
   "id": "cnm_p182_q4",
-  "topicId": "cnm_p182"
+  "topicId": "cnm_p182",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -400,7 +442,9 @@
   "explanation": "3/4×2/1＝3/2。",
   "verify": "(3/4)/(1/2)",
   "id": "cnm_p183_q1",
-  "topicId": "cnm_p183"
+  "topicId": "cnm_p183",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -410,7 +454,9 @@
   "explanation": "2/3×5/4＝5/6。",
   "verify": "(2/3)/(4/5)",
   "id": "cnm_p183_q2",
-  "topicId": "cnm_p183"
+  "topicId": "cnm_p183",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -420,7 +466,9 @@
   "explanation": "6/7÷2/7＝6/7×7/2＝3。",
   "verify": "(6/7)/(2/7)",
   "id": "cnm_p183_q3",
-  "topicId": "cnm_p183"
+  "topicId": "cnm_p183",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -430,7 +478,9 @@
   "explanation": "3/4÷1/8＝3/4×8＝6。",
   "verify": "(3/4)/(1/8)",
   "id": "cnm_p183_q4",
-  "topicId": "cnm_p183"
+  "topicId": "cnm_p183",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -440,7 +490,9 @@
   "explanation": "已知一个数的几分之几求这个数，用除法：12÷3/4＝16。",
   "verify": "12/(3/4)",
   "id": "cnm_p184_q1",
-  "topicId": "cnm_p184"
+  "topicId": "cnm_p184",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -450,7 +502,9 @@
   "explanation": "6×5/2＝15。",
   "verify": "6/(2/5)",
   "id": "cnm_p184_q2",
-  "topicId": "cnm_p184"
+  "topicId": "cnm_p184",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -460,7 +514,9 @@
   "explanation": "8÷2/5＝20。",
   "verify": "8/(2/5)",
   "id": "cnm_p184_q3",
-  "topicId": "cnm_p184"
+  "topicId": "cnm_p184",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -470,7 +526,9 @@
   "explanation": "剩下 1－3/5＝2/5，对应 8 升，原来有 8÷2/5＝20 升。",
   "verify": "8/(2/5)",
   "id": "cnm_p184_q4",
-  "topicId": "cnm_p184"
+  "topicId": "cnm_p184",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -503,7 +561,9 @@
   "explanation": "6÷8＝3/4。",
   "verify": "6/8",
   "id": "cnm_p185_q2",
-  "topicId": "cnm_p185"
+  "topicId": "cnm_p185",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -513,7 +573,9 @@
   "explanation": "12÷4＝3。",
   "verify": "12/4",
   "id": "cnm_p185_q3",
-  "topicId": "cnm_p185"
+  "topicId": "cnm_p185",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -523,7 +585,9 @@
   "explanation": "全班 35 人，20：35＝4：7，前项是 4。",
   "verify": "20/5",
   "id": "cnm_p185_q4",
-  "topicId": "cnm_p185"
+  "topicId": "cnm_p185",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -533,7 +597,9 @@
   "explanation": "12：8＝3：2，前项是 3。",
   "verify": "12/4",
   "id": "cnm_p186_q1",
-  "topicId": "cnm_p186"
+  "topicId": "cnm_p186",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -543,7 +609,9 @@
   "explanation": "15：10＝3：2，前项是 3。",
   "verify": "15/5",
   "id": "cnm_p186_q2",
-  "topicId": "cnm_p186"
+  "topicId": "cnm_p186",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -553,7 +621,9 @@
   "explanation": "24：18＝4：3，后项是 3。",
   "verify": "18/6",
   "id": "cnm_p186_q3",
-  "topicId": "cnm_p186"
+  "topicId": "cnm_p186",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -563,7 +633,9 @@
   "explanation": "两项同乘 2 得 1：4，前项是 1。",
   "verify": "1",
   "id": "cnm_p186_q4",
-  "topicId": "cnm_p186"
+  "topicId": "cnm_p186",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -573,7 +645,9 @@
   "explanation": "总份数 5，每份 6，2 份是 12。",
   "verify": "30/(2+3)*2",
   "id": "cnm_p187_q1",
-  "topicId": "cnm_p187"
+  "topicId": "cnm_p187",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -583,7 +657,9 @@
   "explanation": "总份数 4，每份 10。",
   "verify": "40/(1+3)*1",
   "id": "cnm_p187_q2",
-  "topicId": "cnm_p187"
+  "topicId": "cnm_p187",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -593,7 +669,9 @@
   "explanation": "总份数 7，每份 8，4 份是 32。",
   "verify": "56/(3+4)*4",
   "id": "cnm_p187_q3",
-  "topicId": "cnm_p187"
+  "topicId": "cnm_p187",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -603,7 +681,9 @@
   "explanation": "总份数 9，每份 10，4 份是 40。",
   "verify": "90/(2+3+4)*4",
   "id": "cnm_p187_q4",
-  "topicId": "cnm_p187"
+  "topicId": "cnm_p187",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -636,7 +716,9 @@
   "explanation": "直径＝半径×2＝8。",
   "verify": "4*2",
   "id": "cnm_p188_q2",
-  "topicId": "cnm_p188"
+  "topicId": "cnm_p188",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -646,7 +728,9 @@
   "explanation": "半径＝直径÷2＝5。",
   "verify": "10/2",
   "id": "cnm_p188_q3",
-  "topicId": "cnm_p188"
+  "topicId": "cnm_p188",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -656,7 +740,9 @@
   "explanation": "两脚距离等于半径，直径＝5×2＝10。",
   "verify": "5*2",
   "id": "cnm_p188_q4",
-  "topicId": "cnm_p188"
+  "topicId": "cnm_p188",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -712,7 +798,9 @@
   "explanation": "周长＝直径×圆周率＝2×3.14＝6.28。",
   "verify": "2*314/100",
   "id": "cnm_p189_q3",
-  "topicId": "cnm_p189"
+  "topicId": "cnm_p189",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -722,7 +810,9 @@
   "explanation": "31.4÷10＝3.14，这个倍数就是圆周率。",
   "verify": "314/100",
   "id": "cnm_p189_q4",
-  "topicId": "cnm_p189"
+  "topicId": "cnm_p189",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -732,7 +822,9 @@
   "explanation": "周长＝2×3.14×2＝12.56。",
   "verify": "2*314/100*2",
   "id": "cnm_p190_q1",
-  "topicId": "cnm_p190"
+  "topicId": "cnm_p190",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -742,7 +834,9 @@
   "explanation": "周长＝2×3.14×5＝31.4。",
   "verify": "2*314/100*5",
   "id": "cnm_p190_q2",
-  "topicId": "cnm_p190"
+  "topicId": "cnm_p190",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -752,7 +846,9 @@
   "explanation": "周长＝3.14×直径＝3.14×4＝12.56。",
   "verify": "314/100*4",
   "id": "cnm_p190_q3",
-  "topicId": "cnm_p190"
+  "topicId": "cnm_p190",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -762,7 +858,9 @@
   "explanation": "篱笆长等于周长：2×3.14×10＝62.8。",
   "verify": "2*314/100*10",
   "id": "cnm_p190_q4",
-  "topicId": "cnm_p190"
+  "topicId": "cnm_p190",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -772,7 +870,9 @@
   "explanation": "前进的距离等于周长：3.14×50＝157。",
   "verify": "314/100*50",
   "id": "cnm_p191_q1",
-  "topicId": "cnm_p191"
+  "topicId": "cnm_p191",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -782,7 +882,9 @@
   "explanation": "2×3.14×20＝125.6。",
   "verify": "2*314/100*20",
   "id": "cnm_p191_q2",
-  "topicId": "cnm_p191"
+  "topicId": "cnm_p191",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -792,7 +894,9 @@
   "explanation": "3.14×20＝62.8。",
   "verify": "314/100*20",
   "id": "cnm_p191_q3",
-  "topicId": "cnm_p191"
+  "topicId": "cnm_p191",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -802,7 +906,9 @@
   "explanation": "针尖走过的是半径 5 厘米的圆周长：2×3.14×5＝31.4。",
   "verify": "2*314/100*5",
   "id": "cnm_p191_q4",
-  "topicId": "cnm_p191"
+  "topicId": "cnm_p191",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -812,7 +918,9 @@
   "explanation": "面积＝3.14×2×2＝12.56。",
   "verify": "314/100*2*2",
   "id": "cnm_p192_q1",
-  "topicId": "cnm_p192"
+  "topicId": "cnm_p192",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -822,7 +930,9 @@
   "explanation": "面积＝3.14×10×10＝314。",
   "verify": "314/100*10*10",
   "id": "cnm_p192_q2",
-  "topicId": "cnm_p192"
+  "topicId": "cnm_p192",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -832,7 +942,9 @@
   "explanation": "3.14×5×5＝78.5。",
   "verify": "314/100*5*5",
   "id": "cnm_p192_q3",
-  "topicId": "cnm_p192"
+  "topicId": "cnm_p192",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -842,7 +954,9 @@
   "explanation": "半径＝4 厘米，面积＝3.14×4×4＝50.24。",
   "verify": "314/100*4*4",
   "id": "cnm_p192_q4",
-  "topicId": "cnm_p192"
+  "topicId": "cnm_p192",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -879,7 +993,9 @@
   "explanation": "90÷360＝1/4。",
   "verify": "90/360",
   "id": "cnm_p193_q2",
-  "topicId": "cnm_p193"
+  "topicId": "cnm_p193",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -889,7 +1005,9 @@
   "explanation": "180÷360＝1/2。",
   "verify": "180/360",
   "id": "cnm_p193_q3",
-  "topicId": "cnm_p193"
+  "topicId": "cnm_p193",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -899,7 +1017,9 @@
   "explanation": "120÷360＝1/3。",
   "verify": "120/360",
   "id": "cnm_p193_q4",
-  "topicId": "cnm_p193"
+  "topicId": "cnm_p193",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -932,7 +1052,9 @@
   "explanation": "100×50÷100＝50。",
   "verify": "100*50/100",
   "id": "cnm_p194_q2",
-  "topicId": "cnm_p194"
+  "topicId": "cnm_p194",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -942,7 +1064,9 @@
   "explanation": "30÷40＝0.75＝75%。",
   "verify": "30/40*100",
   "id": "cnm_p194_q3",
-  "topicId": "cnm_p194"
+  "topicId": "cnm_p194",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -952,7 +1076,9 @@
   "explanation": "全部是 100%，还剩 100－40＝60。",
   "verify": "100-40",
   "id": "cnm_p194_q4",
-  "topicId": "cnm_p194"
+  "topicId": "cnm_p194",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -962,7 +1088,9 @@
   "explanation": "35%＝35÷100＝0.35。",
   "verify": "35/100",
   "id": "cnm_p195_q1",
-  "topicId": "cnm_p195"
+  "topicId": "cnm_p195",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -972,7 +1100,9 @@
   "explanation": "0.4＝40%。",
   "verify": "0.4*100",
   "id": "cnm_p195_q2",
-  "topicId": "cnm_p195"
+  "topicId": "cnm_p195",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -982,7 +1112,9 @@
   "explanation": "3÷4＝0.75＝75%。",
   "verify": "3/4*100",
   "id": "cnm_p195_q3",
-  "topicId": "cnm_p195"
+  "topicId": "cnm_p195",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -1019,7 +1151,9 @@
   "explanation": "80×25÷100＝20。",
   "verify": "80*25/100",
   "id": "cnm_p196_q1",
-  "topicId": "cnm_p196"
+  "topicId": "cnm_p196",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1029,7 +1163,9 @@
   "explanation": "200×10÷100＝20。",
   "verify": "200*10/100",
   "id": "cnm_p196_q2",
-  "topicId": "cnm_p196"
+  "topicId": "cnm_p196",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -1039,7 +1175,9 @@
   "explanation": "40×45÷100＝18。",
   "verify": "40*45/100",
   "id": "cnm_p196_q3",
-  "topicId": "cnm_p196"
+  "topicId": "cnm_p196",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -1049,7 +1187,9 @@
   "explanation": "看了 240×35%＝84 页，还剩 240－84＝156 页。",
   "verify": "240*(1-35/100)",
   "id": "cnm_p196_q4",
-  "topicId": "cnm_p196"
+  "topicId": "cnm_p196",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1059,7 +1199,9 @@
   "explanation": "10÷40×100＝25。",
   "verify": "10/40*100",
   "id": "cnm_p197_q1",
-  "topicId": "cnm_p197"
+  "topicId": "cnm_p197",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1069,7 +1211,9 @@
   "explanation": "45÷50×100＝90。",
   "verify": "45/50*100",
   "id": "cnm_p197_q2",
-  "topicId": "cnm_p197"
+  "topicId": "cnm_p197",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -1079,7 +1223,9 @@
   "explanation": "20÷25×100＝80。",
   "verify": "20/25*100",
   "id": "cnm_p197_q3",
-  "topicId": "cnm_p197"
+  "topicId": "cnm_p197",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -1089,7 +1235,9 @@
   "explanation": "增长量 20 吨，20÷80×100＝25。",
   "verify": "(100-80)/80*100",
   "id": "cnm_p197_q4",
-  "topicId": "cnm_p197"
+  "topicId": "cnm_p197",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1099,7 +1247,9 @@
   "explanation": "20÷40%＝20÷0.4＝50。",
   "verify": "20/(40/100)",
   "id": "cnm_p198_q1",
-  "topicId": "cnm_p198"
+  "topicId": "cnm_p198",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1109,7 +1259,9 @@
   "explanation": "30÷50%＝60。",
   "verify": "30/(50/100)",
   "id": "cnm_p198_q2",
-  "topicId": "cnm_p198"
+  "topicId": "cnm_p198",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -1119,7 +1271,9 @@
   "explanation": "40÷25%＝160。",
   "verify": "40/(25/100)",
   "id": "cnm_p198_q3",
-  "topicId": "cnm_p198"
+  "topicId": "cnm_p198",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -1129,7 +1283,9 @@
   "explanation": "八折是原价的 80%，48÷80%＝60。",
   "verify": "48/(80/100)",
   "id": "cnm_p198_q4",
-  "topicId": "cnm_p198"
+  "topicId": "cnm_p198",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1162,7 +1318,9 @@
   "explanation": "40×25%＝10。",
   "verify": "40*25/100",
   "id": "cnm_p199_q2",
-  "topicId": "cnm_p199"
+  "topicId": "cnm_p199",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -1172,7 +1330,9 @@
   "explanation": "50×40%＝20。",
   "verify": "50*40/100",
   "id": "cnm_p199_q3",
-  "topicId": "cnm_p199"
+  "topicId": "cnm_p199",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -1182,7 +1342,9 @@
   "explanation": "90÷360＝1/4＝25%。",
   "verify": "90/360*100",
   "id": "cnm_p199_q4",
-  "topicId": "cnm_p199"
+  "topicId": "cnm_p199",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1192,7 +1354,9 @@
   "explanation": "第 n 个图有 n² 个点，5×5＝25。",
   "verify": "5*5",
   "id": "cnm_p200_q1",
-  "topicId": "cnm_p200"
+  "topicId": "cnm_p200",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1202,7 +1366,9 @@
   "explanation": "16－9＝7。",
   "verify": "16-9",
   "id": "cnm_p200_q2",
-  "topicId": "cnm_p200"
+  "topicId": "cnm_p200",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -1212,7 +1378,9 @@
   "explanation": "6×6＝36。",
   "verify": "6*6",
   "id": "cnm_p200_q3",
-  "topicId": "cnm_p200"
+  "topicId": "cnm_p200",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -1222,7 +1390,9 @@
   "explanation": "从 1 起连续 5 个奇数相加等于 5²＝25，是第 5 个图的点数。",
   "verify": "5*5",
   "id": "cnm_p200_q4",
-  "topicId": "cnm_p200"
+  "topicId": "cnm_p200",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1278,7 +1448,9 @@
   "explanation": "从＋3 到 －2，下降 3＋2＝5（度）。",
   "verify": "3+2",
   "id": "cnm_p201_q3",
-  "topicId": "cnm_p201"
+  "topicId": "cnm_p201",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -1288,7 +1460,9 @@
   "explanation": "温差是最高减最低：5－(－3)＝8。",
   "verify": "5-(-3)",
   "id": "cnm_p201_q4",
-  "topicId": "cnm_p201"
+  "topicId": "cnm_p201",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1298,7 +1472,9 @@
   "explanation": "＋8＋(－5)＝3。",
   "verify": "8-5",
   "id": "cnm_p202_q1",
-  "topicId": "cnm_p202"
+  "topicId": "cnm_p202",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1308,7 +1484,9 @@
   "explanation": "两次下潜，6＋3＝9（米）。",
   "verify": "6+3",
   "id": "cnm_p202_q2",
-  "topicId": "cnm_p202"
+  "topicId": "cnm_p202",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -1318,7 +1496,9 @@
   "explanation": "12－5＝7。",
   "verify": "12-5",
   "id": "cnm_p202_q3",
-  "topicId": "cnm_p202"
+  "topicId": "cnm_p202",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -1328,7 +1508,9 @@
   "explanation": "比海平面低记作负数，－80 米。",
   "verify": "-80",
   "id": "cnm_p202_q4",
-  "topicId": "cnm_p202"
+  "topicId": "cnm_p202",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1361,7 +1543,9 @@
   "explanation": "50×80%＝40。",
   "verify": "50*80/100",
   "id": "cnm_p203_q2",
-  "topicId": "cnm_p203"
+  "topicId": "cnm_p203",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -1371,7 +1555,9 @@
   "explanation": "80×90%＝72。",
   "verify": "80*90/100",
   "id": "cnm_p203_q3",
-  "topicId": "cnm_p203"
+  "topicId": "cnm_p203",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -1381,7 +1567,9 @@
   "explanation": "200×80%＝160，再减 20 得 140。",
   "verify": "200*80/100-20",
   "id": "cnm_p203_q4",
-  "topicId": "cnm_p203"
+  "topicId": "cnm_p203",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1391,7 +1579,9 @@
   "explanation": "利息＝本金×利率＝200×3%＝6。",
   "verify": "200*3/100",
   "id": "cnm_p204_q1",
-  "topicId": "cnm_p204"
+  "topicId": "cnm_p204",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1401,7 +1591,9 @@
   "explanation": "500×2%＝10。",
   "verify": "500*2/100",
   "id": "cnm_p204_q2",
-  "topicId": "cnm_p204"
+  "topicId": "cnm_p204",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -1411,7 +1603,9 @@
   "explanation": "利息 40 元，本息合计 1040 元。",
   "verify": "1000+1000*4/100",
   "id": "cnm_p204_q3",
-  "topicId": "cnm_p204"
+  "topicId": "cnm_p204",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -1421,7 +1615,9 @@
   "explanation": "2000×2.5%×2＝100。",
   "verify": "2000*25/1000*2",
   "id": "cnm_p204_q4",
-  "topicId": "cnm_p204"
+  "topicId": "cnm_p204",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1431,7 +1627,9 @@
   "explanation": "50×20%＝10。",
   "verify": "50*20/100",
   "id": "cnm_p205_q1",
-  "topicId": "cnm_p205"
+  "topicId": "cnm_p205",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1441,7 +1639,9 @@
   "explanation": "80×(1＋20%)＝96。",
   "verify": "80*(1+20/100)",
   "id": "cnm_p205_q2",
-  "topicId": "cnm_p205"
+  "topicId": "cnm_p205",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -1451,7 +1651,9 @@
   "explanation": "40×(1＋25%)＝50。",
   "verify": "40*(1+25/100)",
   "id": "cnm_p205_q3",
-  "topicId": "cnm_p205"
+  "topicId": "cnm_p205",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -1461,7 +1663,9 @@
   "explanation": "1.2×0.8＝0.96＝96%。",
   "verify": "120*80/100",
   "id": "cnm_p205_q4",
-  "topicId": "cnm_p205"
+  "topicId": "cnm_p205",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1494,7 +1698,9 @@
   "explanation": "两个底面完全相同，直径＝3×2＝6。",
   "verify": "3*2",
   "id": "cnm_p206_q2",
-  "topicId": "cnm_p206"
+  "topicId": "cnm_p206",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -1531,7 +1737,9 @@
   "explanation": "侧面的长等于底面周长 12.56 厘米，直径＝12.56÷3.14＝4。",
   "verify": "1256/100 / (314/100)",
   "id": "cnm_p206_q4",
-  "topicId": "cnm_p206"
+  "topicId": "cnm_p206",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1541,7 +1749,9 @@
   "explanation": "体积＝3.14×2×2×5＝62.8。",
   "verify": "314/100*2*2*5",
   "id": "cnm_p207_q1",
-  "topicId": "cnm_p207"
+  "topicId": "cnm_p207",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1551,7 +1761,9 @@
   "explanation": "3.14×1×1×10＝31.4。",
   "verify": "314/100*1*1*10",
   "id": "cnm_p207_q2",
-  "topicId": "cnm_p207"
+  "topicId": "cnm_p207",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -1561,7 +1773,9 @@
   "explanation": "体积＝底面积×高＝12×4＝48。",
   "verify": "12*4",
   "id": "cnm_p207_q3",
-  "topicId": "cnm_p207"
+  "topicId": "cnm_p207",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -1571,7 +1785,9 @@
   "explanation": "半径＝3 厘米，体积＝3.14×3×3×2＝56.52。",
   "verify": "314/100*3*3*2",
   "id": "cnm_p207_q4",
-  "topicId": "cnm_p207"
+  "topicId": "cnm_p207",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1608,7 +1824,9 @@
   "explanation": "3.14×2×2＝12.56。",
   "verify": "314/100*2*2",
   "id": "cnm_p208_q2",
-  "topicId": "cnm_p208"
+  "topicId": "cnm_p208",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -1618,7 +1836,9 @@
   "explanation": "侧面积＝底面周长×高＝6.28×5＝31.4。",
   "verify": "628/100*5",
   "id": "cnm_p208_q3",
-  "topicId": "cnm_p208"
+  "topicId": "cnm_p208",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -1628,7 +1848,9 @@
   "explanation": "2×3.14×2×(2＋5)＝12.56×7＝87.92。",
   "verify": "2*314/100*2*(2+5)",
   "id": "cnm_p208_q4",
-  "topicId": "cnm_p208"
+  "topicId": "cnm_p208",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1661,7 +1883,9 @@
   "explanation": "30÷3＝10。",
   "verify": "30/3",
   "id": "cnm_p209_q2",
-  "topicId": "cnm_p209"
+  "topicId": "cnm_p209",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -1671,7 +1895,9 @@
   "explanation": "体积＝1/3×底面积×高＝1/3×12×6＝24。",
   "verify": "12*6/3",
   "id": "cnm_p209_q3",
-  "topicId": "cnm_p209"
+  "topicId": "cnm_p209",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -1681,7 +1907,9 @@
   "explanation": "1/3×3.14×3×3×6＝56.52。",
   "verify": "314/100*3*3*6/3",
   "id": "cnm_p209_q4",
-  "topicId": "cnm_p209"
+  "topicId": "cnm_p209",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1714,7 +1942,9 @@
   "explanation": "外项是 2 和 6，2×6＝12。",
   "verify": "2*6",
   "id": "cnm_p210_q2",
-  "topicId": "cnm_p210"
+  "topicId": "cnm_p210",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -1778,7 +2008,9 @@
   "explanation": "外项积等于内项积：2x＝24，x＝12。",
   "verify": "8*3/2",
   "id": "cnm_p211_q1",
-  "topicId": "cnm_p211"
+  "topicId": "cnm_p211",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1788,7 +2020,9 @@
   "explanation": "4×20＝5x，x＝16。",
   "verify": "4*20/5",
   "id": "cnm_p211_q2",
-  "topicId": "cnm_p211"
+  "topicId": "cnm_p211",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -1798,7 +2032,9 @@
   "explanation": "6×5＝2x，x＝15。",
   "verify": "6*5/2",
   "id": "cnm_p211_q3",
-  "topicId": "cnm_p211"
+  "topicId": "cnm_p211",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -1808,7 +2044,9 @@
   "explanation": "8x＝12×5＝60，x＝7.5。",
   "verify": "12*5/8",
   "id": "cnm_p211_q4",
-  "topicId": "cnm_p211"
+  "topicId": "cnm_p211",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1841,7 +2079,9 @@
   "explanation": "实际＝图上×100＝400。",
   "verify": "4*100",
   "id": "cnm_p212_q2",
-  "topicId": "cnm_p212"
+  "topicId": "cnm_p212",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -1851,7 +2091,9 @@
   "explanation": "800÷4＝200，比例尺是 1：200。",
   "verify": "800/4",
   "id": "cnm_p212_q3",
-  "topicId": "cnm_p212"
+  "topicId": "cnm_p212",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -1861,7 +2103,9 @@
   "explanation": "实际 3×50000＝150000 厘米＝1.5 千米。",
   "verify": "3*50000/100000",
   "id": "cnm_p212_q4",
-  "topicId": "cnm_p212"
+  "topicId": "cnm_p212",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1894,7 +2138,9 @@
   "explanation": "路程与时间成正比例，时间变为 2 倍，路程也变为 2 倍：360 千米。",
   "verify": "180/3*6",
   "id": "cnm_p213_q2",
-  "topicId": "cnm_p213"
+  "topicId": "cnm_p213",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -1904,7 +2150,9 @@
   "explanation": "抽水量与时间成正比例：12×5＝60。",
   "verify": "12*5",
   "id": "cnm_p213_q3",
-  "topicId": "cnm_p213"
+  "topicId": "cnm_p213",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -1964,7 +2212,9 @@
   "explanation": "4×6＝3×x，x＝8。",
   "verify": "4*6/3",
   "id": "cnm_p214_q2",
-  "topicId": "cnm_p214"
+  "topicId": "cnm_p214",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -1974,7 +2224,9 @@
   "explanation": "工作总量一定，8×6＝12×x，x＝4。",
   "verify": "8*6/12",
   "id": "cnm_p214_q3",
-  "topicId": "cnm_p214"
+  "topicId": "cnm_p214",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -1984,7 +2236,9 @@
   "explanation": "工作总量一定，工效变为 2 倍，时间变为 1/2：10÷2＝5。",
   "verify": "10/2",
   "id": "cnm_p214_q4",
-  "topicId": "cnm_p214"
+  "topicId": "cnm_p214",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1994,7 +2248,9 @@
   "explanation": "单价 4 元，5 本 20 元。也可以用正比例：12÷3×5＝20。",
   "verify": "12/3*5",
   "id": "cnm_p215_q1",
-  "topicId": "cnm_p215"
+  "topicId": "cnm_p215",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -2004,7 +2260,9 @@
   "explanation": "90÷2×4＝180。",
   "verify": "90/2*4",
   "id": "cnm_p215_q2",
-  "topicId": "cnm_p215"
+  "topicId": "cnm_p215",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -2014,7 +2272,9 @@
   "explanation": "工作总量一定，机器台数与时间成反比例：6×4÷8＝3。",
   "verify": "6*4/8",
   "id": "cnm_p215_q3",
-  "topicId": "cnm_p215"
+  "topicId": "cnm_p215",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -2024,7 +2284,9 @@
   "explanation": "总量 5×40＝200 米，200÷50＝4 天。",
   "verify": "5*40/50",
   "id": "cnm_p215_q4",
-  "topicId": "cnm_p215"
+  "topicId": "cnm_p215",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -2057,7 +2319,9 @@
   "explanation": "5＝4×1＋1，至少有一个鸽巢里有 2 只。",
   "verify": "5//4+1",
   "id": "cnm_p216_q2",
-  "topicId": "cnm_p216"
+  "topicId": "cnm_p216",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -2067,7 +2331,9 @@
   "explanation": "9＝4×2＋1，至少有一个笔筒里有 3 支。",
   "verify": "9//4+1",
   "id": "cnm_p216_q3",
-  "topicId": "cnm_p216"
+  "topicId": "cnm_p216",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -2077,7 +2343,9 @@
   "explanation": "37＝12×3＋1，至少有 4 人生日在同一个月。",
   "verify": "37//12+1",
   "id": "cnm_p216_q4",
-  "topicId": "cnm_p216"
+  "topicId": "cnm_p216",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -2087,7 +2355,9 @@
   "explanation": "三次里最大的是 3.5 米。",
   "verify": "3.5",
   "id": "cnm_p241_q1",
-  "topicId": "cnm_p241"
+  "topicId": "cnm_p241",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -2097,7 +2367,9 @@
   "explanation": "15/20＝3/4。",
   "verify": "15/20",
   "id": "cnm_p241_q2",
-  "topicId": "cnm_p241"
+  "topicId": "cnm_p241",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -2107,7 +2379,9 @@
   "explanation": "场次＝8×7÷2＝28。",
   "verify": "8*7/2",
   "id": "cnm_p241_q3",
-  "topicId": "cnm_p241"
+  "topicId": "cnm_p241",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -2117,7 +2391,9 @@
   "explanation": "总共 10×9÷2＝45 场，还剩 45－27＝18 场。",
   "verify": "10*9/2-27",
   "id": "cnm_p241_q4",
-  "topicId": "cnm_p241"
+  "topicId": "cnm_p241",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -2127,7 +2403,9 @@
   "explanation": "2×30＝60。",
   "verify": "2*30",
   "id": "cnm_p242_q1",
-  "topicId": "cnm_p242"
+  "topicId": "cnm_p242",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -2137,7 +2415,9 @@
   "explanation": "18×1/3＝6。",
   "verify": "18*1/3",
   "id": "cnm_p242_q2",
-  "topicId": "cnm_p242"
+  "topicId": "cnm_p242",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -2147,7 +2427,9 @@
   "explanation": "15×(1－20%)＝15×0.8＝12。",
   "verify": "15*(1-20/100)",
   "id": "cnm_p242_q3",
-  "topicId": "cnm_p242"
+  "topicId": "cnm_p242",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -2157,7 +2439,9 @@
   "explanation": "800×0.5×30＝12000。",
   "verify": "800*Fraction(1,2)*30",
   "id": "cnm_p242_q4",
-  "topicId": "cnm_p242"
+  "topicId": "cnm_p242",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -2167,7 +2451,9 @@
   "explanation": "分子分母颠倒：3/4 的倒数是 4/3。",
   "verify": "4/3",
   "id": "cnm_p246_q1",
-  "topicId": "cnm_p246"
+  "topicId": "cnm_p246",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -2177,7 +2463,9 @@
   "explanation": "整数 a 的倒数是 1/a，5 的倒数是 1/5。",
   "verify": "1/5",
   "id": "cnm_p246_q2",
-  "topicId": "cnm_p246"
+  "topicId": "cnm_p246",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -2214,7 +2502,9 @@
   "explanation": "与 2/5 互为倒数的数是 5/2。",
   "verify": "5/2",
   "id": "cnm_p246_q4",
-  "topicId": "cnm_p246"
+  "topicId": "cnm_p246",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -2224,7 +2514,9 @@
   "explanation": "0.5＝1/2，1/2×2/5＝1/5。",
   "verify": "Fraction(1,2)*2/5",
   "id": "cnm_p247_q1",
-  "topicId": "cnm_p247"
+  "topicId": "cnm_p247",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -2234,7 +2526,9 @@
   "explanation": "0.8＝4/5，3/4×4/5＝3/5。",
   "verify": "3/4*Fraction(4,5)",
   "id": "cnm_p247_q2",
-  "topicId": "cnm_p247"
+  "topicId": "cnm_p247",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -2244,7 +2538,9 @@
   "explanation": "2/7×7×0.5＝2×0.5＝1。",
   "verify": "2/7*Fraction(1,2)*7",
   "id": "cnm_p247_q3",
-  "topicId": "cnm_p247"
+  "topicId": "cnm_p247",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -2254,7 +2550,9 @@
   "explanation": "提取 0.4：（1/4＋3/4）×0.4＝1×0.4＝0.4。",
   "verify": "(1/4+3/4)*Fraction(2,5)",
   "id": "cnm_p247_q4",
-  "topicId": "cnm_p247"
+  "topicId": "cnm_p247",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -2364,7 +2662,9 @@
   "explanation": "边长变为原来的 3 倍：2×3＝6。",
   "verify": "2*3",
   "id": "cnm_p249_q1",
-  "topicId": "cnm_p249"
+  "topicId": "cnm_p249",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -2374,7 +2674,9 @@
   "explanation": "缩小到原来的 1/2：12÷2＝6。",
   "verify": "12/2",
   "id": "cnm_p249_q2",
-  "topicId": "cnm_p249"
+  "topicId": "cnm_p249",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -2384,7 +2686,9 @@
   "explanation": "长变为 5×2＝10。",
   "verify": "5*2",
   "id": "cnm_p249_q3",
-  "topicId": "cnm_p249"
+  "topicId": "cnm_p249",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -2421,7 +2725,9 @@
   "explanation": "48÷16＝3。",
   "verify": "48/16",
   "id": "cnm_p250_q1",
-  "topicId": "cnm_p250"
+  "topicId": "cnm_p250",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -2431,7 +2737,9 @@
   "explanation": "2×3＝6。",
   "verify": "2*3",
   "id": "cnm_p250_q2",
-  "topicId": "cnm_p250"
+  "topicId": "cnm_p250",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -2468,6 +2776,8 @@
   "explanation": "脚蹬 1 圈后轮转 3 圈，10 圈转 30 圈，前进 30×2＝60 米。",
   "verify": "10*(48/16)*2",
   "id": "cnm_p250_q4",
-  "topicId": "cnm_p250"
+  "topicId": "cnm_p250",
+  "max_items": 1,
+  "single_value": true
  }
 ]

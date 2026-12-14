@@ -35,7 +35,9 @@
     "prompt": "a=(1，0，0)，b=(2，0，0)。两个向量方向相同，|b| 是 |a| 的几倍？",
     "answer": "2",
     "explanation": "模分别是 1 和 2，所以 |b| 是 |a| 的 2 倍。方向相同但模不同，两个向量不相等。",
-    "verify": "2"
+    "verify": "2",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h144_q3",
@@ -73,7 +75,9 @@
     "prompt": "A(0，0，0)，B(0，3，0)。有向线段 AB 对应向量的纵坐标是多少？",
     "answer": "3",
     "explanation": "终点纵坐标减去起点纵坐标：3−0=3。",
-    "verify": "3"
+    "verify": "3",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h145_q1",
@@ -83,7 +87,9 @@
     "prompt": "a=(1，0，2)，b=(3，4，−1)。a+b 的横坐标是多少？",
     "answer": "4",
     "explanation": "坐标分别相加，横坐标是 1+3=4。",
-    "verify": "1+3"
+    "verify": "1+3",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h145_q2",
@@ -93,7 +99,9 @@
     "prompt": "a=(2，−1，4)，b=(2，3，1)。a−b 的竖坐标是多少？",
     "answer": "3",
     "explanation": "竖坐标相减：4−1=3。",
-    "verify": "4-1"
+    "verify": "4-1",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h145_q3",
@@ -103,7 +111,9 @@
     "prompt": "a=(1，−2，3)。3a 的纵坐标是多少？",
     "answer": "-6",
     "explanation": "数乘时每个坐标都乘 3，纵坐标是 3×(−2)=−6。",
-    "verify": "3*(-2)"
+    "verify": "3*(-2)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h145_q4",
@@ -141,7 +151,9 @@
     "prompt": "a=(1，2，2)，b=(2，0，1)。a·b 等于多少？",
     "answer": "4",
     "explanation": "数量积是对应坐标相乘再相加：2+0+2=4。",
-    "verify": "1*2+2*0+2*1"
+    "verify": "1*2+2*0+2*1",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h146_q2",
@@ -151,7 +163,9 @@
     "prompt": "a=(1，0，−1)，b=(2，5，2)。a·b 等于多少？",
     "answer": "0",
     "explanation": "2+0−2=0，两个向量垂直。",
-    "verify": "1*2+0*5+(-1)*2"
+    "verify": "1*2+0*5+(-1)*2",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h146_q3",
@@ -189,7 +203,9 @@
     "prompt": "a=(3，1，0)，b=(1，1，4)。a·b 等于多少？",
     "answer": "4",
     "explanation": "对应坐标相乘再相加：3+1+0=4。",
-    "verify": "3*1+1*1+0*4"
+    "verify": "3*1+1*1+0*4",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h147_q1",
@@ -199,7 +215,9 @@
     "prompt": "a=(2，3，6)。|a| 等于多少？",
     "answer": "7",
     "explanation": "模等于坐标平方和的算术平方根：√(4+9+36)=√49=7。",
-    "verify": "isqrt(2*2+3*3+6*6)"
+    "verify": "isqrt(2*2+3*3+6*6)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h147_q2",
@@ -209,7 +227,9 @@
     "prompt": "a=(1，2，2)，b=(2，1，−2)。a·b 等于多少？",
     "answer": "0",
     "explanation": "数量积是 2+2−4=0，所以夹角是直角。",
-    "verify": "1*2+2*1+2*(-2)"
+    "verify": "1*2+2*1+2*(-2)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h147_q3",
@@ -247,7 +267,9 @@
     "prompt": "a=(0，3，4)。|a| 等于多少？",
     "answer": "5",
     "explanation": "√(9+16)=√25=5。",
-    "verify": "isqrt(0+9+16)"
+    "verify": "isqrt(0+9+16)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h148_q1",
@@ -257,7 +279,9 @@
     "prompt": "b=(2，4，−6)，a=(1，2，−3)。若 b=λa，λ 等于多少？",
     "answer": "2",
     "explanation": "每个坐标都是 a 的 2 倍，所以 λ=2，两个向量共线。",
-    "verify": "2"
+    "verify": "2",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h148_q2",
@@ -295,7 +319,9 @@
     "prompt": "a=(1，2，k)，b=(2，4，6) 共线。k 等于多少？",
     "answer": "3",
     "explanation": "坐标成比例：1/2=2/4=k/6，所以 k=3。",
-    "verify": "3"
+    "verify": "3",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h148_q4",
@@ -389,7 +415,9 @@
     "prompt": "e1、e2、e3 是一组基底，a=2e1−e2+3e3。e3 前面的系数是多少？",
     "answer": "3",
     "explanation": "线性表示 a=2e1+(−1)e2+3e3，e3 的系数是 3。",
-    "verify": "3"
+    "verify": "3",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h149_q4",
@@ -455,7 +483,9 @@
     "prompt": "i、j、k 两两垂直且都是单位向量。a=3i−2j+k 在 k 方向上的系数是多少？",
     "answer": "1",
     "explanation": "a 已经写成正交分解，k 的系数是 1。",
-    "verify": "1"
+    "verify": "1",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h150_q3",
@@ -465,7 +495,9 @@
     "prompt": "a=4i+j−2k，i、j、k 是两两垂直的单位向量。a·i 等于多少？",
     "answer": "4",
     "explanation": "单位正交基底下，a·i 就是 i 方向的系数 4。",
-    "verify": "4"
+    "verify": "4",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h150_q4",
@@ -503,7 +535,9 @@
     "prompt": "点 P(3，−1，5) 的竖坐标是多少？",
     "answer": "5",
     "explanation": "有序三元数的第三个分量是竖坐标，等于 5。",
-    "verify": "5"
+    "verify": "5",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h151_q2",
@@ -569,7 +603,9 @@
     "prompt": "点 A(2，0，0) 到原点的距离是多少？",
     "answer": "2",
     "explanation": "点在 x 轴上，到原点的距离就是横坐标的绝对值 2。",
-    "verify": "2"
+    "verify": "2",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h152_q1",
@@ -579,7 +615,9 @@
     "prompt": "A(1，2，0)，B(4，2，5)。向量 AB 的横坐标是多少？",
     "answer": "3",
     "explanation": "终点横坐标减起点横坐标：4−1=3。",
-    "verify": "4-1"
+    "verify": "4-1",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h152_q2",
@@ -589,7 +627,9 @@
     "prompt": "A(0，1，2)，B(0，1，6)。向量 AB 的竖坐标是多少？",
     "answer": "4",
     "explanation": "竖坐标之差是 6−2=4，另外两个分量都是 0。",
-    "verify": "6-2"
+    "verify": "6-2",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h152_q3",
@@ -599,7 +639,9 @@
     "prompt": "向量 a=(3，−2，1) 的纵坐标是多少？",
     "answer": "-2",
     "explanation": "第二个分量就是纵坐标 −2。",
-    "verify": "-2"
+    "verify": "-2",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h152_q4",
@@ -637,7 +679,9 @@
     "prompt": "a=(1，0，2)，b=(3，4，−1)。2a+b 的横坐标是多少？",
     "answer": "5",
     "explanation": "2a=(2，0，4)，再加 b，横坐标是 2+3=5。",
-    "verify": "2*1+3"
+    "verify": "2*1+3",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h153_q2",
@@ -647,7 +691,9 @@
     "prompt": "a=(1，2，2)，b=(2，−1，3)。a·b 等于多少？",
     "answer": "6",
     "explanation": "2−2+6=6。",
-    "verify": "1*2+2*(-1)+2*3"
+    "verify": "1*2+2*(-1)+2*3",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h153_q3",
@@ -657,7 +703,9 @@
     "prompt": "a=(2，−1，2)。|a|² 等于多少？",
     "answer": "9",
     "explanation": "模的平方就是坐标平方和：4+1+4=9。",
-    "verify": "2*2+(-1)*(-1)+2*2"
+    "verify": "2*2+(-1)*(-1)+2*2",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h153_q4",
@@ -695,7 +743,9 @@
     "prompt": "A(0，0，0)，B(2，3，6)。AB 的长度是多少？",
     "answer": "7",
     "explanation": "√(4+9+36)=√49=7。",
-    "verify": "isqrt(4+9+36)"
+    "verify": "isqrt(4+9+36)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h154_q2",
@@ -705,7 +755,9 @@
     "prompt": "A(1，2，2)，B(1，6，2)。AB 的长度是多少？",
     "answer": "4",
     "explanation": "只有纵坐标差 4，距离是 4。",
-    "verify": "isqrt(0+16+0)"
+    "verify": "isqrt(0+16+0)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h154_q3",
@@ -715,7 +767,9 @@
     "prompt": "A(1，1，1)，B(2，2，2)。AB 的长度的平方是多少？",
     "answer": "3",
     "explanation": "三个坐标差都是 1，距离的平方是 3。",
-    "verify": "1+1+1"
+    "verify": "1+1+1",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h154_q4",
@@ -753,7 +807,9 @@
     "prompt": "直线过 A(1，2，3) 和 B(4，6，3)。一个方向向量的横坐标是多少？",
     "answer": "3",
     "explanation": "AB=(3，4，0)，横坐标是 3。",
-    "verify": "4-1"
+    "verify": "4-1",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h155_q2",
@@ -791,7 +847,9 @@
     "prompt": "方向向量 d=(2，−2，4)。与它共线的向量 (1，−1，k) 中，k 等于多少？",
     "answer": "2",
     "explanation": "(2，−2，4)=2(1，−1，2)，所以 k=2。",
-    "verify": "2"
+    "verify": "2",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h155_q4",
@@ -857,7 +915,9 @@
     "prompt": "n=(1，2，2) 是某平面的法向量，平面内向量 a=(2，0，k) 与 n 垂直。k 等于多少？",
     "answer": "-1",
     "explanation": "数量积 1×2+2×0+2k=0，所以 2+2k=0，k=−1。",
-    "verify": "-1"
+    "verify": "-1",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h156_q3",
@@ -867,7 +927,9 @@
     "prompt": "n=(0，0，3)。它作为法向量时，与平面内向量 (1，2，0) 的数量积是多少？",
     "answer": "0",
     "explanation": "0×1+0×2+3×0=0，这个向量确实与法向量垂直。",
-    "verify": "0"
+    "verify": "0",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h156_q4",
@@ -905,7 +967,9 @@
     "prompt": "方向向量 d=(1，−1，0)，法向量 n=(1，1，1)。d·n 等于多少？",
     "answer": "0",
     "explanation": "1−1+0=0，方向向量与法向量垂直。",
-    "verify": "1*1+(-1)*1+0*1"
+    "verify": "1*1+(-1)*1+0*1",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h157_q2",
@@ -943,7 +1007,9 @@
     "prompt": "d=(2，1，k)，n=(1，−2，2)，且 d·n=0。k 等于多少？",
     "answer": "0",
     "explanation": "2×1+1×(−2)+2k=0，即 2−2+2k=0，k=0。",
-    "verify": "0"
+    "verify": "0",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h157_q4",
@@ -981,7 +1047,9 @@
     "prompt": "n1=(1，−2，2)，n2=(2，−4，4)。n2 是 n1 的几倍？",
     "answer": "2",
     "explanation": "每个分量都是 2 倍，两个法向量共线。",
-    "verify": "2"
+    "verify": "2",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h158_q2",
@@ -1019,7 +1087,9 @@
     "prompt": "n1=(1，0，−1)，n2=(k，0，−3) 共线，且 k>0。k 等于多少？",
     "answer": "3",
     "explanation": "由第三分量，n2=3n1，所以 k=3。",
-    "verify": "3"
+    "verify": "3",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h158_q4",
@@ -1057,7 +1127,9 @@
     "prompt": "直线方向向量 d=(2，−2，4)，平面法向量 n=(1，−1，2)。d 是 n 的几倍？",
     "answer": "2",
     "explanation": "d=2n，两个向量共线，直线垂直于平面。",
-    "verify": "2"
+    "verify": "2",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h159_q2",
@@ -1095,7 +1167,9 @@
     "prompt": "d=(1，k，2) 与 n=(2，4，4) 共线。k 等于多少？",
     "answer": "2",
     "explanation": "d=(1/2)n，所以 k=4×(1/2)=2。",
-    "verify": "2"
+    "verify": "2",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h159_q4",
@@ -1133,7 +1207,9 @@
     "prompt": "n1=(1，0，1)，n2=(1，2，−1)。n1·n2 等于多少？",
     "answer": "0",
     "explanation": "1+0−1=0，两个法向量垂直，两个平面垂直。",
-    "verify": "1*1+0*2+1*(-1)"
+    "verify": "1*1+0*2+1*(-1)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h160_q2",
@@ -1171,7 +1247,9 @@
     "prompt": "n1=(2，1，0)，n2=(1，k，3)，且 n1·n2=0。k 等于多少？",
     "answer": "-2",
     "explanation": "2×1+1×k+0×3=0，所以 k=−2。",
-    "verify": "-2"
+    "verify": "-2",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h160_q4",
@@ -1209,7 +1287,9 @@
     "prompt": "两条直线的方向向量是 d1=(1，0，0) 和 d2=(0，1，0)。d1·d2 等于多少？",
     "answer": "0",
     "explanation": "数量积是 0，两条直线的方向垂直，夹角是 90 度。",
-    "verify": "0"
+    "verify": "0",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h161_q2",
@@ -1247,7 +1327,9 @@
     "prompt": "d=(0，3，4)，n=(0，0，1)。d·n 等于多少？",
     "answer": "4",
     "explanation": "0×0+3×0+4×1=4。线面角要再除以两个模，本题只求数量积。",
-    "verify": "4"
+    "verify": "4",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h161_q4",
@@ -1285,7 +1367,9 @@
     "prompt": "两个半平面的法向量 n1=(1，0，0)，n2=(0，1，0)。n1·n2 等于多少？",
     "answer": "0",
     "explanation": "数量积为 0，两个法向量垂直。",
-    "verify": "0"
+    "verify": "0",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h162_q2",
@@ -1323,7 +1407,9 @@
     "prompt": "n1=(0，0，1)，n2=(0，0，5)。n1·n2 等于多少？",
     "answer": "5",
     "explanation": "0+0+1×5=5。两个法向量都沿 z 轴，方向相同。",
-    "verify": "5"
+    "verify": "5",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h162_q4",
@@ -1361,7 +1447,9 @@
     "prompt": "平面 x+2y+2z−6=0，点 (1，1，1) 到平面的距离是多少？",
     "answer": "1/3",
     "explanation": "分子 |1+2+2−6|=1，分母 √(1+4+4)=3，距离是 1/3。",
-    "verify": "Fraction(abs(1+2*1+2*1-6), isqrt(1+4+4))"
+    "verify": "Fraction(abs(1+2*1+2*1-6), isqrt(1+4+4))",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h163_q2",
@@ -1371,7 +1459,9 @@
     "prompt": "平面 x+2y+2z−6=0，原点到平面的距离是多少？",
     "answer": "2",
     "explanation": "分子是 6，分母是 3，距离是 2。",
-    "verify": "Fraction(abs(0+0+0-6), isqrt(1+4+4))"
+    "verify": "Fraction(abs(0+0+0-6), isqrt(1+4+4))",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h163_q3",
@@ -1381,7 +1471,9 @@
     "prompt": "平面 2x−y+2z+3=0 的法向量 (2，−1，2) 的模是多少？",
     "answer": "3",
     "explanation": "√(4+1+4)=√9=3，这就是距离公式的分母。",
-    "verify": "isqrt(4+1+4)"
+    "verify": "isqrt(4+1+4)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h163_q4",
@@ -1419,7 +1511,9 @@
     "prompt": "长方体中一条棱的方向向量是 (4，0，0)，另一条棱的方向向量是 (0，3，0)。它们的数量积是多少？",
     "answer": "0",
     "explanation": "4×0+0×3+0×0=0，两条棱垂直。",
-    "verify": "0"
+    "verify": "0",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h164_q2",
@@ -1429,7 +1523,9 @@
     "prompt": "点 (0，0，2) 到平面 z=0 的距离是多少？",
     "answer": "2",
     "explanation": "平面 z=0 就是 xy 平面，点的高度就是距离 2。",
-    "verify": "2"
+    "verify": "2",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h164_q3",
@@ -1467,7 +1563,9 @@
     "prompt": "方向向量 d=(1，1，1)，法向量 n=(1，−1，0)。d·n 等于多少？",
     "answer": "0",
     "explanation": "1−1+0=0，这条直线与该平面要么平行，要么在平面内。",
-    "verify": "1*1+1*(-1)+1*0"
+    "verify": "1*1+1*(-1)+1*0",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h165_q1",
@@ -1533,7 +1631,9 @@
     "prompt": "一条直线的倾斜角是 90 度。它与 y 轴的夹角是多少度？",
     "answer": "0",
     "explanation": "倾斜角 90 度的直线垂直于 x 轴，与 y 轴方向相同，夹角是 0 度。",
-    "verify": "0"
+    "verify": "0",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h165_q4",
@@ -1627,7 +1727,9 @@
     "prompt": "直线从左到右上升，经过横坐标增加 2、纵坐标增加 2 的两点。斜率是多少？",
     "answer": "1",
     "explanation": "斜率等于纵坐标增量除以横坐标增量：2/2=1。",
-    "verify": "Fraction(2,2)"
+    "verify": "Fraction(2,2)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h166_q4",
@@ -1665,7 +1767,9 @@
     "prompt": "直线过 (1，1) 和 (4，7)。斜率是多少？",
     "answer": "2",
     "explanation": "(7−1)/(4−1)=6/3=2。",
-    "verify": "Fraction(7-1, 4-1)"
+    "verify": "Fraction(7-1, 4-1)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h167_q2",
@@ -1675,7 +1779,9 @@
     "prompt": "直线过 (0，2) 和 (3，−4)。斜率是多少？",
     "answer": "-2",
     "explanation": "(−4−2)/(3−0)=−6/3=−2。",
-    "verify": "Fraction(-4-2, 3-0)"
+    "verify": "Fraction(-4-2, 3-0)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h167_q3",
@@ -1713,7 +1819,9 @@
     "prompt": "直线过 (−1，3) 和 (3，3)。斜率是多少？",
     "answer": "0",
     "explanation": "纵坐标没有变化，斜率是 0。",
-    "verify": "Fraction(3-3, 3-(-1))"
+    "verify": "Fraction(3-3, 3-(-1))",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h168_q1",
@@ -1751,7 +1859,9 @@
     "prompt": "一条直线斜率为 2，另一条与它垂直且斜率存在。另一条斜率是多少？",
     "answer": "-1/2",
     "explanation": "两条斜率之积为 −1，所以另一条斜率是 −1/2。",
-    "verify": "Fraction(-1,2)"
+    "verify": "Fraction(-1,2)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h168_q3",
@@ -1789,7 +1899,9 @@
     "prompt": "l1 的斜率是 −3，l2 与 l1 平行。l2 的斜率是多少？",
     "answer": "-3",
     "explanation": "平行且斜率存在时，斜率相等，仍是 −3。",
-    "verify": "-3"
+    "verify": "-3",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h169_q1",
@@ -1799,7 +1911,9 @@
     "prompt": "直线过 (1，2)，斜率是 3。它在 y 轴上的截距是多少？",
     "answer": "-1",
     "explanation": "y−2=3(x−1)。x=0 时 y=2−3=−1。",
-    "verify": "2+3*(0-1)"
+    "verify": "2+3*(0-1)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h169_q2",
@@ -1809,7 +1923,9 @@
     "prompt": "直线 y−4=2(x−1)。斜率是多少？",
     "answer": "2",
     "explanation": "点斜式里 x 的系数就是斜率 2。",
-    "verify": "2"
+    "verify": "2",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h169_q3",
@@ -1819,7 +1935,9 @@
     "prompt": "直线过 (0，−1)，斜率是 −2。当 x=3 时，y 是多少？",
     "answer": "-7",
     "explanation": "y+1=−2(x−0)，x=3 时 y=−1−6=−7。",
-    "verify": "-1+(-2)*(3-0)"
+    "verify": "-1+(-2)*(3-0)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h169_q4",
@@ -1857,7 +1975,9 @@
     "prompt": "直线 x/2+y/3=1 的纵截距是多少？",
     "answer": "3",
     "explanation": "y 下面的分母就是纵截距 3。",
-    "verify": "3"
+    "verify": "3",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h170_q2",
@@ -1867,7 +1987,9 @@
     "prompt": "直线 x/4+y/5=1 的横截距是多少？",
     "answer": "4",
     "explanation": "x 下面的分母就是横截距 4。",
-    "verify": "4"
+    "verify": "4",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h170_q3",
@@ -1905,7 +2027,9 @@
     "prompt": "直线横截距是 6，纵截距是 2。横截距与纵截距的和是多少？",
     "answer": "8",
     "explanation": "截距式是 x/6+y/2=1，两个截距之和是 8。",
-    "verify": "6+2"
+    "verify": "6+2",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h171_q1",
@@ -1915,7 +2039,9 @@
     "prompt": "直线 2x−y+4=0 的斜率是多少？",
     "answer": "2",
     "explanation": "写成 y=2x+4，斜率是 2。也可以用 −A/B=−2/(−1)=2。",
-    "verify": "2"
+    "verify": "2",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h171_q2",
@@ -1925,7 +2051,9 @@
     "prompt": "直线 x+2y−6=0 的斜率是多少？",
     "answer": "-1/2",
     "explanation": "y=−x/2+3，斜率是 −1/2。",
-    "verify": "Fraction(-1,2)"
+    "verify": "Fraction(-1,2)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h171_q3",
@@ -1935,7 +2063,9 @@
     "prompt": "直线 3x+4y−12=0 与 y 轴交点的纵坐标是多少？",
     "answer": "3",
     "explanation": "x=0 时 4y=12，y=3。",
-    "verify": "3"
+    "verify": "3",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h171_q4",
@@ -1973,7 +2103,9 @@
     "prompt": "直线 x+y=5 与 x−y=1 的交点横坐标是多少？",
     "answer": "3",
     "explanation": "两式相加得 2x=6，x=3。纵坐标是 2。",
-    "verify": "solve2(1,1,5,1,-1,1)[0]"
+    "verify": "solve2(1,1,5,1,-1,1)[0]",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h172_q2",
@@ -1983,7 +2115,9 @@
     "prompt": "直线 x+y=5 与 x−y=1 的交点纵坐标是多少？",
     "answer": "2",
     "explanation": "两式相减得 2y=4，y=2。",
-    "verify": "solve2(1,1,5,1,-1,1)[1]"
+    "verify": "solve2(1,1,5,1,-1,1)[1]",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h172_q3",
@@ -1993,7 +2127,9 @@
     "prompt": "直线 y=2x 与 y=x+3 的交点横坐标是多少？",
     "answer": "3",
     "explanation": "2x=x+3，所以 x=3，y=6。",
-    "verify": "3"
+    "verify": "3",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h172_q4",
@@ -2031,7 +2167,9 @@
     "prompt": "(1，2) 与 (4，6) 的距离是多少？",
     "answer": "5",
     "explanation": "横差 3，纵差 4，距离 √(9+16)=5。",
-    "verify": "isqrt((4-1)**2+(6-2)**2)"
+    "verify": "isqrt((4-1)**2+(6-2)**2)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h173_q2",
@@ -2041,7 +2179,9 @@
     "prompt": "(0，0) 与 (5，12) 的距离是多少？",
     "answer": "13",
     "explanation": "√(25+144)=√169=13。",
-    "verify": "isqrt(25+144)"
+    "verify": "isqrt(25+144)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h173_q3",
@@ -2051,7 +2191,9 @@
     "prompt": "(−1，2) 与 (2，2) 的距离是多少？",
     "answer": "3",
     "explanation": "纵坐标相同，距离就是横坐标之差的绝对值 3。",
-    "verify": "isqrt((2-(-1))**2+(2-2)**2)"
+    "verify": "isqrt((2-(-1))**2+(2-2)**2)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h173_q4",
@@ -2089,7 +2231,9 @@
     "prompt": "原点到直线 3x+4y−10=0 的距离是多少？",
     "answer": "2",
     "explanation": "分子是 10，分母是 5，距离是 2。",
-    "verify": "Fraction(abs(3*0+4*0-10), isqrt(9+16))"
+    "verify": "Fraction(abs(3*0+4*0-10), isqrt(9+16))",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h174_q2",
@@ -2099,7 +2243,9 @@
     "prompt": "点 (1，1) 到直线 x+y−2=0 的距离是多少？",
     "answer": "0",
     "explanation": "分子是 0，点在直线上，距离是 0。",
-    "verify": "Fraction(abs(1+1-2), isqrt(1+1))"
+    "verify": "Fraction(abs(1+1-2), isqrt(1+1))",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h174_q3",
@@ -2109,7 +2255,9 @@
     "prompt": "点 (1，2) 到直线 x−y+1=0 的距离的分子绝对值是多少？",
     "answer": "0",
     "explanation": "代入得 |1−2+1|=0。分母是 √2，距离本身是 0。",
-    "verify": "abs(1-2+1)"
+    "verify": "abs(1-2+1)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h174_q4",
@@ -2147,7 +2295,9 @@
     "prompt": "平行直线 3x+4y−1=0 与 3x+4y−11=0 的距离是多少？",
     "answer": "2",
     "explanation": "分子 |−1+11|=10，分母 5，距离是 2。",
-    "verify": "Fraction(abs(-1-(-11)), isqrt(9+16))"
+    "verify": "Fraction(abs(-1-(-11)), isqrt(9+16))",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h175_q2",
@@ -2157,7 +2307,9 @@
     "prompt": "平行直线 x−y+1=0 与 x−y−3=0 的距离，分子 |C1−C2| 是多少？",
     "answer": "4",
     "explanation": "常数项分别是 1 和 −3，差的绝对值是 4。",
-    "verify": "abs(1-(-3))"
+    "verify": "abs(1-(-3))",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h175_q3",
@@ -2195,7 +2347,9 @@
     "prompt": "平行直线 5x+12y+1=0 与 5x+12y−25=0 的距离是多少？",
     "answer": "2",
     "explanation": "分子 26，分母 13，距离是 2。",
-    "verify": "Fraction(abs(1-(-25)), isqrt(25+144))"
+    "verify": "Fraction(abs(1-(-25)), isqrt(25+144))",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h176_q1",
@@ -2205,7 +2359,9 @@
     "prompt": "圆 (x−2)²+(y+1)²=25 的半径是多少？",
     "answer": "5",
     "explanation": "右边是半径的平方 25，半径是 5。",
-    "verify": "isqrt(25)"
+    "verify": "isqrt(25)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h176_q2",
@@ -2215,7 +2371,9 @@
     "prompt": "圆 (x−2)²+(y+1)²=25 的圆心横坐标是多少？",
     "answer": "2",
     "explanation": "标准式 (x−a)² 中 a 是圆心横坐标，这里是 2。",
-    "verify": "2"
+    "verify": "2",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h176_q3",
@@ -2225,7 +2383,9 @@
     "prompt": "圆心 (0，0)、半径 6 的圆，方程右边的数是多少？",
     "answer": "36",
     "explanation": "方程是 x²+y²=36，右边是半径的平方 36。",
-    "verify": "6*6"
+    "verify": "6*6",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h176_q4",
@@ -2263,7 +2423,9 @@
     "prompt": "圆 x²+y²−4x+2y−4=0 的半径是多少？",
     "answer": "3",
     "explanation": "配方得 (x−2)²+(y+1)²=9，半径是 3。",
-    "verify": "isqrt((4//2)**2+(2//2)**2-(-4))"
+    "verify": "isqrt((4//2)**2+(2//2)**2-(-4))",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h177_q2",
@@ -2273,7 +2435,9 @@
     "prompt": "圆 x²+y²−4x+2y−4=0 的圆心横坐标是多少？",
     "answer": "2",
     "explanation": "D=−4，圆心横坐标是 −D/2=2。",
-    "verify": "4//2"
+    "verify": "4//2",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h177_q3",
@@ -2283,7 +2447,9 @@
     "prompt": "方程 x²+y²+2x+2y+2=0 中，D²+E²−4F 等于多少？",
     "answer": "0",
     "explanation": "D=2，E=2，F=2，得 4+4−8=0，它表示一个点，不是普通的圆。",
-    "verify": "4+4-4*2"
+    "verify": "4+4-4*2",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h177_q4",
@@ -2321,7 +2487,9 @@
     "prompt": "圆心在原点，圆经过 (3，4)。半径是多少？",
     "answer": "5",
     "explanation": "原点到 (3，4) 的距离是 5，半径就是 5。",
-    "verify": "isqrt(9+16)"
+    "verify": "isqrt(9+16)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h178_q2",
@@ -2331,7 +2499,9 @@
     "prompt": "圆 (x−1)²+(y−2)²=r² 经过 (1，5)。r² 等于多少？",
     "answer": "9",
     "explanation": "把点代入，r²=0+9=9。",
-    "verify": "(1-1)**2+(5-2)**2"
+    "verify": "(1-1)**2+(5-2)**2",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h178_q3",
@@ -2341,7 +2511,9 @@
     "prompt": "圆心 (2，0)，半径 5。圆与 x 轴正半轴交点的横坐标是多少？",
     "answer": "7",
     "explanation": "圆心在 x 轴上，右侧交点横坐标是 2+5=7。",
-    "verify": "2+5"
+    "verify": "2+5",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h178_q4",
@@ -2379,7 +2551,9 @@
     "prompt": "圆 x²+y²=25，直线 x=3。圆心到直线的距离是多少？",
     "answer": "3",
     "explanation": "圆心是原点，到直线 x=3 的距离是 3。",
-    "verify": "3"
+    "verify": "3",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h179_q2",
@@ -2417,7 +2591,9 @@
     "prompt": "圆 x²+y²=25，直线 x=5。圆心到直线的距离是多少？",
     "answer": "5",
     "explanation": "距离等于半径 5，直线与圆相切。",
-    "verify": "5"
+    "verify": "5",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h179_q4",
@@ -2455,7 +2631,9 @@
     "prompt": "圆 x²+y²=25，直线 x=3。弦长是多少？",
     "answer": "8",
     "explanation": "弦心距 3，半弦长 √(25−9)=4，弦长是 8。",
-    "verify": "2*isqrt(25-9)"
+    "verify": "2*isqrt(25-9)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h180_q2",
@@ -2465,7 +2643,9 @@
     "prompt": "半径 5，弦心距 4。半弦长是多少？",
     "answer": "3",
     "explanation": "√(25−16)=3。",
-    "verify": "isqrt(25-16)"
+    "verify": "isqrt(25-16)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h180_q3",
@@ -2475,7 +2655,9 @@
     "prompt": "半径 13，弦心距 5。弦长是多少？",
     "answer": "24",
     "explanation": "半弦长 √(169−25)=√144=12，弦长是 24。",
-    "verify": "2*isqrt(169-25)"
+    "verify": "2*isqrt(169-25)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h180_q4",
@@ -2513,7 +2695,9 @@
     "prompt": "两圆圆心距是 5，半径是 3 和 4。公共点有几个？",
     "answer": "2",
     "explanation": "|3−4|<5<3+4，两圆相交，有 2 个公共点。",
-    "verify": "2 if abs(3-4)<5<3+4 else (1 if 5==abs(3-4) or 5==3+4 else 0)"
+    "verify": "2 if abs(3-4)<5<3+4 else (1 if 5==abs(3-4) or 5==3+4 else 0)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h181_q2",
@@ -2523,7 +2707,9 @@
     "prompt": "两圆半径都是 3，圆心距是 6。公共点有几个？",
     "answer": "1",
     "explanation": "圆心距等于半径之和，两圆外切，有 1 个公共点。",
-    "verify": "2 if abs(3-3)<6<3+3 else (1 if 6==abs(3-3) or 6==3+3 else 0)"
+    "verify": "2 if abs(3-3)<6<3+3 else (1 if 6==abs(3-3) or 6==3+3 else 0)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h181_q3",
@@ -2561,7 +2747,9 @@
     "prompt": "两圆半径 5 和 3，圆心距 2。|r1−r2| 等于多少？",
     "answer": "2",
     "explanation": "半径差的绝对值是 2，等于圆心距，两圆内切。",
-    "verify": "abs(5-3)"
+    "verify": "abs(5-3)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h182_q1",
@@ -2571,7 +2759,9 @@
     "prompt": "圆形喷灌区圆心在原点，半径 10。笔直管道沿直线 x=6。圆心到管道的距离是多少？",
     "answer": "6",
     "explanation": "管道是直线 x=6，原点到它的距离是 6，小于半径，管道穿过喷灌区。",
-    "verify": "6"
+    "verify": "6",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h182_q2",
@@ -2581,7 +2771,9 @@
     "prompt": "半径 10、弦心距 6 时，管道在圆内的那一段长度是多少？",
     "answer": "16",
     "explanation": "半弦长 √(100−36)=8，弦长是 16。",
-    "verify": "2*isqrt(100-36)"
+    "verify": "2*isqrt(100-36)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h182_q3",
@@ -2619,7 +2811,9 @@
     "prompt": "半径 5 的圆，一条弦的弦心距是 3。弦长比直径少多少？",
     "answer": "2",
     "explanation": "直径 10，弦长 8，差是 2。",
-    "verify": "10-2*isqrt(25-9)"
+    "verify": "10-2*isqrt(25-9)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h183_q1",
@@ -2657,7 +2851,9 @@
     "prompt": "椭圆上任意一点到两个焦点的距离之和是 10。这个和等于 2a 时，a 是多少？",
     "answer": "5",
     "explanation": "2a=10，a=5。",
-    "verify": "5"
+    "verify": "5",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h183_q3",
@@ -2695,7 +2891,9 @@
     "prompt": "焦点在 x 轴上，a=5。椭圆上的点到两焦点的距离之和是多少？",
     "answer": "10",
     "explanation": "由定义，距离之和是 2a=10。",
-    "verify": "2*5"
+    "verify": "2*5",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h184_q1",
@@ -2705,7 +2903,9 @@
     "prompt": "椭圆 x²/25+y²/16=1 中，a 等于多少？",
     "answer": "5",
     "explanation": "x² 下面是 a²=25，a=5。",
-    "verify": "isqrt(25)"
+    "verify": "isqrt(25)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h184_q2",
@@ -2715,7 +2915,9 @@
     "prompt": "椭圆 x²/25+y²/16=1 中，b 等于多少？",
     "answer": "4",
     "explanation": "y² 下面是 b²=16，b=4。",
-    "verify": "isqrt(16)"
+    "verify": "isqrt(16)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h184_q3",
@@ -2725,7 +2927,9 @@
     "prompt": "a=3，b=2，焦点在 x 轴上。标准方程中 a² 是多少？",
     "answer": "9",
     "explanation": "方程是 x²/9+y²/4=1，a²=9。",
-    "verify": "3*3"
+    "verify": "3*3",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h184_q4",
@@ -2763,7 +2967,9 @@
     "prompt": "椭圆 a=5，b=4。c 等于多少？",
     "answer": "3",
     "explanation": "c²=a²−b²=25−16=9，c=3。",
-    "verify": "isqrt(25-16)"
+    "verify": "isqrt(25-16)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h185_q2",
@@ -2773,7 +2979,9 @@
     "prompt": "椭圆 a=5，c=3。离心率是多少？",
     "answer": "3/5",
     "explanation": "离心率 e=c/a=3/5。",
-    "verify": "Fraction(3,5)"
+    "verify": "Fraction(3,5)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h185_q3",
@@ -2783,7 +2991,9 @@
     "prompt": "椭圆 a=13，b=5。焦距 2c 是多少？",
     "answer": "24",
     "explanation": "c²=169−25=144，c=12，焦距是 24。",
-    "verify": "2*isqrt(169-25)"
+    "verify": "2*isqrt(169-25)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h185_q4",
@@ -2821,7 +3031,9 @@
     "prompt": "椭圆 x²/25+y²/9=1 的长轴长是多少？",
     "answer": "10",
     "explanation": "a=5，长轴长 2a=10。",
-    "verify": "2*5"
+    "verify": "2*5",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h186_q2",
@@ -2831,7 +3043,9 @@
     "prompt": "椭圆 x²/25+y²/9=1 的短轴长是多少？",
     "answer": "6",
     "explanation": "b=3，短轴长 2b=6。",
-    "verify": "2*3"
+    "verify": "2*3",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h186_q3",
@@ -2841,7 +3055,9 @@
     "prompt": "椭圆 x²/25+y²/9=1 上点的横坐标最大是多少？",
     "answer": "5",
     "explanation": "x 的范围是 −5 到 5，最大横坐标是 5。",
-    "verify": "5"
+    "verify": "5",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h186_q4",
@@ -2879,7 +3095,9 @@
     "prompt": "椭圆形跑道可看成椭圆，长半轴 5，短半轴 4。轨道上一点到两个焦点的距离之和是多少？",
     "answer": "10",
     "explanation": "定义给出距离之和等于 2a=10。",
-    "verify": "2*5"
+    "verify": "2*5",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h187_q2",
@@ -2889,7 +3107,9 @@
     "prompt": "长半轴 5、短半轴 4 的椭圆，焦点到中心的距离是多少？",
     "answer": "3",
     "explanation": "c=√(25−16)=3。",
-    "verify": "isqrt(25-16)"
+    "verify": "isqrt(25-16)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h187_q3",
@@ -2899,7 +3119,9 @@
     "prompt": "椭圆镜片 a=10，b=8。离心率的分子 c 是多少？",
     "answer": "6",
     "explanation": "c=√(100−64)=√36=6。",
-    "verify": "isqrt(100-64)"
+    "verify": "isqrt(100-64)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h187_q4",
@@ -2965,7 +3187,9 @@
     "prompt": "双曲线上的点到两焦点距离之差的绝对值是 6。2a=6 时，a 是多少？",
     "answer": "3",
     "explanation": "这个常数是 2a，所以 a=3。",
-    "verify": "3"
+    "verify": "3",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h188_q3",
@@ -3003,7 +3227,9 @@
     "prompt": "a=4 的双曲线，定义中的常数是多少？",
     "answer": "8",
     "explanation": "常数是 2a=8。",
-    "verify": "2*4"
+    "verify": "2*4",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h189_q1",
@@ -3013,7 +3239,9 @@
     "prompt": "双曲线 x²/9−y²/16=1 中，a 等于多少？",
     "answer": "3",
     "explanation": "x² 下面是 a²=9，a=3。",
-    "verify": "isqrt(9)"
+    "verify": "isqrt(9)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h189_q2",
@@ -3023,7 +3251,9 @@
     "prompt": "双曲线 x²/9−y²/16=1 中，b² 等于多少？",
     "answer": "16",
     "explanation": "y² 项的分母是 b²=16。",
-    "verify": "16"
+    "verify": "16",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h189_q3",
@@ -3061,7 +3291,9 @@
     "prompt": "a=5，b=12。标准方程里 a² 是多少？",
     "answer": "25",
     "explanation": "方程是 x²/25−y²/144=1。",
-    "verify": "25"
+    "verify": "25",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h190_q1",
@@ -3071,7 +3303,9 @@
     "prompt": "双曲线 a=3，b=4。c 等于多少？",
     "answer": "5",
     "explanation": "双曲线里 c²=a²+b²=9+16=25，c=5。",
-    "verify": "isqrt(9+16)"
+    "verify": "isqrt(9+16)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h190_q2",
@@ -3081,7 +3315,9 @@
     "prompt": "双曲线 a=3，b=4。实轴长是多少？",
     "answer": "6",
     "explanation": "实轴长是 2a=6。",
-    "verify": "2*3"
+    "verify": "2*3",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h190_q3",
@@ -3091,7 +3327,9 @@
     "prompt": "双曲线 a=5，c=13。b² 等于多少？",
     "answer": "144",
     "explanation": "b²=c²−a²=169−25=144。",
-    "verify": "13*13-5*5"
+    "verify": "13*13-5*5",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h190_q4",
@@ -3129,7 +3367,9 @@
     "prompt": "双曲线 x²/9−y²/16=1 的一条渐近线斜率的绝对值是多少？",
     "answer": "4/3",
     "explanation": "b=4，a=3，斜率的绝对值是 b/a=4/3。",
-    "verify": "Fraction(4,3)"
+    "verify": "Fraction(4,3)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h191_q2",
@@ -3139,7 +3379,9 @@
     "prompt": "a=5，b=5 的双曲线，渐近线斜率的绝对值是多少？",
     "answer": "1",
     "explanation": "b/a=1，渐近线是 y=x 和 y=−x。",
-    "verify": "Fraction(5,5)"
+    "verify": "Fraction(5,5)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h191_q3",
@@ -3177,7 +3419,9 @@
     "prompt": "渐近线为 y=±2x 的双曲线若 a=3，则 b 是多少？",
     "answer": "6",
     "explanation": "b/a=2，b=6。",
-    "verify": "6"
+    "verify": "6",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h192_q1",
@@ -3215,7 +3459,9 @@
     "prompt": "抛物线上一点到焦点的距离是 6。它到准线的距离是多少？",
     "answer": "6",
     "explanation": "定义要求这两个距离相等，所以也是 6。",
-    "verify": "6"
+    "verify": "6",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h192_q3",
@@ -3253,7 +3499,9 @@
     "prompt": "点到焦点的距离是 4，到准线的距离也是 4。这两个距离的差是多少？",
     "answer": "0",
     "explanation": "相等，差是 0，这个点可以落在抛物线上。",
-    "verify": "0"
+    "verify": "0",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h193_q1",
@@ -3263,7 +3511,9 @@
     "prompt": "抛物线 y²=8x。焦点的横坐标是多少？",
     "answer": "2",
     "explanation": "2p=8，p=4，焦点是 (p/2，0)=(2，0)。",
-    "verify": "8//4"
+    "verify": "8//4",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h193_q2",
@@ -3273,7 +3523,9 @@
     "prompt": "抛物线 y²=4x。方程里的 2p 是多少？",
     "answer": "4",
     "explanation": "与 y²=2px 比较，2p=4。",
-    "verify": "4"
+    "verify": "4",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h193_q3",
@@ -3311,7 +3563,9 @@
     "prompt": "焦点为 (3，0)、顶点在原点且开口向右的抛物线，2p 等于多少？",
     "answer": "12",
     "explanation": "焦点横坐标是 p/2=3，所以 p=6，2p=12，方程是 y²=12x。",
-    "verify": "12"
+    "verify": "12",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h194_q1",
@@ -3321,7 +3575,9 @@
     "prompt": "抛物线 y²=8x 的准线方程中，x 等于多少？",
     "answer": "-2",
     "explanation": "p/2=2，准线是 x=−p/2，即 x=−2。",
-    "verify": "-2"
+    "verify": "-2",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h194_q2",
@@ -3331,7 +3587,9 @@
     "prompt": "抛物线 y²=4x 上，x 的最小值是多少？",
     "answer": "0",
     "explanation": "开口向右，顶点在原点，x≥0，最小值是 0。",
-    "verify": "0"
+    "verify": "0",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h194_q3",
@@ -3369,7 +3627,9 @@
     "prompt": "y²=12x 的焦点到准线的距离是多少？",
     "answer": "6",
     "explanation": "p/2=3，焦点到准线的距离是 p=6。",
-    "verify": "6"
+    "verify": "6",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h195_q1",
@@ -3379,7 +3639,9 @@
     "prompt": "天线截面是 y²=16x，单位为米。焦点到顶点的距离是多少？",
     "answer": "4",
     "explanation": "2p=16，p=8，焦点到顶点的距离是 p/2=4 米。",
-    "verify": "16//4"
+    "verify": "16//4",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h195_q2",
@@ -3389,7 +3651,9 @@
     "prompt": "截面 y²=16x 上一点到焦点的距离是 9 米。它到准线的距离是多少米？",
     "answer": "9",
     "explanation": "抛物线定义保证这两个距离相等。",
-    "verify": "9"
+    "verify": "9",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h195_q3",
@@ -3399,7 +3663,9 @@
     "prompt": "开口向右的抛物线焦点在 (2，0)。2p 等于多少？",
     "answer": "8",
     "explanation": "p/2=2，p=4，2p=8。",
-    "verify": "8"
+    "verify": "8",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h195_q4",
@@ -3437,7 +3703,9 @@
     "prompt": "椭圆 x²/4+y²/3=1 与直线 y=x 的交点有几个？",
     "answer": "2",
     "explanation": "代入后 (1/4+1/3)x²=1，即 7x²/12=1，有两个实根，所以有 2 个交点。",
-    "verify": "len(roots2(Fraction(7,12), 0, -1))"
+    "verify": "len(roots2(Fraction(7,12), 0, -1))",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h196_q2",
@@ -3447,7 +3715,9 @@
     "prompt": "椭圆 x²/4+y²/1=1 与直线 y=2 的交点有几个？",
     "answer": "0",
     "explanation": "椭圆上 |y|≤1，直线 y=2 在椭圆上方，没有交点。",
-    "verify": "0"
+    "verify": "0",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h196_q3",
@@ -3457,7 +3727,9 @@
     "prompt": "椭圆 x²/4+y²/1=1 与直线 y=1 的交点有几个？",
     "answer": "1",
     "explanation": "y=1 时 x=0，只有一个交点 (0，1)，直线与椭圆相切。",
-    "verify": "1"
+    "verify": "1",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h196_q4",
@@ -3523,7 +3795,9 @@
     "prompt": "数列 3，5，7，9 的第 3 项是多少？",
     "answer": "7",
     "explanation": "从第 1 项数起，第 3 项是 7。",
-    "verify": "7"
+    "verify": "7",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h197_q3",
@@ -3533,7 +3807,9 @@
     "prompt": "数列 2，4，6，8，10 一共有多少项？",
     "answer": "5",
     "explanation": "写出的五项都要数进去。",
-    "verify": "5"
+    "verify": "5",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h197_q4",
@@ -3571,7 +3847,9 @@
     "prompt": "通项公式 a_n=2n+1。第 4 项是多少？",
     "answer": "9",
     "explanation": "把 n=4 代入，得 8+1=9。",
-    "verify": "2*4+1"
+    "verify": "2*4+1",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h198_q2",
@@ -3609,7 +3887,9 @@
     "prompt": "数列前四项是 1，3，5，7。第 1 项与第 4 项的和是多少？",
     "answer": "8",
     "explanation": "1+7=8。",
-    "verify": "1+7"
+    "verify": "1+7",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h198_q4",
@@ -3647,7 +3927,9 @@
     "prompt": "a_n=3n−1。a_4 等于多少？",
     "answer": "11",
     "explanation": "3×4−1=11。",
-    "verify": "3*4-1"
+    "verify": "3*4-1",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h199_q2",
@@ -3657,7 +3939,9 @@
     "prompt": "a_n=n²。a_5 等于多少？",
     "answer": "25",
     "explanation": "5 的平方是 25。",
-    "verify": "5*5"
+    "verify": "5*5",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h199_q3",
@@ -3667,7 +3951,9 @@
     "prompt": "a_n=10−n。a_3 等于多少？",
     "answer": "7",
     "explanation": "10−3=7。",
-    "verify": "10-3"
+    "verify": "10-3",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h199_q4",
@@ -3705,7 +3991,9 @@
     "prompt": "a_1=3，a_{n+1}=a_n+4。a_2 等于多少？",
     "answer": "7",
     "explanation": "后一项比前一项大 4，a_2=7。",
-    "verify": "3+4"
+    "verify": "3+4",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h200_q2",
@@ -3715,7 +4003,9 @@
     "prompt": "a_1=2，a_{n+1}=3a_n。a_3 等于多少？",
     "answer": "18",
     "explanation": "a_2=6，a_3=18。",
-    "verify": "2*3*3"
+    "verify": "2*3*3",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h200_q3",
@@ -3725,7 +4015,9 @@
     "prompt": "a_1=5，a_{n+1}=a_n−1。a_4 等于多少？",
     "answer": "2",
     "explanation": "从第 1 项到第 4 项减了 3 次，得 2。",
-    "verify": "5-3"
+    "verify": "5-3",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h200_q4",
@@ -3763,7 +4055,9 @@
     "prompt": "等差数列 3，7，11，15 的公差是多少？",
     "answer": "4",
     "explanation": "后一项减前一项：7−3=4。",
-    "verify": "7-3"
+    "verify": "7-3",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h201_q2",
@@ -3801,7 +4095,9 @@
     "prompt": "等差数列的首项是 6，公差是 −2。第 2 项是多少？",
     "answer": "4",
     "explanation": "6−2=4。",
-    "verify": "6+(-2)"
+    "verify": "6+(-2)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h201_q4",
@@ -3839,7 +4135,9 @@
     "prompt": "等差数列 a_1=3，d=4。a_6 等于多少？",
     "answer": "23",
     "explanation": "a_6=3+(6−1)×4=23。",
-    "verify": "3+5*4"
+    "verify": "3+5*4",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h202_q2",
@@ -3849,7 +4147,9 @@
     "prompt": "等差数列 a_1=10，d=−3。a_4 等于多少？",
     "answer": "1",
     "explanation": "10+(4−1)×(−3)=1。",
-    "verify": "10+3*(-3)"
+    "verify": "10+3*(-3)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h202_q3",
@@ -3859,7 +4159,9 @@
     "prompt": "等差数列 a_3=8，a_7=20。公差是多少？",
     "answer": "3",
     "explanation": "中间隔 4 个公差，(20−8)/4=3。",
-    "verify": "Fraction(20-8, 7-3)"
+    "verify": "Fraction(20-8, 7-3)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h202_q4",
@@ -3897,7 +4199,9 @@
     "prompt": "5 和 11 的等差中项是多少？",
     "answer": "8",
     "explanation": "(5+11)/2=8。",
-    "verify": "Fraction(5+11, 2)"
+    "verify": "Fraction(5+11, 2)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h203_q2",
@@ -3907,7 +4211,9 @@
     "prompt": "等差中项是 6，前一个数是 2。后一个数是多少？",
     "answer": "10",
     "explanation": "2×6=2+后一个数，后一个数是 10。",
-    "verify": "2*6-2"
+    "verify": "2*6-2",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h203_q3",
@@ -3917,7 +4223,9 @@
     "prompt": "三个数 4，k，10 成等差数列。k 等于多少？",
     "answer": "7",
     "explanation": "2k=14，k=7。",
-    "verify": "Fraction(4+10, 2)"
+    "verify": "Fraction(4+10, 2)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h203_q4",
@@ -3955,7 +4263,9 @@
     "prompt": "等差数列 a_1=3，a_6=23。前 6 项和是多少？",
     "answer": "78",
     "explanation": "S_6=6×(3+23)/2=78。",
-    "verify": "6*(3+23)//2"
+    "verify": "6*(3+23)//2",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h204_q2",
@@ -3965,7 +4275,9 @@
     "prompt": "等差数列 a_1=2，d=3。前 5 项和是多少？",
     "answer": "40",
     "explanation": "S_5=5×2+5×4×3/2=10+30=40。",
-    "verify": "5*2+5*4*3//2"
+    "verify": "5*2+5*4*3//2",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h204_q3",
@@ -3975,7 +4287,9 @@
     "prompt": "等差数列前 10 项和是 100，前 9 项和是 81。第 10 项是多少？",
     "answer": "19",
     "explanation": "第 10 项等于 S_10−S_9=19。",
-    "verify": "100-81"
+    "verify": "100-81",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h204_q4",
@@ -4013,7 +4327,9 @@
     "prompt": "通项 a_n=4n−1。公差是多少？",
     "answer": "4",
     "explanation": "一次项系数 4 就是公差。",
-    "verify": "4"
+    "verify": "4",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h205_q2",
@@ -4023,7 +4339,9 @@
     "prompt": "通项 a_n=4n−1。首项是多少？",
     "answer": "3",
     "explanation": "n=1 时得 3。",
-    "verify": "4*1-1"
+    "verify": "4*1-1",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h205_q3",
@@ -4061,7 +4379,9 @@
     "prompt": "公差是 −2、首项是 9 的等差数列，a_n 的一次项系数是多少？",
     "answer": "-2",
     "explanation": "a_n=−2n+常数，一次项系数就是公差 −2。",
-    "verify": "-2"
+    "verify": "-2",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h206_q1",
@@ -4071,7 +4391,9 @@
     "prompt": "剧场第 1 排 20 个座位，往后每排多 2 个。第 6 排有多少个座位？",
     "answer": "30",
     "explanation": "这是 a_1=20、d=2 的等差数列，a_6=30。",
-    "verify": "20+5*2"
+    "verify": "20+5*2",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h206_q2",
@@ -4081,7 +4403,9 @@
     "prompt": "剧场第 1 排 20 个座位，往后每排多 2 个。前 6 排一共多少个座位？",
     "answer": "150",
     "explanation": "末项 30，S_6=6×50/2=150。",
-    "verify": "6*(20+30)//2"
+    "verify": "6*(20+30)//2",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h206_q3",
@@ -4091,7 +4415,9 @@
     "prompt": "每月存款比上个月多 10 元，第 1 个月存 100 元。第 4 个月存多少元？",
     "answer": "130",
     "explanation": "a_4=100+3×10=130。",
-    "verify": "100+3*10"
+    "verify": "100+3*10",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h206_q4",
@@ -4129,7 +4455,9 @@
     "prompt": "等比数列 2，6，18，54 的公比是多少？",
     "answer": "3",
     "explanation": "后一项除以前一项：6/2=3。",
-    "verify": "6//2"
+    "verify": "6//2",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h207_q2",
@@ -4167,7 +4495,9 @@
     "prompt": "首项是 3，公比是 −2。第 2 项是多少？",
     "answer": "-6",
     "explanation": "3×(−2)=−6。",
-    "verify": "3*(-2)"
+    "verify": "3*(-2)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h207_q4",
@@ -4205,7 +4535,9 @@
     "prompt": "等比数列 a_1=2，q=3。a_4 等于多少？",
     "answer": "54",
     "explanation": "a_4=2×3³=54。",
-    "verify": "2*3**3"
+    "verify": "2*3**3",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h208_q2",
@@ -4215,7 +4547,9 @@
     "prompt": "等比数列 a_1=5，q=2。a_3 等于多少？",
     "answer": "20",
     "explanation": "5×4=20。",
-    "verify": "5*2**2"
+    "verify": "5*2**2",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h208_q3",
@@ -4225,7 +4559,9 @@
     "prompt": "等比数列 a_2=6，a_5=48，公比为正。公比是多少？",
     "answer": "2",
     "explanation": "a_5=a_2·q³，48=6q³，q³=8，q=2。",
-    "verify": "2"
+    "verify": "2",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h208_q4",
@@ -4263,7 +4599,9 @@
     "prompt": "2 和 8 的正等比中项是多少？",
     "answer": "4",
     "explanation": "G²=16，取正数 G=4。",
-    "verify": "isqrt(2*8)"
+    "verify": "isqrt(2*8)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h209_q2",
@@ -4273,7 +4611,9 @@
     "prompt": "正数 3 和 12 的等比中项是多少？",
     "answer": "6",
     "explanation": "G²=36，G=6。",
-    "verify": "isqrt(3*12)"
+    "verify": "isqrt(3*12)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h209_q3",
@@ -4311,7 +4651,9 @@
     "prompt": "三个正数 4，k，16 成等比数列。k 等于多少？",
     "answer": "8",
     "explanation": "k²=64，k=8。",
-    "verify": "isqrt(4*16)"
+    "verify": "isqrt(4*16)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h210_q1",
@@ -4321,7 +4663,9 @@
     "prompt": "等比数列 a_1=2，q=3。前 4 项和是多少？",
     "answer": "80",
     "explanation": "S_4=2×(81−1)/2=80。",
-    "verify": "2*(3**4-1)//(3-1)"
+    "verify": "2*(3**4-1)//(3-1)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h210_q2",
@@ -4331,7 +4675,9 @@
     "prompt": "等比数列 a_1=5，q=1。前 4 项和是多少？",
     "answer": "20",
     "explanation": "公比是 1 时每项都是 5，和是 20。",
-    "verify": "4*5"
+    "verify": "4*5",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h210_q3",
@@ -4341,7 +4687,9 @@
     "prompt": "等比数列 a_1=1，q=2。前 5 项和是多少？",
     "answer": "31",
     "explanation": "S_5=1×(32−1)/1=31。",
-    "verify": "(2**5-1)//(2-1)"
+    "verify": "(2**5-1)//(2-1)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h210_q4",
@@ -4379,7 +4727,9 @@
     "prompt": "a_n=3×2^(n−1)。公比是多少？",
     "answer": "2",
     "explanation": "每一项乘 2 得到下一项，公比是 2。",
-    "verify": "2"
+    "verify": "2",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h211_q2",
@@ -4389,7 +4739,9 @@
     "prompt": "a_n=3×2^(n−1)。a_1 等于多少？",
     "answer": "3",
     "explanation": "2^0=1，首项是 3。",
-    "verify": "3*2**0"
+    "verify": "3*2**0",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h211_q3",
@@ -4427,7 +4779,9 @@
     "prompt": "公比是 4、首项是 1 的等比数列，a_3 等于多少？",
     "answer": "16",
     "explanation": "a_3=4²=16。",
-    "verify": "1*4**2"
+    "verify": "1*4**2",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h212_q1",
@@ -4437,7 +4791,9 @@
     "prompt": "一种细菌每小时数量变为原来的 2 倍，开始有 3 个。3 小时后有多少个？",
     "answer": "24",
     "explanation": "经过 3 次加倍，3×2³=24。若把开始记为第 1 项，3 小时后是第 4 项。",
-    "verify": "3*2**3"
+    "verify": "3*2**3",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h212_q2",
@@ -4447,7 +4803,9 @@
     "prompt": "存款每年变为原来的 2 倍，第 1 年末是 100 元。第 3 年末是多少元？",
     "answer": "400",
     "explanation": "从第 1 年末到第 3 年末乘了两次 2，得 400。",
-    "verify": "100*2**2"
+    "verify": "100*2**2",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h212_q3",
@@ -4457,7 +4815,9 @@
     "prompt": "纸每次对折，层数变为 2 倍。对折 1 次是 2 层。对折 4 次是多少层？",
     "answer": "16",
     "explanation": "对折 4 次是 16 层。",
-    "verify": "2**4"
+    "verify": "2**4",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h212_q4",
@@ -4551,7 +4911,9 @@
     "prompt": "用归纳法证明前 n 个正奇数的和是 n²。n=1 时，这个和是多少？",
     "answer": "1",
     "explanation": "第一个正奇数是 1，1²=1，起点成立。",
-    "verify": "1"
+    "verify": "1",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h213_q4",
@@ -4589,7 +4951,9 @@
     "prompt": "前 n 个正整数的和是 n(n+1)/2。n=5 时，这个和是多少？",
     "answer": "15",
     "explanation": "公式给出 15。直接相加 1+2+3+4+5 也是 15。",
-    "verify": "5*6//2"
+    "verify": "5*6//2",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h214_q2",
@@ -4599,7 +4963,9 @@
     "prompt": "命题「n²+n 是偶数」。n=4 时，n²+n 等于多少？",
     "answer": "20",
     "explanation": "16+4=20，确实是偶数。归纳证明还要再写从 k 到 k+1。",
-    "verify": "4*4+4"
+    "verify": "4*4+4",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h214_q3",
@@ -4637,7 +5003,9 @@
     "prompt": "前 n 个正奇数的和是 n²。n=6 时，和是多少？",
     "answer": "36",
     "explanation": "6²=36。",
-    "verify": "6*6"
+    "verify": "6*6",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h215_q1",
@@ -4647,7 +5015,9 @@
     "prompt": "f(x)=x²。从 x=1 到 x=3 的平均变化率是多少？",
     "answer": "4",
     "explanation": "(9−1)/(3−1)=4。",
-    "verify": "Fraction(3*3-1*1, 3-1)"
+    "verify": "Fraction(3*3-1*1, 3-1)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h215_q2",
@@ -4657,7 +5027,9 @@
     "prompt": "f(x)=2x+1。从 x=0 到 x=4 的平均变化率是多少？",
     "answer": "2",
     "explanation": "一次函数的平均变化率就是斜率 2。",
-    "verify": "Fraction((2*4+1)-(2*0+1), 4-0)"
+    "verify": "Fraction((2*4+1)-(2*0+1), 4-0)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h215_q3",
@@ -4667,7 +5039,9 @@
     "prompt": "路程从 t=0 的 0 米变为 t=5 的 20 米。平均速度是多少？",
     "answer": "4",
     "explanation": "20/5=4，单位是米每秒。",
-    "verify": "Fraction(20-0, 5-0)"
+    "verify": "Fraction(20-0, 5-0)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h215_q4",
@@ -4705,7 +5079,9 @@
     "prompt": "f(x)=x²。从 2 到 2.5 的平均变化率是多少？",
     "answer": "9/2",
     "explanation": "f(2.5)=6.25，f(2)=4，增量 2.25，除以 0.5 得 4.5。",
-    "verify": "Fraction(Fraction(5,2)**2-4, Fraction(1,2))"
+    "verify": "Fraction(Fraction(5,2)**2-4, Fraction(1,2))",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h216_q2",
@@ -4715,7 +5091,9 @@
     "prompt": "f(x)=x²。从 2 到 2 的右邻点若增量为 0 的极限意义下，瞬时变化率等于 f 在 2 处的导数。2x 在 x=2 的值是多少？",
     "answer": "4",
     "explanation": "x² 的导数是 2x，在 x=2 处是 4。平均变化率会随着增量变小而靠近 4。",
-    "verify": "2*2"
+    "verify": "2*2",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h216_q3",
@@ -4753,7 +5131,9 @@
     "prompt": "f(x)=x² 在 x=1 附近，增量 h=1 时平均变化率是多少？",
     "answer": "3",
     "explanation": "(4−1)/1=3。h 再变小，结果会靠近导数 2。",
-    "verify": "Fraction((1+1)**2-1, 1)"
+    "verify": "Fraction((1+1)**2-1, 1)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h217_q1",
@@ -4763,7 +5143,9 @@
     "prompt": "f(x)=x²，则 f'(x)=2x。f'(3) 等于多少？",
     "answer": "6",
     "explanation": "把 x=3 代入导函数，得 6。",
-    "verify": "2*3"
+    "verify": "2*3",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h217_q2",
@@ -4773,7 +5155,9 @@
     "prompt": "f(x)=x³，则 f'(x)=3x²。f'(2) 等于多少？",
     "answer": "12",
     "explanation": "3×4=12。",
-    "verify": "3*2*2"
+    "verify": "3*2*2",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h217_q3",
@@ -4811,7 +5195,9 @@
     "prompt": "常函数 f(x)=5 的导数是 0。f'(4) 等于多少？",
     "answer": "0",
     "explanation": "常函数没有变化，任意一点的导数都是 0。",
-    "verify": "0"
+    "verify": "0",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h218_q1",
@@ -4821,7 +5207,9 @@
     "prompt": "f'(x)=3x²−3。f'(2) 等于多少？",
     "answer": "9",
     "explanation": "3×4−3=9。",
-    "verify": "3*2*2-3"
+    "verify": "3*2*2-3",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h218_q2",
@@ -4831,7 +5219,9 @@
     "prompt": "f'(x)=4x。f'(0) 等于多少？",
     "answer": "0",
     "explanation": "4×0=0。",
-    "verify": "0"
+    "verify": "0",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h218_q3",
@@ -4869,7 +5259,9 @@
     "prompt": "f'(x)=−2x+4。f'(1) 等于多少？",
     "answer": "2",
     "explanation": "−2+4=2。",
-    "verify": "-2*1+4"
+    "verify": "-2*1+4",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h219_q1",
@@ -4879,7 +5271,9 @@
     "prompt": "曲线 y=x² 在 x=1 处的导数是 2。切线斜率是多少？",
     "answer": "2",
     "explanation": "导数就是切线斜率，所以斜率是 2。",
-    "verify": "2"
+    "verify": "2",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h219_q2",
@@ -4917,7 +5311,9 @@
     "prompt": "f'(x)=2x。曲线在 x=−1 处的切线斜率是多少？",
     "answer": "-2",
     "explanation": "斜率是 −2，切线下降。",
-    "verify": "2*(-1)"
+    "verify": "2*(-1)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h219_q4",
@@ -4955,7 +5351,9 @@
     "prompt": "曲线 y=x² 在点 (1，1) 处的切线斜率是 2。切线在 y 轴上的截距是多少？",
     "answer": "-1",
     "explanation": "y−1=2(x−1)。x=0 时 y=−1。",
-    "verify": "1+2*(0-1)"
+    "verify": "1+2*(0-1)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h220_q2",
@@ -4965,7 +5363,9 @@
     "prompt": "曲线 y=x² 在 x=0 处的切线斜率是多少？",
     "answer": "0",
     "explanation": "导数 2x 在 0 处是 0，切线是水平的 y=0。",
-    "verify": "0"
+    "verify": "0",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h220_q3",
@@ -4975,7 +5375,9 @@
     "prompt": "f(x)=x³，f'(x)=3x²。x=1 时切线斜率是多少？",
     "answer": "3",
     "explanation": "3×1=3。",
-    "verify": "3*1*1"
+    "verify": "3*1*1",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h220_q4",
@@ -5013,7 +5415,9 @@
     "prompt": "f(x)=x³ 的导函数在 x=2 的值是多少？",
     "answer": "12",
     "explanation": "(x³)'=3x²，在 x=2 处是 12。",
-    "verify": "3*2**2"
+    "verify": "3*2**2",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h221_q2",
@@ -5023,7 +5427,9 @@
     "prompt": "f(x)=x^4。f'(1) 等于多少？",
     "answer": "4",
     "explanation": "4x³ 在 x=1 处是 4。",
-    "verify": "4*1**3"
+    "verify": "4*1**3",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h221_q3",
@@ -5033,7 +5439,9 @@
     "prompt": "f(x)=7。f'(5) 等于多少？",
     "answer": "0",
     "explanation": "常数的导数是 0。",
-    "verify": "0"
+    "verify": "0",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h221_q4",
@@ -5071,7 +5479,9 @@
     "prompt": "f(x)=x²+3x。f'(1) 等于多少？",
     "answer": "5",
     "explanation": "f'(x)=2x+3，在 x=1 处是 5。",
-    "verify": "2*1+3"
+    "verify": "2*1+3",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h222_q2",
@@ -5081,7 +5491,9 @@
     "prompt": "f(x)=4x³−x。f'(1) 等于多少？",
     "answer": "11",
     "explanation": "f'(x)=12x²−1，在 x=1 处是 11。",
-    "verify": "12*1**2-1"
+    "verify": "12*1**2-1",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h222_q3",
@@ -5091,7 +5503,9 @@
     "prompt": "f(x)=5x²。f'(2) 等于多少？",
     "answer": "20",
     "explanation": "(5x²)'=10x，在 x=2 处是 20。",
-    "verify": "10*2"
+    "verify": "10*2",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h222_q4",
@@ -5129,7 +5543,9 @@
     "prompt": "y=(2x+1)²。在 x=1 处的导数是多少？",
     "answer": "12",
     "explanation": "外层 2(2x+1)，再乘内层导数 2。x=1 时是 2×3×2=12。",
-    "verify": "2*(2*1+1)*2"
+    "verify": "2*(2*1+1)*2",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h223_q2",
@@ -5139,7 +5555,9 @@
     "prompt": "y=(3x−1)²。在 x=1 处的导数是多少？",
     "answer": "12",
     "explanation": "2×2×3=12。",
-    "verify": "2*(3*1-1)*3"
+    "verify": "2*(3*1-1)*3",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h223_q3",
@@ -5149,7 +5567,9 @@
     "prompt": "f(x)=x²，y=f(2x)。y 在 x=1 处的导数是多少？",
     "answer": "8",
     "explanation": "(x²)' 在 2x 处是 2×(2x)，再乘 2。x=1 时是 8。",
-    "verify": "2*(2*1)*2"
+    "verify": "2*(2*1)*2",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h223_q4",
@@ -5187,7 +5607,9 @@
     "prompt": "f(x)=x²，f'(x)=2x。f'(−1) 等于多少？",
     "answer": "-2",
     "explanation": "−2<0，所以 x² 在 x=−1 附近是递减的。",
-    "verify": "2*(-1)"
+    "verify": "2*(-1)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h224_q2",
@@ -5225,7 +5647,9 @@
     "prompt": "f'(x)=−2x。f'(3) 等于多少？",
     "answer": "-6",
     "explanation": "−6<0，函数在 x=3 附近递减。",
-    "verify": "-2*3"
+    "verify": "-2*3",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h224_q4",
@@ -5263,7 +5687,9 @@
     "prompt": "f(x)=x²−4x。f'(x)=0 时，x 等于多少？",
     "answer": "2",
     "explanation": "f'(x)=2x−4=0，x=2。左边递减，右边递增。",
-    "verify": "2"
+    "verify": "2",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h225_q2",
@@ -5273,7 +5699,9 @@
     "prompt": "f(x)=x³−3x。f'(1) 等于多少？",
     "answer": "0",
     "explanation": "f'(x)=3x²−3=3(x²−1)，在 x=1 处是 0。",
-    "verify": "3*1*1-3"
+    "verify": "3*1*1-3",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h225_q3",
@@ -5283,7 +5711,9 @@
     "prompt": "f(x)=x³−3x。f'(2) 等于多少？",
     "answer": "9",
     "explanation": "3×4−3=9>0，所以在 x=2 附近递增。",
-    "verify": "3*4-3"
+    "verify": "3*4-3",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h225_q4",
@@ -5321,7 +5751,9 @@
     "prompt": "f(x)=x²−4x+1。可能的极值点横坐标是多少？",
     "answer": "2",
     "explanation": "f'(x)=2x−4=0，x=2。左侧导数为负、右侧为正，是极小值点。",
-    "verify": "2"
+    "verify": "2",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h226_q2",
@@ -5331,7 +5763,9 @@
     "prompt": "f(x)=x²−4x+1 在 x=2 处的函数值是多少？",
     "answer": "-3",
     "explanation": "4−8+1=−3。",
-    "verify": "2*2-4*2+1"
+    "verify": "2*2-4*2+1",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h226_q3",
@@ -5397,7 +5831,9 @@
     "prompt": "f(x)=x²−2x 在 [0，3] 上的最大值是多少？",
     "answer": "3",
     "explanation": "f'(x)=2x−2，驻点 x=1。f(0)=0，f(1)=−1，f(3)=3，最大值是 3。",
-    "verify": "max(0*0-2*0, 1*1-2*1, 3*3-2*3)"
+    "verify": "max(0*0-2*0, 1*1-2*1, 3*3-2*3)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h227_q2",
@@ -5407,7 +5843,9 @@
     "prompt": "f(x)=x²−2x 在 [0，3] 上的最小值是多少？",
     "answer": "-1",
     "explanation": "三个候选值是 0、−1、3，最小值是 −1。",
-    "verify": "min(0, 1-2, 9-6)"
+    "verify": "min(0, 1-2, 9-6)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h227_q3",
@@ -5417,7 +5855,9 @@
     "prompt": "f(x)=−x²+4 在 [−1，1] 上，端点 x=1 的函数值是多少？",
     "answer": "3",
     "explanation": "−1+4=3。顶点 x=0 的函数值是 4，更大。",
-    "verify": "-(1*1)+4"
+    "verify": "-(1*1)+4",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h227_q4",
@@ -5455,7 +5895,9 @@
     "prompt": "矩形周长是 20。当长和宽相等时面积最大。这个最大面积是多少？",
     "answer": "25",
     "explanation": "正方形边长是 5，面积是 25。",
-    "verify": "(20//4)**2"
+    "verify": "(20//4)**2",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h228_q2",
@@ -5465,7 +5907,9 @@
     "prompt": "矩形周长是 20，一边长 x，另一边长 10−x。面积 S=x(10−x)。S'(x)=0 时 x 等于多少？",
     "answer": "5",
     "explanation": "S=10x−x²，S'=10−2x=0，x=5。",
-    "verify": "5"
+    "verify": "5",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h228_q3",
@@ -5475,7 +5919,9 @@
     "prompt": "一边靠墙，另外三边总长 24 米围矩形。垂直于墙的边长是 x，平行于墙的边长是 24−2x。面积最大时 x 等于多少？",
     "answer": "6",
     "explanation": "S=x(24−2x)=24x−2x²，S'=24−4x=0，x=6。",
-    "verify": "6"
+    "verify": "6",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h228_q4",
@@ -5513,7 +5959,9 @@
     "prompt": "f(x)=x³−3x+1。f'(0) 等于多少？",
     "answer": "-3",
     "explanation": "f'(x)=3x²−3，在 0 处是 −3。",
-    "verify": "0-3"
+    "verify": "0-3",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h229_q2",
@@ -5523,7 +5971,9 @@
     "prompt": "f(x)=x³−3x。f'(x)=0 时，正的那个 x 是多少？",
     "answer": "1",
     "explanation": "3x²−3=0，x²=1，正根是 1。",
-    "verify": "1"
+    "verify": "1",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h229_q3",
@@ -5533,7 +5983,9 @@
     "prompt": "f(x)=2x³。f'(1) 等于多少？",
     "answer": "6",
     "explanation": "(2x³)'=6x²，在 x=1 处是 6。",
-    "verify": "6*1*1"
+    "verify": "6*1*1",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h229_q4",
@@ -5571,7 +6023,9 @@
     "prompt": "从甲地到乙地，汽车有 3 班，火车有 2 班，两类不能同时乘坐。一共有多少种走法？",
     "answer": "5",
     "explanation": "两类互斥，办法数相加：3+2=5。",
-    "verify": "3+2"
+    "verify": "3+2",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h230_q2",
@@ -5581,7 +6035,9 @@
     "prompt": "书架上有数学书 4 本、语文书 5 本。只取 1 本，有多少种取法？",
     "answer": "9",
     "explanation": "取数学书或取语文书，两类相加得 9。",
-    "verify": "4+5"
+    "verify": "4+5",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h230_q3",
@@ -5619,7 +6075,9 @@
     "prompt": "报名唱歌的有 6 人，报名跳舞的有 4 人，没有人两项都报。报名的一共有多少人？",
     "answer": "10",
     "explanation": "两类没有交集，6+4=10。",
-    "verify": "6+4"
+    "verify": "6+4",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h231_q1",
@@ -5629,7 +6087,9 @@
     "prompt": "有 3 件上衣、4 条裤子。上衣和裤子各选 1 件，有多少种搭配？",
     "answer": "12",
     "explanation": "先选上衣再选裤子，3×4=12。",
-    "verify": "3*4"
+    "verify": "3*4",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h231_q2",
@@ -5639,7 +6099,9 @@
     "prompt": "从 A 到 B 有 2 条路，从 B 到 C 有 3 条路。从 A 经过 B 到 C，有多少种走法？",
     "answer": "6",
     "explanation": "两步相乘：2×3=6。",
-    "verify": "2*3"
+    "verify": "2*3",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h231_q3",
@@ -5677,7 +6139,9 @@
     "prompt": "一个三位密码，每一位都可以是 0 到 9 这 10 个数字，允许重复。一共有多少个密码？",
     "answer": "1000",
     "explanation": "三位各自独立选取，10×10×10=1000。",
-    "verify": "10*10*10"
+    "verify": "10*10*10",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h232_q1",
@@ -5687,7 +6151,9 @@
     "prompt": "从 3 名男生和 2 名女生中选 1 人做代表，再从 4 本笔记本中选 1 本发给代表。一共有多少种做法？",
     "answer": "20",
     "explanation": "选人是分类相加，得到 5；再选笔记本是下一步，5×4=20。",
-    "verify": "(3+2)*4"
+    "verify": "(3+2)*4",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h232_q2",
@@ -5697,7 +6163,9 @@
     "prompt": "去北京可以坐 2 班飞机或 3 班高铁，到达后从 4 家旅馆中选 1 家。一共有多少种安排？",
     "answer": "20",
     "explanation": "交通方式相加得 5，再乘旅馆数 4，得 20。",
-    "verify": "(2+3)*4"
+    "verify": "(2+3)*4",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h232_q3",
@@ -5735,7 +6203,9 @@
     "prompt": "早餐有 2 种，午餐有 3 种。早餐和午餐各选 1 种，有多少种搭配？",
     "answer": "6",
     "explanation": "两步都要完成，2×3=6。",
-    "verify": "2*3"
+    "verify": "2*3",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h233_q1",
@@ -5773,7 +6243,9 @@
     "prompt": "从 4 个不同元素中取出 2 个排成一列。有多少种排法？",
     "answer": "12",
     "explanation": "先选第一个有 4 种，再选第二个有 3 种，4×3=12。",
-    "verify": "perm(4,2)"
+    "verify": "perm(4,2)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h233_q3",
@@ -5783,7 +6255,9 @@
     "prompt": "字母 A、B、C 都不相同，把它们全部排成一列。有多少种排法？",
     "answer": "6",
     "explanation": "3×2×1=6。",
-    "verify": "perm(3,3)"
+    "verify": "perm(3,3)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h233_q4",
@@ -5821,7 +6295,9 @@
     "prompt": "A(6,2) 等于多少？",
     "answer": "30",
     "explanation": "6×5=30。",
-    "verify": "perm(6,2)"
+    "verify": "perm(6,2)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h234_q2",
@@ -5831,7 +6307,9 @@
     "prompt": "A(5,1) 等于多少？",
     "answer": "5",
     "explanation": "只取 1 个，有 5 种。",
-    "verify": "perm(5,1)"
+    "verify": "perm(5,1)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h234_q3",
@@ -5841,7 +6319,9 @@
     "prompt": "A(4,4) 等于多少？",
     "answer": "24",
     "explanation": "4 个元素全排列：4×3×2×1=24。",
-    "verify": "factorial(4)"
+    "verify": "factorial(4)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h234_q4",
@@ -5879,7 +6359,9 @@
     "prompt": "5 名同学站成一排拍照，每人都要站。有多少种站法？",
     "answer": "120",
     "explanation": "5 人全排列：5×4×3×2×1=120。",
-    "verify": "factorial(5)"
+    "verify": "factorial(5)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h235_q2",
@@ -5889,7 +6371,9 @@
     "prompt": "7 本不同的书分给甲、乙、丙三人，每人 1 本。有多少种分法？",
     "answer": "210",
     "explanation": "人不同，书的分配有顺序，A(7,3)=7×6×5=210。",
-    "verify": "perm(7,3)"
+    "verify": "perm(7,3)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h235_q3",
@@ -5899,7 +6383,9 @@
     "prompt": "用数字 1、2、3、4，每个数字最多用一次，能组成多少个三位数？",
     "answer": "24",
     "explanation": "百位、十位、个位是排列，A(4,3)=24。",
-    "verify": "perm(4,3)"
+    "verify": "perm(4,3)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h235_q4",
@@ -5965,7 +6451,9 @@
     "prompt": "从 4 个不同元素中取出 2 个，不计顺序。有多少种取法？",
     "answer": "6",
     "explanation": "有顺序时是 12 种，去掉顺序后每种组合对应 2 种排列，12/2=6。",
-    "verify": "comb(4,2)"
+    "verify": "comb(4,2)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h236_q3",
@@ -5975,7 +6463,9 @@
     "prompt": "从 5 名同学中选 2 名值日，不计谁先谁后。有多少种选法？",
     "answer": "10",
     "explanation": "C(5,2)=10。",
-    "verify": "comb(5,2)"
+    "verify": "comb(5,2)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h236_q4",
@@ -6013,7 +6503,9 @@
     "prompt": "C(6,2) 等于多少？",
     "answer": "15",
     "explanation": "6×5/2=15。",
-    "verify": "comb(6,2)"
+    "verify": "comb(6,2)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h237_q2",
@@ -6023,7 +6515,9 @@
     "prompt": "C(5,0) 等于多少？",
     "answer": "1",
     "explanation": "一个都不取，只有 1 种空的取法。",
-    "verify": "comb(5,0)"
+    "verify": "comb(5,0)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h237_q3",
@@ -6033,7 +6527,9 @@
     "prompt": "C(10,3) 等于多少？",
     "answer": "120",
     "explanation": "10×9×8/(3×2×1)=120。",
-    "verify": "comb(10,3)"
+    "verify": "comb(10,3)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h237_q4",
@@ -6071,7 +6567,9 @@
     "prompt": "已知 C(8,3)=C(8,5)。C(8,5) 等于多少？",
     "answer": "56",
     "explanation": "C(8,5)=C(8,3)=56。",
-    "verify": "comb(8,5)"
+    "verify": "comb(8,5)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h238_q2",
@@ -6081,7 +6579,9 @@
     "prompt": "C(6,2)+C(6,3) 等于多少？",
     "answer": "35",
     "explanation": "15+20=35，也等于 C(7,3)。",
-    "verify": "comb(6,2)+comb(6,3)"
+    "verify": "comb(6,2)+comb(6,3)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h238_q3",
@@ -6119,7 +6619,9 @@
     "prompt": "C(5,1)+C(5,2) 等于多少？",
     "answer": "15",
     "explanation": "5+10=15。",
-    "verify": "comb(5,1)+comb(5,2)"
+    "verify": "comb(5,1)+comb(5,2)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h239_q1",
@@ -6129,7 +6631,9 @@
     "prompt": "从 6 名同学中选 3 人参加活动，不计顺序。有多少种选法？",
     "answer": "20",
     "explanation": "C(6,3)=20。",
-    "verify": "comb(6,3)"
+    "verify": "comb(6,3)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h239_q2",
@@ -6139,7 +6643,9 @@
     "prompt": "5 名男生、4 名女生中，选 2 名男生和 1 名女生。有多少种选法？",
     "answer": "40",
     "explanation": "男生 C(5,2)=10，女生 C(4,1)=4，相乘得 40。",
-    "verify": "comb(5,2)*comb(4,1)"
+    "verify": "comb(5,2)*comb(4,1)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h239_q3",
@@ -6149,7 +6655,9 @@
     "prompt": "10 件产品里有 2 件次品。抽 3 件，恰有 1 件次品的抽法有多少种？",
     "answer": "56",
     "explanation": "次品里选 1 件有 2 种，合格品里选 2 件有 28 种，2×28=56。",
-    "verify": "comb(2,1)*comb(8,2)"
+    "verify": "comb(2,1)*comb(8,2)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h239_q4",
@@ -6187,7 +6695,9 @@
     "prompt": "(1+x)^3 的展开式中，x² 的系数是多少？",
     "answer": "3",
     "explanation": "对应 k=2 的二项式系数 C(3,2)=3。",
-    "verify": "comb(3,2)"
+    "verify": "comb(3,2)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h240_q2",
@@ -6197,7 +6707,9 @@
     "prompt": "(a+b)^4 的展开式一共有多少项？",
     "answer": "5",
     "explanation": "k 从 0 到 4，共 5 项。",
-    "verify": "4+1"
+    "verify": "4+1",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h240_q3",
@@ -6235,7 +6747,9 @@
     "prompt": "(a+b)^2 展开后，ab 的系数是多少？",
     "answer": "2",
     "explanation": "(a+b)^2=a²+2ab+b²，ab 的系数是 2。",
-    "verify": "comb(2,1)"
+    "verify": "comb(2,1)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h241_q1",
@@ -6245,7 +6759,9 @@
     "prompt": "(a+b)^5 按 a 的降幂排列，第 3 项的二项式系数是多少？",
     "answer": "10",
     "explanation": "第 3 项对应 k=2，C(5,2)=10。",
-    "verify": "comb(5,2)"
+    "verify": "comb(5,2)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h241_q2",
@@ -6255,7 +6771,9 @@
     "prompt": "(2x+1)^4 的展开式中，x² 的系数是多少？",
     "answer": "24",
     "explanation": "x 的指数为 2 时，(2x) 的指数是 2，k=2。C(4,2)×2²=6×4=24。",
-    "verify": "comb(4,2)*2**2"
+    "verify": "comb(4,2)*2**2",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h241_q3",
@@ -6265,7 +6783,9 @@
     "prompt": "(x+1)^6 的展开式中，常数项是多少？",
     "answer": "1",
     "explanation": "常数项不含 x，即 x 的指数为 0，系数 C(6,6)=1。",
-    "verify": "comb(6,6)"
+    "verify": "comb(6,6)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h241_q4",
@@ -6303,7 +6823,9 @@
     "prompt": "(a+b)^4 的全部二项式系数之和是多少？",
     "answer": "16",
     "explanation": "令 a=b=1，左边是 2^4=16。",
-    "verify": "2**4"
+    "verify": "2**4",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h242_q2",
@@ -6313,7 +6835,9 @@
     "prompt": "(a+b)^6 的全部二项式系数之和是多少？",
     "answer": "64",
     "explanation": "2^6=64。",
-    "verify": "2**6"
+    "verify": "2**6",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h242_q3",
@@ -6351,7 +6875,9 @@
     "prompt": "C(4,0)+C(4,1)+C(4,2)+C(4,3)+C(4,4) 等于多少？",
     "answer": "16",
     "explanation": "这是 (a+b)^4 的系数和，等于 16。",
-    "verify": "sum(comb(4,k) for k in range(5))"
+    "verify": "sum(comb(4,k) for k in range(5))",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h243_q1",
@@ -6361,7 +6887,9 @@
     "prompt": "把 (a+b)^n 的二项式系数排成一行，n 从 0 开始。n=5 这一行、从左数第 3 个数（对应 k=2）是多少？",
     "answer": "10",
     "explanation": "这个位置是 C(5,2)=10。",
-    "verify": "comb(5,2)"
+    "verify": "comb(5,2)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h243_q2",
@@ -6371,7 +6899,9 @@
     "prompt": "n=4 这一行所有数相加，和是多少？",
     "answer": "16",
     "explanation": "二项式系数之和是 2^4=16。",
-    "verify": "2**4"
+    "verify": "2**4",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h243_q3",
@@ -6381,7 +6911,9 @@
     "prompt": "杨辉三角中，C(5,1)+C(5,2) 等于下一行的哪一个组合数的值？先算出这个和。",
     "answer": "15",
     "explanation": "C(6,2)=C(5,1)+C(5,2)=5+10=15。",
-    "verify": "comb(5,1)+comb(5,2)"
+    "verify": "comb(5,1)+comb(5,2)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h243_q4",
@@ -6419,7 +6951,9 @@
     "prompt": "袋中有 5 个红球、3 个蓝球。已经取出 1 个红球并且不放回。再取 1 个球，取到红球的概率是多少？",
     "answer": "1/2",
     "explanation": "剩下 4 个红球、3 个蓝球，共 8 个。取到红球的概率是 4/8=1/2。",
-    "verify": "Fraction(4,8)"
+    "verify": "Fraction(4,8)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h244_q2",
@@ -6429,7 +6963,9 @@
     "prompt": "掷一枚均匀骰子，已知点数是偶数。在这个条件下，点数大于 3 的概率是多少？",
     "answer": "2/3",
     "explanation": "偶数结果是 2、4、6。其中大于 3 的是 4 和 6，概率是 2/3。",
-    "verify": "Fraction(2,3)"
+    "verify": "Fraction(2,3)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h244_q3",
@@ -6467,7 +7003,9 @@
     "prompt": "一次试验有 8 个等可能结果。事件 B 含 4 个结果，A 与 B 的公共结果有 1 个。P(A|B) 是多少？",
     "answer": "1/4",
     "explanation": "在 B 的 4 个结果里，属于 A 的有 1 个，概率是 1/4。",
-    "verify": "Fraction(1,4)"
+    "verify": "Fraction(1,4)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h245_q1",
@@ -6477,7 +7015,9 @@
     "prompt": "P(A)=1/2，P(B|A)=1/3。P(A 与 B 同时发生) 是多少？",
     "answer": "1/6",
     "explanation": "乘法公式：1/2×1/3=1/6。",
-    "verify": "Fraction(1,2)*Fraction(1,3)"
+    "verify": "Fraction(1,2)*Fraction(1,3)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h245_q2",
@@ -6487,7 +7027,9 @@
     "prompt": "袋中 5 个红球、5 个蓝球，共 10 个。不放回地依次抽 2 个。先红后蓝的概率是多少？",
     "answer": "5/18",
     "explanation": "第一次红是 5/10，第二次蓝是 5/9，相乘得 5/18。",
-    "verify": "Fraction(5,10)*Fraction(5,9)"
+    "verify": "Fraction(5,10)*Fraction(5,9)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h245_q3",
@@ -6525,7 +7067,9 @@
     "prompt": "每次试验成功的概率都是 1/2，两次试验互不影响。两次都成功的概率是多少？",
     "answer": "1/4",
     "explanation": "第二次在第一次成功的条件下仍是 1/2，相乘得 1/4。",
-    "verify": "Fraction(1,2)*Fraction(1,2)"
+    "verify": "Fraction(1,2)*Fraction(1,2)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h246_q1",
@@ -6535,7 +7079,9 @@
     "prompt": "甲箱有 2 个红球、1 个白球，乙箱有 1 个红球、2 个白球。等可能地先选一箱，再从该箱抽 1 球。抽到红球的概率是多少？",
     "answer": "1/2",
     "explanation": "选甲再抽红是 1/3，选乙再抽红是 1/6，相加得 1/2。",
-    "verify": "Fraction(1,2)*Fraction(2,3)+Fraction(1,2)*Fraction(1,3)"
+    "verify": "Fraction(1,2)*Fraction(2,3)+Fraction(1,2)*Fraction(1,3)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h246_q2",
@@ -6545,7 +7091,9 @@
     "prompt": "机器 A 生产全部产品的 3/5，次品率 1/10；机器 B 生产 2/5，次品率 1/5。任取 1 件是次品的概率是多少？",
     "answer": "7/50",
     "explanation": "3/50+4/50=7/50。",
-    "verify": "Fraction(3,5)*Fraction(1,10)+Fraction(2,5)*Fraction(1,5)"
+    "verify": "Fraction(3,5)*Fraction(1,10)+Fraction(2,5)*Fraction(1,5)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h246_q3",
@@ -6583,7 +7131,9 @@
     "prompt": "三条通道被选中的概率分别是 1/2、1/3、1/6，通过率分别是 1、1/2、0。总的通过概率是多少？",
     "answer": "2/3",
     "explanation": "1/2+1/6+0=2/3。",
-    "verify": "Fraction(1,2)*1+Fraction(1,3)*Fraction(1,2)+Fraction(1,6)*0"
+    "verify": "Fraction(1,2)*1+Fraction(1,3)*Fraction(1,2)+Fraction(1,6)*0",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h247_q1",
@@ -6593,7 +7143,9 @@
     "prompt": "机器 A 生产 3/5，次品率 1/10；机器 B 生产 2/5，次品率 1/5。已知取出的 1 件是次品，它来自 A 的概率是多少？",
     "answer": "3/7",
     "explanation": "分子是 3/50，分母是 7/50，结果是 3/7。",
-    "verify": "Fraction(Fraction(3,5)*Fraction(1,10), Fraction(3,5)*Fraction(1,10)+Fraction(2,5)*Fraction(1,5))"
+    "verify": "Fraction(Fraction(3,5)*Fraction(1,10), Fraction(3,5)*Fraction(1,10)+Fraction(2,5)*Fraction(1,5))",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h247_q2",
@@ -6603,7 +7155,9 @@
     "prompt": "甲箱红球概率 2/3，乙箱红球概率 1/3，两箱等可能。已知抽到红球，它来自甲箱的概率是多少？",
     "answer": "2/3",
     "explanation": "分子 1/3，分母 1/2，结果是 2/3。",
-    "verify": "Fraction(Fraction(1,2)*Fraction(2,3), Fraction(1,2)*Fraction(2,3)+Fraction(1,2)*Fraction(1,3))"
+    "verify": "Fraction(Fraction(1,2)*Fraction(2,3), Fraction(1,2)*Fraction(2,3)+Fraction(1,2)*Fraction(1,3))",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h247_q3",
@@ -6641,7 +7195,9 @@
     "prompt": "P(D)=1/5，P(阳性|D)=4/5，P(阳性|不是 D)=1/5，且不是 D 的概率是 4/5。已知阳性，真有 D 的概率是多少？",
     "answer": "1/2",
     "explanation": "分子和另一部分都是 4/25，条件概率是 1/2。",
-    "verify": "Fraction(Fraction(1,5)*Fraction(4,5), Fraction(1,5)*Fraction(4,5)+Fraction(4,5)*Fraction(1,5))"
+    "verify": "Fraction(Fraction(1,5)*Fraction(4,5), Fraction(1,5)*Fraction(4,5)+Fraction(4,5)*Fraction(1,5))",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h248_q1",
@@ -6651,7 +7207,9 @@
     "prompt": "A 与 B 相互独立，P(B)=1/3。P(B|A) 是多少？",
     "answer": "1/3",
     "explanation": "独立时，条件概率等于事件自己的概率，仍是 1/3。",
-    "verify": "Fraction(1,3)"
+    "verify": "Fraction(1,3)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h248_q2",
@@ -6661,7 +7219,9 @@
     "prompt": "A 与 B 相互独立，P(A)=1/2，P(B)=1/4。P(A 与 B 同时发生) 是多少？",
     "answer": "1/8",
     "explanation": "独立时可以相乘：1/8。",
-    "verify": "Fraction(1,2)*Fraction(1,4)"
+    "verify": "Fraction(1,2)*Fraction(1,4)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h248_q3",
@@ -6727,7 +7287,9 @@
     "prompt": "掷一枚均匀骰子，用 X 表示点数。X 有多少个不同的可能取值？",
     "answer": "6",
     "explanation": "点数可以是 1 到 6，共 6 个值。",
-    "verify": "6"
+    "verify": "6",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h249_q2",
@@ -6765,7 +7327,9 @@
     "prompt": "抛一枚均匀硬币 2 次，X 表示正面朝上的次数。X 有多少个不同的可能取值？",
     "answer": "3",
     "explanation": "可以是 0 次、1 次或 2 次。",
-    "verify": "3"
+    "verify": "3",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h249_q4",
@@ -6775,7 +7339,9 @@
     "prompt": "袋中球的标号只有 1、2、3，抽出 1 个并用 X 表示标号。X=2 对应多少个标号？",
     "answer": "1",
     "explanation": "标号 2 只有一个，这个取值对应一种结果。",
-    "verify": "1"
+    "verify": "1",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h250_q1",
@@ -6785,7 +7351,9 @@
     "prompt": "X 的取值是 1、2、3。P(X=1)=1/2，P(X=2)=1/3。P(X=3) 是多少？",
     "answer": "1/6",
     "explanation": "三项概率之和为 1，所以第三项是 1/6。",
-    "verify": "1-Fraction(1,2)-Fraction(1,3)"
+    "verify": "1-Fraction(1,2)-Fraction(1,3)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h250_q2",
@@ -6795,7 +7363,9 @@
     "prompt": "X 只取 0 和 1，P(X=0)=1/4。P(X=1) 是多少？",
     "answer": "3/4",
     "explanation": "1−1/4=3/4。",
-    "verify": "1-Fraction(1,4)"
+    "verify": "1-Fraction(1,4)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h250_q3",
@@ -6833,7 +7403,9 @@
     "prompt": "P(X=0)=1/5，P(X=1)=4/5。这两个概率之和是多少？",
     "answer": "1",
     "explanation": "1/5+4/5=1，可以作为完整的分布列。",
-    "verify": "Fraction(1,5)+Fraction(4,5)"
+    "verify": "Fraction(1,5)+Fraction(4,5)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h251_q1",
@@ -6843,7 +7415,9 @@
     "prompt": "X 服从两点分布，P(X=1)=1/4。P(X=0) 是多少？",
     "answer": "3/4",
     "explanation": "失败概率是 1−p=3/4。",
-    "verify": "1-Fraction(1,4)"
+    "verify": "1-Fraction(1,4)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h251_q2",
@@ -6853,7 +7427,9 @@
     "prompt": "两点分布中 P(X=1)=1/4。X 的均值是多少？",
     "answer": "1/4",
     "explanation": "0×(1−p)+1×p=p，均值就是 1/4。",
-    "verify": "Fraction(1,4)"
+    "verify": "Fraction(1,4)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h251_q3",
@@ -6891,7 +7467,9 @@
     "prompt": "把硬币正面记为 1、反面记为 0，硬币均匀。P(X=1) 是多少？",
     "answer": "1/2",
     "explanation": "正面概率是 1/2。",
-    "verify": "Fraction(1,2)"
+    "verify": "Fraction(1,2)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h252_q1",
@@ -6901,7 +7479,9 @@
     "prompt": "X 取值 1、2、3，概率分别是 1/2、1/3、1/6。X 的均值是多少？",
     "answer": "5/3",
     "explanation": "1/2+2/3+1/2=5/3。",
-    "verify": "1*Fraction(1,2)+2*Fraction(1,3)+3*Fraction(1,6)"
+    "verify": "1*Fraction(1,2)+2*Fraction(1,3)+3*Fraction(1,6)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h252_q2",
@@ -6911,7 +7491,9 @@
     "prompt": "X 取值 0、1，概率分别是 3/4、1/4。均值是多少？",
     "answer": "1/4",
     "explanation": "均值等于 1/4。",
-    "verify": "0*Fraction(3,4)+1*Fraction(1,4)"
+    "verify": "0*Fraction(3,4)+1*Fraction(1,4)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h252_q3",
@@ -6949,7 +7531,9 @@
     "prompt": "X 取值 2 和 4，概率都是 1/2。均值是多少？",
     "answer": "3",
     "explanation": "1+2=3。",
-    "verify": "2*Fraction(1,2)+4*Fraction(1,2)"
+    "verify": "2*Fraction(1,2)+4*Fraction(1,2)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h253_q1",
@@ -6959,7 +7543,9 @@
     "prompt": "X 取值 0 和 1，概率都是 1/2。方差是多少？",
     "answer": "1/4",
     "explanation": "均值是 1/2。两个平方都是 1/4，再各乘 1/2，方差是 1/4。",
-    "verify": "(0-Fraction(1,2))**2*Fraction(1,2)+(1-Fraction(1,2))**2*Fraction(1,2)"
+    "verify": "(0-Fraction(1,2))**2*Fraction(1,2)+(1-Fraction(1,2))**2*Fraction(1,2)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h253_q2",
@@ -6969,7 +7555,9 @@
     "prompt": "X 取值 1 和 3，概率都是 1/2。方差是多少？",
     "answer": "1",
     "explanation": "均值是 2。两个偏差平方都是 1，加权后方差是 1。",
-    "verify": "(1-2)**2*Fraction(1,2)+(3-2)**2*Fraction(1,2)"
+    "verify": "(1-2)**2*Fraction(1,2)+(3-2)**2*Fraction(1,2)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h253_q3",
@@ -7007,7 +7595,9 @@
     "prompt": "X 总是取 5，也就是 P(X=5)=1。方差是多少？",
     "answer": "0",
     "explanation": "取值没有偏离均值，方差是 0。",
-    "verify": "(5-5)**2*1"
+    "verify": "(5-5)**2*1",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h254_q1",
@@ -7017,7 +7607,9 @@
     "prompt": "每次成功概率都是 1/5，而且各次独立。失败概率是多少？",
     "answer": "4/5",
     "explanation": "失败概率是 1−p=4/5。",
-    "verify": "1-Fraction(1,5)"
+    "verify": "1-Fraction(1,5)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h254_q2",
@@ -7055,7 +7647,9 @@
     "prompt": "把同一个试验独立重复 4 次。试验次数 n 是多少？",
     "answer": "4",
     "explanation": "重复了 4 次，n=4。",
-    "verify": "4"
+    "verify": "4",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h254_q4",
@@ -7065,7 +7659,9 @@
     "prompt": "n=3，每次成功概率 p=1/2。单次失败的概率是多少？",
     "answer": "1/2",
     "explanation": "1−1/2=1/2。",
-    "verify": "1-Fraction(1,2)"
+    "verify": "1-Fraction(1,2)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h255_q1",
@@ -7075,7 +7671,9 @@
     "prompt": "X 服从 B(4,1/2)。P(X=2) 是多少？",
     "answer": "3/8",
     "explanation": "C(4,2)×(1/2)^4=6/16=3/8。",
-    "verify": "comb(4,2)*Fraction(1,2)**4"
+    "verify": "comb(4,2)*Fraction(1,2)**4",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h255_q2",
@@ -7085,7 +7683,9 @@
     "prompt": "X 服从 B(3,1/3)。P(X=0) 是多少？",
     "answer": "8/27",
     "explanation": "三次都失败：(2/3)^3=8/27。",
-    "verify": "Fraction(2,3)**3"
+    "verify": "Fraction(2,3)**3",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h255_q3",
@@ -7095,7 +7695,9 @@
     "prompt": "X 服从 B(2,1/2)。P(X=1) 是多少？",
     "answer": "1/2",
     "explanation": "C(2,1)×1/4=1/2。",
-    "verify": "comb(2,1)*Fraction(1,2)**2"
+    "verify": "comb(2,1)*Fraction(1,2)**2",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h255_q4",
@@ -7133,7 +7735,9 @@
     "prompt": "X 服从 B(10,1/5)。均值是多少？",
     "answer": "2",
     "explanation": "np=10×1/5=2。",
-    "verify": "10*Fraction(1,5)"
+    "verify": "10*Fraction(1,5)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h256_q2",
@@ -7143,7 +7747,9 @@
     "prompt": "X 服从 B(10,1/5)。方差是多少？",
     "answer": "8/5",
     "explanation": "np(1−p)=2×4/5=8/5。",
-    "verify": "10*Fraction(1,5)*Fraction(4,5)"
+    "verify": "10*Fraction(1,5)*Fraction(4,5)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h256_q3",
@@ -7153,7 +7759,9 @@
     "prompt": "X 服从 B(4,1/2)。均值是多少？",
     "answer": "2",
     "explanation": "4×1/2=2。",
-    "verify": "4*Fraction(1,2)"
+    "verify": "4*Fraction(1,2)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h256_q4",
@@ -7191,7 +7799,9 @@
     "prompt": "10 件产品中有 4 件次品，不放回地抽 3 件。恰有 1 件次品的概率是多少？",
     "answer": "1/2",
     "explanation": "C(4,1)×C(6,2)/C(10,3)=4×15/120=1/2。",
-    "verify": "Fraction(comb(4,1)*comb(6,2), comb(10,3))"
+    "verify": "Fraction(comb(4,1)*comb(6,2), comb(10,3))",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h257_q2",
@@ -7201,7 +7811,9 @@
     "prompt": "10 件产品中有 4 件次品，不放回地抽 3 件。3 件都是次品的概率是多少？",
     "answer": "1/30",
     "explanation": "C(4,3)×C(6,0)/120=4/120=1/30。",
-    "verify": "Fraction(comb(4,3)*comb(6,0), comb(10,3))"
+    "verify": "Fraction(comb(4,3)*comb(6,0), comb(10,3))",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h257_q3",
@@ -7211,7 +7823,9 @@
     "prompt": "10 件产品中有 4 件次品，不放回地抽 3 件。没有次品的概率是多少？",
     "answer": "1/6",
     "explanation": "C(6,3)/120=20/120=1/6。",
-    "verify": "Fraction(comb(4,0)*comb(6,3), comb(10,3))"
+    "verify": "Fraction(comb(4,0)*comb(6,3), comb(10,3))",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h257_q4",
@@ -7249,7 +7863,9 @@
     "prompt": "总体 10 件，其中指定类 4 件，不放回地抽 3 件。抽到的指定类件数的均值是多少？",
     "answer": "6/5",
     "explanation": "nK/N=12/10=6/5。",
-    "verify": "Fraction(3*4,10)"
+    "verify": "Fraction(3*4,10)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h258_q2",
@@ -7259,7 +7875,9 @@
     "prompt": "总体 8 件，其中指定类 2 件，不放回地抽 4 件。均值是多少？",
     "answer": "1",
     "explanation": "8/8=1。",
-    "verify": "Fraction(4*2,8)"
+    "verify": "Fraction(4*2,8)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h258_q3",
@@ -7297,7 +7915,9 @@
     "prompt": "总体 6 件，其中指定类 3 件，不放回地抽 2 件。均值是多少？",
     "answer": "1",
     "explanation": "6/6=1。",
-    "verify": "Fraction(2*3,6)"
+    "verify": "Fraction(2*3,6)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h259_q1",
@@ -7307,7 +7927,9 @@
     "prompt": "一个正态分布的均值是 5。正态曲线对称轴对应的横坐标是多少？",
     "answer": "5",
     "explanation": "对称轴是 x 等于均值，所以是 5。",
-    "verify": "5"
+    "verify": "5",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h259_q2",
@@ -7373,7 +7995,9 @@
     "prompt": "标准正态分布的均值是多少？",
     "answer": "0",
     "explanation": "标准正态的均值是 0，方差是 1。",
-    "verify": "0"
+    "verify": "0",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h260_q1",
@@ -7383,7 +8007,9 @@
     "prompt": "正态分布的均值是 10，标准差是 2。均值左右 1 个标准差的区间，半宽是几个标准差？",
     "answer": "1",
     "explanation": "题目所问的就是 1 个标准差。",
-    "verify": "1"
+    "verify": "1",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h260_q2",
@@ -7421,7 +8047,9 @@
     "prompt": "标准正态分布的标准差是 1。均值左右 3 个标准差，正方向的端点是多少？",
     "answer": "3",
     "explanation": "均值 0 再加上 3×1，端点是 3。",
-    "verify": "3"
+    "verify": "3",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h260_q4",
@@ -7515,7 +8143,9 @@
     "prompt": "三组成对数据是 (1，2)、(2，3)、(3，5)。第二个数大于第一个数的有多少组？",
     "answer": "3",
     "explanation": "2>1，3>2，5>3，三组都是第二个数更大。",
-    "verify": "3"
+    "verify": "3",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h261_q4",
@@ -7553,7 +8183,9 @@
     "prompt": "数据 (1，2)、(2，4)、(3，6)。x 的平均数是 2，y 的平均数是 4。离差乘积之和是多少？",
     "answer": "4",
     "explanation": "离差分别是 (−1,−2)、(0,0)、(1,2)，乘积之和是 2+0+2=4。",
-    "verify": "(-1)*(-2)+0*0+1*2"
+    "verify": "(-1)*(-2)+0*0+1*2",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h262_q2",
@@ -7563,7 +8195,9 @@
     "prompt": "数据 (1，1)、(2，2)、(3，3)。x 和 y 的平均数都是 2。离差乘积之和是多少？",
     "answer": "2",
     "explanation": "乘积是 1、0、1，和为 2。这组数据的相关系数是 1。",
-    "verify": "(-1)*(-1)+0*0+1*1"
+    "verify": "(-1)*(-1)+0*0+1*1",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h262_q3",
@@ -7629,7 +8263,9 @@
     "prompt": "两个样本相关系数是 −3/5 和 1/5。表示线性相关更强的那个绝对值是多少？",
     "answer": "3/5",
     "explanation": "|−3/5|=3/5，大于 1/5。负号只说明方向相反。",
-    "verify": "max(abs(Fraction(-3,5)), abs(Fraction(1,5)))"
+    "verify": "max(abs(Fraction(-3,5)), abs(Fraction(1,5)))",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h263_q2",
@@ -7695,7 +8331,9 @@
     "prompt": "|−4/5| 等于多少？",
     "answer": "4/5",
     "explanation": "绝对值是 4/5。",
-    "verify": "abs(Fraction(-4,5))"
+    "verify": "abs(Fraction(-4,5))",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h264_q1",
@@ -7733,7 +8371,9 @@
     "prompt": "若一次部分是 y=2x+1，且把误差先看成 0。x=3 时，这个一次部分等于多少？",
     "answer": "7",
     "explanation": "2×3+1=7。实际观测还可能再加上误差。",
-    "verify": "2*3+1"
+    "verify": "2*3+1",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h264_q3",
@@ -7771,7 +8411,9 @@
     "prompt": "直线 y=−1+2x 在 x=0 处的值是多少？",
     "answer": "-1",
     "explanation": "把 x=0 代入，得 −1。这是直线的截距。",
-    "verify": "-1+2*0"
+    "verify": "-1+2*0",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h265_q1",
@@ -7781,7 +8423,9 @@
     "prompt": "某个点的观测值是 5，直线给出的预测值是 3。残差是多少？",
     "answer": "2",
     "explanation": "残差=观测−预测=2。",
-    "verify": "5-3"
+    "verify": "5-3",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h265_q2",
@@ -7791,7 +8435,9 @@
     "prompt": "两个点 (0，0) 和 (2，2) 都在直线 y=x 上。这两个点的残差平方和是多少？",
     "answer": "0",
     "explanation": "两个残差都是 0，平方和是 0。",
-    "verify": "(0-0)**2+(2-2)**2"
+    "verify": "(0-0)**2+(2-2)**2",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h265_q3",
@@ -7829,7 +8475,9 @@
     "prompt": "观测值是 4，预测值是 4。残差的平方是多少？",
     "answer": "0",
     "explanation": "残差是 0，平方仍是 0。",
-    "verify": "(4-4)**2"
+    "verify": "(4-4)**2",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h266_q1",
@@ -7839,7 +8487,9 @@
     "prompt": "点 (1，1)、(2，3)、(3，5)。用最小二乘公式，斜率 b 是多少？",
     "answer": "2",
     "explanation": "分子 3×22−54=12，分母 42−36=6，斜率是 2。",
-    "verify": "Fraction(3*(1+6+15)-6*9, 3*(1+4+9)-6*6)"
+    "verify": "Fraction(3*(1+6+15)-6*9, 3*(1+4+9)-6*6)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h266_q2",
@@ -7849,7 +8499,9 @@
     "prompt": "点 (1，1)、(2，3)、(3，5) 的回归斜率是 2，y 的平均数是 3，x 的平均数是 2。截距 a 是多少？",
     "answer": "-1",
     "explanation": "a=ȳ−b x̄=3−4=−1。",
-    "verify": "3-2*2"
+    "verify": "3-2*2",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h266_q3",
@@ -7859,7 +8511,9 @@
     "prompt": "点 (0，1)、(1，3)。斜率 (3−1)/(1−0) 是多少？",
     "answer": "2",
     "explanation": "这两点确定的斜率是 2。",
-    "verify": "Fraction(3-1,1-0)"
+    "verify": "Fraction(3-1,1-0)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h266_q4",
@@ -7897,7 +8551,9 @@
     "prompt": "回归直线是 y=2x−1。x=4 时，y 的预测值是多少？",
     "answer": "7",
     "explanation": "8−1=7。",
-    "verify": "2*4-1"
+    "verify": "2*4-1",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h267_q2",
@@ -7907,7 +8563,9 @@
     "prompt": "回归直线是 y=−2+3x。x=2 时，预测值是多少？",
     "answer": "4",
     "explanation": "−2+6=4。",
-    "verify": "-2+3*2"
+    "verify": "-2+3*2",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h267_q3",
@@ -7945,7 +8603,9 @@
     "prompt": "回归直线是 y=5−x。x=0 时，预测值是多少？",
     "answer": "5",
     "explanation": "x=0 时预测值就是截距 5。",
-    "verify": "5-0"
+    "verify": "5-0",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h268_q1",
@@ -7955,7 +8615,9 @@
     "prompt": "列联表四格人数是 10、6、4、10。总人数是多少？",
     "answer": "30",
     "explanation": "四格相加：10+6+4+10=30。",
-    "verify": "10+6+4+10"
+    "verify": "10+6+4+10",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h268_q2",
@@ -7965,7 +8627,9 @@
     "prompt": "列联表第一行的两格是 10 和 6。这一行的合计是多少？",
     "answer": "16",
     "explanation": "10+6=16。",
-    "verify": "10+6"
+    "verify": "10+6",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h268_q3",
@@ -8003,7 +8667,9 @@
     "prompt": "四格人数 3、5、2、6。总人数是多少？",
     "answer": "16",
     "explanation": "3+5+2+6=16。",
-    "verify": "3+5+2+6"
+    "verify": "3+5+2+6",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h269_q1",
@@ -8041,7 +8707,9 @@
     "prompt": "列联表 a=2，b=3，c=4，d=6。ad−bc 等于多少？",
     "answer": "0",
     "explanation": "12−12=0。交叉乘积相等时，这种关联的对比是 0。",
-    "verify": "2*6-3*4"
+    "verify": "2*6-3*4",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h269_q3",
@@ -8107,7 +8775,9 @@
     "prompt": "列联表 a=20，b=5，c=5，d=20。按 χ²=n(ad−bc)²/((a+b)(c+d)(a+c)(b+d)) 计算，结果是多少？",
     "answer": "18",
     "explanation": "n=50，ad−bc=375，分母是 25 的四次方。结果是 18。",
-    "verify": "Fraction(50*(20*20-5*5)**2, 25*25*25*25)"
+    "verify": "Fraction(50*(20*20-5*5)**2, 25*25*25*25)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h270_q2",
@@ -8117,7 +8787,9 @@
     "prompt": "列联表 a=4，b=1，c=1，d=4。用同一个 χ² 公式，结果是多少？",
     "answer": "18/5",
     "explanation": "n=10，ad−bc=15。10×225/625=18/5。",
-    "verify": "Fraction(10*(4*4-1*1)**2, 5*5*5*5)"
+    "verify": "Fraction(10*(4*4-1*1)**2, 5*5*5*5)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h270_q3",
@@ -8155,7 +8827,9 @@
     "prompt": "列联表四格都是 1。用同一个 χ² 公式，结果是多少？",
     "answer": "0",
     "explanation": "ad−bc=0，所以统计量是 0。",
-    "verify": "Fraction(4*(1*1-1*1)**2, 2*2*2*2)"
+    "verify": "Fraction(4*(1*1-1*1)**2, 2*2*2*2)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h271_q1",
@@ -8165,7 +8839,9 @@
     "prompt": "已经建立的直线是 y=3x+2。x=5 时，预测值是多少？",
     "answer": "17",
     "explanation": "15+2=17。",
-    "verify": "3*5+2"
+    "verify": "3*5+2",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h271_q2",
@@ -8203,7 +8879,9 @@
     "prompt": "预测值是 10，随后的实测值是 8。绝对误差是多少？",
     "answer": "2",
     "explanation": "|10−8|=2。误差大时要回头检查模型。",
-    "verify": "abs(10-8)"
+    "verify": "abs(10-8)",
+    "max_items": 1,
+    "single_value": true
   },
   {
     "id": "cnm_h271_q4",
@@ -8213,6 +8891,8 @@
     "prompt": "模型甲的残差平方和是 4，模型乙的是 9。按残差平方和较小来选择，选中的那个和是多少？",
     "answer": "4",
     "explanation": "4 小于 9，选择甲，对应的和是 4。",
-    "verify": "min(4,9)"
+    "verify": "min(4,9)",
+    "max_items": 1,
+    "single_value": true
   }
 ]

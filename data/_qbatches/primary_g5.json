@@ -31,7 +31,9 @@
   "explanation": "1 公顷＝10000 平方米。",
   "verify": "10000",
   "id": "cnm_p098_q2",
-  "topicId": "cnm_p098"
+  "topicId": "cnm_p098",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -41,7 +43,9 @@
   "explanation": "3×100＝300（公顷）。",
   "verify": "3*100",
   "id": "cnm_p098_q3",
-  "topicId": "cnm_p098"
+  "topicId": "cnm_p098",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -51,7 +55,9 @@
   "explanation": "2 公顷＝20000 平方米，20000＋5000＝25000（平方米）。",
   "verify": "2*10000+5000",
   "id": "cnm_p098_q4",
-  "topicId": "cnm_p098"
+  "topicId": "cnm_p098",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -85,7 +91,9 @@
   "explanation": "0.3×4＝1.2（元）。",
   "verify": "Fraction(3,10)*4",
   "id": "cnm_p132_q2",
-  "topicId": "cnm_p132"
+  "topicId": "cnm_p132",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -95,7 +103,9 @@
   "explanation": "1.2×4＝4.8（元）。",
   "verify": "Fraction(12,10)*4",
   "id": "cnm_p132_q3",
-  "topicId": "cnm_p132"
+  "topicId": "cnm_p132",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -105,7 +115,9 @@
   "explanation": "8.5×3＝25.5，1.5×2＝3，25.5＋3＝28.5（元）。",
   "verify": "Fraction(85,10)*3+Fraction(15,10)*2",
   "id": "cnm_p132_q4",
-  "topicId": "cnm_p132"
+  "topicId": "cnm_p132",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -139,7 +151,9 @@
   "explanation": "0.3×0.4＝0.12（平方米）。",
   "verify": "Fraction(3,10)*Fraction(4,10)",
   "id": "cnm_p133_q2",
-  "topicId": "cnm_p133"
+  "topicId": "cnm_p133",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -149,7 +163,9 @@
   "explanation": "1.5×0.4＝0.60＝0.6（平方米）。",
   "verify": "Fraction(15,10)*Fraction(4,10)",
   "id": "cnm_p133_q3",
-  "topicId": "cnm_p133"
+  "topicId": "cnm_p133",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -159,7 +175,9 @@
   "explanation": "先算面积 2.5×1.2＝3（平方米），再算 3×0.8＝2.4（千克）。",
   "verify": "Fraction(25,10)*Fraction(12,10)*Fraction(8,10)",
   "id": "cnm_p133_q4",
-  "topicId": "cnm_p133"
+  "topicId": "cnm_p133",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -169,7 +187,9 @@
   "explanation": "2.4×3＝7.2（千米）。",
   "verify": "Fraction(24,10)*3",
   "id": "cnm_p134_q1",
-  "topicId": "cnm_p134"
+  "topicId": "cnm_p134",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -179,7 +199,9 @@
   "explanation": "0.8×6＝4.8（元）。",
   "verify": "Fraction(8,10)*6",
   "id": "cnm_p134_q2",
-  "topicId": "cnm_p134"
+  "topicId": "cnm_p134",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -189,7 +211,9 @@
   "explanation": "3.5×3＝10.5（千米）。",
   "verify": "Fraction(35,10)*3",
   "id": "cnm_p134_q3",
-  "topicId": "cnm_p134"
+  "topicId": "cnm_p134",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -199,7 +223,9 @@
   "explanation": "6.5×2＝13，4.8×3＝14.4，13＋14.4＝27.4（元）。",
   "verify": "Fraction(65,10)*2+Fraction(48,10)*3",
   "id": "cnm_p134_q4",
-  "topicId": "cnm_p134"
+  "topicId": "cnm_p134",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -209,7 +235,9 @@
   "explanation": "1.6×2.4＝3.84，百分位是 4，保留一位小数是 3.8。",
   "verify": "Fraction(int(Fraction(16,10)*Fraction(24,10)*10+Fraction(1,2)),10)",
   "id": "cnm_p135_q1",
-  "topicId": "cnm_p135"
+  "topicId": "cnm_p135",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -219,7 +247,9 @@
   "explanation": "1.9×0.4＝0.76，百分位是 6，向十分位进 1，得 0.8。",
   "verify": "Fraction(int(Fraction(19,10)*Fraction(4,10)*10+Fraction(1,2)),10)",
   "id": "cnm_p135_q2",
-  "topicId": "cnm_p135"
+  "topicId": "cnm_p135",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -229,7 +259,9 @@
   "explanation": "1.25×1.3＝1.625，千分位是 5，保留两位小数是 1.63。",
   "verify": "Fraction(int(Fraction(125,100)*Fraction(13,10)*100+Fraction(1,2)),100)",
   "id": "cnm_p135_q3",
-  "topicId": "cnm_p135"
+  "topicId": "cnm_p135",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -239,7 +271,9 @@
   "explanation": "2.37×1.6＝3.792，千分位是 2，不去进位，保留两位小数是 3.79 元。",
   "verify": "Fraction(int(Fraction(237,100)*Fraction(16,10)*100+Fraction(1,2)),100)",
   "id": "cnm_p135_q4",
-  "topicId": "cnm_p135"
+  "topicId": "cnm_p135",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -273,7 +307,9 @@
   "explanation": "0.8÷2＝0.4（米）。",
   "verify": "Fraction(8,10)/2",
   "id": "cnm_p137_q2",
-  "topicId": "cnm_p137"
+  "topicId": "cnm_p137",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -283,7 +319,9 @@
   "explanation": "4.5÷3＝1.5（米）。",
   "verify": "Fraction(45,10)/3",
   "id": "cnm_p137_q3",
-  "topicId": "cnm_p137"
+  "topicId": "cnm_p137",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -293,7 +331,9 @@
   "explanation": "笔每支 9.6÷4＝2.4（元），本子每个 6.3÷3＝2.1（元），2.4－2.1＝0.3（元）。",
   "verify": "Fraction(96,10)/4-Fraction(63,10)/3",
   "id": "cnm_p137_q4",
-  "topicId": "cnm_p137"
+  "topicId": "cnm_p137",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -327,7 +367,9 @@
   "explanation": "0.8÷0.2＝4（段）。",
   "verify": "Fraction(8,10)/Fraction(2,10)",
   "id": "cnm_p138_q2",
-  "topicId": "cnm_p138"
+  "topicId": "cnm_p138",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -337,7 +379,9 @@
   "explanation": "2.4÷0.4＝6（块）。",
   "verify": "Fraction(24,10)/Fraction(4,10)",
   "id": "cnm_p138_q3",
-  "topicId": "cnm_p138"
+  "topicId": "cnm_p138",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -347,7 +391,9 @@
   "explanation": "一共可以做 3.6÷0.4＝9（根），还剩 9－5＝4（根）。",
   "verify": "Fraction(36,10)/Fraction(4,10)-5",
   "id": "cnm_p138_q4",
-  "topicId": "cnm_p138"
+  "topicId": "cnm_p138",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -357,7 +403,9 @@
   "explanation": "7.2÷8＝0.9（升）。",
   "verify": "Fraction(72,10)/8",
   "id": "cnm_p139_q1",
-  "topicId": "cnm_p139"
+  "topicId": "cnm_p139",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -367,7 +415,9 @@
   "explanation": "4.5÷0.5＝9（本）。",
   "verify": "Fraction(45,10)/Fraction(5,10)",
   "id": "cnm_p139_q2",
-  "topicId": "cnm_p139"
+  "topicId": "cnm_p139",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -377,7 +427,9 @@
   "explanation": "9.6÷3＝3.2（千米）。",
   "verify": "Fraction(96,10)/3",
   "id": "cnm_p139_q3",
-  "topicId": "cnm_p139"
+  "topicId": "cnm_p139",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -387,7 +439,9 @@
   "explanation": "剩下 8.4－1.2＝7.2（米），7.2÷4＝1.8（米）。",
   "verify": "(Fraction(84,10)-Fraction(12,10))/4",
   "id": "cnm_p139_q4",
-  "topicId": "cnm_p139"
+  "topicId": "cnm_p139",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -473,7 +527,9 @@
   "explanation": "不可能摸到蓝球，说明蓝球一个也没有，8 个都是红球。",
   "verify": "8",
   "id": "cnm_p140_q4",
-  "topicId": "cnm_p140"
+  "topicId": "cnm_p140",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -507,7 +563,9 @@
   "explanation": "蓝球要和红球一样多：5－2＝3（个）。",
   "verify": "5-2",
   "id": "cnm_p141_q2",
-  "topicId": "cnm_p141"
+  "topicId": "cnm_p141",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -545,7 +603,9 @@
   "explanation": "红球要比 5 个多，至少变成 6 个，所以至少再放 6－3＝3 个。",
   "verify": "5-3+1",
   "id": "cnm_p141_q4",
-  "topicId": "cnm_p141"
+  "topicId": "cnm_p141",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -579,7 +639,9 @@
   "explanation": "把 a 换成 6：5×6＝30。",
   "verify": "5*6",
   "id": "cnm_p142_q2",
-  "topicId": "cnm_p142"
+  "topicId": "cnm_p142",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -617,7 +679,9 @@
   "explanation": "橡皮是 a＋2＝6（元）。3×4＋6＝18（元）。",
   "verify": "3*4+(4+2)",
   "id": "cnm_p142_q4",
-  "topicId": "cnm_p142"
+  "topicId": "cnm_p142",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -627,7 +691,9 @@
   "explanation": "方程是含有未知数的等式。①和④是方程，②没有未知数，③不是等式。",
   "verify": "2",
   "id": "cnm_p143_q1",
-  "topicId": "cnm_p143"
+  "topicId": "cnm_p143",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -689,7 +755,9 @@
   "explanation": "①③⑤是含有未知数的等式。②没有未知数，④是不等式。",
   "verify": "3",
   "id": "cnm_p143_q4",
-  "topicId": "cnm_p143"
+  "topicId": "cnm_p143",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -723,7 +791,9 @@
   "explanation": "左边 18－6＝12，右边也同样减去 6。",
   "verify": "18-6",
   "id": "cnm_p144_q2",
-  "topicId": "cnm_p144"
+  "topicId": "cnm_p144",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -761,7 +831,9 @@
   "explanation": "左边跟着变：40－15＋7＝32（克）。右边做了同样的事，天平仍然平衡。",
   "verify": "40-15+7",
   "id": "cnm_p144_q4",
-  "topicId": "cnm_p144"
+  "topicId": "cnm_p144",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -771,7 +843,9 @@
   "explanation": "两边同时减去 17：x＝40－17＝23。",
   "verify": "40-17",
   "id": "cnm_p145_q1",
-  "topicId": "cnm_p145"
+  "topicId": "cnm_p145",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -781,7 +855,9 @@
   "explanation": "两边同时除以 3：x＝24÷3＝8。",
   "verify": "24/3",
   "id": "cnm_p145_q2",
-  "topicId": "cnm_p145"
+  "topicId": "cnm_p145",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -791,7 +867,9 @@
   "explanation": "两边先减去 5，得 2x＝12，再除以 2，x＝6。",
   "verify": "(17-5)/2",
   "id": "cnm_p145_q3",
-  "topicId": "cnm_p145"
+  "topicId": "cnm_p145",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -801,7 +879,9 @@
   "explanation": "两边先加上 4，得 3x＝21，再除以 3，x＝7。",
   "verify": "(17+4)/3",
   "id": "cnm_p145_q4",
-  "topicId": "cnm_p145"
+  "topicId": "cnm_p145",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -839,7 +919,9 @@
   "explanation": "用去的加上剩下的：15＋9＝24（米）。",
   "verify": "15+9",
   "id": "cnm_p146_q2",
-  "topicId": "cnm_p146"
+  "topicId": "cnm_p146",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -849,7 +931,9 @@
   "explanation": "12x＝36，x＝36÷12＝3。",
   "verify": "36/12",
   "id": "cnm_p146_q3",
-  "topicId": "cnm_p146"
+  "topicId": "cnm_p146",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -859,7 +943,9 @@
   "explanation": "梨是 2×4＝8（元）。设苹果每千克 x 元，3x＋8＝32，3x＝24，x＝8。",
   "verify": "(32-2*4)/3",
   "id": "cnm_p146_q4",
-  "topicId": "cnm_p146"
+  "topicId": "cnm_p146",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -869,7 +955,9 @@
   "explanation": "平行四边形面积＝底×高＝7×4＝28。",
   "verify": "7*4",
   "id": "cnm_p147_q1",
-  "topicId": "cnm_p147"
+  "topicId": "cnm_p147",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -879,7 +967,9 @@
   "explanation": "9×5＝45（平方厘米）。",
   "verify": "9*5",
   "id": "cnm_p147_q2",
-  "topicId": "cnm_p147"
+  "topicId": "cnm_p147",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -889,7 +979,9 @@
   "explanation": "12×6＝72（平方米）。",
   "verify": "12*6",
   "id": "cnm_p147_q3",
-  "topicId": "cnm_p147"
+  "topicId": "cnm_p147",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -899,7 +991,9 @@
   "explanation": "第一个 10×4＝40，第二个 8×6＝48，48－40＝8。",
   "verify": "8*6-10*4",
   "id": "cnm_p147_q4",
-  "topicId": "cnm_p147"
+  "topicId": "cnm_p147",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -909,7 +1003,9 @@
   "explanation": "三角形面积＝底×高÷2＝8×5÷2＝20。",
   "verify": "8*5/2",
   "id": "cnm_p148_q1",
-  "topicId": "cnm_p148"
+  "topicId": "cnm_p148",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -919,7 +1015,9 @@
   "explanation": "6×4÷2＝12（平方厘米）。",
   "verify": "6*4/2",
   "id": "cnm_p148_q2",
-  "topicId": "cnm_p148"
+  "topicId": "cnm_p148",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -929,7 +1027,9 @@
   "explanation": "10×6÷2＝30（平方厘米）。",
   "verify": "10*6/2",
   "id": "cnm_p148_q3",
-  "topicId": "cnm_p148"
+  "topicId": "cnm_p148",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -939,7 +1039,9 @@
   "explanation": "平行四边形面积 12×8＝96，每个三角形是它的一半：96÷2＝48。",
   "verify": "12*8/2",
   "id": "cnm_p148_q4",
-  "topicId": "cnm_p148"
+  "topicId": "cnm_p148",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -949,7 +1051,9 @@
   "explanation": "（2＋6）×4÷2＝16（平方厘米）。",
   "verify": "(2+6)*4/2",
   "id": "cnm_p149_q1",
-  "topicId": "cnm_p149"
+  "topicId": "cnm_p149",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -959,7 +1063,9 @@
   "explanation": "（3＋7）×4÷2＝20（平方厘米）。",
   "verify": "(3+7)*4/2",
   "id": "cnm_p149_q2",
-  "topicId": "cnm_p149"
+  "topicId": "cnm_p149",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -969,7 +1075,9 @@
   "explanation": "（4＋8）×5÷2＝30（平方米）。",
   "verify": "(4+8)*5/2",
   "id": "cnm_p149_q3",
-  "topicId": "cnm_p149"
+  "topicId": "cnm_p149",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -979,7 +1087,9 @@
   "explanation": "（上底＋下底）×高÷2＝28，所以 14×高÷2＝28，高＝4 厘米。",
   "verify": "28*2/(5+9)",
   "id": "cnm_p149_q4",
-  "topicId": "cnm_p149"
+  "topicId": "cnm_p149",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -989,7 +1099,9 @@
   "explanation": "两部分相加：12＋8＝20（平方厘米）。",
   "verify": "12+8",
   "id": "cnm_p150_q1",
-  "topicId": "cnm_p150"
+  "topicId": "cnm_p150",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -999,7 +1111,9 @@
   "explanation": "从总面积里减去剪掉的：30－6＝24。",
   "verify": "30-6",
   "id": "cnm_p150_q2",
-  "topicId": "cnm_p150"
+  "topicId": "cnm_p150",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -1009,7 +1123,9 @@
   "explanation": "24＋10＝34（平方厘米）。",
   "verify": "24+10",
   "id": "cnm_p150_q3",
-  "topicId": "cnm_p150"
+  "topicId": "cnm_p150",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -1019,7 +1135,9 @@
   "explanation": "长方形 10×6＝60，剪掉 2×2＝4，剩下 60－4＝56（平方厘米）。",
   "verify": "10*6-2*2",
   "id": "cnm_p150_q4",
-  "topicId": "cnm_p150"
+  "topicId": "cnm_p150",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1053,7 +1171,9 @@
   "explanation": "两端都种，棵数比间隔数多 1：5＋1＝6。",
   "verify": "5+1",
   "id": "cnm_p151_q2",
-  "topicId": "cnm_p151"
+  "topicId": "cnm_p151",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -1063,7 +1183,9 @@
   "explanation": "间隔数是 20÷4＝5，两端都种：5＋1＝6（棵）。",
   "verify": "20//4+1",
   "id": "cnm_p151_q3",
-  "topicId": "cnm_p151"
+  "topicId": "cnm_p151",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -1073,7 +1195,9 @@
   "explanation": "原来 60÷5＋1＝13（棵），后来 60÷10＋1＝7（棵），13－7＝6（棵）。",
   "verify": "(60//5+1)-(60//10+1)",
   "id": "cnm_p151_q4",
-  "topicId": "cnm_p151"
+  "topicId": "cnm_p151",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1107,7 +1231,9 @@
   "explanation": "只有一层、排成一行，从上面能看到 4 个正方形。",
   "verify": "4",
   "id": "cnm_p152_q2",
-  "topicId": "cnm_p152"
+  "topicId": "cnm_p152",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -1145,7 +1271,9 @@
   "explanation": "前面 3×2＝6，后面 3×1＝3，一共 6＋3＝9。",
   "verify": "3*2+3*1",
   "id": "cnm_p152_q4",
-  "topicId": "cnm_p152"
+  "topicId": "cnm_p152",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1155,7 +1283,9 @@
   "explanation": "12 的因数是 1、2、3、4、6、12，共 6 个。",
   "verify": "len([d for d in range(1,13) if 12%d==0])",
   "id": "cnm_p153_q1",
-  "topicId": "cnm_p153"
+  "topicId": "cnm_p153",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1165,7 +1295,9 @@
   "explanation": "6×4＝24，6×5＝30 已经不小于 30。",
   "verify": "6*4",
   "id": "cnm_p153_q2",
-  "topicId": "cnm_p153"
+  "topicId": "cnm_p153",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -1175,7 +1307,9 @@
   "explanation": "因数是成对出现的：6×3＝18，另一个因数是 3。",
   "verify": "18//6",
   "id": "cnm_p153_q3",
-  "topicId": "cnm_p153"
+  "topicId": "cnm_p153",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -1185,7 +1319,9 @@
   "explanation": "这样的数是 24、48、72、96，共 4 个。",
   "verify": "len([k for k in range(1,101) if k%6==0 and k%8==0])",
   "id": "cnm_p153_q4",
-  "topicId": "cnm_p153"
+  "topicId": "cnm_p153",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1243,7 +1379,9 @@
   "explanation": "既是 2 又是 5 的倍数，个位必须是 0。四个数里只有 20。",
   "verify": "20",
   "id": "cnm_p154_q3",
-  "topicId": "cnm_p154"
+  "topicId": "cnm_p154",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -1253,7 +1391,9 @@
   "explanation": "个位是 0 的有 10、20、30、40，共 4 个。",
   "verify": "len([k for k in range(1,41) if k%2==0 and k%5==0])",
   "id": "cnm_p154_q4",
-  "topicId": "cnm_p154"
+  "topicId": "cnm_p154",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1263,7 +1403,9 @@
   "explanation": "1＋2＋3＝6，6 是 3 的倍数，所以 123 是 3 的倍数。",
   "verify": "1+2+3",
   "id": "cnm_p155_q1",
-  "topicId": "cnm_p155"
+  "topicId": "cnm_p155",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1325,7 +1467,9 @@
   "explanation": "能组成 12、13、21、23、31、32。各位之和是 3 的倍数的只有 12 和 21。",
   "verify": "len([10*a+b for a in (1,2,3) for b in (1,2,3) if a!=b and (a+b)%3==0])",
   "id": "cnm_p155_q4",
-  "topicId": "cnm_p155"
+  "topicId": "cnm_p155",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1359,7 +1503,9 @@
   "explanation": "偶数是 2、4、…、28，一共 28÷2＝14 个。",
   "verify": "28//2",
   "id": "cnm_p156_q2",
-  "topicId": "cnm_p156"
+  "topicId": "cnm_p156",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -1397,7 +1543,9 @@
   "explanation": "最小的两个不同两位数奇数是 11 和 13。奇数加奇数等于偶数：11＋13＝24。",
   "verify": "11+13",
   "id": "cnm_p156_q4",
-  "topicId": "cnm_p156"
+  "topicId": "cnm_p156",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1455,7 +1603,9 @@
   "explanation": "20 以内的质数是 2、3、5、7、11、13、17、19，共 8 个。",
   "verify": "sum(1 for n in range(2,21) if sum(1 for d in range(2,n) if n%d==0)==0)",
   "id": "cnm_p157_q3",
-  "topicId": "cnm_p157"
+  "topicId": "cnm_p157",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -1465,7 +1615,9 @@
   "explanation": "最小的质数是 2，最小的合数是 4（1 既不是质数也不是合数），2×4＝8。",
   "verify": "2*4",
   "id": "cnm_p157_q4",
-  "topicId": "cnm_p157"
+  "topicId": "cnm_p157",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1475,7 +1627,9 @@
   "explanation": "12 的因数有 1、2、3、4、6、12，18 的因数里公有的最大是 6。",
   "verify": "gcd(12,18)",
   "id": "cnm_p158_q1",
-  "topicId": "cnm_p158"
+  "topicId": "cnm_p158",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1485,7 +1639,9 @@
   "explanation": "公有因数里最大的是 4。",
   "verify": "gcd(8,12)",
   "id": "cnm_p158_q2",
-  "topicId": "cnm_p158"
+  "topicId": "cnm_p158",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -1495,7 +1651,9 @@
   "explanation": "18＝6×3，24＝6×4，最大公因数是 6。",
   "verify": "gcd(18,24)",
   "id": "cnm_p158_q3",
-  "topicId": "cnm_p158"
+  "topicId": "cnm_p158",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -1505,7 +1663,9 @@
   "explanation": "12 和 18 的最大公因数是 6，6 也能整除 30，所以三个数的最大公因数是 6。",
   "verify": "gcd(gcd(12,18),30)",
   "id": "cnm_p158_q4",
-  "topicId": "cnm_p158"
+  "topicId": "cnm_p158",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1515,7 +1675,9 @@
   "explanation": "4 的倍数有 4、8、12、16…，6 的倍数有 6、12、18…，最小的公共倍数是 12。",
   "verify": "lcm(4,6)",
   "id": "cnm_p159_q1",
-  "topicId": "cnm_p159"
+  "topicId": "cnm_p159",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1525,7 +1687,9 @@
   "explanation": "3 和 5 只有公因数 1，最小公倍数是 3×5＝15。",
   "verify": "lcm(3,5)",
   "id": "cnm_p159_q2",
-  "topicId": "cnm_p159"
+  "topicId": "cnm_p159",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -1535,7 +1699,9 @@
   "explanation": "6 的倍数：6、12、18、24…；8 的倍数：8、16、24…。最小是 24。",
   "verify": "lcm(6,8)",
   "id": "cnm_p159_q3",
-  "topicId": "cnm_p159"
+  "topicId": "cnm_p159",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -1545,7 +1711,9 @@
   "explanation": "4 和 6 的最小公倍数是 12，12 和 8 的最小公倍数是 24。",
   "verify": "lcm(lcm(4,6),8)",
   "id": "cnm_p159_q4",
-  "topicId": "cnm_p159"
+  "topicId": "cnm_p159",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1603,7 +1771,9 @@
   "explanation": "6 个面分成 3 对相对的面。",
   "verify": "6//2",
   "id": "cnm_p160_q3",
-  "topicId": "cnm_p160"
+  "topicId": "cnm_p160",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -1613,7 +1783,9 @@
   "explanation": "长、宽、高各有 4 条：4×（5＋4＋3）＝48（厘米）。",
   "verify": "4*(5+4+3)",
   "id": "cnm_p160_q4",
-  "topicId": "cnm_p160"
+  "topicId": "cnm_p160",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1623,7 +1795,9 @@
   "explanation": "（5×4＋5×3＋4×3）×2＝94（平方厘米）。",
   "verify": "(5*4+5*3+4*3)*2",
   "id": "cnm_p161_q1",
-  "topicId": "cnm_p161"
+  "topicId": "cnm_p161",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1633,7 +1807,9 @@
   "explanation": "一个面是 3×3＝9，6 个面：9×6＝54（平方厘米）。",
   "verify": "3*3*6",
   "id": "cnm_p161_q2",
-  "topicId": "cnm_p161"
+  "topicId": "cnm_p161",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -1643,7 +1819,9 @@
   "explanation": "一个面是 2×2＝4，6 个面：4×6＝24（平方厘米）。",
   "verify": "2*2*6",
   "id": "cnm_p161_q3",
-  "topicId": "cnm_p161"
+  "topicId": "cnm_p161",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -1653,7 +1831,9 @@
   "explanation": "完整表面积是 108 平方厘米，去掉上面 6×4＝24，还要 108－24＝84。",
   "verify": "(6*4+6*3+4*3)*2-6*4",
   "id": "cnm_p161_q4",
-  "topicId": "cnm_p161"
+  "topicId": "cnm_p161",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1687,7 +1867,9 @@
   "explanation": "2×1000＝2000（立方厘米）。",
   "verify": "2*1000",
   "id": "cnm_p162_q2",
-  "topicId": "cnm_p162"
+  "topicId": "cnm_p162",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -1697,7 +1879,9 @@
   "explanation": "3×1000＝3000（立方分米）。",
   "verify": "3*1000",
   "id": "cnm_p162_q3",
-  "topicId": "cnm_p162"
+  "topicId": "cnm_p162",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -1707,7 +1891,9 @@
   "explanation": "1000×1000＝1000000（立方厘米）。",
   "verify": "1000*1000",
   "id": "cnm_p162_q4",
-  "topicId": "cnm_p162"
+  "topicId": "cnm_p162",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1717,7 +1903,9 @@
   "explanation": "长×宽×高＝5×4×3＝60。",
   "verify": "5*4*3",
   "id": "cnm_p163_q1",
-  "topicId": "cnm_p163"
+  "topicId": "cnm_p163",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1727,7 +1915,9 @@
   "explanation": "棱长×棱长×棱长＝3×3×3＝27。",
   "verify": "3*3*3",
   "id": "cnm_p163_q2",
-  "topicId": "cnm_p163"
+  "topicId": "cnm_p163",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -1737,7 +1927,9 @@
   "explanation": "8×5×2＝80（立方厘米）。",
   "verify": "8*5*2",
   "id": "cnm_p163_q3",
-  "topicId": "cnm_p163"
+  "topicId": "cnm_p163",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -1747,7 +1939,9 @@
   "explanation": "正方体 4×4×4＝64，长方体 8×5×2＝80，80－64＝16。",
   "verify": "8*5*2-4*4*4",
   "id": "cnm_p163_q4",
-  "topicId": "cnm_p163"
+  "topicId": "cnm_p163",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1781,7 +1975,9 @@
   "explanation": "2×1000＝2000（毫升）。",
   "verify": "2*1000",
   "id": "cnm_p164_q2",
-  "topicId": "cnm_p164"
+  "topicId": "cnm_p164",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -1819,7 +2015,9 @@
   "explanation": "容积是 5×4×3＝60（立方分米），也就是 60 升。",
   "verify": "5*4*3",
   "id": "cnm_p164_q4",
-  "topicId": "cnm_p164"
+  "topicId": "cnm_p164",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1829,7 +2027,9 @@
   "explanation": "分母 8 表示平均分成 8 份，分子 5 表示涂了其中 5 份。",
   "verify": "8",
   "id": "cnm_p165_q1",
-  "topicId": "cnm_p165"
+  "topicId": "cnm_p165",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1839,7 +2039,9 @@
   "explanation": "平均分成 4 份取 1 份，是 1/4。",
   "verify": "Fraction(1,4)",
   "id": "cnm_p165_q2",
-  "topicId": "cnm_p165"
+  "topicId": "cnm_p165",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -1849,7 +2051,9 @@
   "explanation": "平均分成 3 份，拿出 2 份，是 2/3。与一共有 12 支无关。",
   "verify": "Fraction(2,3)",
   "id": "cnm_p165_q3",
-  "topicId": "cnm_p165"
+  "topicId": "cnm_p165",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -1859,7 +2063,9 @@
   "explanation": "剩下 8－3＝5（段），占全长的 5/8。",
   "verify": "Fraction(8-3,8)",
   "id": "cnm_p165_q4",
-  "topicId": "cnm_p165"
+  "topicId": "cnm_p165",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1945,7 +2151,9 @@
   "explanation": "分子大于或等于分母的是假分数：5/5、7/4、8/3，共 3 个。",
   "verify": "sum(1 for a,b in ((2,3),(5,5),(7,4),(8,3),(1,6)) if a>=b)",
   "id": "cnm_p166_q4",
-  "topicId": "cnm_p166"
+  "topicId": "cnm_p166",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1955,7 +2163,9 @@
   "explanation": "分母 2×3＝6，分数大小不变，新分数是 3/6。",
   "verify": "2*3",
   "id": "cnm_p167_q1",
-  "topicId": "cnm_p167"
+  "topicId": "cnm_p167",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1989,7 +2199,9 @@
   "explanation": "4÷4＝1，8÷4＝2，得到 1/2，大小不变。",
   "verify": "Fraction(4,8)",
   "id": "cnm_p167_q3",
-  "topicId": "cnm_p167"
+  "topicId": "cnm_p167",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -1999,7 +2211,9 @@
   "explanation": "把 12 和 20 同时除以 4：12÷4＝3，20÷4＝5，原来是 3/5。",
   "verify": "Fraction(12,4)/Fraction(20,4)",
   "id": "cnm_p167_q4",
-  "topicId": "cnm_p167"
+  "topicId": "cnm_p167",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -2009,7 +2223,9 @@
   "explanation": "分子分母同时除以 2：6/8＝3/4。",
   "verify": "Fraction(6,8)",
   "id": "cnm_p168_q1",
-  "topicId": "cnm_p168"
+  "topicId": "cnm_p168",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -2019,7 +2235,9 @@
   "explanation": "分子分母同时除以 2：4/10＝2/5。",
   "verify": "Fraction(4,10)",
   "id": "cnm_p168_q2",
-  "topicId": "cnm_p168"
+  "topicId": "cnm_p168",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -2029,7 +2247,9 @@
   "explanation": "8 和 12 的最大公因数是 4：8/12＝2/3。",
   "verify": "Fraction(8,12)",
   "id": "cnm_p168_q3",
-  "topicId": "cnm_p168"
+  "topicId": "cnm_p168",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -2039,7 +2259,9 @@
   "explanation": "18 和 24 的最大公因数是 6：18÷6＝3，24÷6＝4，得 3/4。",
   "verify": "Fraction(18,24)",
   "id": "cnm_p168_q4",
-  "topicId": "cnm_p168"
+  "topicId": "cnm_p168",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -2049,7 +2271,9 @@
   "explanation": "分母相同，分子大的分数大，3/5 较大。",
   "verify": "max(Fraction(3,5),Fraction(1,5))",
   "id": "cnm_p169_q1",
-  "topicId": "cnm_p169"
+  "topicId": "cnm_p169",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -2059,7 +2283,9 @@
   "explanation": "通分后 8/12＜9/12，所以 3/4 较大。",
   "verify": "max(Fraction(2,3),Fraction(3,4))",
   "id": "cnm_p169_q2",
-  "topicId": "cnm_p169"
+  "topicId": "cnm_p169",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -2069,7 +2295,9 @@
   "explanation": "分母相同，5/8＞3/8，用去较多的是 5/8。",
   "verify": "max(Fraction(3,8),Fraction(5,8))",
   "id": "cnm_p169_q3",
-  "topicId": "cnm_p169"
+  "topicId": "cnm_p169",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -2079,7 +2307,9 @@
   "explanation": "通分成分母 30：15/30、20/30、18/30。最大的是 20/30，也就是 2/3。",
   "verify": "max(Fraction(1,2),Fraction(2,3),Fraction(3,5))",
   "id": "cnm_p169_q4",
-  "topicId": "cnm_p169"
+  "topicId": "cnm_p169",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -2089,7 +2319,9 @@
   "explanation": "3/10＝0.3。",
   "verify": "Fraction(3,10)",
   "id": "cnm_p170_q1",
-  "topicId": "cnm_p170"
+  "topicId": "cnm_p170",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -2099,7 +2331,9 @@
   "explanation": "25/100＝0.25。",
   "verify": "Fraction(25,100)",
   "id": "cnm_p170_q2",
-  "topicId": "cnm_p170"
+  "topicId": "cnm_p170",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -2109,7 +2343,9 @@
   "explanation": "0.7 是 7 个 0.1，也就是 7/10。",
   "verify": "Fraction(7,10)",
   "id": "cnm_p170_q3",
-  "topicId": "cnm_p170"
+  "topicId": "cnm_p170",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -2119,7 +2355,9 @@
   "explanation": "0.125＝125/1000。分子分母同时除以 125，得 1/8。",
   "verify": "Fraction(125,1000)",
   "id": "cnm_p170_q4",
-  "topicId": "cnm_p170"
+  "topicId": "cnm_p170",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -2153,7 +2391,9 @@
   "explanation": "方向相同，角度相加：90＋90＝180。",
   "verify": "90+90",
   "id": "cnm_p171_q2",
-  "topicId": "cnm_p171"
+  "topicId": "cnm_p171",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -2163,7 +2403,9 @@
   "explanation": "从 12 到 4 经过 4 格：4×30＝120（度）。",
   "verify": "4*30",
   "id": "cnm_p171_q3",
-  "topicId": "cnm_p171"
+  "topicId": "cnm_p171",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -2173,7 +2415,9 @@
   "explanation": "逆时针 35 度要抵消一部分：90－35＝55（度）。",
   "verify": "90-35",
   "id": "cnm_p171_q4",
-  "topicId": "cnm_p171"
+  "topicId": "cnm_p171",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -2183,7 +2427,9 @@
   "explanation": "2 和 3 的最小公倍数是 6。",
   "verify": "lcm(2,3)",
   "id": "cnm_p172_q1",
-  "topicId": "cnm_p172"
+  "topicId": "cnm_p172",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -2193,7 +2439,9 @@
   "explanation": "4 和 8 的最小公倍数是 8。",
   "verify": "lcm(4,8)",
   "id": "cnm_p172_q2",
-  "topicId": "cnm_p172"
+  "topicId": "cnm_p172",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -2203,7 +2451,9 @@
   "explanation": "6 和 4 的最小公倍数是 12。",
   "verify": "lcm(6,4)",
   "id": "cnm_p172_q3",
-  "topicId": "cnm_p172"
+  "topicId": "cnm_p172",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -2213,7 +2463,9 @@
   "explanation": "分母 3 变成 12 要乘 4，分子也同样乘 4：2×4＝8，所以 2/3＝8/12。",
   "verify": "2*12//3",
   "id": "cnm_p172_q4",
-  "topicId": "cnm_p172"
+  "topicId": "cnm_p172",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -2223,7 +2475,9 @@
   "explanation": "通分：2/4＋1/4＝3/4。",
   "verify": "Fraction(1,2)+Fraction(1,4)",
   "id": "cnm_p173_q1",
-  "topicId": "cnm_p173"
+  "topicId": "cnm_p173",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -2233,7 +2487,9 @@
   "explanation": "通分：3/6－2/6＝1/6。",
   "verify": "Fraction(1,2)-Fraction(1,3)",
   "id": "cnm_p173_q2",
-  "topicId": "cnm_p173"
+  "topicId": "cnm_p173",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -2243,7 +2499,9 @@
   "explanation": "通分后 3/6＋2/6＝5/6。",
   "verify": "Fraction(1,2)+Fraction(1,3)",
   "id": "cnm_p173_q3",
-  "topicId": "cnm_p173"
+  "topicId": "cnm_p173",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -2253,7 +2511,9 @@
   "explanation": "喝去后剩 1/2，再倒进 1/3：1/2＋1/3＝5/6。",
   "verify": "1-Fraction(1,2)+Fraction(1,3)",
   "id": "cnm_p173_q4",
-  "topicId": "cnm_p173"
+  "topicId": "cnm_p173",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -2263,7 +2523,9 @@
   "explanation": "先加后减，加上的 1/4 和减去的 1/4 抵消，得 1/2。",
   "verify": "Fraction(1,2)+Fraction(1,4)-Fraction(1,4)",
   "id": "cnm_p174_q1",
-  "topicId": "cnm_p174"
+  "topicId": "cnm_p174",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -2273,7 +2535,9 @@
   "explanation": "3/4－1/4＝1/2，1/2＋1/2＝1。",
   "verify": "Fraction(3,4)-Fraction(1,4)+Fraction(1,2)",
   "id": "cnm_p174_q2",
-  "topicId": "cnm_p174"
+  "topicId": "cnm_p174",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -2283,7 +2547,9 @@
   "explanation": "喝去 1/5＋2/5＝3/5，剩下 1－3/5＝2/5。",
   "verify": "1-Fraction(1,5)-Fraction(2,5)",
   "id": "cnm_p174_q3",
-  "topicId": "cnm_p174"
+  "topicId": "cnm_p174",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -2293,7 +2559,9 @@
   "explanation": "1－1/2－1/3＝1/6。",
   "verify": "1-Fraction(1,2)-Fraction(1,3)",
   "id": "cnm_p174_q4",
-  "topicId": "cnm_p174"
+  "topicId": "cnm_p174",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -2327,7 +2595,9 @@
   "explanation": "18－12＝6（摄氏度）。",
   "verify": "18-12",
   "id": "cnm_p175_q2",
-  "topicId": "cnm_p175"
+  "topicId": "cnm_p175",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -2365,7 +2635,9 @@
   "explanation": "最高 18 摄氏度，最低 13 摄氏度，相差 18－13＝5。",
   "verify": "18-13",
   "id": "cnm_p175_q4",
-  "topicId": "cnm_p175"
+  "topicId": "cnm_p175",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -2399,7 +2671,9 @@
   "explanation": "9÷3＝3，每份 3 个。",
   "verify": "9//3",
   "id": "cnm_p176_q2",
-  "topicId": "cnm_p176"
+  "topicId": "cnm_p176",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -2409,7 +2683,9 @@
   "explanation": "第一次分成 3 份，确定 3 个；第二次再分成 3 份，就能找出那 1 个。最少 2 次。",
   "verify": "2",
   "id": "cnm_p176_q3",
-  "topicId": "cnm_p176"
+  "topicId": "cnm_p176",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -2419,7 +2695,9 @@
   "explanation": "27 个称一次剩 9 个，再称一次剩 3 个，第三次找出次品。最少 3 次。",
   "verify": "3",
   "id": "cnm_p176_q4",
-  "topicId": "cnm_p176"
+  "topicId": "cnm_p176",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -2453,7 +2731,9 @@
   "explanation": "三个位置各放 1 个，就能同时满足正面和上面看到的形状。",
   "verify": "3",
   "id": "cnm_p237_q2",
-  "topicId": "cnm_p237"
+  "topicId": "cnm_p237",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -2463,7 +2743,9 @@
   "explanation": "4 个位置，每个 2 层：4×2＝8。",
   "verify": "4*2",
   "id": "cnm_p237_q3",
-  "topicId": "cnm_p237"
+  "topicId": "cnm_p237",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -2473,7 +2755,9 @@
   "explanation": "后一行不能高于 1 层，所以两列的 2 层都在前面。六格的层数是 2、1、2 和 1、1、1，一共 8。",
   "verify": "2+1+2+1+1+1",
   "id": "cnm_p237_q4",
-  "topicId": "cnm_p237"
+  "topicId": "cnm_p237",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -2507,7 +2791,9 @@
   "explanation": "向右平移，列数增加：4＋2＝6。",
   "verify": "4+2",
   "id": "cnm_p238_q2",
-  "topicId": "cnm_p238"
+  "topicId": "cnm_p238",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -2517,7 +2803,9 @@
   "explanation": "向上平移不改变列。列数是 3＋4＝7。",
   "verify": "3+4",
   "id": "cnm_p238_q3",
-  "topicId": "cnm_p238"
+  "topicId": "cnm_p238",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -2527,7 +2815,9 @@
   "explanation": "从 12 到 6 是 180 度，再到 9 是 90 度，一共 180＋90＝270 度。",
   "verify": "180+90",
   "id": "cnm_p238_q4",
-  "topicId": "cnm_p238"
+  "topicId": "cnm_p238",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -2537,7 +2827,9 @@
   "explanation": "拼满一周要 360 度：360÷60＝6。",
   "verify": "360//60",
   "id": "cnm_p239_q1",
-  "topicId": "cnm_p239"
+  "topicId": "cnm_p239",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -2547,7 +2839,9 @@
   "explanation": "360÷90＝4。",
   "verify": "360//90",
   "id": "cnm_p239_q2",
-  "topicId": "cnm_p239"
+  "topicId": "cnm_p239",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -2557,7 +2851,9 @@
   "explanation": "360÷120＝3。",
   "verify": "360//120",
   "id": "cnm_p239_q3",
-  "topicId": "cnm_p239"
+  "topicId": "cnm_p239",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -2643,7 +2939,9 @@
   "explanation": "长方形是特殊的平行四边形，以长为底时，对应的高就是宽，5 厘米。",
   "verify": "5",
   "id": "cnm_p240_q3",
-  "topicId": "cnm_p240"
+  "topicId": "cnm_p240",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -2653,7 +2951,9 @@
   "explanation": "上面那条边沿底边方向平移，它到这条底的垂直距离不变，高仍是 5 厘米。",
   "verify": "5",
   "id": "cnm_p240_q4",
-  "topicId": "cnm_p240"
+  "topicId": "cnm_p240",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -2663,7 +2963,9 @@
   "explanation": "分母不变，分子相加：4/8＝1/2。",
   "verify": "Fraction(3,8)+Fraction(1,8)",
   "id": "cnm_p243_q1",
-  "topicId": "cnm_p243"
+  "topicId": "cnm_p243",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -2673,7 +2975,9 @@
   "explanation": "分母不变，分子相减：3/9＝1/3。",
   "verify": "Fraction(7,9)-Fraction(4,9)",
   "id": "cnm_p243_q2",
-  "topicId": "cnm_p243"
+  "topicId": "cnm_p243",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -2683,7 +2987,9 @@
   "explanation": "5/12＋7/12＝12/12＝1，正好是全长。",
   "verify": "Fraction(5,12)+Fraction(7,12)",
   "id": "cnm_p243_q3",
-  "topicId": "cnm_p243"
+  "topicId": "cnm_p243",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -2693,7 +2999,9 @@
   "explanation": "吃去 2/9＋4/9＝6/9，剩下 1－6/9＝3/9＝1/3。",
   "verify": "1-Fraction(2,9)-Fraction(4,9)",
   "id": "cnm_p243_q4",
-  "topicId": "cnm_p243"
+  "topicId": "cnm_p243",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -2703,7 +3011,9 @@
   "explanation": "2×2×2＝8，大正方体的棱长是 2 厘米。",
   "verify": "2",
   "id": "cnm_p244_q1",
-  "topicId": "cnm_p244"
+  "topicId": "cnm_p244",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -2713,7 +3023,9 @@
   "explanation": "4×3×2＝24（个）。",
   "verify": "4*3*2",
   "id": "cnm_p244_q2",
-  "topicId": "cnm_p244"
+  "topicId": "cnm_p244",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -2723,7 +3035,9 @@
   "explanation": "两个正方体共 12 个面，拼合处挡住 2 个面：12－2＝10。",
   "verify": "6*2-2",
   "id": "cnm_p244_q3",
-  "topicId": "cnm_p244"
+  "topicId": "cnm_p244",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -2733,7 +3047,9 @@
   "explanation": "长 3 厘米、宽 1 厘米、高 1 厘米，表面积是 2×（3×1＋3×1＋1×1）＝14。",
   "verify": "2*(3*1+3*1+1*1)",
   "id": "cnm_p244_q4",
-  "topicId": "cnm_p244"
+  "topicId": "cnm_p244",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -2743,7 +3059,9 @@
   "explanation": "老师和这 1 位同学都知道了，一共 2 人。",
   "verify": "1+1",
   "id": "cnm_p245_q1",
-  "topicId": "cnm_p245"
+  "topicId": "cnm_p245",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -2753,7 +3071,9 @@
   "explanation": "原来 2 人，每人再通知 1 人，人数翻倍：2×2＝4。",
   "verify": "2*2",
   "id": "cnm_p245_q2",
-  "topicId": "cnm_p245"
+  "topicId": "cnm_p245",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -2763,7 +3083,9 @@
   "explanation": "每过 1 分钟，知道的人数最多翻一倍：2、4、8。8 人含老师，正好通知到 7 位同学，要 3 分钟。",
   "verify": "3",
   "id": "cnm_p245_q3",
-  "topicId": "cnm_p245"
+  "topicId": "cnm_p245",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -2773,6 +3095,8 @@
   "explanation": "要让至少 21 人知道（含老师）。2、4、8、16 都不够，第 5 分钟最多有 32 人知道。",
   "verify": "min(k for k in range(1,8) if 2**k>=21)",
   "id": "cnm_p245_q4",
-  "topicId": "cnm_p245"
+  "topicId": "cnm_p245",
+  "max_items": 1,
+  "single_value": true
  }
 ]

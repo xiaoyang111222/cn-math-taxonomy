@@ -7,7 +7,9 @@
   "explanation": "从 1 往后数，3 的后面是 4。",
   "verify": "3+1",
   "id": "cnm_p001_q1",
-  "topicId": "cnm_p001"
+  "topicId": "cnm_p001",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -17,7 +19,9 @@
   "explanation": "4 的前面是 3。",
   "verify": "4-1",
   "id": "cnm_p001_q2",
-  "topicId": "cnm_p001"
+  "topicId": "cnm_p001",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -27,7 +31,9 @@
   "explanation": "5 往前一个数是 4。",
   "verify": "5-1",
   "id": "cnm_p001_q3",
-  "topicId": "cnm_p001"
+  "topicId": "cnm_p001",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -37,7 +43,9 @@
   "explanation": "1 到 5 要一个一个数，3 和 5 中间是 4。",
   "verify": "3+1",
   "id": "cnm_p001_q4",
-  "topicId": "cnm_p001"
+  "topicId": "cnm_p001",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -71,7 +79,9 @@
   "explanation": "从 3 数到 5，5 比 3 大 2。",
   "verify": "5-3",
   "id": "cnm_p002_q2",
-  "topicId": "cnm_p002"
+  "topicId": "cnm_p002",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -109,7 +119,9 @@
   "explanation": "2 和 3 都在 1 和 4 中间，3 比 2 大。",
   "verify": "3",
   "id": "cnm_p002_q4",
-  "topicId": "cnm_p002"
+  "topicId": "cnm_p002",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -143,7 +155,9 @@
   "explanation": "第 3 个的前面是第 1 个和第 2 个，一共 2 人。有几个要和第几个分开。",
   "verify": "3-1",
   "id": "cnm_p003_q2",
-  "topicId": "cnm_p003"
+  "topicId": "cnm_p003",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -153,7 +167,9 @@
   "explanation": "小华是第 5 个，前面一个是第 4 个。",
   "verify": "5-1",
   "id": "cnm_p003_q3",
-  "topicId": "cnm_p003"
+  "topicId": "cnm_p003",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -163,7 +179,9 @@
   "explanation": "左边算上小红有 2 人，右边还有 2 人，中间的小红不能数两次：2＋3－1＝4。",
   "verify": "2+3-1",
   "id": "cnm_p003_q4",
-  "topicId": "cnm_p003"
+  "topicId": "cnm_p003",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -173,7 +191,9 @@
   "explanation": "2 和 3 合起来是 5。",
   "verify": "5-2",
   "id": "cnm_p004_q1",
-  "topicId": "cnm_p004"
+  "topicId": "cnm_p004",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -183,7 +203,9 @@
   "explanation": "1＋4＝5。",
   "verify": "1+4",
   "id": "cnm_p004_q2",
-  "topicId": "cnm_p004"
+  "topicId": "cnm_p004",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -193,7 +215,9 @@
   "explanation": "1 和 3 合起来是 4。",
   "verify": "4-1",
   "id": "cnm_p004_q3",
-  "topicId": "cnm_p004"
+  "topicId": "cnm_p004",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -203,7 +227,9 @@
   "explanation": "2 和 2 合起来是 4，每一份是 2。",
   "verify": "4-2",
   "id": "cnm_p004_q4",
-  "topicId": "cnm_p004"
+  "topicId": "cnm_p004",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -237,7 +263,9 @@
   "explanation": "3 个都飞走了，一个也不剩，是 0。",
   "verify": "3-3",
   "id": "cnm_p005_q2",
-  "topicId": "cnm_p005"
+  "topicId": "cnm_p005",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -247,7 +275,9 @@
   "explanation": "从 0 再放进 4 个，就是 4。",
   "verify": "0+4",
   "id": "cnm_p005_q3",
-  "topicId": "cnm_p005"
+  "topicId": "cnm_p005",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -257,7 +287,9 @@
   "explanation": "0 再添 1 是 1，所以 0 的后面是 1。",
   "verify": "0+1",
   "id": "cnm_p005_q4",
-  "topicId": "cnm_p005"
+  "topicId": "cnm_p005",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -267,7 +299,9 @@
   "explanation": "2＋1＝3（朵）。",
   "verify": "2+1",
   "id": "cnm_p006_q1",
-  "topicId": "cnm_p006"
+  "topicId": "cnm_p006",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -277,7 +311,9 @@
   "explanation": "1＋3＝4（个）。",
   "verify": "1+3",
   "id": "cnm_p006_q2",
-  "topicId": "cnm_p006"
+  "topicId": "cnm_p006",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -287,7 +323,9 @@
   "explanation": "2＋2＝4（只）。",
   "verify": "2+2",
   "id": "cnm_p006_q3",
-  "topicId": "cnm_p006"
+  "topicId": "cnm_p006",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -297,7 +335,9 @@
   "explanation": "只把苹果合起来：2＋1＝3。铅笔不是苹果，不能加进去。",
   "verify": "2+1",
   "id": "cnm_p006_q4",
-  "topicId": "cnm_p006"
+  "topicId": "cnm_p006",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -307,7 +347,9 @@
   "explanation": "5－2＝3（个）。",
   "verify": "5-2",
   "id": "cnm_p007_q1",
-  "topicId": "cnm_p007"
+  "topicId": "cnm_p007",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -317,7 +359,9 @@
   "explanation": "4－1＝3（支）。",
   "verify": "4-1",
   "id": "cnm_p007_q2",
-  "topicId": "cnm_p007"
+  "topicId": "cnm_p007",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -327,7 +371,9 @@
   "explanation": "5－3＝2（颗）。",
   "verify": "5-3",
   "id": "cnm_p007_q3",
-  "topicId": "cnm_p007"
+  "topicId": "cnm_p007",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -337,7 +383,9 @@
   "explanation": "只看桃：4－1＝3。梨不参加这次减法。",
   "verify": "4-1",
   "id": "cnm_p007_q4",
-  "topicId": "cnm_p007"
+  "topicId": "cnm_p007",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -347,7 +395,9 @@
   "explanation": "9 再添 1 是 10。",
   "verify": "9+1",
   "id": "cnm_p008_q1",
-  "topicId": "cnm_p008"
+  "topicId": "cnm_p008",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -357,7 +407,9 @@
   "explanation": "8 的前面是 7。",
   "verify": "8-1",
   "id": "cnm_p008_q2",
-  "topicId": "cnm_p008"
+  "topicId": "cnm_p008",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -367,7 +419,9 @@
   "explanation": "10 里面有 10 个一。",
   "verify": "10",
   "id": "cnm_p008_q3",
-  "topicId": "cnm_p008"
+  "topicId": "cnm_p008",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -377,7 +431,9 @@
   "explanation": "6 到 10 把两头都算上，一共 5 个数。",
   "verify": "10-6+1",
   "id": "cnm_p008_q4",
-  "topicId": "cnm_p008"
+  "topicId": "cnm_p008",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -415,7 +471,9 @@
   "explanation": "10－8＝2，10 比 8 大 2。",
   "verify": "10-8",
   "id": "cnm_p009_q2",
-  "topicId": "cnm_p009"
+  "topicId": "cnm_p009",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -425,7 +483,9 @@
   "explanation": "比较两串的颗数：10－6＝4。",
   "verify": "10-6",
   "id": "cnm_p009_q3",
-  "topicId": "cnm_p009"
+  "topicId": "cnm_p009",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -435,7 +495,9 @@
   "explanation": "先看谁最靠前。5 比 6、8、9 都小。",
   "verify": "5",
   "id": "cnm_p009_q4",
-  "topicId": "cnm_p009"
+  "topicId": "cnm_p009",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -445,7 +507,9 @@
   "explanation": "6＋3＝9（支）。",
   "verify": "6+3",
   "id": "cnm_p010_q1",
-  "topicId": "cnm_p010"
+  "topicId": "cnm_p010",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -455,7 +519,9 @@
   "explanation": "7＋2＝9（个）。",
   "verify": "7+2",
   "id": "cnm_p010_q2",
-  "topicId": "cnm_p010"
+  "topicId": "cnm_p010",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -465,7 +531,9 @@
   "explanation": "4＋5＝9（只）。",
   "verify": "4+5",
   "id": "cnm_p010_q3",
-  "topicId": "cnm_p010"
+  "topicId": "cnm_p010",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -475,7 +543,9 @@
   "explanation": "花是 4＋3＝7。叶子不是花。",
   "verify": "4+3",
   "id": "cnm_p010_q4",
-  "topicId": "cnm_p010"
+  "topicId": "cnm_p010",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -485,7 +555,9 @@
   "explanation": "10－3＝7（颗）。",
   "verify": "10-3",
   "id": "cnm_p011_q1",
-  "topicId": "cnm_p011"
+  "topicId": "cnm_p011",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -495,7 +567,9 @@
   "explanation": "9－4＝5（个）。",
   "verify": "9-4",
   "id": "cnm_p011_q2",
-  "topicId": "cnm_p011"
+  "topicId": "cnm_p011",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -505,7 +579,9 @@
   "explanation": "8－2＝6（支）。",
   "verify": "8-2",
   "id": "cnm_p011_q3",
-  "topicId": "cnm_p011"
+  "topicId": "cnm_p011",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -515,7 +591,9 @@
   "explanation": "苹果是总数里去掉梨：10－3＝7。",
   "verify": "10-3",
   "id": "cnm_p011_q4",
-  "topicId": "cnm_p011"
+  "topicId": "cnm_p011",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -525,7 +603,9 @@
   "explanation": "连加要从左往右：2＋3＝5，5＋4＝9。",
   "verify": "2+3+4",
   "id": "cnm_p012_q1",
-  "topicId": "cnm_p012"
+  "topicId": "cnm_p012",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -535,7 +615,9 @@
   "explanation": "连减从左往右：9－2＝7，7－3＝4。",
   "verify": "9-2-3",
   "id": "cnm_p012_q2",
-  "topicId": "cnm_p012"
+  "topicId": "cnm_p012",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -545,7 +627,9 @@
   "explanation": "1＋6＝7，7＋2＝9。",
   "verify": "1+6+2",
   "id": "cnm_p012_q3",
-  "topicId": "cnm_p012"
+  "topicId": "cnm_p012",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -555,7 +639,9 @@
   "explanation": "10－2＝8，8－3＝5，5－1＝4。",
   "verify": "10-2-3-1",
   "id": "cnm_p012_q4",
-  "topicId": "cnm_p012"
+  "topicId": "cnm_p012",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -565,7 +651,9 @@
   "explanation": "从左往右：5＋3＝8，8－2＝6。",
   "verify": "5+3-2",
   "id": "cnm_p013_q1",
-  "topicId": "cnm_p013"
+  "topicId": "cnm_p013",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -575,7 +663,9 @@
   "explanation": "8－3＝5，5＋2＝7。",
   "verify": "8-3+2",
   "id": "cnm_p013_q2",
-  "topicId": "cnm_p013"
+  "topicId": "cnm_p013",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -585,7 +675,9 @@
   "explanation": "4＋5＝9，9－6＝3。",
   "verify": "4+5-6",
   "id": "cnm_p013_q3",
-  "topicId": "cnm_p013"
+  "topicId": "cnm_p013",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -595,7 +687,9 @@
   "explanation": "6－2＝4，4＋4＝8，8－1＝7。",
   "verify": "6-2+4-1",
   "id": "cnm_p013_q4",
-  "topicId": "cnm_p013"
+  "topicId": "cnm_p013",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -809,7 +903,9 @@
   "explanation": "19 再添 1 是 20。",
   "verify": "19+1",
   "id": "cnm_p016_q1",
-  "topicId": "cnm_p016"
+  "topicId": "cnm_p016",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -819,7 +915,9 @@
   "explanation": "11 的前面是 10。",
   "verify": "11-1",
   "id": "cnm_p016_q2",
-  "topicId": "cnm_p016"
+  "topicId": "cnm_p016",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -829,7 +927,9 @@
   "explanation": "14 是 1 个十和 4 个一。",
   "verify": "4",
   "id": "cnm_p016_q3",
-  "topicId": "cnm_p016"
+  "topicId": "cnm_p016",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -839,7 +939,9 @@
   "explanation": "两头都算上，20－15＋1＝6。",
   "verify": "20-15+1",
   "id": "cnm_p016_q4",
-  "topicId": "cnm_p016"
+  "topicId": "cnm_p016",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -849,7 +951,9 @@
   "explanation": "17 的十位是 1，表示 1 个十。",
   "verify": "1",
   "id": "cnm_p017_q1",
-  "topicId": "cnm_p017"
+  "topicId": "cnm_p017",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -859,7 +963,9 @@
   "explanation": "17 的个位是 7，表示 7 个一。",
   "verify": "7",
   "id": "cnm_p017_q2",
-  "topicId": "cnm_p017"
+  "topicId": "cnm_p017",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -869,7 +975,9 @@
   "explanation": "1 个十和 8 个一是 18。",
   "verify": "10+8",
   "id": "cnm_p017_q3",
-  "topicId": "cnm_p017"
+  "topicId": "cnm_p017",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -879,7 +987,9 @@
   "explanation": "十位是 1，个位是 1＋6＝7，这个数是 17。",
   "verify": "10+7",
   "id": "cnm_p017_q4",
-  "topicId": "cnm_p017"
+  "topicId": "cnm_p017",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -889,7 +999,9 @@
   "explanation": "个位 2＋3＝5，十位仍是 1，得 15。",
   "verify": "12+3",
   "id": "cnm_p018_q1",
-  "topicId": "cnm_p018"
+  "topicId": "cnm_p018",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -899,7 +1011,9 @@
   "explanation": "10＋7＝17。",
   "verify": "10+7",
   "id": "cnm_p018_q2",
-  "topicId": "cnm_p018"
+  "topicId": "cnm_p018",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -909,7 +1023,9 @@
   "explanation": "11＋4，个位 1＋4 不满十，得 15。",
   "verify": "11+4",
   "id": "cnm_p018_q3",
-  "topicId": "cnm_p018"
+  "topicId": "cnm_p018",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -919,7 +1035,9 @@
   "explanation": "这个数是 14。14＋5＝19，个位 4＋5＝9，没有进位。",
   "verify": "14+5",
   "id": "cnm_p018_q4",
-  "topicId": "cnm_p018"
+  "topicId": "cnm_p018",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -953,7 +1071,9 @@
   "explanation": "凑十的第一步是 9＋1＝10。",
   "verify": "9+1",
   "id": "cnm_p019_q2",
-  "topicId": "cnm_p019"
+  "topicId": "cnm_p019",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -963,7 +1083,9 @@
   "explanation": "4 拆成 1 和 3，9＋1＝10，再加 3 得 13。",
   "verify": "9+4",
   "id": "cnm_p019_q3",
-  "topicId": "cnm_p019"
+  "topicId": "cnm_p019",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -973,7 +1095,9 @@
   "explanation": "8＋2＝10，再加 3，得 13。",
   "verify": "8+5",
   "id": "cnm_p019_q4",
-  "topicId": "cnm_p019"
+  "topicId": "cnm_p019",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -983,7 +1107,9 @@
   "explanation": "9＋1＝10，再加 1，得 11。",
   "verify": "9+2",
   "id": "cnm_p020_q1",
-  "topicId": "cnm_p020"
+  "topicId": "cnm_p020",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -993,7 +1119,9 @@
   "explanation": "9＋1＝10，再加 4，得 14。",
   "verify": "9+5",
   "id": "cnm_p020_q2",
-  "topicId": "cnm_p020"
+  "topicId": "cnm_p020",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -1003,7 +1131,9 @@
   "explanation": "9＋4＝13。",
   "verify": "9+4",
   "id": "cnm_p020_q3",
-  "topicId": "cnm_p020"
+  "topicId": "cnm_p020",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -1013,7 +1143,9 @@
   "explanation": "9＋1＝10，10＋6＝16。",
   "verify": "9+7",
   "id": "cnm_p020_q4",
-  "topicId": "cnm_p020"
+  "topicId": "cnm_p020",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1023,7 +1155,9 @@
   "explanation": "8＋2＝10，再加 1，得 11。",
   "verify": "8+3",
   "id": "cnm_p021_q1",
-  "topicId": "cnm_p021"
+  "topicId": "cnm_p021",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1033,7 +1167,9 @@
   "explanation": "7＋3＝10，再加 2，得 12。",
   "verify": "7+5",
   "id": "cnm_p021_q2",
-  "topicId": "cnm_p021"
+  "topicId": "cnm_p021",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -1043,7 +1179,9 @@
   "explanation": "6＋4＝10，再加 2，得 12。",
   "verify": "6+6",
   "id": "cnm_p021_q3",
-  "topicId": "cnm_p021"
+  "topicId": "cnm_p021",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -1053,7 +1191,9 @@
   "explanation": "8＋2＝10，10＋5＝15。",
   "verify": "8+7",
   "id": "cnm_p021_q4",
-  "topicId": "cnm_p021"
+  "topicId": "cnm_p021",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1087,7 +1227,9 @@
   "explanation": "一种形状是一类，三种形状就是 3 类。",
   "verify": "3",
   "id": "cnm_p022_q2",
-  "topicId": "cnm_p022"
+  "topicId": "cnm_p022",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -1121,7 +1263,9 @@
   "explanation": "问的是三角形这一类，就是 4 个，不要把圆加进去。",
   "verify": "4",
   "id": "cnm_p022_q4",
-  "topicId": "cnm_p022"
+  "topicId": "cnm_p022",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1259,7 +1403,9 @@
   "explanation": "正方形和三角形是 2 种图形。",
   "verify": "2",
   "id": "cnm_p024_q2",
-  "topicId": "cnm_p024"
+  "topicId": "cnm_p024",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -1269,7 +1415,9 @@
   "explanation": "一个长方形能剪成 2 个三角形。",
   "verify": "2",
   "id": "cnm_p024_q3",
-  "topicId": "cnm_p024"
+  "topicId": "cnm_p024",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -1279,7 +1427,9 @@
   "explanation": "2 个小正方形并排，每条边由 2 条小边拼成。",
   "verify": "2",
   "id": "cnm_p024_q4",
-  "topicId": "cnm_p024"
+  "topicId": "cnm_p024",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1313,7 +1463,9 @@
   "explanation": "想 9＋3＝12，所以 12－9＝3。也可以 10－9＝1，再加 2。",
   "verify": "12-9",
   "id": "cnm_p025_q2",
-  "topicId": "cnm_p025"
+  "topicId": "cnm_p025",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -1323,7 +1475,9 @@
   "explanation": "因为 9＋6＝15，所以 15－9＝6。",
   "verify": "15-9",
   "id": "cnm_p025_q3",
-  "topicId": "cnm_p025"
+  "topicId": "cnm_p025",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -1333,7 +1487,9 @@
   "explanation": "1＋3＝4，所以 13－9＝4。",
   "verify": "13-9",
   "id": "cnm_p025_q4",
-  "topicId": "cnm_p025"
+  "topicId": "cnm_p025",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1343,7 +1499,9 @@
   "explanation": "想 8＋6＝14，所以 14－8＝6。",
   "verify": "14-8",
   "id": "cnm_p026_q1",
-  "topicId": "cnm_p026"
+  "topicId": "cnm_p026",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1353,7 +1511,9 @@
   "explanation": "想 7＋6＝13，所以 13－7＝6。",
   "verify": "13-7",
   "id": "cnm_p026_q2",
-  "topicId": "cnm_p026"
+  "topicId": "cnm_p026",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -1363,7 +1523,9 @@
   "explanation": "15－6＝9。",
   "verify": "15-6",
   "id": "cnm_p026_q3",
-  "topicId": "cnm_p026"
+  "topicId": "cnm_p026",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -1373,7 +1535,9 @@
   "explanation": "2＋2＝4，所以 12－8＝4。",
   "verify": "12-8",
   "id": "cnm_p026_q4",
-  "topicId": "cnm_p026"
+  "topicId": "cnm_p026",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1383,7 +1547,9 @@
   "explanation": "13－5＝8。",
   "verify": "13-5",
   "id": "cnm_p027_q1",
-  "topicId": "cnm_p027"
+  "topicId": "cnm_p027",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1393,7 +1559,9 @@
   "explanation": "16－4＝12。",
   "verify": "16-4",
   "id": "cnm_p027_q2",
-  "topicId": "cnm_p027"
+  "topicId": "cnm_p027",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -1403,7 +1571,9 @@
   "explanation": "12－3＝9。",
   "verify": "12-3",
   "id": "cnm_p027_q3",
-  "topicId": "cnm_p027"
+  "topicId": "cnm_p027",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -1413,7 +1583,9 @@
   "explanation": "11－2＝9。后面「又飞走 0 个」不能再减。",
   "verify": "11-2",
   "id": "cnm_p027_q4",
-  "topicId": "cnm_p027"
+  "topicId": "cnm_p027",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1423,7 +1595,9 @@
   "explanation": "46 是 4 个十和 6 个一。",
   "verify": "6",
   "id": "cnm_p028_q1",
-  "topicId": "cnm_p028"
+  "topicId": "cnm_p028",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1433,7 +1607,9 @@
   "explanation": "接着数是 38、39、40，第 3 个是 40。",
   "verify": "37+3",
   "id": "cnm_p028_q2",
-  "topicId": "cnm_p028"
+  "topicId": "cnm_p028",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -1443,7 +1619,9 @@
   "explanation": "7 个十是 70，0 个一不用再加。",
   "verify": "70",
   "id": "cnm_p028_q3",
-  "topicId": "cnm_p028"
+  "topicId": "cnm_p028",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -1453,7 +1631,9 @@
   "explanation": "先是 48，再添 1 个一是 49。",
   "verify": "40+8+1",
   "id": "cnm_p028_q4",
-  "topicId": "cnm_p028"
+  "topicId": "cnm_p028",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1491,7 +1671,9 @@
   "explanation": "39 再添 1 是 40，所以 39 的后面是 40。",
   "verify": "39+1",
   "id": "cnm_p029_q2",
-  "topicId": "cnm_p029"
+  "topicId": "cnm_p029",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -1525,7 +1707,9 @@
   "explanation": "先看十位。19 的十位是 1，比 2 和 3 都小。",
   "verify": "19",
   "id": "cnm_p029_q4",
-  "topicId": "cnm_p029"
+  "topicId": "cnm_p029",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1535,7 +1719,9 @@
   "explanation": "3 个十加 2 个十是 5 个十，等于 50。",
   "verify": "30+20",
   "id": "cnm_p030_q1",
-  "topicId": "cnm_p030"
+  "topicId": "cnm_p030",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1545,7 +1731,9 @@
   "explanation": "50－20＝30。",
   "verify": "50-20",
   "id": "cnm_p030_q2",
-  "topicId": "cnm_p030"
+  "topicId": "cnm_p030",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -1555,7 +1743,9 @@
   "explanation": "40＋8＝48。",
   "verify": "40+8",
   "id": "cnm_p030_q3",
-  "topicId": "cnm_p030"
+  "topicId": "cnm_p030",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -1565,7 +1755,9 @@
   "explanation": "70－40＝30，再加 8 得 38。",
   "verify": "70-40+8",
   "id": "cnm_p030_q4",
-  "topicId": "cnm_p030"
+  "topicId": "cnm_p030",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1599,7 +1791,9 @@
   "explanation": "个位 6＋3＝9，不满十，得 29。",
   "verify": "26+3",
   "id": "cnm_p031_q2",
-  "topicId": "cnm_p031"
+  "topicId": "cnm_p031",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -1609,7 +1803,9 @@
   "explanation": "34＋20，十位 3＋2＝5，得 54。",
   "verify": "34+20",
   "id": "cnm_p031_q3",
-  "topicId": "cnm_p031"
+  "topicId": "cnm_p031",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -1619,7 +1815,9 @@
   "explanation": "个位写 4，十位 4 再加进的 1，得 54。",
   "verify": "48+6",
   "id": "cnm_p031_q4",
-  "topicId": "cnm_p031"
+  "topicId": "cnm_p031",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1653,7 +1851,9 @@
   "explanation": "个位够减，58－4＝54。",
   "verify": "58-4",
   "id": "cnm_p032_q2",
-  "topicId": "cnm_p032"
+  "topicId": "cnm_p032",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -1663,7 +1863,9 @@
   "explanation": "46－20＝26。",
   "verify": "46-20",
   "id": "cnm_p032_q3",
-  "topicId": "cnm_p032"
+  "topicId": "cnm_p032",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -1673,7 +1875,9 @@
   "explanation": "借 1 后个位 13－8＝5，十位剩下 3，得 35。",
   "verify": "43-8",
   "id": "cnm_p032_q4",
-  "topicId": "cnm_p032"
+  "topicId": "cnm_p032",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1683,7 +1887,9 @@
   "explanation": "个位 3＋4＝7，十位 2＋1＝3，得 37。",
   "verify": "23+14",
   "id": "cnm_p033_q1",
-  "topicId": "cnm_p033"
+  "topicId": "cnm_p033",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1693,7 +1899,9 @@
   "explanation": "32＋25＝57。",
   "verify": "32+25",
   "id": "cnm_p033_q2",
-  "topicId": "cnm_p033"
+  "topicId": "cnm_p033",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -1703,7 +1911,9 @@
   "explanation": "个位 7＋6＝13，向十位进 1，得 43。",
   "verify": "27+16",
   "id": "cnm_p033_q3",
-  "topicId": "cnm_p033"
+  "topicId": "cnm_p033",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -1713,7 +1923,9 @@
   "explanation": "个位写 3，十位 4＋3 再加 1，得 83。",
   "verify": "48+35",
   "id": "cnm_p033_q4",
-  "topicId": "cnm_p033"
+  "topicId": "cnm_p033",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1723,7 +1935,9 @@
   "explanation": "67－24＝43，各位都够减。",
   "verify": "67-24",
   "id": "cnm_p034_q1",
-  "topicId": "cnm_p034"
+  "topicId": "cnm_p034",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1733,7 +1947,9 @@
   "explanation": "80－30＝50。",
   "verify": "80-30",
   "id": "cnm_p034_q2",
-  "topicId": "cnm_p034"
+  "topicId": "cnm_p034",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -1743,7 +1959,9 @@
   "explanation": "个位不够减，向十位借 1，52－18＝34。",
   "verify": "52-18",
   "id": "cnm_p034_q3",
-  "topicId": "cnm_p034"
+  "topicId": "cnm_p034",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -1753,7 +1971,9 @@
   "explanation": "借 1 后个位 10－6＝4，十位 6－2＝4，得 44。",
   "verify": "70-26",
   "id": "cnm_p034_q4",
-  "topicId": "cnm_p034"
+  "topicId": "cnm_p034",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1763,7 +1983,9 @@
   "explanation": "两部分相加是总数：16＋14＝30。",
   "verify": "16+14",
   "id": "cnm_p035_q1",
-  "topicId": "cnm_p035"
+  "topicId": "cnm_p035",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1773,7 +1995,9 @@
   "explanation": "总数减去一部分：35－15＝20。",
   "verify": "35-15",
   "id": "cnm_p035_q2",
-  "topicId": "cnm_p035"
+  "topicId": "cnm_p035",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -1783,7 +2007,9 @@
   "explanation": "40－18＝22（棵）。",
   "verify": "40-18",
   "id": "cnm_p035_q3",
-  "topicId": "cnm_p035"
+  "topicId": "cnm_p035",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -1793,7 +2019,9 @@
   "explanation": "原来梨树 40－18＝22 棵，再栽 5 棵，是 27 棵。",
   "verify": "40-18+5",
   "id": "cnm_p035_q4",
-  "topicId": "cnm_p035"
+  "topicId": "cnm_p035",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1827,7 +2055,9 @@
   "explanation": "1 元是 10 角，3 元是 30 角。",
   "verify": "3*10",
   "id": "cnm_p036_q2",
-  "topicId": "cnm_p036"
+  "topicId": "cnm_p036",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -1837,7 +2067,9 @@
   "explanation": "1 角＝10 分，5 角＝50 分。",
   "verify": "5*10",
   "id": "cnm_p036_q3",
-  "topicId": "cnm_p036"
+  "topicId": "cnm_p036",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -1847,7 +2079,9 @@
   "explanation": "5 元＝50 角，3 元 5 角＝35 角，找回 50－35＝15 角。",
   "verify": "5*10-(3*10+5)",
   "id": "cnm_p036_q4",
-  "topicId": "cnm_p036"
+  "topicId": "cnm_p036",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1857,7 +2091,9 @@
   "explanation": "求一个数比另一个数多几，用减法：15－9＝6。",
   "verify": "15-9",
   "id": "cnm_p217_q1",
-  "topicId": "cnm_p217"
+  "topicId": "cnm_p217",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1867,7 +2103,9 @@
   "explanation": "42－30＝12（朵）。",
   "verify": "42-30",
   "id": "cnm_p217_q2",
-  "topicId": "cnm_p217"
+  "topicId": "cnm_p217",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -1877,7 +2115,9 @@
   "explanation": "少几也用减法：71－56＝15。",
   "verify": "71-56",
   "id": "cnm_p217_q3",
-  "topicId": "cnm_p217"
+  "topicId": "cnm_p217",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -1887,7 +2127,9 @@
   "explanation": "问的是二班和一班，45－38＝7。三班的 40 不用。",
   "verify": "45-38",
   "id": "cnm_p217_q4",
-  "topicId": "cnm_p217"
+  "topicId": "cnm_p217",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1897,7 +2139,9 @@
   "explanation": "比 12 多 5，用加法：12＋5＝17。",
   "verify": "12+5",
   "id": "cnm_p218_q1",
-  "topicId": "cnm_p218"
+  "topicId": "cnm_p218",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1907,7 +2151,9 @@
   "explanation": "比 40 少 8，用减法：40－8＝32。",
   "verify": "40-8",
   "id": "cnm_p218_q2",
-  "topicId": "cnm_p218"
+  "topicId": "cnm_p218",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -1917,7 +2163,9 @@
   "explanation": "35－9＝26（个）。",
   "verify": "35-9",
   "id": "cnm_p218_q3",
-  "topicId": "cnm_p218"
+  "topicId": "cnm_p218",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -1927,7 +2175,9 @@
   "explanation": "小红有 24＋7＝31 张，小丽有 31－10＝21 张。",
   "verify": "24+7-10",
   "id": "cnm_p218_q4",
-  "topicId": "cnm_p218"
+  "topicId": "cnm_p218",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1937,7 +2187,9 @@
   "explanation": "先看成 9＋4。9＋1＝10，再加 3，得 13。",
   "verify": "4+9",
   "id": "cnm_p251_q1",
-  "topicId": "cnm_p251"
+  "topicId": "cnm_p251",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1947,7 +2199,9 @@
   "explanation": "先看成 7＋5。7＋3＝10，再加 2，得 12。",
   "verify": "5+7",
   "id": "cnm_p251_q2",
-  "topicId": "cnm_p251"
+  "topicId": "cnm_p251",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -1985,7 +2239,9 @@
   "explanation": "9＋1＝10，10＋1＝11。",
   "verify": "2+9",
   "id": "cnm_p251_q4",
-  "topicId": "cnm_p251"
+  "topicId": "cnm_p251",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -1995,7 +2251,9 @@
   "explanation": "想 9 加几等于 15。9＋6＝15，□ 里填 6。",
   "verify": "15-9",
   "id": "cnm_p252_q1",
-  "topicId": "cnm_p252"
+  "topicId": "cnm_p252",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -2005,7 +2263,9 @@
   "explanation": "想几加 8 等于 13。5＋8＝13。",
   "verify": "13-8",
   "id": "cnm_p252_q2",
-  "topicId": "cnm_p252"
+  "topicId": "cnm_p252",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -2015,7 +2275,9 @@
   "explanation": "想 8＋□＝14，□＝6。",
   "verify": "14-8",
   "id": "cnm_p252_q3",
-  "topicId": "cnm_p252"
+  "topicId": "cnm_p252",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -2049,7 +2311,9 @@
   "explanation": "飞来了要用加法：6＋3＝9。",
   "verify": "6+3",
   "id": "cnm_p253_q1",
-  "topicId": "cnm_p253"
+  "topicId": "cnm_p253",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -2059,7 +2323,9 @@
   "explanation": "吃掉了要用减法：9－4＝5。",
   "verify": "9-4",
   "id": "cnm_p253_q2",
-  "topicId": "cnm_p253"
+  "topicId": "cnm_p253",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -2093,7 +2359,9 @@
   "explanation": "问的是桃还剩几个，只算 8－2＝6，不要把梨加进去。",
   "verify": "8-2",
   "id": "cnm_p253_q4",
-  "topicId": "cnm_p253"
+  "topicId": "cnm_p253",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -2227,7 +2495,9 @@
   "explanation": "七巧板里有 5 个三角形。",
   "verify": "5",
   "id": "cnm_p255_q2",
-  "topicId": "cnm_p255"
+  "topicId": "cnm_p255",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -2261,7 +2531,9 @@
   "explanation": "三角形、正方形、平行四边形是 3 种。问的是几种，不是几块。",
   "verify": "3",
   "id": "cnm_p255_q4",
-  "topicId": "cnm_p255"
+  "topicId": "cnm_p255",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -2271,7 +2543,9 @@
   "explanation": "梨的 5 个用不上。苹果 14－9＝5。",
   "verify": "14-9",
   "id": "cnm_p256_q1",
-  "topicId": "cnm_p256"
+  "topicId": "cnm_p256",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -2305,7 +2579,9 @@
   "explanation": "橡皮的 4 块不用。13－6＝7。",
   "verify": "13-6",
   "id": "cnm_p256_q3",
-  "topicId": "cnm_p256"
+  "topicId": "cnm_p256",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -2315,7 +2591,9 @@
   "explanation": "黄花原来的 8 朵和又放进的 2 朵都不改变红花。15－9＝6。",
   "verify": "15-9",
   "id": "cnm_p256_q4",
-  "topicId": "cnm_p256"
+  "topicId": "cnm_p256",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -2325,7 +2603,9 @@
   "explanation": "3 个十和 5 个一写成 35。",
   "verify": "30+5",
   "id": "cnm_p257_q1",
-  "topicId": "cnm_p257"
+  "topicId": "cnm_p257",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -2335,7 +2615,9 @@
   "explanation": "60 是 6 个十，十位上是 6。",
   "verify": "6",
   "id": "cnm_p257_q2",
-  "topicId": "cnm_p257"
+  "topicId": "cnm_p257",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -2345,7 +2627,9 @@
   "explanation": "五十八写作 58。",
   "verify": "58",
   "id": "cnm_p257_q3",
-  "topicId": "cnm_p257"
+  "topicId": "cnm_p257",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -2355,7 +2639,9 @@
   "explanation": "先写成 47，十位和个位对调是 74。",
   "verify": "70+4",
   "id": "cnm_p257_q4",
-  "topicId": "cnm_p257"
+  "topicId": "cnm_p257",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -2365,7 +2651,9 @@
   "explanation": "10 个十是 100。",
   "verify": "10*10",
   "id": "cnm_p258_q1",
-  "topicId": "cnm_p258"
+  "topicId": "cnm_p258",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -2375,7 +2663,9 @@
   "explanation": "100 再往前一个是 99。",
   "verify": "100-1",
   "id": "cnm_p258_q2",
-  "topicId": "cnm_p258"
+  "topicId": "cnm_p258",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -2385,7 +2675,9 @@
   "explanation": "99 的后面一个数是 100。",
   "verify": "99+1",
   "id": "cnm_p258_q3",
-  "topicId": "cnm_p258"
+  "topicId": "cnm_p258",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -2395,7 +2687,9 @@
   "explanation": "9 个十是 90，10 个一又凑成 1 个十，合起来是 100。",
   "verify": "90+10",
   "id": "cnm_p258_q4",
-  "topicId": "cnm_p258"
+  "topicId": "cnm_p258",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -2405,7 +2699,9 @@
   "explanation": "分给 2 人就是减去两个 3：16－3－3＝10。",
   "verify": "16-3-3",
   "id": "cnm_p259_q1",
-  "topicId": "cnm_p259"
+  "topicId": "cnm_p259",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -2415,7 +2711,9 @@
   "explanation": "30－10－10＝10。",
   "verify": "30-10-10",
   "id": "cnm_p259_q2",
-  "topicId": "cnm_p259"
+  "topicId": "cnm_p259",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "standard",
@@ -2425,7 +2723,9 @@
   "explanation": "装 2 袋要减两个 9：28－9－9＝10。",
   "verify": "28-9-9",
   "id": "cnm_p259_q3",
-  "topicId": "cnm_p259"
+  "topicId": "cnm_p259",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -2435,7 +2735,9 @@
   "explanation": "分 3 次要连减三次：25－8－8－8＝1。",
   "verify": "25-8-8-8",
   "id": "cnm_p259_q4",
-  "topicId": "cnm_p259"
+  "topicId": "cnm_p259",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -2445,7 +2747,9 @@
   "explanation": "付出的钱减价钱：5－2＝3（元）。",
   "verify": "5-2",
   "id": "cnm_p260_q1",
-  "topicId": "cnm_p260"
+  "topicId": "cnm_p260",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "basic",
@@ -2479,7 +2783,9 @@
   "explanation": "两样价钱加起来：4＋5＝9（元）。",
   "verify": "4+5",
   "id": "cnm_p260_q3",
-  "topicId": "cnm_p260"
+  "topicId": "cnm_p260",
+  "max_items": 1,
+  "single_value": true
  },
  {
   "difficulty": "challenge",
@@ -2489,6 +2795,8 @@
   "explanation": "两样一共 6＋3＝9 元，20－9＝11 元。",
   "verify": "20-6-3",
   "id": "cnm_p260_q4",
-  "topicId": "cnm_p260"
+  "topicId": "cnm_p260",
+  "max_items": 1,
+  "single_value": true
  }
 ]
