@@ -366,7 +366,12 @@ def main():
     if len(res["mismatch"]) > 60:
         print("  ……另有 %d 处" % (len(res["mismatch"]) - 60))
     if out:
-        print("报告：" + os.path.relpath(out, ROOT))
+        try:
+            shown = os.path.relpath(out, ROOT)
+        except ValueError:
+            # Windows 跨盘符无法算相对路径
+            shown = os.path.abspath(out)
+        print("报告：" + shown)
     if res["mismatch"] or errs:
         print("VERIFICATION FAILED")
         return 1

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>英语每日一句 · 中小学知识图谱</title>
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="stylesheet" href="/assets/css/theme.css" />
+  <style>
+    .day-nav { display:flex; gap:8px; align-items:center; margin:12px 0; flex-wrap:wrap; }
+    .sentence { font-size:28px; font-weight:700; margin:12px 0; }
+    .words { display:flex; flex-wrap:wrap; gap:8px; margin:12px 0; }
+    .word { background:var(--primary-soft); padding:8px 12px; border-radius:10px; }
+    .word small { display:block; color:var(--muted); }
+    .scene {
+      height:160px; border-radius:16px; margin:16px 0;
+      background: linear-gradient(160deg, #cdeedf, #e8f6ff);
+      display:flex; align-items:center; justify-content:center;
+      font-size:48px; border:1px solid var(--line);
+    }
+    .variants li { margin:6px 0; }
+  </style>
+</head>
+<body>
+  <main class="page" id="app"><p class="muted">加载中…</p></main>
+  <script src="/assets/js/subjects.js"></script>
+  <script src="/assets/js/storage.js"></script>
+  <script src="/assets/js/nav.js"></script>
+  <script>
+    (async function () {
+      KGNav.mountNav('english');
+      const app = document.getElementById('app');
+      const KEY = 'kg.english.day.v1';
+      let days = [];
+      try {
+        days = await fetch('/data/english/days.json').then((r) => r.json());
+      } catch (e) {
+        app.innerHTML = '<div class="card">无法加载 days.json</div>';
+        return;
+      }
+      let day = Number(localStorage.getItem(KEY) || 1);
+      if (day < 1 || day > days.length) day = 1;
+
+      const scenes = {
+        emotion: '😊', show: '🐱', eat: '🍎', swim: '🏊', family: '👨‍👩‍👧',
+        read: '📖', run: '🏃', sing: '🎵', sleep: '😴', weather: '☀️'
+      };
+
+      function render() {
+        const d = days[day - 1];
+        localStorage.setItem(KEY, String(day));
+        app.innerHTML = `
+          <h1>英语每日一句</h1>
+          <p class="muted">共 ${days.length} 天 · 本地进度保存在本机</p>
+          <div class="day-nav">
+            <button class="btn secondary" id="prev" type="button">上一句</button>
+            <span>Day ${d.day}</span>
+            <button class="btn secondary" id="next" type="button">下一句</button>
+            <select id="jump" class="input" style="max-width:120px"></select>
+          </div>
+          <div class="scene">${scenes[d.scene] || '✨'}</div>
+          <div class="sentence">${d.sentence}</div>
+          <p>${d.translation}</p>
+          <div class="words">${d.words.map((w) => `<div class="word">${w.en}<small>${w.zh}</small></div>`).join('')}</div>
+          <div class="card"><strong>提示</strong><p>${d.tip}</p></div>
+          <h3>变体句</h3>
+          <ul class="variants">${(d.variants||[]).map((v)=>`<li><strong>${v.en}</strong> — ${v.zh}</li>`).join('')}</ul>
+          <p><a class="btn" href="/explore/?subject=english">去英语知识图谱</a></p>
+        `;
+        const jump = document.getElementById('jump');
+        days.forEach((x) => {
+          const o = document.createElement('option');
+          o.value = x.day; o.textContent = 'Day ' + x.day;
+          if (x.day === day) o.selected = true;
+          jump.appendChild(o);
+        });
+        jump.onchange = () => { day = Number(jump.value); render(); };
+        document.getElementById('prev').onclick = () => { day = day <= 1 ? days.length : day - 1; render(); };
+        document.getElementById('next').onclick = () => { day = day >= days.length ? 1 : day + 1; render(); };
+      }
+      render();
+    })();
+  </script>
+</body>
+</html>

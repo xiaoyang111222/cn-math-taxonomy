@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>孩子档案 · 中小学知识图谱</title>
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="stylesheet" href="/assets/css/theme.css" />
+</head>
+<body>
+  <main class="page" id="app"></main>
+  <script src="/assets/js/subjects.js"></script>
+  <script src="/assets/js/storage.js"></script>
+  <script src="/assets/js/nav.js"></script>
+  <script>
+    (function () {
+      KGNav.mountNav('children');
+      const app = document.getElementById('app');
+
+      function uid() {
+        return 'c_' + Math.random().toString(36).slice(2, 9);
+      }
+
+      function render() {
+        const list = KGStorage.getChildren();
+        const cur = KGStorage.getCurrentChildId();
+        app.innerHTML = `
+          <h1>孩子档案</h1>
+          <p class="muted">档案仅保存在本机浏览器，不上传服务器。</p>
+          <div class="card" style="margin-bottom:16px">
+            <h3>新增</h3>
+            <div style="display:grid;gap:8px;max-width:420px">
+              <input class="input" id="name" placeholder="昵称" />
+              <input class="input" id="grade" placeholder="年级（可选）" />
+              <button class="btn" id="add" type="button">添加</button>
+            </div>
+          </div>
+          <div id="list"></div>
+        `;
+        document.getElementById('add').onclick = () => {
+          const name = document.getElementById('name').value.trim();
+          if (!name) return alert('请填写昵称');
+          const grade = document.getElementById('grade').value.trim();
+          const next = list.concat([{ id: uid(), name, grade, createdAt: Date.now() }]);
+          KGStorage.saveChildren(next);
+          if (!cur) KGStorage.setCurrentChildId(next[next.length - 1].id);
+          render();
+        };
+        const box = document.getElementById('list');
+        if (!list.length) {
+          box.innerHTML = '<p class="muted">还没有档案</p>';
+          return;
+        }
+        for (const c of list) {
+          const card = document.createElement('div');
+          card.className = 'card';
+          card.style.marginBottom = '10px';
+          card.innerHTML = `
+            <strong>${c.name}</strong>
+            ${c.id === cur ? '<span class="pill">当前</span>' : ''}
+            <div class="muted">${c.grade || '未填年级'} · ${new Date(c.createdAt).toLocaleDateString()}</div>
+            <div class="cta-row">
+              <button class="btn secondary select" type="button">设为当前</button>
+              <button class="btn ghost rename" type="button">改名</button>
+              <button class="btn ghost del" type="button">删除</button>
+            </div>`;
+          card.querySelector('.select').onclick = () => { KGStorage.setCurrentChildId(c.id); render(); };
+          card.querySelector('.rename').onclick = () => {
+            const n = prompt('新昵称', c.name);
+            if (!n) return;
+            c.name = n.trim();
+            KGStorage.saveChildren(list);
+            render();
+          };
+          card.querySelector('.del').onclick = () => {
+            if (!confirm('删除该档案？')) return;
+            const next = list.filter((x) => x.id !== c.id);
+            KGStorage.saveChildren(next);
+            if (cur === c.id) KGStorage.setCurrentChildId(next[0] ? next[0].id : null);
+            render();
+          };
+          box.appendChild(card);
+        }
+      }
+      render();
+    })();
+  </script>
+</body>
+</html>

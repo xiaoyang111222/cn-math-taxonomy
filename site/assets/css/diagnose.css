@@ -1,0 +1,69 @@
+.diag-wrap { max-width: 880px; margin: 0 auto; padding: 16px; }
+.diag-start .search-row { display: grid; gap: 10px; margin-bottom: 16px; }
+.book-groups details { margin-bottom: 8px; }
+.book-groups summary { cursor: pointer; font-weight: 600; padding: 8px 0; }
+.topic-pick {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  align-items: center;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  margin-bottom: 6px;
+  background: var(--bg-elev);
+}
+.topic-pick button { min-height: 40px; }
+
+.quiz-card { padding: 20px; }
+.quiz-card .prompt { font-size: 20px; font-weight: 600; margin: 12px 0 18px; }
+.choices { display: grid; gap: 10px; }
+.choice-btn {
+  min-height: 48px;
+  text-align: left;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: var(--bg-elev);
+  cursor: pointer;
+  font-size: 16px;
+}
+.choice-btn:hover, .choice-btn.selected {
+  border-color: var(--primary);
+  background: var(--primary-soft);
+}
+.numeric-row { display: flex; gap: 8px; }
+.progress-bar {
+  height: 8px;
+  background: var(--line);
+  border-radius: 999px;
+  overflow: hidden;
+  margin: 8px 0 16px;
+}
+.progress-bar > span {
+  display: block;
+  height: 100%;
+  background: var(--primary);
+}
+
+.result-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin: 16px 0;
+}
+@media (max-width: 700px) { .result-grid { grid-template-columns: 1fr; } }
+.result-card h3 { margin: 0 0 8px; }
+.result-card.mastered { border-top: 3px solid var(--ok); }
+.result-card.unstable { border-top: 3px solid var(--warn); }
+.result-card.weak { border-top: 3px solid var(--danger); }
+.result-card.roots { border-top: 3px solid var(--primary); }
+#resultCy { width: 100%; height: 420px; border: 1px solid var(--line); border-radius: 12px; }
+.share-modal {
+  position: fixed; inset: 0; background: rgba(0,0,0,.45);
+  display: flex; align-items: center; justify-content: center; z-index: 80; padding: 16px;
+}
+.share-modal .inner {
+  background: var(--bg-elev); border-radius: 16px; padding: 16px; max-width: 420px; width: 100%;
+}
+.share-modal img { width: 100%; border-radius: 8px; }
