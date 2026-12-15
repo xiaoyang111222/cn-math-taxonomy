@@ -1,0 +1,19 @@
+{
+  "note": "编程与其他学科知识点的跨学科关联，只作关联，不是先修边，诊断不沿这些关联回溯。单独存放在本文件。",
+  "links": [
+    {
+      "codingTopicId": "cnpr_p001",
+      "linkedTopicId": "cnm_p015",
+      "linkedSubject": "数学",
+      "linkedName": "上下前后左右",
+      "relation": "cross_subject_link（非先修边）"
+    },
+    {
+      "codingTopicId": "cnpr_p004",
+      "linkedTopicId": "cnm_p060",
+      "linkedSubject": "数学",
+      "linkedName": "简单的变化规律",
+      "relation": "cross_subject_link（非先修边）"
+    }
+  ]
+}

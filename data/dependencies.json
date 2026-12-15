@@ -42406,5 +42406,59 @@
     "prerequisiteId": "cna_j012",
     "strength": "soft",
     "reason": "同一指标「创新发展思维」的学段递进：初中学段是高中学段的前期基础。从小学愿意想象新用途，到初中围绕实际需求提出初步创新设想，再到高中结合社会需求思考引导人工智能健康发展，逐段加深。"
+  },
+  {
+    "topicId": "cnpr_p002",
+    "prerequisiteId": "cnpr_p001",
+    "strength": "hard",
+    "reason": "两次转弯需要先掌握按顺序执行前进与单次转弯，并能区分转身与移动"
+  },
+  {
+    "topicId": "cnpr_p003",
+    "prerequisiteId": "cnpr_p002",
+    "strength": "hard",
+    "reason": "绕过整面障碍墙需要先熟练掌握连续两次转弯与随时确认朝向"
+  },
+  {
+    "topicId": "cnpr_p004",
+    "prerequisiteId": "cnpr_p003",
+    "strength": "hard",
+    "reason": "使用重复循环简化连续前进，需要先理解顺序执行与格数计数"
+  },
+  {
+    "topicId": "cnpr_p005",
+    "prerequisiteId": "cnpr_p004",
+    "strength": "hard",
+    "reason": "循环转弯需要把多步前进与转弯的组合放进重复循环里反复执行"
+  },
+  {
+    "topicId": "cnpr_p006",
+    "prerequisiteId": "cnpr_p005",
+    "strength": "hard",
+    "reason": "循环嵌套是在单层循环走一段路并转弯的基础上，再用外层循环重复多段"
+  },
+  {
+    "topicId": "cnpr_p007",
+    "prerequisiteId": "cnpr_p006",
+    "strength": "hard",
+    "reason": "条件判断需要在理解顺序与基本路线控制后，根据前方是否有石头决定分支"
+  },
+  {
+    "topicId": "cnpr_p008",
+    "prerequisiteId": "cnpr_p007",
+    "strength": "hard",
+    "reason": "连续两次判断需要在单次条件判断的基础上，在转向后再次观察前方状态"
+  },
+  {
+    "topicId": "cnpr_p009",
+    "prerequisiteId": "cnpr_p008",
+    "strength": "hard",
+    "reason": "循环里判断需要同时把条件判断与重复循环结合，逐轮检测障碍并绕行"
+  },
+  {
+    "topicId": "cnpr_p010",
+    "prerequisiteId": "cnpr_p009",
+    "strength": "hard",
+    "reason": "综合挑战需要融会贯通顺序执行、循环与条件判断完成多段路线规划"
   }
 ]

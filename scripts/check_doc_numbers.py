@@ -30,6 +30,7 @@ PREFIX_TO_SUBJECT = {
     "cnz": "politics",
     "cnk": "chemistry",
     "cna": "ai_literacy",
+    "cnpr": "coding",
 }
 
 # README 表格中的学科中文名 -> questions/index.json 的学科键
@@ -46,6 +47,7 @@ LABEL_TO_SUBJECT = {
     "思想政治": "politics",
     "化学": "chemistry",
     "人工智能素养": "ai_literacy",
+    "编程": "coding",
 }
 
 problems = []

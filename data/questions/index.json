@@ -1,5 +1,5 @@
 {
-  "total": 17816,
+  "total": 17856,
   "subjects": {
     "math": {
       "file": "math.json",
@@ -48,6 +48,10 @@
     "ai_literacy": {
       "file": "ai_literacy.json",
       "count": 144
+    },
+    "coding": {
+      "file": "coding.json",
+      "count": 40
     }
   }
 }
