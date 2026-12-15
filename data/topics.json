@@ -71999,14 +71999,14 @@
     "semester": "上",
     "chapter": "八年级上册 第6单元 中华民族的抗日战争",
     "type": "conceptual",
-    "description": "知道两个战场的代表性战役。",
+    "description": "知道正面战场的平型关大捷、台儿庄战役、武汉会战与敌后战场的百团大战等代表性战役，理解两个战场相互配合、共同对敌。",
     "mastery_criteria": [
       "能说出本课的关键年代、条约或事件",
       "能把原因和结果对应到教材中的史实"
     ],
     "diagnostic_question": {
       "question": "1937年9月林彪率领的平型关大捷属于？",
-      "answer": "敌后战场的伏击战"
+      "answer": "正面战场中的伏击战"
     },
     "external": false,
     "subject": "history",
