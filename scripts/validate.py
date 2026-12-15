@@ -227,14 +227,14 @@ N_CHEM_EDGES = 0
 TAIL_REF_RE = re.compile(r"^课标印刷页码 \d+([–、]\d+)*$")
 
 
-def check_tail_ref(it, where, label, err):
-    """2026-11-22 课标待核清尾：page_or_ref 为「待核」或「课标印刷页码 N」，核对过的必须记下 2026-11-22。"""
+def check_tail_ref(it, where, label, err, verify_date="2026-11-22"):
+    """课标待核清尾：page_or_ref 为「待核」或「课标印刷页码 N」，核对过的必须记下核对日期。"""
     ref = it.get("page_or_ref")
     if ref != "待核":
         if not (isinstance(ref, str) and TAIL_REF_RE.match(ref)):
             err("%s %s课标 page_or_ref 必须是「待核」或「课标印刷页码 N」" % (where, label))
-        if "2026-11-22" not in str(it.get("text_status") or ""):
-            err("%s %s课标 text_status 必须记下 2026-11-22 的核对" % (where, label))
+        if verify_date not in str(it.get("text_status") or ""):
+            err("%s %s课标 text_status 必须记下 %s 的核对" % (where, label, verify_date))
 
 
 def err(msg):
@@ -1365,7 +1365,7 @@ def check_standards_file(std):
             last[key] = num
             if it.get("verbatim") is not False:
                 err("%s 科学课标必须显式标 verbatim:false（原文未逐页核对）" % where)
-            check_tail_ref(it, where, "科学", err)
+            check_tail_ref(it, where, "科学", err, verify_date="2026-12-15" if level == "4" else "2026-11-22")
         elif zm:
             saw_chinese = True
             level, code, num = zm.group(1), zm.group(2), int(zm.group(3))
