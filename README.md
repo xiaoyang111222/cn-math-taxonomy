@@ -202,7 +202,7 @@ print([topics[p]["name"] for p in pre])  # 「配方法」的先修知识点
 - `coding-cross-links.json`：编程与数学知识点的跨学科关联，共 2 条（`cnpr_p001` 顺序执行 → `cnm_p015` 上下前后左右；`cnpr_p004` 重复循环 → `cnm_p060` 简单的变化规律）。只作关联，不是先修边，诊断不沿这些关联回溯。
 - `english/days.json`：英语每日一句句子表，共 30 天，每天一句，含译文、逐词释义、提示和变体句。
 - `mappings/`：各版本教材映射文件（按版本、学科、学段拆分）。
-  - 连字符命名的运行时映射文件（如 `hujiao-math.json` 沪教版小学数学映射 195 条，以及苏教、北师大、浙教、沪科技、外研、中图等版本分学科/学段映射）：站点运行时读取，方案与格式见 [docs/hujiao-mapping-plan.md](docs/hujiao-mapping-plan.md)。
+  - 连字符命名的运行时映射文件（如 `hujiao-math.json` 沪教版小学数学映射 195 条，以及苏教、北师大、冀教、浙教、沪科技、外研、中图等版本分学科/学段映射）：站点运行时读取，方案与格式见 [docs/hujiao-mapping-plan.md](docs/hujiao-mapping-plan.md)。
   - `sd54_math.json`（12 条）、`yilin_english.json`（230 条）：尚未迁移的其他版本对照草稿，状态均为 draft，站点不读取，贡献约定见 [docs/edition-mappings.md](docs/edition-mappings.md)。
   - `hujiao_math.example.json`：格式示例（6 条占位值，不是真实对照）。
 - 题库核验与生成留档：`verification_report.json`（答案自动核验加独立第二遍复核的报告）、`second_pass_log.json`（第二遍复核的裁决与修正记录）、`_second_pass/`（73 个文件，解题者的原始答案和推导）、`_qbatches/`（8 个文件，题库生成批次，便于对照）、`_distractor_changelog.json`（干扰项改写记录）。
