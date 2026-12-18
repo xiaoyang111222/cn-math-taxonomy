@@ -1,0 +1,1237 @@
+{
+ "version": "lujiao",
+ "subject": "english",
+ "stage": "junior",
+ "label": "鲁教版（山东教育出版社）英语 · 初中（五四制）",
+ "status": "draft",
+ "source": "对照依据：国家中小学智慧教育平台电子教材（tch_material 目录），2026-12-18 核对抄录（文档见 docs/lujiao-english-catalog-20261218.md）。版本标签为鲁教版、提供方为山东教育出版社，五四制初中共 7 册（六年级上册至八年级下册、九年级全一册）。六年级上册、六年级下册、七年级上册、七年级下册、八年级上册、九年级全一册共 6 册书名带「（根据2022年版课程标准修订）」，为 2022 课标修订版（八年级上册与九年级全一册平台上架为出版前样张，版权页版次与 ISBN 栏空白，正式出版后复核）；八年级下册无此标，为现行版/旧版。平台每册公开前 49 页预览图，单元名与 Grammar/Pronunciation/Vocabulary/Structures 栏名抄自各册 Contents 页原图；unit 写单元，chapter 写栏目，grade 为五四制实际年级（6–9），九年级全一册按 9 年级 term 1 记录。现行版八年级下册条目 note 均以「provisional：现行版依据，待修订版出版后复核。」开头。",
+ "contributor": "自研（官方目录2026-12-18）",
+ "note": "五四制初中为六至九年级，本文件只收初中段 7 册，小学和高中暂未收录。八年级下册为现行版依据，待 2022 课标修订版出版后复核，条目 note 标 provisional。语法与语音只落目录 Grammar/Pronunciation/Structures 栏明确对应的点；词汇、日常表达、读写按单元主题落，note 带「单元级落点」。目录对不上的点不写入 entries：现在完成时及其 already/yet/ever/never/for/since、过去完成时、be supposed to 等在七册目录栏目中没有明确对应，未写入。同一知识点多处可落时取最早教学落点，不取复习单元。",
+ "entries": {
+  "cne_j003": {
+   "grade": 6,
+   "term": 1,
+   "unit": "Bridging Unit 1 Hello!",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教六上 Bridging Unit 1 Hello! Key Sentences（What's your name? How do you spell your name?），对应姓名与称呼。"
+  },
+  "cne_j005": {
+   "grade": 6,
+   "term": 1,
+   "unit": "Bridging Unit 1 Hello!",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教六上 Bridging Unit 1 Hello! Key Sentences（Hi./Hello./Good morning. How are you? Nice to meet you. What's your name?），对应问候与自我介绍。"
+  },
+  "cne_j013": {
+   "grade": 6,
+   "term": 1,
+   "unit": "Bridging Unit 2 Keep Tidy!",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教六上 Bridging Unit 2 Keep Tidy! Key Sentences（What do you have in your schoolbag? What colour is the cap? What colour are the rulers?），对应书包里的学习用品词汇。"
+  },
+  "cne_j020": {
+   "grade": 6,
+   "term": 1,
+   "unit": "Bridging Unit 2 Keep Tidy!",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教六上 Bridging Unit 2 Keep Tidy! Key Sentences（Some books are in/on/under the box.），对应用 in/on/under 说明位置。"
+  },
+  "cne_j008": {
+   "grade": 6,
+   "term": 1,
+   "unit": "Bridging Unit 3 Welcome!",
+   "chapter": "Key Sentences: What's this/that? What are these/those?",
+   "note": "鲁教六上 Bridging Unit 3 Welcome! Key Sentences 含 What's this/that? What are these/those?，对应指示代词 this/that/these/those。"
+  },
+  "cne_j004": {
+   "grade": 6,
+   "term": 1,
+   "unit": "Unit 1 You and Me",
+   "chapter": "Grammar: Simple present tense (be)",
+   "note": "鲁教六上 Unit 1 You and Me Grammar 含 Simple present tense (be)，对应be 动词 am/is/are。"
+  },
+  "cne_j006": {
+   "grade": 6,
+   "term": 1,
+   "unit": "Unit 1 You and Me",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教六上 Unit 1 You and Me 主题 You and Me（Grammar 含 Simple present tense (be)、Subject pronouns），对应读自我介绍。"
+  },
+  "cne_j015": {
+   "grade": 6,
+   "term": 1,
+   "unit": "Unit 1 You and Me",
+   "chapter": "Grammar: Simple present tense (be)",
+   "note": "鲁教六上 Unit 1 You and Me Grammar 含 Simple present tense (be)，对应 be 动词一般疑问句（be 动词一般现在时的疑问形式）。"
+  },
+  "cne_j001": {
+   "grade": 6,
+   "term": 1,
+   "unit": "Unit 2 We're Family!",
+   "chapter": "Pronunciation: Word stress (1)",
+   "note": "鲁教六上 Unit 2 We're Family! Pronunciation 含 Word stress (1)，对应单词重音。"
+  },
+  "cne_j024": {
+   "grade": 6,
+   "term": 1,
+   "unit": "Unit 2 We're Family!",
+   "chapter": "Grammar: Simple present tense (do)",
+   "note": "鲁教六上 Unit 2 We're Family! Grammar 含 Simple present tense (do)，对应do 与 does 构成一般现在时疑问句和否定句。"
+  },
+  "cne_j246": {
+   "grade": 6,
+   "term": 1,
+   "unit": "Unit 2 We're Family!",
+   "chapter": "Grammar: Possessive ('s)",
+   "note": "鲁教六上 Unit 2 We're Family! Grammar 含 Possessive ('s)，对应名词所有格 's。"
+  },
+  "cne_j007": {
+   "grade": 6,
+   "term": 1,
+   "unit": "Unit 2 We're Family!",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教六上 Unit 2 We're Family! 标题 We're Family!，对应家庭成员词汇。"
+  },
+  "cne_j011": {
+   "grade": 6,
+   "term": 1,
+   "unit": "Unit 2 We're Family!",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教六上 Unit 2 We're Family! 标题 We're Family!，对应介绍家人。"
+  },
+  "cne_j012": {
+   "grade": 6,
+   "term": 1,
+   "unit": "Unit 2 We're Family!",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教六上 Unit 2 We're Family! 标题 We're Family!，对应读家庭介绍。"
+  },
+  "cne_j019": {
+   "grade": 6,
+   "term": 1,
+   "unit": "Unit 3 My School",
+   "chapter": "Grammar: Prepositions of position (in front of, behind, between, next to, across from)",
+   "note": "鲁教六上 Unit 3 My School Grammar 含 Prepositions of position (in front of, behind, between, next to, across from)，对应方位介词。更早的 Bridging Unit 2 Key Sentences 仅有 in/on/under。"
+  },
+  "cne_j076": {
+   "grade": 6,
+   "term": 1,
+   "unit": "Unit 3 My School",
+   "chapter": "Grammar: There be structure",
+   "note": "鲁教六上 Unit 3 My School Grammar 含 There be structure，对应There be 句型。"
+  },
+  "cne_j075": {
+   "grade": 6,
+   "term": 1,
+   "unit": "Unit 3 My School",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教六上 Unit 3 My School 标题 My School，对应学校场所词汇。"
+  },
+  "cne_j077": {
+   "grade": 6,
+   "term": 1,
+   "unit": "Unit 3 My School",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教六上 Unit 3 My School 标题 My School 及 Grammar 含 There be structure、Prepositions of position，对应询问学校场所。"
+  },
+  "cne_j078": {
+   "grade": 6,
+   "term": 1,
+   "unit": "Unit 3 My School",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教六上 Unit 3 My School 标题 My School 及 Grammar 含 Prepositions of position，对应读学校位置。"
+  },
+  "cne_j098": {
+   "grade": 6,
+   "term": 1,
+   "unit": "Unit 4 My Favourite Subject",
+   "chapter": "Pronunciation: /eɪ/, /aɪ/, /ɔɪ/; /əʊ/, /aʊ/; /ɪə/, /eə/, /ʊə/ Linking",
+   "note": "鲁教六上 Unit 4 My Favourite Subject Pronunciation 含 /eɪ/, /aɪ/, /ɔɪ/; /əʊ/, /aʊ/; /ɪə/, /eə/, /ʊə/ Linking，对应辅音与元音连读。"
+  },
+  "cne_j041": {
+   "grade": 6,
+   "term": 1,
+   "unit": "Unit 4 My Favourite Subject",
+   "chapter": "Grammar: Conjunctions (and, but, because)",
+   "note": "鲁教六上 Unit 4 My Favourite Subject Grammar 含 Conjunctions (and, but, because)，对应because 说明原因。"
+  },
+  "cne_j063": {
+   "grade": 6,
+   "term": 1,
+   "unit": "Unit 4 My Favourite Subject",
+   "chapter": "Grammar: Conjunctions (and, but, because)",
+   "note": "鲁教六上 Unit 4 My Favourite Subject Grammar 含 Conjunctions (and, but, because)，对应Why 与 because。"
+  },
+  "cne_j040": {
+   "grade": 6,
+   "term": 1,
+   "unit": "Unit 4 My Favourite Subject",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教六上 Unit 4 My Favourite Subject 标题 My Favourite Subject，对应学科词汇。"
+  },
+  "cne_j042": {
+   "grade": 6,
+   "term": 1,
+   "unit": "Unit 4 My Favourite Subject",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教六上 Unit 4 My Favourite Subject 标题 My Favourite Subject 及 Grammar 含 because，对应谈论最喜欢的学科并说明原因。"
+  },
+  "cne_j043": {
+   "grade": 6,
+   "term": 1,
+   "unit": "Unit 4 My Favourite Subject",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教六上 Unit 4 My Favourite Subject 标题 My Favourite Subject，对应读课程介绍。"
+  },
+  "cne_j107": {
+   "grade": 6,
+   "term": 1,
+   "unit": "Unit 5 Fun Clubs",
+   "chapter": "Pronunciation: /p/, /b/; /t/, /d/; /k/, /g/; /f/, /v/ Incomplete plosion",
+   "note": "鲁教六上 Unit 5 Fun Clubs Pronunciation 含 /p/, /b/; /t/, /d/; /k/, /g/; /f/, /v/ Incomplete plosion，对应不完全爆破。"
+  },
+  "cne_j045": {
+   "grade": 6,
+   "term": 1,
+   "unit": "Unit 5 Fun Clubs",
+   "chapter": "Grammar: Modal verb for ability (can)",
+   "note": "鲁教六上 Unit 5 Fun Clubs Grammar 含 Modal verb for ability (can)，对应情态动词 can。"
+  },
+  "cne_j025": {
+   "grade": 6,
+   "term": 1,
+   "unit": "Unit 5 Fun Clubs",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教六上 Unit 5 Fun Clubs 标题 Fun Clubs 及 Grammar 含 Modal verb for ability (can)，对应谈论社团运动。"
+  },
+  "cne_j026": {
+   "grade": 6,
+   "term": 1,
+   "unit": "Unit 5 Fun Clubs",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教六上 Unit 5 Fun Clubs 标题 Fun Clubs，对应读体育社团短文。"
+  },
+  "cne_j044": {
+   "grade": 6,
+   "term": 1,
+   "unit": "Unit 5 Fun Clubs",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教六上 Unit 5 Fun Clubs 标题 Fun Clubs，对应才艺与俱乐部词汇。"
+  },
+  "cne_j046": {
+   "grade": 6,
+   "term": 1,
+   "unit": "Unit 5 Fun Clubs",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教六上 Unit 5 Fun Clubs 标题 Fun Clubs 及 Grammar 含 Modal verb for ability (can)，对应谈论才能与俱乐部。"
+  },
+  "cne_j047": {
+   "grade": 6,
+   "term": 1,
+   "unit": "Unit 5 Fun Clubs",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教六上 Unit 5 Fun Clubs 标题 Fun Clubs，对应读俱乐部广告。"
+  },
+  "cne_j049": {
+   "grade": 6,
+   "term": 2,
+   "unit": "Unit 1 A Day in the Life",
+   "chapter": "Grammar: Time expressions",
+   "note": "鲁教六下 Unit 1 A Day in the Life Grammar 含 Time expressions，对应时刻表达。"
+  },
+  "cne_j048": {
+   "grade": 6,
+   "term": 2,
+   "unit": "Unit 1 A Day in the Life",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教六下 Unit 1 A Day in the Life 标题 A Day in the Life，对应日常作息词汇。"
+  },
+  "cne_j051": {
+   "grade": 6,
+   "term": 2,
+   "unit": "Unit 1 A Day in the Life",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教六下 Unit 1 A Day in the Life Grammar 含 Wh-questions (what time, when, what)，对应询问和说明每天几点做什么。"
+  },
+  "cne_j052": {
+   "grade": 6,
+   "term": 2,
+   "unit": "Unit 1 A Day in the Life",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教六下 Unit 1 A Day in the Life 标题 A Day in the Life，对应读一天的安排。"
+  },
+  "cne_j002": {
+   "grade": 6,
+   "term": 2,
+   "unit": "Unit 2 Happy Birthday!",
+   "chapter": "Pronunciation: Intonation",
+   "note": "鲁教六下 Unit 2 Happy Birthday! Pronunciation 含 Intonation，对应句末升降调。"
+  },
+  "cne_j037": {
+   "grade": 6,
+   "term": 2,
+   "unit": "Unit 2 Happy Birthday!",
+   "chapter": "Grammar: Ordinal numbers, Wh-questions review",
+   "note": "鲁教六下 Unit 2 Happy Birthday! Grammar 含 Ordinal numbers, Wh-questions review，对应用 When 问日期、用序数词回答。Unit 1 Grammar 已列 when 的 Wh-questions，但序数词首见于本单元。"
+  },
+  "cne_j032": {
+   "grade": 6,
+   "term": 2,
+   "unit": "Unit 2 Happy Birthday!",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教六下 Unit 2 Happy Birthday! 标题 Happy Birthday!，对应生日聚会词汇。"
+  },
+  "cne_j036": {
+   "grade": 6,
+   "term": 2,
+   "unit": "Unit 2 Happy Birthday!",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教六下 Unit 2 Happy Birthday! 标题 Happy Birthday! 及 Grammar 含 Ordinal numbers，对应月份与序数词。"
+  },
+  "cne_j038": {
+   "grade": 6,
+   "term": 2,
+   "unit": "Unit 2 Happy Birthday!",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教六下 Unit 2 Happy Birthday! 标题 Happy Birthday!，对应谈论生日。"
+  },
+  "cne_j039": {
+   "grade": 6,
+   "term": 2,
+   "unit": "Unit 2 Happy Birthday!",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教六下 Unit 2 Happy Birthday! 标题 Happy Birthday!，对应读生日安排。"
+  },
+  "cne_j009": {
+   "grade": 6,
+   "term": 2,
+   "unit": "Unit 3 Animal Friends",
+   "chapter": "Grammar: Plurals",
+   "note": "鲁教六下 Unit 3 Animal Friends Grammar 含 Plurals，对应名词复数。"
+  },
+  "cne_j064": {
+   "grade": 6,
+   "term": 2,
+   "unit": "Unit 3 Animal Friends",
+   "chapter": "Grammar: Adjectives",
+   "note": "鲁教六下 Unit 3 Animal Friends Grammar 含 Adjectives，对应描述性形容词。"
+  },
+  "cne_j062": {
+   "grade": 6,
+   "term": 2,
+   "unit": "Unit 3 Animal Friends",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教六下 Unit 3 Animal Friends 标题 Animal Friends，对应动物词汇。"
+  },
+  "cne_j065": {
+   "grade": 6,
+   "term": 2,
+   "unit": "Unit 3 Animal Friends",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教六下 Unit 3 Animal Friends 标题 Animal Friends，对应谈论动物。"
+  },
+  "cne_j066": {
+   "grade": 6,
+   "term": 2,
+   "unit": "Unit 3 Animal Friends",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教六下 Unit 3 Animal Friends 标题 Animal Friends，对应读动物介绍。"
+  },
+  "cne_j058": {
+   "grade": 6,
+   "term": 2,
+   "unit": "Unit 4 No Rules, No Order",
+   "chapter": "Grammar: Imperatives",
+   "note": "鲁教六下 Unit 4 No Rules, No Order Grammar 含 Imperatives，对应祈使句。"
+  },
+  "cne_j059": {
+   "grade": 6,
+   "term": 2,
+   "unit": "Unit 4 No Rules, No Order",
+   "chapter": "Grammar: Modal verbs (can, have to, must)",
+   "note": "鲁教六下 Unit 4 No Rules, No Order Grammar 含 Modal verbs (can, have to, must)，对应must 与 have to。"
+  },
+  "cne_j057": {
+   "grade": 6,
+   "term": 2,
+   "unit": "Unit 4 No Rules, No Order",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教六下 Unit 4 No Rules, No Order 标题 No Rules, No Order，对应校规词汇。"
+  },
+  "cne_j060": {
+   "grade": 6,
+   "term": 2,
+   "unit": "Unit 4 No Rules, No Order",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教六下 Unit 4 No Rules, No Order 标题 No Rules, No Order 及 Grammar 含 Modal verbs (can, have to, must)，对应说明规则。"
+  },
+  "cne_j061": {
+   "grade": 6,
+   "term": 2,
+   "unit": "Unit 4 No Rules, No Order",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教六下 Unit 4 No Rules, No Order 标题 No Rules, No Order，对应读校规。"
+  },
+  "cne_j014": {
+   "grade": 6,
+   "term": 2,
+   "unit": "Unit 5 Keep Fit",
+   "chapter": "Grammar: Possessive pronouns",
+   "note": "鲁教六下 Unit 5 Keep Fit Grammar 含 Possessive pronouns，对应形容词性物主代词。"
+  },
+  "cne_j050": {
+   "grade": 6,
+   "term": 2,
+   "unit": "Unit 5 Keep Fit",
+   "chapter": "Grammar: Adverbs of frequency",
+   "note": "鲁教六下 Unit 5 Keep Fit Grammar 含 Adverbs of frequency，对应频度副词。"
+  },
+  "cne_j247": {
+   "grade": 6,
+   "term": 2,
+   "unit": "Unit 5 Keep Fit",
+   "chapter": "Grammar: Possessive pronouns",
+   "note": "鲁教六下 Unit 5 Keep Fit Grammar 含 Possessive pronouns，对应名词性物主代词。"
+  },
+  "cne_j103": {
+   "grade": 6,
+   "term": 2,
+   "unit": "Unit 5 Keep Fit",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教六下 Unit 5 Keep Fit 标题 Keep Fit，对应运动习惯词汇。"
+  },
+  "cne_j105": {
+   "grade": 6,
+   "term": 2,
+   "unit": "Unit 5 Keep Fit",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教六下 Unit 5 Keep Fit 标题 Keep Fit 及 Grammar 含 Adverbs of frequency，对应谈论锻炼频率。"
+  },
+  "cne_j106": {
+   "grade": 6,
+   "term": 2,
+   "unit": "Unit 5 Keep Fit",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教六下 Unit 5 Keep Fit 标题 Keep Fit，对应读锻炼调查。"
+  },
+  "cne_j104": {
+   "grade": 6,
+   "term": 2,
+   "unit": "Unit 5 Keep Fit",
+   "chapter": "Grammar: Adverbs of frequency",
+   "note": "鲁教六下 Unit 5 Keep Fit Grammar 含 Adverbs of frequency，对应 How often 问频率（频率副词与频率提问同单元）。"
+  },
+  "cne_j028": {
+   "grade": 6,
+   "term": 2,
+   "unit": "Unit 6 Eat Well",
+   "chapter": "Grammar: Countable and uncountable nouns",
+   "note": "鲁教六下 Unit 6 Eat Well Grammar 含 Countable and uncountable nouns，对应可数与不可数名词。"
+  },
+  "cne_j248": {
+   "grade": 6,
+   "term": 2,
+   "unit": "Unit 6 Eat Well",
+   "chapter": "Grammar: Alternative questions",
+   "note": "鲁教六下 Unit 6 Eat Well Grammar 含 Alternative questions，对应选择疑问句。"
+  },
+  "cne_j027": {
+   "grade": 6,
+   "term": 2,
+   "unit": "Unit 6 Eat Well",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教六下 Unit 6 Eat Well 标题 Eat Well，对应食物词汇。"
+  },
+  "cne_j030": {
+   "grade": 6,
+   "term": 2,
+   "unit": "Unit 6 Eat Well",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教六下 Unit 6 Eat Well 标题 Eat Well 及 Grammar 含 Alternative questions，对应谈论食物喜好。"
+  },
+  "cne_j031": {
+   "grade": 6,
+   "term": 2,
+   "unit": "Unit 6 Eat Well",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教六下 Unit 6 Eat Well 标题 Eat Well，对应读饮食短文。"
+  },
+  "cne_j083": {
+   "grade": 6,
+   "term": 2,
+   "unit": "Unit 6 Eat Well",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教六下 Unit 6 Eat Well 标题 Eat Well，对应食物词汇。7 下 Unit 3 Vocabulary 另有 Words related to food and cooking，取更早的主题单元。"
+  },
+  "cne_j033": {
+   "grade": 6,
+   "term": 2,
+   "unit": "Unit 7 Go Shopping",
+   "chapter": "Grammar: Wh-questions review",
+   "note": "鲁教六下 Unit 7 Go Shopping Grammar 含 Wh-questions review，对应用 How much 问价格。"
+  },
+  "cne_j034": {
+   "grade": 6,
+   "term": 2,
+   "unit": "Unit 7 Go Shopping",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教六下 Unit 7 Go Shopping 标题 Go Shopping，对应购物询价。"
+  },
+  "cne_j035": {
+   "grade": 6,
+   "term": 2,
+   "unit": "Unit 7 Go Shopping",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教六下 Unit 7 Go Shopping 标题 Go Shopping，对应读购物对话。"
+  },
+  "cne_j068": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Unit 1 Here and Now",
+   "chapter": "Grammar: Present continuous tense (1)",
+   "note": "鲁教七上 Unit 1 Here and Now Grammar 含 Present continuous tense (1)，对应现在进行时的构成。"
+  },
+  "cne_j067": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Unit 1 Here and Now",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教七上 Unit 1 Here and Now 标题 Here and Now 及 Grammar 含 Present continuous tense (1)，对应正在进行的活动词汇。"
+  },
+  "cne_j069": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Unit 1 Here and Now",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教七上 Unit 1 Here and Now 标题 Here and Now 及 Grammar 含 Present continuous tense (1)，对应询问正在做什么。"
+  },
+  "cne_j070": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Unit 1 Here and Now",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教七上 Unit 1 Here and Now 标题 Here and Now 及 Grammar 含 Present continuous tense (1)，对应读正在发生的事。"
+  },
+  "cne_j071": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Unit 2 Rain or Shine",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教七上 Unit 2 Rain or Shine 标题 Rain or Shine，对应天气词汇。"
+  },
+  "cne_j073": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Unit 2 Rain or Shine",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教七上 Unit 2 Rain or Shine 标题 Rain or Shine，对应谈论天气。"
+  },
+  "cne_j074": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Unit 2 Rain or Shine",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教七上 Unit 2 Rain or Shine 标题 Rain or Shine，对应读天气消息。"
+  },
+  "cne_j088": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Unit 3 A Day to Remember",
+   "chapter": "Grammar: Simple past tense (1)",
+   "note": "鲁教七上 Unit 3 A Day to Remember Grammar 含 Simple past tense (1)，对应was 与 were。目录只写 (1)，was/were 归属 (1) 为推断。"
+  },
+  "cne_j089": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Unit 3 A Day to Remember",
+   "chapter": "Grammar: Simple past tense (1)",
+   "note": "鲁教七上 Unit 3 A Day to Remember Grammar 含 Simple past tense (1)，对应规则动词过去式。"
+  },
+  "cne_j094": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Unit 4 Once upon a Time",
+   "chapter": "Grammar: Simple past tense (2)",
+   "note": "鲁教七上 Unit 4 Once upon a Time Grammar 含 Simple past tense (2)，对应Did 提问。"
+  },
+  "cne_j095": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Unit 4 Once upon a Time",
+   "chapter": "Grammar: Simple past tense (2)",
+   "note": "鲁教七上 Unit 4 Once upon a Time Grammar 含 Simple past tense (2)，对应不规则动词过去式。"
+  },
+  "cne_j163": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Unit 4 Once upon a Time",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教七上 Unit 4 Once upon a Time 标题 Once upon a Time，对应故事用词。"
+  },
+  "cne_j166": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Unit 4 Once upon a Time",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教七上 Unit 4 Once upon a Time 标题 Once upon a Time 及 Grammar 含 Simple past tense (2)，对应用过去时复述故事。"
+  },
+  "cne_j167": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Unit 4 Once upon a Time",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教七上 Unit 4 Once upon a Time 标题 Once upon a Time，对应读故事。"
+  },
+  "cne_j100": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Unit 5 Happy Holiday",
+   "chapter": "Grammar: A review of the simple past tense",
+   "note": "鲁教七上 Unit 5 Happy Holiday Grammar 含 A review of the simple past tense，对应一般过去时叙述假期。"
+  },
+  "cne_j249": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Unit 5 Happy Holiday",
+   "chapter": "Grammar: Indefinite pronouns",
+   "note": "鲁教七上 Unit 5 Happy Holiday Grammar 含 Indefinite pronouns，对应不定代词 something 与 anything。"
+  },
+  "cne_j099": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Unit 5 Happy Holiday",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教七上 Unit 5 Happy Holiday 标题 Happy Holiday，对应假期地点词汇。"
+  },
+  "cne_j101": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Unit 5 Happy Holiday",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教七上 Unit 5 Happy Holiday 标题 Happy Holiday，对应谈论假期去向。"
+  },
+  "cne_j102": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Unit 5 Happy Holiday",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教七上 Unit 5 Happy Holiday 标题 Happy Holiday，对应读假期短文。"
+  },
+  "cne_j137": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Unit 6 Home Sweet Home",
+   "chapter": "Pronunciation: Sense groups and pauses",
+   "note": "鲁教七上 Unit 6 Home Sweet Home Pronunciation 含 Sense groups and pauses，对应意群停顿。"
+  },
+  "cne_j151": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Unit 6 Home Sweet Home",
+   "chapter": "Grammar: Can/Could for polite requests and permission",
+   "note": "鲁教七上 Unit 6 Home Sweet Home Grammar 含 Can/Could for polite requests and permission，对应could 表示请求。"
+  },
+  "cne_j018": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Unit 6 Home Sweet Home",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教七上 Unit 6 Home Sweet Home 标题 Home Sweet Home，对应房间与家具词汇。"
+  },
+  "cne_j152": {
+   "grade": 7,
+   "term": 1,
+   "unit": "Unit 6 Home Sweet Home",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教七上 Unit 6 Home Sweet Home Grammar 含 Can/Could for polite requests and permission，对应礼貌提出请求。"
+  },
+  "cne_j109": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Unit 1 Same or Different?",
+   "chapter": "Grammar: Comparatives with -(i)er and more",
+   "note": "鲁教七下 Unit 1 Same or Different? Grammar 含 Comparatives with -(i)er and more，对应形容词比较级。"
+  },
+  "cne_j110": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Unit 1 Same or Different?",
+   "chapter": "Grammar: Comparatives with -(i)er and more",
+   "note": "鲁教七下 Unit 1 Same or Different? Grammar 含 Comparatives with -(i)er and more，对应用 than 比较。"
+  },
+  "cne_j250": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Unit 1 Same or Different?",
+   "chapter": "Grammar: as ... as",
+   "note": "鲁教七下 Unit 1 Same or Different? Grammar 含 as ... as，对应as ... as 同级比较。"
+  },
+  "cne_j108": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Unit 1 Same or Different?",
+   "chapter": "Vocabulary: Words related to comparison",
+   "note": "单元级落点：鲁教七下 Unit 1 Same or Different? Vocabulary 栏 Words related to comparison，对应性格形容词词汇。"
+  },
+  "cne_j111": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Unit 1 Same or Different?",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教七下 Unit 1 Same or Different? 标题 Same or Different? 及 Grammar 含 Comparatives with -(i)er and more，对应比较两人。"
+  },
+  "cne_j112": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Unit 1 Same or Different?",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教七下 Unit 1 Same or Different? 标题 Same or Different? 及 Grammar 含 Comparatives with -(i)er and more，对应读人物比较。"
+  },
+  "cne_j114": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Unit 2 Amazing Plants and Animals",
+   "chapter": "Grammar: Superlatives with -(i)est and most",
+   "note": "鲁教七下 Unit 2 Amazing Plants and Animals Grammar 含 Superlatives with -(i)est and most，对应形容词最高级。"
+  },
+  "cne_j169": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Unit 2 Amazing Plants and Animals",
+   "chapter": "Grammar: Superlatives with -(i)est and most",
+   "note": "鲁教七下 Unit 2 Amazing Plants and Animals Grammar 含 Superlatives with -(i)est and most，对应比较级与最高级的选用。"
+  },
+  "cne_j072": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Unit 3 What a Delicious Meal!",
+   "chapter": "Grammar: Exclamatory sentences",
+   "note": "鲁教七下 Unit 3 What a Delicious Meal! Grammar 含 Exclamatory sentences，对应感叹句。"
+  },
+  "cne_j129": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Unit 3 What a Delicious Meal!",
+   "chapter": "Vocabulary: Words related to food and cooking",
+   "note": "单元级落点：鲁教七下 Unit 3 What a Delicious Meal! Vocabulary 栏 Words related to food and cooking，对应烹饪用词。"
+  },
+  "cne_j130": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Unit 3 What a Delicious Meal!",
+   "chapter": "Vocabulary: Adverbs of sequence",
+   "note": "单元级落点：鲁教七下 Unit 3 What a Delicious Meal! Vocabulary 栏 Adverbs of sequence，对应顺序词 first、next、then。"
+  },
+  "cne_j131": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Unit 3 What a Delicious Meal!",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教七下 Unit 3 What a Delicious Meal! Vocabulary 含 Adverbs of sequence、Words related to food and cooking，对应说明做法。"
+  },
+  "cne_j132": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Unit 3 What a Delicious Meal!",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教七下 Unit 3 What a Delicious Meal! 标题 What a Delicious Meal! 及 Vocabulary 含 Words related to food and cooking，对应读食谱。"
+  },
+  "cne_j118": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Unit 4 Plan for Yourself",
+   "chapter": "Grammar: infinitives as objects",
+   "note": "鲁教七下 Unit 4 Plan for Yourself Grammar 含 infinitives as objects，对应不定式作宾语。"
+  },
+  "cne_j122": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Unit 4 Plan for Yourself",
+   "chapter": "Grammar: Future with be going to",
+   "note": "鲁教七下 Unit 4 Plan for Yourself Grammar 含 Future with be going to，对应be going to 表示打算。"
+  },
+  "cne_j121": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Unit 4 Plan for Yourself",
+   "chapter": "Vocabulary: Words related to jobs",
+   "note": "单元级落点：鲁教七下 Unit 4 Plan for Yourself Vocabulary 栏 Words related to jobs，对应职业打算词汇。"
+  },
+  "cne_j123": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Unit 4 Plan for Yourself",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教七下 Unit 4 Plan for Yourself 标题 Plan for Yourself 及 Grammar 含 Future with be going to，对应谈论将来打算。"
+  },
+  "cne_j124": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Unit 4 Plan for Yourself",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教七下 Unit 4 Plan for Yourself 标题 Plan for Yourself，对应读计划短文。"
+  },
+  "cne_j126": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Unit 5 When Tomorrow Comes",
+   "chapter": "Grammar: Simple future tense (will)",
+   "note": "鲁教七下 Unit 5 When Tomorrow Comes Grammar 含 Simple future tense (will)，对应will 表示将来。"
+  },
+  "cne_j125": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Unit 5 When Tomorrow Comes",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教七下 Unit 5 When Tomorrow Comes 标题 When Tomorrow Comes，对应未来生活词汇。"
+  },
+  "cne_j127": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Unit 5 When Tomorrow Comes",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教七下 Unit 5 When Tomorrow Comes 标题 When Tomorrow Comes 及 Grammar 含 Simple future tense (will)，对应预测未来。"
+  },
+  "cne_j128": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Unit 5 When Tomorrow Comes",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教七下 Unit 5 When Tomorrow Comes 标题 When Tomorrow Comes 及 Grammar 含 Simple future tense (will)，对应读未来预测。"
+  },
+  "cne_j139": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Unit 6 Let's Communicate!",
+   "chapter": "Grammar: Zero and first conditionals",
+   "note": "鲁教七下 Unit 6 Let's Communicate! Grammar 含 Zero and first conditionals，对应if 条件状语从句。"
+  },
+  "cne_j140": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Unit 6 Let's Communicate!",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教七下 Unit 6 Let's Communicate! Grammar 含 Zero and first conditionals，对应用条件句给建议。"
+  },
+  "cne_j022": {
+   "grade": 7,
+   "term": 2,
+   "unit": "Unit 7 For Fun For Health For Spirit",
+   "chapter": "Vocabulary: Words related to physical education",
+   "note": "单元级落点：鲁教七下 Unit 7 For Fun For Health For Spirit Vocabulary 栏 Words related to physical education，对应球类运动词汇。更早的六上 Unit 5 Fun Clubs 未明列运动项目。"
+  },
+  "cne_j147": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Unit 1 Time to Relax",
+   "chapter": "Grammar: Infinitives as adverbials and object complements",
+   "note": "鲁教八上 Unit 1 Time to Relax Grammar 含 Infinitives as adverbials and object complements，对应不定式表示目的。"
+  },
+  "cne_j143": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Unit 2 Stay Healthy",
+   "chapter": "Grammar: Modal verbs for advice (should, could)",
+   "note": "鲁教八上 Unit 2 Stay Healthy Grammar 含 Modal verbs for advice (should, could)，对应should 表示建议。"
+  },
+  "cne_j251": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Unit 2 Stay Healthy",
+   "chapter": "Grammar: Reflexive pronouns",
+   "note": "鲁教八上 Unit 2 Stay Healthy Grammar 含 Reflexive pronouns，对应反身代词。"
+  },
+  "cne_j142": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Unit 2 Stay Healthy",
+   "chapter": "Vocabulary: Words describing health problems",
+   "note": "单元级落点：鲁教八上 Unit 2 Stay Healthy Vocabulary 栏 Words describing health problems，对应身体不适词汇。"
+  },
+  "cne_j144": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Unit 2 Stay Healthy",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教八上 Unit 2 Stay Healthy 标题 Stay Healthy 及 Grammar 含 Modal verbs for advice (should, could)，对应关心身体并给建议。"
+  },
+  "cne_j145": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Unit 2 Stay Healthy",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教八上 Unit 2 Stay Healthy 标题 Stay Healthy 及 Grammar 含 Modal verbs for advice (should, could)，对应读健康建议。"
+  },
+  "cne_j155": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Unit 3 Growing Up",
+   "chapter": "Grammar: Conjunctions (although, until, so that)",
+   "note": "鲁教八上 Unit 3 Growing Up Grammar 含 Conjunctions (although, until, so that)，对应although 引导让步。"
+  },
+  "cne_j165": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Unit 3 Growing Up",
+   "chapter": "Grammar: Conjunctions (although, until, so that)",
+   "note": "鲁教八上 Unit 3 Growing Up Grammar 含 Conjunctions (although, until, so that)，对应so that 表示目的。"
+  },
+  "cne_j154": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Unit 3 Growing Up",
+   "chapter": "Vocabulary: Positive and negative adjectives about feelings and emotions",
+   "note": "单元级落点：鲁教八上 Unit 3 Growing Up Vocabulary 栏 Positive and negative adjectives about feelings and emotions，对应情绪与压力词汇。"
+  },
+  "cne_j170": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Unit 4 The Wonders of Nature",
+   "chapter": "Vocabulary: How + adjective/adverb",
+   "note": "单元级落点：鲁教八上 Unit 4 The Wonders of Nature Vocabulary 栏 How + adjective/adverb，对应陈述地理事实。"
+  },
+  "cne_j168": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Unit 4 The Wonders of Nature",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教八上 Unit 4 The Wonders of Nature 标题 The Wonders of Nature，对应地理名称词汇。"
+  },
+  "cne_j171": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Unit 4 The Wonders of Nature",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教八上 Unit 4 The Wonders of Nature 标题 The Wonders of Nature，对应读地理短文。"
+  },
+  "cne_j159": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Unit 5 Nature's Temper",
+   "chapter": "Grammar: Past continuous tense",
+   "note": "鲁教八上 Unit 5 Nature's Temper Grammar 含 Past continuous tense，对应过去进行时。"
+  },
+  "cne_j158": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Unit 5 Nature's Temper",
+   "chapter": "Vocabulary: Collocations related to natural disasters",
+   "note": "单元级落点：鲁教八上 Unit 5 Nature's Temper Vocabulary 栏 Collocations related to natural disasters，对应暴风雨词汇。"
+  },
+  "cne_j161": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Unit 5 Nature's Temper",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教八上 Unit 5 Nature's Temper Grammar 含 Past continuous tense，对应描述当时的动作。"
+  },
+  "cne_j162": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Unit 5 Nature's Temper",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教八上 Unit 5 Nature's Temper 标题 Nature's Temper 及 Grammar 含 Past continuous tense，对应读暴风雨故事。"
+  },
+  "cne_j164": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Unit 6 Crossing Cultures",
+   "chapter": "Grammar: Conjunctions (so ... that, unless, as soon as)",
+   "note": "鲁教八上 Unit 6 Crossing Cultures Grammar 含 Conjunctions (so ... that, unless, as soon as)，对应unless 表示除非。"
+  },
+  "cne_j224": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Unit 6 Crossing Cultures",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教八上 Unit 6 Crossing Cultures 标题 Crossing Cultures，对应社交习俗词汇。"
+  },
+  "cne_j226": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Unit 6 Crossing Cultures",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教八上 Unit 6 Crossing Cultures 标题 Crossing Cultures，对应说明各地该怎么做。"
+  },
+  "cne_j227": {
+   "grade": 8,
+   "term": 1,
+   "unit": "Unit 6 Crossing Cultures",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教八上 Unit 6 Crossing Cultures 标题 Crossing Cultures，对应读习俗说明。"
+  },
+  "cne_j209": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Unit 1 When was he born?",
+   "chapter": "Structures: Passive voice",
+   "note": "provisional：现行版依据，待修订版出版后复核。鲁教八下 Unit 1 When was he born? Structures 含 Passive voice，单元标题与 Adverbial clauses with when 均为过去时语境，对应一般过去时被动语态；早于九全 Unit 1 的现在时与过去时被动语态复习。"
+  },
+  "cne_j243": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Unit 2 It's a nice day, isn't it?",
+   "chapter": "Structures: Tag questions",
+   "note": "provisional：现行版依据，待修订版出版后复核。鲁教八下 Unit 2 It's a nice day, isn't it? Structures 含 Tag questions，对应反意疑问句。"
+  },
+  "cne_j188": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Unit 4 How can we become good learners?",
+   "chapter": "Structures: Verb + by with gerund",
+   "note": "provisional：现行版依据，待修订版出版后复核。鲁教八下 Unit 4 How can we become good learners? Structures 含 Verb + by with gerund，对应by 加动名词。"
+  },
+  "cne_j187": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Unit 4 How can we become good learners?",
+   "chapter": "单元级落点",
+   "note": "provisional：现行版依据，待修订版出版后复核。单元级落点：鲁教八下 Unit 4 How can we become good learners? Topics: Learning how to learn，对应学习方法词汇。"
+  },
+  "cne_j189": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Unit 4 How can we become good learners?",
+   "chapter": "单元级落点",
+   "note": "provisional：现行版依据，待修订版出版后复核。单元级落点：鲁教八下 Unit 4 How can we become good learners? Functions: Talk about how to study，对应交流学习方法。"
+  },
+  "cne_j190": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Unit 4 How can we become good learners?",
+   "chapter": "单元级落点",
+   "note": "provisional：现行版依据，待修订版出版后复核。单元级落点：鲁教八下 Unit 4 How can we become good learners? Topics: Learning how to learn，对应读学习建议。"
+  },
+  "cne_j192": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Unit 5 I think that mooncakes are delicious!",
+   "chapter": "Structures: Objective clauses with that, if and whether",
+   "note": "provisional：现行版依据，待修订版出版后复核。鲁教八下 Unit 5 I think that mooncakes are delicious! Structures 含 Objective clauses with that, if and whether，对应that 引导宾语从句。"
+  },
+  "cne_j193": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Unit 5 I think that mooncakes are delicious!",
+   "chapter": "Structures: Objective clauses with that, if and whether",
+   "note": "provisional：现行版依据，待修订版出版后复核。鲁教八下 Unit 5 I think that mooncakes are delicious! Structures 含 Objective clauses with that, if and whether，对应if 与 whether 宾语从句。"
+  },
+  "cne_j191": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Unit 5 I think that mooncakes are delicious!",
+   "chapter": "单元级落点",
+   "note": "provisional：现行版依据，待修订版出版后复核。单元级落点：鲁教八下 Unit 5 I think that mooncakes are delicious! Topics: Festivals，对应节日食物词汇。"
+  },
+  "cne_j194": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Unit 5 I think that mooncakes are delicious!",
+   "chapter": "单元级落点",
+   "note": "provisional：现行版依据，待修订版出版后复核。单元级落点：鲁教八下 Unit 5 I think that mooncakes are delicious! Topics: Festivals，对应谈论节日。"
+  },
+  "cne_j195": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Unit 5 I think that mooncakes are delicious!",
+   "chapter": "单元级落点",
+   "note": "provisional：现行版依据，待修订版出版后复核。单元级落点：鲁教八下 Unit 5 I think that mooncakes are delicious! Topics: Festivals 及标题 mooncakes，对应读中秋短文。"
+  },
+  "cne_j197": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Unit 6 Could you please tell me where the restrooms are?",
+   "chapter": "Structures: Objective clauses with wh-questions",
+   "note": "provisional：现行版依据，待修订版出版后复核。鲁教八下 Unit 6 Could you please tell me where the restrooms are? Structures 含 Objective clauses with wh-questions，对应疑问词宾语从句。"
+  },
+  "cne_j196": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Unit 6 Could you please tell me where the restrooms are?",
+   "chapter": "单元级落点",
+   "note": "provisional：现行版依据，待修订版出版后复核。单元级落点：鲁教八下 Unit 6 Could you please tell me where the restrooms are? Topics: Getting around，对应公共场所词汇。"
+  },
+  "cne_j198": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Unit 6 Could you please tell me where the restrooms are?",
+   "chapter": "单元级落点",
+   "note": "provisional：现行版依据，待修订版出版后复核。单元级落点：鲁教八下 Unit 6 Could you please tell me where the restrooms are? Functions: Ask for information politely, Follow directions，对应礼貌问路。"
+  },
+  "cne_j199": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Unit 6 Could you please tell me where the restrooms are?",
+   "chapter": "单元级落点",
+   "note": "provisional：现行版依据，待修订版出版后复核。单元级落点：鲁教八下 Unit 6 Could you please tell me where the restrooms are? Functions: Ask for information politely, Follow directions，对应读问路对话。"
+  },
+  "cne_j201": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Unit 7 I used to be afraid of the dark",
+   "chapter": "Structures: Used to",
+   "note": "provisional：现行版依据，待修订版出版后复核。鲁教八下 Unit 7 I used to be afraid of the dark Structures 含 Used to，对应used to 表示过去习惯。"
+  },
+  "cne_j200": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Unit 7 I used to be afraid of the dark",
+   "chapter": "单元级落点",
+   "note": "provisional：现行版依据，待修订版出版后复核。单元级落点：鲁教八下 Unit 7 I used to be afraid of the dark Topics: How we have changed，对应今昔变化词汇。"
+  },
+  "cne_j202": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Unit 7 I used to be afraid of the dark",
+   "chapter": "单元级落点",
+   "note": "provisional：现行版依据，待修订版出版后复核。单元级落点：鲁教八下 Unit 7 I used to be afraid of the dark Functions: Talk about what you used to be like，对应比较过去和现在。"
+  },
+  "cne_j203": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Unit 7 I used to be afraid of the dark",
+   "chapter": "单元级落点",
+   "note": "provisional：现行版依据，待修订版出版后复核。单元级落点：鲁教八下 Unit 7 I used to be afraid of the dark Topics: How we have changed，对应读变化短文。"
+  },
+  "cne_j205": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Unit 8 What are the shirts made of?",
+   "chapter": "Structures: Passive voice (present tense)",
+   "note": "provisional：现行版依据，待修订版出版后复核。鲁教八下 Unit 8 What are the shirts made of? Structures 含 Passive voice (present tense)，对应一般现在时被动语态。八下 Unit 1 Structures 仅写 Passive voice 未分时态，故取明确标注现在时的本单元；早于九全 Unit 1。"
+  },
+  "cne_j204": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Unit 8 What are the shirts made of?",
+   "chapter": "单元级落点",
+   "note": "provisional：现行版依据，待修订版出版后复核。单元级落点：鲁教八下 Unit 8 What are the shirts made of? Topics: Things made in China，对应材料词汇。"
+  },
+  "cne_j206": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Unit 8 What are the shirts made of?",
+   "chapter": "单元级落点",
+   "note": "provisional：现行版依据，待修订版出版后复核。单元级落点：鲁教八下 Unit 8 What are the shirts made of? Functions: Talk about what products are made of and where they were made，对应询问由什么制成。"
+  },
+  "cne_j207": {
+   "grade": 8,
+   "term": 2,
+   "unit": "Unit 8 What are the shirts made of?",
+   "chapter": "单元级落点",
+   "note": "provisional：现行版依据，待修订版出版后复核。单元级落点：鲁教八下 Unit 8 What are the shirts made of? Topics: Things made in China，对应读产品介绍。"
+  },
+  "cne_j208": {
+   "grade": 9,
+   "term": 1,
+   "unit": "Unit 1 Power of Ideas",
+   "chapter": "Vocabulary: Words related to inventions",
+   "note": "单元级落点：鲁教九全 Unit 1 Power of Ideas Vocabulary 栏 Words related to inventions，对应发明物词汇。"
+  },
+  "cne_j210": {
+   "grade": 9,
+   "term": 1,
+   "unit": "Unit 1 Power of Ideas",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教九全 Unit 1 Power of Ideas 标题 Power of Ideas 及 Grammar 含 Passive voice with simple present and past tenses，对应询问发明时间。"
+  },
+  "cne_j211": {
+   "grade": 9,
+   "term": 1,
+   "unit": "Unit 1 Power of Ideas",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教九全 Unit 1 Power of Ideas Vocabulary 含 Words related to inventions，对应读发明介绍。"
+  },
+  "cne_j254": {
+   "grade": 9,
+   "term": 1,
+   "unit": "Unit 2 Beyond Earth",
+   "chapter": "Grammar: Passive voice with simple future tense",
+   "note": "鲁教九全 Unit 2 Beyond Earth Grammar 含 Passive voice with simple future tense，对应一般将来时的被动语态。"
+  },
+  "cne_j255": {
+   "grade": 9,
+   "term": 1,
+   "unit": "Unit 2 Beyond Earth",
+   "chapter": "Vocabulary: Words to describe space exploration",
+   "note": "单元级落点：鲁教九全 Unit 2 Beyond Earth Vocabulary 栏 Words to describe space exploration，对应太空探索词汇。"
+  },
+  "cne_j221": {
+   "grade": 9,
+   "term": 1,
+   "unit": "Unit 3 Feel the Rhythm",
+   "chapter": "Grammar: Relative clauses with that, which, and who",
+   "note": "鲁教九全 Unit 3 Feel the Rhythm Grammar 含 Relative clauses with that, which, and who，对应定语从句。"
+  },
+  "cne_j220": {
+   "grade": 9,
+   "term": 1,
+   "unit": "Unit 3 Feel the Rhythm",
+   "chapter": "Vocabulary: Words related to music",
+   "note": "单元级落点：鲁教九全 Unit 3 Feel the Rhythm Vocabulary 栏 Words related to music，对应音乐类型词汇。"
+  },
+  "cne_j222": {
+   "grade": 9,
+   "term": 1,
+   "unit": "Unit 3 Feel the Rhythm",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教九全 Unit 3 Feel the Rhythm 标题 Feel the Rhythm，对应说明喜欢的音乐。"
+  },
+  "cne_j223": {
+   "grade": 9,
+   "term": 1,
+   "unit": "Unit 3 Feel the Rhythm",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教九全 Unit 3 Feel the Rhythm 标题 Feel the Rhythm，对应读音乐偏好。"
+  },
+  "cne_j256": {
+   "grade": 9,
+   "term": 1,
+   "unit": "Unit 4 More than a Game",
+   "chapter": "Grammar: Subject-verb agreement",
+   "note": "鲁教九全 Unit 4 More than a Game Grammar 含 Subject-verb agreement，对应主谓一致。"
+  },
+  "cne_j257": {
+   "grade": 9,
+   "term": 1,
+   "unit": "Unit 4 More than a Game",
+   "chapter": "Vocabulary: Words related to sports events",
+   "note": "单元级落点：鲁教九全 Unit 4 More than a Game Vocabulary 栏 Words related to sports events，对应体育赛事词汇。"
+  },
+  "cne_j217": {
+   "grade": 9,
+   "term": 1,
+   "unit": "Unit 6 A Look into the Past",
+   "chapter": "Grammar: Modal verbs for possibilities",
+   "note": "鲁教九全 Unit 6 A Look into the Past Grammar 含 Modal verbs for possibilities，对应must 表示推测。"
+  },
+  "cne_j236": {
+   "grade": 9,
+   "term": 1,
+   "unit": "Unit 8 Reduce, Reuse, Recycle",
+   "chapter": "Vocabulary: Words related to pollution and solutions",
+   "note": "单元级落点：鲁教九全 Unit 8 Reduce, Reuse, Recycle Vocabulary 栏 Words related to pollution and solutions，对应环境保护词汇。"
+  },
+  "cne_j238": {
+   "grade": 9,
+   "term": 1,
+   "unit": "Unit 8 Reduce, Reuse, Recycle",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教九全 Unit 8 Reduce, Reuse, Recycle 标题 Reduce, Reuse, Recycle，对应谈论环保做法。"
+  },
+  "cne_j239": {
+   "grade": 9,
+   "term": 1,
+   "unit": "Unit 8 Reduce, Reuse, Recycle",
+   "chapter": "单元级落点",
+   "note": "单元级落点：鲁教九全 Unit 8 Reduce, Reuse, Recycle 标题 Reduce, Reuse, Recycle，对应读环保倡议。"
+  },
+  "cne_j237": {
+   "grade": 9,
+   "term": 1,
+   "unit": "Unit 9 Travel Around",
+   "chapter": "Grammar: A review of different tenses (1)",
+   "note": "鲁教九全 Unit 9 Travel Around Grammar 含 A review of different tenses (1)，对应时态选择。本点本身即多时态综合选用，取目录首次出现的 different tenses 综合复习单元。"
+  }
+ }
+}
