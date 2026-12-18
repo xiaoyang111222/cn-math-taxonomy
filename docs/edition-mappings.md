@@ -2,7 +2,7 @@
 
 对应 Issue #11（沪教版等其他教材版本）。
 
-> **运行时映射以 [`docs/hujiao-mapping-plan.md`](hujiao-mapping-plan.md) 为准。** 站点现在只读 `data/mappings/hujiao-math.json`（连字符文件名、`entries` 以 `topicId` 为键、`term` 为 1/2）。没有映射条目的知识点在页面上写「该版本暂未覆盖」，不退回人教版的册次。本文继续只约束尚未迁走的下划线贡献文件（`sd54_math.json`、`yilin_english.json` 等，格式与校验见下），它们页面不读取；文中「审核后合并进 topic 的 `mappings`」的做法，运行时不走。
+> **运行时映射以 [`docs/hujiao-mapping-plan.md`](hujiao-mapping-plan.md) 为准。** 站点现在只读 `data/mappings/hujiao-math.json`（连字符文件名、`entries` 以 `topicId` 为键、`term` 为 1/2）。没有映射条目的知识点在页面上写「该版本暂未覆盖」，不退回人教版的册次。本文继续只约束尚未迁走的下划线贡献文件（目前只剩 `sd54_math.json`，格式与校验见下），它们页面不读取；文中「审核后合并进 topic 的 `mappings`」的做法，运行时不走。
 
 ## 方案
 

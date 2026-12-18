@@ -201,7 +201,7 @@ MAPPING_FILE_STATUS = ("example", "draft", "reviewed")
 # 运行时映射文件（连字符文件名，规则见 docs/hujiao-mapping-plan.md 第 2 节）：{version}-{subject}[-{stage}].json
 RT_VERSION_RE = re.compile(r"^[a-z][a-z0-9]*(?:-old)?$")  # 同一出版社的旧版教材在版本键后加 -old（如 waiyan-old），文件名里的连字符照写
 RT_FILE_RE = re.compile(r"^([a-z][a-z0-9]*(?:-old)?)-([a-z]+)(?:-([a-z]+))?\.json$")
-RT_VERSIONS = ("hujiao", "hukeji", "zhongtu", "zhejiao", "waiyan", "waiyan-old", "beishida", "sujiao", "jijiao", "lujiao")  # 鲁教版自 2026-12-17 起（五四制初中 grade 6–9）；冀教版自 2026-12-16 起（小学为 6-3 学制，小学 grade 1–6，初中 grade 7–9）；苏教版自 2026-12-14 起（小学为 6-3 学制，小学 grade 1–6）；北师大版自 2026-12-12 起（小学为 6-3 学制，小学 grade 1–6）；中华中图版自 2026-12-04 起；浙教版、外研版自 2026-12-09 起；外研版旧版（Module 制）自 2026-12-09 起
+RT_VERSIONS = ("hujiao", "hukeji", "zhongtu", "zhejiao", "waiyan", "waiyan-old", "beishida", "sujiao", "jijiao", "lujiao", "yilin")  # 译林版自 2026-12-18 起（小学为三年级起点，英语小学 grade 3–6）；鲁教版自 2026-12-17 起（五四制初中 grade 6–9）；冀教版自 2026-12-16 起（小学为 6-3 学制，小学 grade 1–6，初中 grade 7–9）；苏教版自 2026-12-14 起（小学为 6-3 学制，小学 grade 1–6）；北师大版自 2026-12-12 起（小学为 6-3 学制，小学 grade 1–6）；中华中图版自 2026-12-04 起；浙教版、外研版自 2026-12-09 起；外研版旧版（Module 制）自 2026-12-09 起
 RT_SUBJECTS = ("math", "english", "physics", "chemistry", "geography", "biology")  # 数学自一期；英语映射自 2026-11-28 起；物理映射自 2026-11-30 起；化学映射自 2026-12-02 起；地理映射自 2026-12-04 起，版本含中华中图版；生物映射自 2026-12-05 起
 RT_STAGE_GRADES = {"primary": (1, 5), "junior": (6, 9), "senior": (10, 12)}  # 一期小学；二期初中（2026-11-29 起），grade 6–9；高中映射自 2026-12-01 起，grade 10–12
 RT_HEAD_FIELDS = {"version", "subject", "stage", "label", "status", "source", "contributor", "note", "entries"}
@@ -546,7 +546,7 @@ def check_runtime_mapping_files(ids):
         if status == "reviewed" and not entries:
             err("%s status 为 reviewed 时 entries 至少一条" % where)
         lo, hi = RT_STAGE_GRADES.get(stage, (1, 5))
-        if version in ("beishida", "sujiao", "jijiao") and stage == "primary":
+        if version in ("beishida", "sujiao", "jijiao", "yilin") and stage == "primary":
             hi = 6
         for tid, e in entries.items():
             ew = "%s entries.%s" % (where, tid)
