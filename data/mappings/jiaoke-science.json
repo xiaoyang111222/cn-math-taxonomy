@@ -1,0 +1,1664 @@
+{
+  "version": "jiaoke",
+  "subject": "science",
+  "stage": "primary",
+  "label": "教科版（教育科学出版社）科学 · 小学",
+  "status": "draft",
+  "source": "对照依据：国家中小学智慧教育平台电子教材（tch_material 目录），2026-12-19 核对。版本标签教科版、学段小学、学科科学，恰 12 册（一年级上册至六年级下册，提供方教育科学出版社）：一上、一下、二上、二下、三上、三下、四上、五上、六上共 9 册书名带「（根据2022年版课程标准修订）」，为修订版；四年级下册、五年级下册、六年级下册无此标，为现行版。册次与内容 ID 见 docs/jiaoke-catalog-20261219.md。本图谱小学科学知识点（cns_p）的 chapter 本来就是教科版单元目录（见 README 小学科学节：四下、五下、六下修订版尚未发行，暂按现行目录），所以本映射是身份落点：unit 取知识点自身 chapter 里的「第N单元 单元名」，chapter 写知识点名（课名），grade、term 取知识点自身，不另抄预览图目录。",
+  "contributor": "自研（官方目录2026-12-19）",
+  "note": "本图谱小学科学本体即教科版，262 个知识点全部落点（262/262），一上 14、一下 13、二上 14、二下 13、三上至四下各 24、五上至六下各 28。四年级下册、五年级下册、六年级下册为现行版依据，待修订版出版后复核，这三册全部条目 note 以 provisional 开头；其余九册为修订版，无 provisional。初中科学是浙教版本体，不在本文件范围。网站不为科学提供版本选择器，本文件随站发布供对照使用。",
+  "entries": {
+    "cns_p001": {
+      "grade": 1,
+      "term": 1,
+      "unit": "第1单元 周围的植物",
+      "chapter": "我们知道的植物"
+    },
+    "cns_p002": {
+      "grade": 1,
+      "term": 1,
+      "unit": "第1单元 周围的植物",
+      "chapter": "观察植物"
+    },
+    "cns_p003": {
+      "grade": 1,
+      "term": 1,
+      "unit": "第1单元 周围的植物",
+      "chapter": "植物长在哪里"
+    },
+    "cns_p004": {
+      "grade": 1,
+      "term": 1,
+      "unit": "第1单元 周围的植物",
+      "chapter": "给植物画张「像」"
+    },
+    "cns_p005": {
+      "grade": 1,
+      "term": 1,
+      "unit": "第1单元 周围的植物",
+      "chapter": "植物的变化"
+    },
+    "cns_p006": {
+      "grade": 1,
+      "term": 1,
+      "unit": "第1单元 周围的植物",
+      "chapter": "校园里的植物"
+    },
+    "cns_p008": {
+      "grade": 1,
+      "term": 1,
+      "unit": "第2单元 我们自己",
+      "chapter": "我们的身体"
+    },
+    "cns_p009": {
+      "grade": 1,
+      "term": 1,
+      "unit": "第2单元 我们自己",
+      "chapter": "发现生长"
+    },
+    "cns_p010": {
+      "grade": 1,
+      "term": 1,
+      "unit": "第2单元 我们自己",
+      "chapter": "游戏中的观察"
+    },
+    "cns_p011": {
+      "grade": 1,
+      "term": 1,
+      "unit": "第2单元 我们自己",
+      "chapter": "气味告诉我们"
+    },
+    "cns_p012": {
+      "grade": 1,
+      "term": 1,
+      "unit": "第2单元 我们自己",
+      "chapter": "通过感官来发现"
+    },
+    "cns_p013": {
+      "grade": 1,
+      "term": 1,
+      "unit": "第2单元 我们自己",
+      "chapter": "观察与比较"
+    },
+    "cns_p014": {
+      "grade": 1,
+      "term": 1,
+      "unit": "第2单元 我们自己",
+      "chapter": "做个「时间胶囊」"
+    },
+    "cns_p015": {
+      "grade": 1,
+      "term": 1,
+      "unit": "第2单元 我们自己",
+      "chapter": "保护我们的感官"
+    },
+    "cns_p016": {
+      "grade": 1,
+      "term": 2,
+      "unit": "第1单元 身边的物体",
+      "chapter": "观察物体的特征"
+    },
+    "cns_p017": {
+      "grade": 1,
+      "term": 2,
+      "unit": "第1单元 身边的物体",
+      "chapter": "给物体分类"
+    },
+    "cns_p018": {
+      "grade": 1,
+      "term": 2,
+      "unit": "第1单元 身边的物体",
+      "chapter": "比较物体的轻重"
+    },
+    "cns_p019": {
+      "grade": 1,
+      "term": 2,
+      "unit": "第1单元 身边的物体",
+      "chapter": "认识物体的形状"
+    },
+    "cns_p020": {
+      "grade": 1,
+      "term": 2,
+      "unit": "第1单元 身边的物体",
+      "chapter": "观察一杯水"
+    },
+    "cns_p021": {
+      "grade": 1,
+      "term": 2,
+      "unit": "第1单元 身边的物体",
+      "chapter": "哪个流动得快"
+    },
+    "cns_p022": {
+      "grade": 1,
+      "term": 2,
+      "unit": "第1单元 身边的物体",
+      "chapter": "它们去哪里了"
+    },
+    "cns_p024": {
+      "grade": 1,
+      "term": 2,
+      "unit": "第2单元 常见的动物",
+      "chapter": "我们周围的动物"
+    },
+    "cns_p025": {
+      "grade": 1,
+      "term": 2,
+      "unit": "第2单元 常见的动物",
+      "chapter": "观察一种动物"
+    },
+    "cns_p026": {
+      "grade": 1,
+      "term": 2,
+      "unit": "第2单元 常见的动物",
+      "chapter": "给蜗牛建个「家」"
+    },
+    "cns_p027": {
+      "grade": 1,
+      "term": 2,
+      "unit": "第2单元 常见的动物",
+      "chapter": "水中的动物"
+    },
+    "cns_p028": {
+      "grade": 1,
+      "term": 2,
+      "unit": "第2单元 常见的动物",
+      "chapter": "它们吃什么"
+    },
+    "cns_p030": {
+      "grade": 1,
+      "term": 2,
+      "unit": "第2单元 常见的动物",
+      "chapter": "动物联欢会"
+    },
+    "cns_p031": {
+      "grade": 2,
+      "term": 1,
+      "unit": "第1单元 造房子",
+      "chapter": "动物的「家」"
+    },
+    "cns_p032": {
+      "grade": 2,
+      "term": 1,
+      "unit": "第1单元 造房子",
+      "chapter": "我们的家"
+    },
+    "cns_p033": {
+      "grade": 2,
+      "term": 1,
+      "unit": "第1单元 造房子",
+      "chapter": "家里的物品"
+    },
+    "cns_p034": {
+      "grade": 2,
+      "term": 1,
+      "unit": "第1单元 造房子",
+      "chapter": "设计小房子"
+    },
+    "cns_p035": {
+      "grade": 2,
+      "term": 1,
+      "unit": "第1单元 造房子",
+      "chapter": "建造小房子"
+    },
+    "cns_p036": {
+      "grade": 2,
+      "term": 1,
+      "unit": "第1单元 造房子",
+      "chapter": "「小房子」展示会"
+    },
+    "cns_p038": {
+      "grade": 2,
+      "term": 1,
+      "unit": "第2单元 地球家园",
+      "chapter": "地球家园有什么"
+    },
+    "cns_p039": {
+      "grade": 2,
+      "term": 1,
+      "unit": "第2单元 地球家园",
+      "chapter": "我们的校园"
+    },
+    "cns_p040": {
+      "grade": 2,
+      "term": 1,
+      "unit": "第2单元 地球家园",
+      "chapter": "我们周围的空气"
+    },
+    "cns_p041": {
+      "grade": 2,
+      "term": 1,
+      "unit": "第2单元 地球家园",
+      "chapter": "不同的天气"
+    },
+    "cns_p042": {
+      "grade": 2,
+      "term": 1,
+      "unit": "第2单元 地球家园",
+      "chapter": "不同的季节"
+    },
+    "cns_p043": {
+      "grade": 2,
+      "term": 1,
+      "unit": "第2单元 地球家园",
+      "chapter": "太阳与白天"
+    },
+    "cns_p044": {
+      "grade": 2,
+      "term": 1,
+      "unit": "第2单元 地球家园",
+      "chapter": "夜晚的月亮"
+    },
+    "cns_p045": {
+      "grade": 2,
+      "term": 1,
+      "unit": "第2单元 地球家园",
+      "chapter": "记录天气日历"
+    },
+    "cns_p046": {
+      "grade": 2,
+      "term": 2,
+      "unit": "第1单元 探秘恐龙",
+      "chapter": "恐龙的故事"
+    },
+    "cns_p047": {
+      "grade": 2,
+      "term": 2,
+      "unit": "第1单元 探秘恐龙",
+      "chapter": "挖掘恐龙「化石」"
+    },
+    "cns_p048": {
+      "grade": 2,
+      "term": 2,
+      "unit": "第1单元 探秘恐龙",
+      "chapter": "测量恐龙「化石」"
+    },
+    "cns_p049": {
+      "grade": 2,
+      "term": 2,
+      "unit": "第1单元 探秘恐龙",
+      "chapter": "拼接恐龙「化石」"
+    },
+    "cns_p050": {
+      "grade": 2,
+      "term": 2,
+      "unit": "第1单元 探秘恐龙",
+      "chapter": "复原恐龙"
+    },
+    "cns_p051": {
+      "grade": 2,
+      "term": 2,
+      "unit": "第1单元 探秘恐龙",
+      "chapter": "制作恐龙模型"
+    },
+    "cns_p052": {
+      "grade": 2,
+      "term": 2,
+      "unit": "第1单元 探秘恐龙",
+      "chapter": "我们的恐龙公园"
+    },
+    "cns_p054": {
+      "grade": 2,
+      "term": 2,
+      "unit": "第2单元 玩磁铁",
+      "chapter": "磁铁能吸引什么"
+    },
+    "cns_p055": {
+      "grade": 2,
+      "term": 2,
+      "unit": "第2单元 玩磁铁",
+      "chapter": "比较力量的大小"
+    },
+    "cns_p059": {
+      "grade": 2,
+      "term": 2,
+      "unit": "第2单元 玩磁铁",
+      "chapter": "让小车动起来"
+    },
+    "cns_p056": {
+      "grade": 2,
+      "term": 2,
+      "unit": "第2单元 玩磁铁",
+      "chapter": "隔物吸铁"
+    },
+    "cns_p057": {
+      "grade": 2,
+      "term": 2,
+      "unit": "第2单元 玩磁铁",
+      "chapter": "设计钓鱼玩具"
+    },
+    "cns_p223": {
+      "grade": 2,
+      "term": 2,
+      "unit": "第2单元 玩磁铁",
+      "chapter": "我们来钓鱼"
+    },
+    "cns_p061": {
+      "grade": 3,
+      "term": 1,
+      "unit": "第1单元 天气",
+      "chapter": "我们关心天气"
+    },
+    "cns_p062": {
+      "grade": 3,
+      "term": 1,
+      "unit": "第1单元 天气",
+      "chapter": "认识气温计"
+    },
+    "cns_p063": {
+      "grade": 3,
+      "term": 1,
+      "unit": "第1单元 天气",
+      "chapter": "测量气温"
+    },
+    "cns_p064": {
+      "grade": 3,
+      "term": 1,
+      "unit": "第1单元 天气",
+      "chapter": "测量降水量"
+    },
+    "cns_p065": {
+      "grade": 3,
+      "term": 1,
+      "unit": "第1单元 天气",
+      "chapter": "观测风"
+    },
+    "cns_p069": {
+      "grade": 3,
+      "term": 1,
+      "unit": "第1单元 天气",
+      "chapter": "观察云"
+    },
+    "cns_p066": {
+      "grade": 3,
+      "term": 1,
+      "unit": "第1单元 天气",
+      "chapter": "天气预报"
+    },
+    "cns_p261": {
+      "grade": 3,
+      "term": 1,
+      "unit": "第1单元 天气",
+      "chapter": "天气的影响"
+    },
+    "cns_p067": {
+      "grade": 3,
+      "term": 1,
+      "unit": "第2单元 水",
+      "chapter": "水到哪里去了"
+    },
+    "cns_p068": {
+      "grade": 3,
+      "term": 1,
+      "unit": "第2单元 水",
+      "chapter": "水珠从哪里来"
+    },
+    "cns_p070": {
+      "grade": 3,
+      "term": 1,
+      "unit": "第2单元 水",
+      "chapter": "水沸腾了"
+    },
+    "cns_p071": {
+      "grade": 3,
+      "term": 1,
+      "unit": "第2单元 水",
+      "chapter": "水结冰了"
+    },
+    "cns_p072": {
+      "grade": 3,
+      "term": 1,
+      "unit": "第2单元 水",
+      "chapter": "冰熔化了"
+    },
+    "cns_p073": {
+      "grade": 3,
+      "term": 1,
+      "unit": "第2单元 水",
+      "chapter": "水能溶解多少物质"
+    },
+    "cns_p074": {
+      "grade": 3,
+      "term": 1,
+      "unit": "第2单元 水",
+      "chapter": "加快溶解"
+    },
+    "cns_p075": {
+      "grade": 3,
+      "term": 1,
+      "unit": "第2单元 水",
+      "chapter": "用水分离"
+    },
+    "cns_p076": {
+      "grade": 3,
+      "term": 1,
+      "unit": "第3单元 物体的运动",
+      "chapter": "运动和位置"
+    },
+    "cns_p077": {
+      "grade": 3,
+      "term": 1,
+      "unit": "第3单元 物体的运动",
+      "chapter": "各种各样的运动"
+    },
+    "cns_p078": {
+      "grade": 3,
+      "term": 1,
+      "unit": "第3单元 物体的运动",
+      "chapter": "直线运动和曲线运动"
+    },
+    "cns_p079": {
+      "grade": 3,
+      "term": 1,
+      "unit": "第3单元 物体的运动",
+      "chapter": "相同距离比快慢"
+    },
+    "cns_p262": {
+      "grade": 3,
+      "term": 1,
+      "unit": "第3单元 物体的运动",
+      "chapter": "相同时间比快慢"
+    },
+    "cns_p080": {
+      "grade": 3,
+      "term": 1,
+      "unit": "第3单元 物体的运动",
+      "chapter": "运动和能量"
+    },
+    "cns_p081": {
+      "grade": 3,
+      "term": 1,
+      "unit": "第3单元 物体的运动",
+      "chapter": "设计和制作“过山车”"
+    },
+    "cns_p263": {
+      "grade": 3,
+      "term": 1,
+      "unit": "第3单元 物体的运动",
+      "chapter": "测试“过山车”"
+    },
+    "cns_p082": {
+      "grade": 3,
+      "term": 2,
+      "unit": "第1单元 辨别方向",
+      "chapter": "根据太阳辨别方向"
+    },
+    "cns_p083": {
+      "grade": 3,
+      "term": 2,
+      "unit": "第1单元 辨别方向",
+      "chapter": "利用自然物辨别方向"
+    },
+    "cns_p084": {
+      "grade": 3,
+      "term": 2,
+      "unit": "第1单元 辨别方向",
+      "chapter": "利用磁铁辨别方向"
+    },
+    "cns_p085": {
+      "grade": 3,
+      "term": 2,
+      "unit": "第1单元 辨别方向",
+      "chapter": "磁极与方向"
+    },
+    "cns_p264": {
+      "grade": 3,
+      "term": 2,
+      "unit": "第1单元 辨别方向",
+      "chapter": "制作小磁针"
+    },
+    "cns_p265": {
+      "grade": 3,
+      "term": 2,
+      "unit": "第1单元 辨别方向",
+      "chapter": "设计指南针"
+    },
+    "cns_p086": {
+      "grade": 3,
+      "term": 2,
+      "unit": "第1单元 辨别方向",
+      "chapter": "制作指南针"
+    },
+    "cns_p266": {
+      "grade": 3,
+      "term": 2,
+      "unit": "第1单元 辨别方向",
+      "chapter": "用指南针“寻宝”"
+    },
+    "cns_p087": {
+      "grade": 3,
+      "term": 2,
+      "unit": "第2单元 动物的一生",
+      "chapter": "不同种类的动物"
+    },
+    "cns_p088": {
+      "grade": 3,
+      "term": 2,
+      "unit": "第2单元 动物的一生",
+      "chapter": "动物的繁殖"
+    },
+    "cns_p089": {
+      "grade": 3,
+      "term": 2,
+      "unit": "第2单元 动物的一生",
+      "chapter": "迎接蚕宝宝的到来"
+    },
+    "cns_p090": {
+      "grade": 3,
+      "term": 2,
+      "unit": "第2单元 动物的一生",
+      "chapter": "幼蚕在生长"
+    },
+    "cns_p267": {
+      "grade": 3,
+      "term": 2,
+      "unit": "第2单元 动物的一生",
+      "chapter": "蚕变了新模样"
+    },
+    "cns_p268": {
+      "grade": 3,
+      "term": 2,
+      "unit": "第2单元 动物的一生",
+      "chapter": "茧中钻出了蚕蛾"
+    },
+    "cns_p091": {
+      "grade": 3,
+      "term": 2,
+      "unit": "第2单元 动物的一生",
+      "chapter": "昆虫的一生"
+    },
+    "cns_p092": {
+      "grade": 3,
+      "term": 2,
+      "unit": "第2单元 动物的一生",
+      "chapter": "动物的生命周期"
+    },
+    "cns_p093": {
+      "grade": 3,
+      "term": 2,
+      "unit": "第3单元 只有一个地球",
+      "chapter": "地球是我们的家园"
+    },
+    "cns_p094": {
+      "grade": 3,
+      "term": 2,
+      "unit": "第3单元 只有一个地球",
+      "chapter": "水的星球"
+    },
+    "cns_p095": {
+      "grade": 3,
+      "term": 2,
+      "unit": "第3单元 只有一个地球",
+      "chapter": "地球的卫星"
+    },
+    "cns_p269": {
+      "grade": 3,
+      "term": 2,
+      "unit": "第3单元 只有一个地球",
+      "chapter": "我们来造“环形山”"
+    },
+    "cns_p096": {
+      "grade": 3,
+      "term": 2,
+      "unit": "第3单元 只有一个地球",
+      "chapter": "发光发热的太阳"
+    },
+    "cns_p097": {
+      "grade": 3,
+      "term": 2,
+      "unit": "第3单元 只有一个地球",
+      "chapter": "一天中影子的变化"
+    },
+    "cns_p098": {
+      "grade": 3,
+      "term": 2,
+      "unit": "第3单元 只有一个地球",
+      "chapter": "地球的「兄弟姐妹」"
+    },
+    "cns_p099": {
+      "grade": 3,
+      "term": 2,
+      "unit": "第3单元 只有一个地球",
+      "chapter": "制作地球科普海报"
+    },
+    "cns_p100": {
+      "grade": 4,
+      "term": 1,
+      "unit": "第1单元 空气",
+      "chapter": "感受空气"
+    },
+    "cns_p101": {
+      "grade": 4,
+      "term": 1,
+      "unit": "第1单元 空气",
+      "chapter": "空气能占据空间吗"
+    },
+    "cns_p102": {
+      "grade": 4,
+      "term": 1,
+      "unit": "第1单元 空气",
+      "chapter": "空气占据的空间会改变吗"
+    },
+    "cns_p103": {
+      "grade": 4,
+      "term": 1,
+      "unit": "第1单元 空气",
+      "chapter": "空气有质量吗"
+    },
+    "cns_p104": {
+      "grade": 4,
+      "term": 1,
+      "unit": "第1单元 空气",
+      "chapter": "空气流动有力量"
+    },
+    "cns_p105": {
+      "grade": 4,
+      "term": 1,
+      "unit": "第1单元 空气",
+      "chapter": "我们来做「热气球」"
+    },
+    "cns_p106": {
+      "grade": 4,
+      "term": 1,
+      "unit": "第1单元 空气",
+      "chapter": "风的成因"
+    },
+    "cns_p224": {
+      "grade": 4,
+      "term": 1,
+      "unit": "第1单元 空气",
+      "chapter": "自制打气筒"
+    },
+    "cns_p107": {
+      "grade": 4,
+      "term": 1,
+      "unit": "第2单元 呼吸与消化",
+      "chapter": "我们的呼吸与消化"
+    },
+    "cns_p108": {
+      "grade": 4,
+      "term": 1,
+      "unit": "第2单元 呼吸与消化",
+      "chapter": "认识呼吸器官"
+    },
+    "cns_p109": {
+      "grade": 4,
+      "term": 1,
+      "unit": "第2单元 呼吸与消化",
+      "chapter": "呼吸的变化"
+    },
+    "cns_p225": {
+      "grade": 4,
+      "term": 1,
+      "unit": "第2单元 呼吸与消化",
+      "chapter": "测量肺活量"
+    },
+    "cns_p110": {
+      "grade": 4,
+      "term": 1,
+      "unit": "第2单元 呼吸与消化",
+      "chapter": "口腔里的消化"
+    },
+    "cns_p111": {
+      "grade": 4,
+      "term": 1,
+      "unit": "第2单元 呼吸与消化",
+      "chapter": "胃和小肠里的消化"
+    },
+    "cns_p112": {
+      "grade": 4,
+      "term": 1,
+      "unit": "第2单元 呼吸与消化",
+      "chapter": "食物在身体里的旅行"
+    },
+    "cns_p113": {
+      "grade": 4,
+      "term": 1,
+      "unit": "第2单元 呼吸与消化",
+      "chapter": "呵护我们的器官"
+    },
+    "cns_p114": {
+      "grade": 4,
+      "term": 1,
+      "unit": "第3单元 声音",
+      "chapter": "声音是怎样产生的"
+    },
+    "cns_p115": {
+      "grade": 4,
+      "term": 1,
+      "unit": "第3单元 声音",
+      "chapter": "声音的强弱"
+    },
+    "cns_p116": {
+      "grade": 4,
+      "term": 1,
+      "unit": "第3单元 声音",
+      "chapter": "声音的高低"
+    },
+    "cns_p226": {
+      "grade": 4,
+      "term": 1,
+      "unit": "第3单元 声音",
+      "chapter": "乐器的声音变化"
+    },
+    "cns_p117": {
+      "grade": 4,
+      "term": 1,
+      "unit": "第3单元 声音",
+      "chapter": "设计我们的乐器"
+    },
+    "cns_p227": {
+      "grade": 4,
+      "term": 1,
+      "unit": "第3单元 声音",
+      "chapter": "改进我们的乐器"
+    },
+    "cns_p118": {
+      "grade": 4,
+      "term": 1,
+      "unit": "第3单元 声音",
+      "chapter": "声音的传播"
+    },
+    "cns_p119": {
+      "grade": 4,
+      "term": 1,
+      "unit": "第3单元 声音",
+      "chapter": "保护听力"
+    },
+    "cns_p120": {
+      "grade": 4,
+      "term": 2,
+      "unit": "第1单元 植物的生长变化",
+      "chapter": "种子里孕育着新生命",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p228": {
+      "grade": 4,
+      "term": 2,
+      "unit": "第1单元 植物的生长变化",
+      "chapter": "种植凤仙花",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p121": {
+      "grade": 4,
+      "term": 2,
+      "unit": "第1单元 植物的生长变化",
+      "chapter": "种子长出了根",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p122": {
+      "grade": 4,
+      "term": 2,
+      "unit": "第1单元 植物的生长变化",
+      "chapter": "茎和叶",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p123": {
+      "grade": 4,
+      "term": 2,
+      "unit": "第1单元 植物的生长变化",
+      "chapter": "凤仙花开花了",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p124": {
+      "grade": 4,
+      "term": 2,
+      "unit": "第1单元 植物的生长变化",
+      "chapter": "果实和种子",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p125": {
+      "grade": 4,
+      "term": 2,
+      "unit": "第1单元 植物的生长变化",
+      "chapter": "种子的传播",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p126": {
+      "grade": 4,
+      "term": 2,
+      "unit": "第1单元 植物的生长变化",
+      "chapter": "凤仙花的一生",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p127": {
+      "grade": 4,
+      "term": 2,
+      "unit": "第2单元 电路",
+      "chapter": "电和我们的生活",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p128": {
+      "grade": 4,
+      "term": 2,
+      "unit": "第2单元 电路",
+      "chapter": "点亮小灯泡",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p129": {
+      "grade": 4,
+      "term": 2,
+      "unit": "第2单元 电路",
+      "chapter": "简易电路",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p130": {
+      "grade": 4,
+      "term": 2,
+      "unit": "第2单元 电路",
+      "chapter": "电路出故障了",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p132": {
+      "grade": 4,
+      "term": 2,
+      "unit": "第2单元 电路",
+      "chapter": "里面是怎样连接的",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p131": {
+      "grade": 4,
+      "term": 2,
+      "unit": "第2单元 电路",
+      "chapter": "导体和绝缘体",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p229": {
+      "grade": 4,
+      "term": 2,
+      "unit": "第2单元 电路",
+      "chapter": "电路中的开关",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p230": {
+      "grade": 4,
+      "term": 2,
+      "unit": "第2单元 电路",
+      "chapter": "模拟安装照明电路",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p231": {
+      "grade": 4,
+      "term": 2,
+      "unit": "第3单元 岩石与土壤",
+      "chapter": "岩石与土壤的故事",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p133": {
+      "grade": 4,
+      "term": 2,
+      "unit": "第3单元 岩石与土壤",
+      "chapter": "认识几种常见的岩石",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p134": {
+      "grade": 4,
+      "term": 2,
+      "unit": "第3单元 岩石与土壤",
+      "chapter": "岩石的组成",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p232": {
+      "grade": 4,
+      "term": 2,
+      "unit": "第3单元 岩石与土壤",
+      "chapter": "制作岩石和矿物标本",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p135": {
+      "grade": 4,
+      "term": 2,
+      "unit": "第3单元 岩石与土壤",
+      "chapter": "岩石、沙和黏土",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p136": {
+      "grade": 4,
+      "term": 2,
+      "unit": "第3单元 岩石与土壤",
+      "chapter": "观察土壤",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p137": {
+      "grade": 4,
+      "term": 2,
+      "unit": "第3单元 岩石与土壤",
+      "chapter": "比较不同的土壤",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p233": {
+      "grade": 4,
+      "term": 2,
+      "unit": "第3单元 岩石与土壤",
+      "chapter": "岩石、土壤和我们",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p138": {
+      "grade": 5,
+      "term": 1,
+      "unit": "第1单元 微小世界",
+      "chapter": "研究放大镜"
+    },
+    "cns_p139": {
+      "grade": 5,
+      "term": 1,
+      "unit": "第1单元 微小世界",
+      "chapter": "怎样放得更大"
+    },
+    "cns_p234": {
+      "grade": 5,
+      "term": 1,
+      "unit": "第1单元 微小世界",
+      "chapter": "用简易显微镜观察"
+    },
+    "cns_p140": {
+      "grade": 5,
+      "term": 1,
+      "unit": "第1单元 微小世界",
+      "chapter": "用光学显微镜观察"
+    },
+    "cns_p141": {
+      "grade": 5,
+      "term": 1,
+      "unit": "第1单元 微小世界",
+      "chapter": "观察细胞"
+    },
+    "cns_p142": {
+      "grade": 5,
+      "term": 1,
+      "unit": "第1单元 微小世界",
+      "chapter": "观察水中的微小生物"
+    },
+    "cns_p143": {
+      "grade": 5,
+      "term": 1,
+      "unit": "第1单元 微小世界",
+      "chapter": "微生物与人类"
+    },
+    "cns_p144": {
+      "grade": 5,
+      "term": 1,
+      "unit": "第2单元 工具与技术",
+      "chapter": "各种各样的工具"
+    },
+    "cns_p145": {
+      "grade": 5,
+      "term": 1,
+      "unit": "第2单元 工具与技术",
+      "chapter": "独轮车省力的秘密"
+    },
+    "cns_p235": {
+      "grade": 5,
+      "term": 1,
+      "unit": "第2单元 工具与技术",
+      "chapter": "制作独轮车"
+    },
+    "cns_p146": {
+      "grade": 5,
+      "term": 1,
+      "unit": "第2单元 工具与技术",
+      "chapter": "巧用斜面"
+    },
+    "cns_p147": {
+      "grade": 5,
+      "term": 1,
+      "unit": "第2单元 工具与技术",
+      "chapter": "妙用滑轮"
+    },
+    "cns_p148": {
+      "grade": 5,
+      "term": 1,
+      "unit": "第2单元 工具与技术",
+      "chapter": "给小车安装方向盘"
+    },
+    "cns_p149": {
+      "grade": 5,
+      "term": 1,
+      "unit": "第2单元 工具与技术",
+      "chapter": "社会发展与工具和技术"
+    },
+    "cns_p150": {
+      "grade": 5,
+      "term": 1,
+      "unit": "第3单元 运动和力",
+      "chapter": "拆解我的小车模型"
+    },
+    "cns_p151": {
+      "grade": 5,
+      "term": 1,
+      "unit": "第3单元 运动和力",
+      "chapter": "用重物驱动小车"
+    },
+    "cns_p152": {
+      "grade": 5,
+      "term": 1,
+      "unit": "第3单元 运动和力",
+      "chapter": "用弹力驱动小车"
+    },
+    "cns_p153": {
+      "grade": 5,
+      "term": 1,
+      "unit": "第3单元 运动和力",
+      "chapter": "测量力的大小"
+    },
+    "cns_p154": {
+      "grade": 5,
+      "term": 1,
+      "unit": "第3单元 运动和力",
+      "chapter": "摩擦力的比较"
+    },
+    "cns_p155": {
+      "grade": 5,
+      "term": 1,
+      "unit": "第3单元 运动和力",
+      "chapter": "制作「月球小车」"
+    },
+    "cns_p236": {
+      "grade": 5,
+      "term": 1,
+      "unit": "第3单元 运动和力",
+      "chapter": "评价「月球小车」"
+    },
+    "cns_p156": {
+      "grade": 5,
+      "term": 1,
+      "unit": "第4单元 地球表面的变化",
+      "chapter": "地球的表面"
+    },
+    "cns_p157": {
+      "grade": 5,
+      "term": 1,
+      "unit": "第4单元 地球表面的变化",
+      "chapter": "火山喷发对地表的作用"
+    },
+    "cns_p158": {
+      "grade": 5,
+      "term": 1,
+      "unit": "第4单元 地球表面的变化",
+      "chapter": "地震对地表的作用"
+    },
+    "cns_p159": {
+      "grade": 5,
+      "term": 1,
+      "unit": "第4单元 地球表面的变化",
+      "chapter": "地球表面的岩石"
+    },
+    "cns_p160": {
+      "grade": 5,
+      "term": 1,
+      "unit": "第4单元 地球表面的变化",
+      "chapter": "岩石的类别与变化"
+    },
+    "cns_p161": {
+      "grade": 5,
+      "term": 1,
+      "unit": "第4单元 地球表面的变化",
+      "chapter": "水对地表的作用"
+    },
+    "cns_p237": {
+      "grade": 5,
+      "term": 1,
+      "unit": "第4单元 地球表面的变化",
+      "chapter": "风对地表的作用"
+    },
+    "cns_p162": {
+      "grade": 5,
+      "term": 2,
+      "unit": "第1单元 生物与环境",
+      "chapter": "种子发芽实验",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p163": {
+      "grade": 5,
+      "term": 2,
+      "unit": "第1单元 生物与环境",
+      "chapter": "比较种子发芽实验",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p164": {
+      "grade": 5,
+      "term": 2,
+      "unit": "第1单元 生物与环境",
+      "chapter": "绿豆苗的生长",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p165": {
+      "grade": 5,
+      "term": 2,
+      "unit": "第1单元 生物与环境",
+      "chapter": "蚯蚓的选择",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p166": {
+      "grade": 5,
+      "term": 2,
+      "unit": "第1单元 生物与环境",
+      "chapter": "当环境改变了",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p167": {
+      "grade": 5,
+      "term": 2,
+      "unit": "第1单元 生物与环境",
+      "chapter": "食物链和食物网",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p168": {
+      "grade": 5,
+      "term": 2,
+      "unit": "第1单元 生物与环境",
+      "chapter": "设计和制作生态瓶",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p169": {
+      "grade": 5,
+      "term": 2,
+      "unit": "第2单元 船的研究",
+      "chapter": "船的历史",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p170": {
+      "grade": 5,
+      "term": 2,
+      "unit": "第2单元 船的研究",
+      "chapter": "用浮的材料造船",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p171": {
+      "grade": 5,
+      "term": 2,
+      "unit": "第2单元 船的研究",
+      "chapter": "用沉的材料造船",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p172": {
+      "grade": 5,
+      "term": 2,
+      "unit": "第2单元 船的研究",
+      "chapter": "增加船的载重量",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p173": {
+      "grade": 5,
+      "term": 2,
+      "unit": "第2单元 船的研究",
+      "chapter": "给船装上动力",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p174": {
+      "grade": 5,
+      "term": 2,
+      "unit": "第2单元 船的研究",
+      "chapter": "设计我们的小船",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p238": {
+      "grade": 5,
+      "term": 2,
+      "unit": "第2单元 船的研究",
+      "chapter": "制作与测试我们的小船",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p175": {
+      "grade": 5,
+      "term": 2,
+      "unit": "第3单元 环境与我们",
+      "chapter": "地球——宇宙的奇迹",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p176": {
+      "grade": 5,
+      "term": 2,
+      "unit": "第3单元 环境与我们",
+      "chapter": "我们面临的环境问题",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p177": {
+      "grade": 5,
+      "term": 2,
+      "unit": "第3单元 环境与我们",
+      "chapter": "珍惜水资源",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p178": {
+      "grade": 5,
+      "term": 2,
+      "unit": "第3单元 环境与我们",
+      "chapter": "解决垃圾问题",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p179": {
+      "grade": 5,
+      "term": 2,
+      "unit": "第3单元 环境与我们",
+      "chapter": "合理利用能源",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p239": {
+      "grade": 5,
+      "term": 2,
+      "unit": "第3单元 环境与我们",
+      "chapter": "让资源再生",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p240": {
+      "grade": 5,
+      "term": 2,
+      "unit": "第3单元 环境与我们",
+      "chapter": "分析一个实际的环境问题",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p180": {
+      "grade": 5,
+      "term": 2,
+      "unit": "第4单元 热",
+      "chapter": "温度与水的变化",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p181": {
+      "grade": 5,
+      "term": 2,
+      "unit": "第4单元 热",
+      "chapter": "水的蒸发和凝结",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p182": {
+      "grade": 5,
+      "term": 2,
+      "unit": "第4单元 热",
+      "chapter": "温度不同的物体相互接触",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p183": {
+      "grade": 5,
+      "term": 2,
+      "unit": "第4单元 热",
+      "chapter": "热在金属中的传递",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p184": {
+      "grade": 5,
+      "term": 2,
+      "unit": "第4单元 热",
+      "chapter": "热在水中的传递",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p185": {
+      "grade": 5,
+      "term": 2,
+      "unit": "第4单元 热",
+      "chapter": "哪个传热快",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p241": {
+      "grade": 5,
+      "term": 2,
+      "unit": "第4单元 热",
+      "chapter": "做个保温杯",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p186": {
+      "grade": 6,
+      "term": 1,
+      "unit": "第1单元 健康生活",
+      "chapter": "生长发育的信息"
+    },
+    "cns_p187": {
+      "grade": 6,
+      "term": 1,
+      "unit": "第1单元 健康生活",
+      "chapter": "食物中的营养"
+    },
+    "cns_p242": {
+      "grade": 6,
+      "term": 1,
+      "unit": "第1单元 健康生活",
+      "chapter": "营养要均衡"
+    },
+    "cns_p188": {
+      "grade": 6,
+      "term": 1,
+      "unit": "第1单元 健康生活",
+      "chapter": "身体的「总指挥」"
+    },
+    "cns_p189": {
+      "grade": 6,
+      "term": 1,
+      "unit": "第1单元 健康生活",
+      "chapter": "睡眠要充足"
+    },
+    "cns_p243": {
+      "grade": 6,
+      "term": 1,
+      "unit": "第1单元 健康生活",
+      "chapter": "管理我们的情绪"
+    },
+    "cns_p190": {
+      "grade": 6,
+      "term": 1,
+      "unit": "第1单元 健康生活",
+      "chapter": "制订健康生活计划"
+    },
+    "cns_p191": {
+      "grade": 6,
+      "term": 1,
+      "unit": "第2单元 光",
+      "chapter": "怎样能看到物体"
+    },
+    "cns_p192": {
+      "grade": 6,
+      "term": 1,
+      "unit": "第2单元 光",
+      "chapter": "光是怎样传播的"
+    },
+    "cns_p193": {
+      "grade": 6,
+      "term": 1,
+      "unit": "第2单元 光",
+      "chapter": "光能穿透物体吗"
+    },
+    "cns_p194": {
+      "grade": 6,
+      "term": 1,
+      "unit": "第2单元 光",
+      "chapter": "光的反射现象"
+    },
+    "cns_p195": {
+      "grade": 6,
+      "term": 1,
+      "unit": "第2单元 光",
+      "chapter": "设计潜望镜"
+    },
+    "cns_p244": {
+      "grade": 6,
+      "term": 1,
+      "unit": "第2单元 光",
+      "chapter": "制作潜望镜"
+    },
+    "cns_p196": {
+      "grade": 6,
+      "term": 1,
+      "unit": "第2单元 光",
+      "chapter": "制造彩虹"
+    },
+    "cns_p197": {
+      "grade": 6,
+      "term": 1,
+      "unit": "第3单元 地球的运动",
+      "chapter": "利用地球模型来研究"
+    },
+    "cns_p198": {
+      "grade": 6,
+      "term": 1,
+      "unit": "第3单元 地球的运动",
+      "chapter": "昼夜交替的解释"
+    },
+    "cns_p245": {
+      "grade": 6,
+      "term": 1,
+      "unit": "第3单元 地球的运动",
+      "chapter": "地球如何自转"
+    },
+    "cns_p199": {
+      "grade": 6,
+      "term": 1,
+      "unit": "第3单元 地球的运动",
+      "chapter": "哪里先迎来黎明"
+    },
+    "cns_p200": {
+      "grade": 6,
+      "term": 1,
+      "unit": "第3单元 地球的运动",
+      "chapter": "影长的四季变化"
+    },
+    "cns_p201": {
+      "grade": 6,
+      "term": 1,
+      "unit": "第3单元 地球的运动",
+      "chapter": "地球的公转"
+    },
+    "cns_p246": {
+      "grade": 6,
+      "term": 1,
+      "unit": "第3单元 地球的运动",
+      "chapter": "四季变化"
+    },
+    "cns_p202": {
+      "grade": 6,
+      "term": 1,
+      "unit": "第4单元 计量时间",
+      "chapter": "时间在流逝"
+    },
+    "cns_p203": {
+      "grade": 6,
+      "term": 1,
+      "unit": "第4单元 计量时间",
+      "chapter": "用水计量时间"
+    },
+    "cns_p247": {
+      "grade": 6,
+      "term": 1,
+      "unit": "第4单元 计量时间",
+      "chapter": "做个水钟"
+    },
+    "cns_p248": {
+      "grade": 6,
+      "term": 1,
+      "unit": "第4单元 计量时间",
+      "chapter": "改进水钟"
+    },
+    "cns_p204": {
+      "grade": 6,
+      "term": 1,
+      "unit": "第4单元 计量时间",
+      "chapter": "机械摆钟"
+    },
+    "cns_p249": {
+      "grade": 6,
+      "term": 1,
+      "unit": "第4单元 计量时间",
+      "chapter": "制作钟摆"
+    },
+    "cns_p205": {
+      "grade": 6,
+      "term": 1,
+      "unit": "第4单元 计量时间",
+      "chapter": "时间与变化"
+    },
+    "cns_p206": {
+      "grade": 6,
+      "term": 2,
+      "unit": "第1单元 小小工程师",
+      "chapter": "了解我们的住房",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p207": {
+      "grade": 6,
+      "term": 2,
+      "unit": "第1单元 小小工程师",
+      "chapter": "认识工程",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p208": {
+      "grade": 6,
+      "term": 2,
+      "unit": "第1单元 小小工程师",
+      "chapter": "建造塔台",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p209": {
+      "grade": 6,
+      "term": 2,
+      "unit": "第1单元 小小工程师",
+      "chapter": "设计塔台模型",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p250": {
+      "grade": 6,
+      "term": 2,
+      "unit": "第1单元 小小工程师",
+      "chapter": "制作塔台模型",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p251": {
+      "grade": 6,
+      "term": 2,
+      "unit": "第1单元 小小工程师",
+      "chapter": "测试塔台模型",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p252": {
+      "grade": 6,
+      "term": 2,
+      "unit": "第1单元 小小工程师",
+      "chapter": "评估改进塔台模型",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p210": {
+      "grade": 6,
+      "term": 2,
+      "unit": "第2单元 生物的多样性",
+      "chapter": "校园生物大搜索",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p253": {
+      "grade": 6,
+      "term": 2,
+      "unit": "第2单元 生物的多样性",
+      "chapter": "制作校园生物分布图",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p211": {
+      "grade": 6,
+      "term": 2,
+      "unit": "第2单元 生物的多样性",
+      "chapter": "形形色色的植物",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p212": {
+      "grade": 6,
+      "term": 2,
+      "unit": "第2单元 生物的多样性",
+      "chapter": "多种多样的动物",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p213": {
+      "grade": 6,
+      "term": 2,
+      "unit": "第2单元 生物的多样性",
+      "chapter": "相貌各异的我们",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p214": {
+      "grade": 6,
+      "term": 2,
+      "unit": "第2单元 生物的多样性",
+      "chapter": "古代生物的多样性",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p254": {
+      "grade": 6,
+      "term": 2,
+      "unit": "第2单元 生物的多样性",
+      "chapter": "保护生物多样性",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p215": {
+      "grade": 6,
+      "term": 2,
+      "unit": "第3单元 宇宙",
+      "chapter": "太阳系大家庭",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p255": {
+      "grade": 6,
+      "term": 2,
+      "unit": "第3单元 宇宙",
+      "chapter": "八颗行星",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p216": {
+      "grade": 6,
+      "term": 2,
+      "unit": "第3单元 宇宙",
+      "chapter": "日食",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p217": {
+      "grade": 6,
+      "term": 2,
+      "unit": "第3单元 宇宙",
+      "chapter": "认识星座",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p256": {
+      "grade": 6,
+      "term": 2,
+      "unit": "第3单元 宇宙",
+      "chapter": "夏季星空",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p218": {
+      "grade": 6,
+      "term": 2,
+      "unit": "第3单元 宇宙",
+      "chapter": "浩瀚的宇宙",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p257": {
+      "grade": 6,
+      "term": 2,
+      "unit": "第3单元 宇宙",
+      "chapter": "探索宇宙",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p219": {
+      "grade": 6,
+      "term": 2,
+      "unit": "第4单元 物质的变化",
+      "chapter": "厨房里的物质与变化",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p220": {
+      "grade": 6,
+      "term": 2,
+      "unit": "第4单元 物质的变化",
+      "chapter": "产生气体的变化",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p221": {
+      "grade": 6,
+      "term": 2,
+      "unit": "第4单元 物质的变化",
+      "chapter": "发现变化中的新物质",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p258": {
+      "grade": 6,
+      "term": 2,
+      "unit": "第4单元 物质的变化",
+      "chapter": "变化中伴随的现象",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p222": {
+      "grade": 6,
+      "term": 2,
+      "unit": "第4单元 物质的变化",
+      "chapter": "地球家园的化学变化",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p259": {
+      "grade": 6,
+      "term": 2,
+      "unit": "第4单元 物质的变化",
+      "chapter": "生命体中的化学变化",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    },
+    "cns_p260": {
+      "grade": 6,
+      "term": 2,
+      "unit": "第4单元 物质的变化",
+      "chapter": "美丽的化学变化",
+      "note": "provisional：现行版依据，待修订版出版后复核。"
+    }
+  }
+}
