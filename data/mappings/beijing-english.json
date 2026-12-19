@@ -1,0 +1,1190 @@
+{
+  "version": "beijing",
+  "subject": "english",
+  "stage": "primary",
+  "label": "北京版（北京出版社）英语 · 小学",
+  "status": "draft",
+  "source": "对照依据：国家中小学智慧教育平台电子教材（tch_material 目录），2026-12-19 核对抄录（文档见 docs/beijing-catalog-20261219.md）。版本标签为北京版、提供方为北京出版社。章/节/Unit 名抄自各册预览图目录页；目录对不上的知识点不硬塞。",
+  "contributor": "自研（官方目录2026-12-19）",
+  "note": "小学三至六年级 8 册，六年级下册为一年级起点现行版（provisional），其余 7 册为 2022 课标修订版。一、二年级与初中暂未收录。unit 写 Unit，chapter 写课名。本体 275 个知识点中 194 个有落点，81 个未落点：cne_p001 英语字母表、cne_p002 字母的大写和小写、cne_p007 问候、告别和致谢、cne_p042 读懂动物园的句子、cne_p053 读懂水果喜好、cne_p003 元音字母、cne_p029 短元音 a、cne_p030 国家和来自哪里、cne_p031 I am from 说明来自哪里、cne_p032 询问来自哪里、cne_p033 读懂来自哪里、cne_p060 教室里的建议、cne_p061 读懂教室短文、cne_p048 短元音 u、cne_p077 晚餐食物、cne_p025 玩具和礼物、cne_p049 五个短元音复习、cne_p213 介绍并选择朋友、cne_p085 楼层与 first、second、cne_p094 谈论天气并给建议、cne_p219 恶劣天气提醒、cne_p101 Whose 与名词所有格、cne_p222 复习：一起帮忙、cne_p246 must 与 mustn't 说班规、cne_p247 制作班级规则海报、cne_p199 家规：have to 与 can't、cne_p229 家规用词、cne_p230 用 have to 说家规、cne_p231 读懂家规短文、cne_p109 性格和外貌、cne_p110 What is he like、cne_p111 描述老师、cne_p112 读懂老师介绍、cne_p168 does 与第三人称单数、cne_p169 谈论笔友和爱好、cne_p170 读懂笔友介绍、cne_p258 频率词 often usually sometimes、cne_p259 用频率词谈作息、cne_p140 月份、cne_p141 in 加月份、cne_p143 读懂校历、cne_p263 更多月份、cne_p264 谈论校历活动月份、cne_p144 序数词、cne_p145 说出日期、cne_p146 读懂日期通知、cne_p265 更多序数词、cne_p266 When is your birthday、cne_p267 读懂活动日程表、cne_p147 名词性物主代词、cne_p148 现在进行时、cne_p149 Whose 与正在做的事、cne_p150 读懂正在做的事、cne_p270 安静做事用词、cne_p272 说图书馆与教室规则、cne_p273 正在做与遵守规则、cne_p268 现在分词变化、cne_p269 看图说谁的与正在做什么、cne_p203 读懂零花钱计划、cne_p239 谈论存钱计划、cne_p204 太空词汇、cne_p205 用 will 说未来的太空生活、cne_p206 读懂太空短文、cne_p240 谈论太空探索、cne_p180 身高和体重、cne_p181 形容词比较级、cne_p182 用 than 比较、cne_p183 询问身高、cne_p184 读懂比较短文、cne_p242 Did you 问周末活动、cne_p243 How was your weekend、cne_p187 谈论上周末、cne_p244 用过去式说周末安排、cne_p188 读懂上周末日记、cne_p192 过去和现在、cne_p193 was 与 were、cne_p194 比较过去和现在、cne_p195 读懂今昔对比、cne_p196 易混词 there、its、too、cne_p197 读懂一封短信、cne_p245 复习：Mike 的快乐日子。部分条目按目录标题对应、未逐页核对正文。",
+  "entries": {
+    "cne_p004": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit One Hello, New Friends!",
+      "chapter": "Letters and Sounds A, B, C, D"
+    },
+    "cne_p005": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit One Hello, New Friends!",
+      "chapter": "1 Hello! I’m Baobao"
+    },
+    "cne_p006": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit One Hello, New Friends!",
+      "chapter": "1 Hello! I’m Baobao"
+    },
+    "cne_p008": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit One Hello, New Friends!",
+      "chapter": "1 Hello! I’m Baobao"
+    },
+    "cne_p035": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit Seven Meet My Family",
+      "chapter": "24 Family Photos"
+    },
+    "cne_p036": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit Seven Meet My Family",
+      "chapter": "24 Family Photos"
+    },
+    "cne_p014": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit One Hello, New Friends!",
+      "chapter": "2 This Is Mike"
+    },
+    "cne_p037": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit Seven Meet My Family",
+      "chapter": "24 Family Photos"
+    },
+    "cne_p038": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit Seven Meet My Family",
+      "chapter": "26 I Love My Family"
+    },
+    "cne_p017": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit Three Lovely Animals",
+      "chapter": "9 It’s a Cute Duck"
+    },
+    "cne_p018": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit Three Lovely Animals",
+      "chapter": "9 It’s a Cute Duck"
+    },
+    "cne_p040": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit Three Lovely Animals",
+      "chapter": "10 It Has Two Big Ears"
+    },
+    "cne_p041": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit Three Lovely Animals",
+      "chapter": "10 It Has Two Big Ears"
+    },
+    "cne_p019": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit Three Lovely Animals",
+      "chapter": "9 It’s a Cute Duck"
+    },
+    "cne_p052": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit Two Numbers Around Us",
+      "chapter": "7 There Are Twelve Basketballs"
+    },
+    "cne_p021": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit Six Colours, Colours",
+      "chapter": "21 I Like Many Colours"
+    },
+    "cne_p051": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit Six Colours, Colours",
+      "chapter": "21 I Like Many Colours"
+    },
+    "cne_p009": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit Six Colours, Colours",
+      "chapter": "19 A Colourful World"
+    },
+    "cne_p010": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit Six Colours, Colours",
+      "chapter": "19 A Colourful World"
+    },
+    "cne_p011": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit Six Colours, Colours",
+      "chapter": "20 Magic Colours"
+    },
+    "cne_p012": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit Six Colours, Colours",
+      "chapter": "19 A Colourful World"
+    },
+    "cne_p024": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit Two Numbers Around Us",
+      "chapter": "6 I’m Nine Years Old"
+    },
+    "cne_p026": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit Two Numbers Around Us",
+      "chapter": "7 There Are Twelve Basketballs"
+    },
+    "cne_p027": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit Two Numbers Around Us",
+      "chapter": "6 I’m Nine Years Old"
+    },
+    "cne_p028": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit Two Numbers Around Us",
+      "chapter": "7 There Are Twelve Basketballs"
+    },
+    "cne_p013": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit Three Lovely Animals",
+      "chapter": "10 It Has Two Big Ears"
+    },
+    "cne_p015": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit Three Lovely Animals",
+      "chapter": "10 It Has Two Big Ears"
+    },
+    "cne_p016": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit Three Lovely Animals",
+      "chapter": "10 It Has Two Big Ears"
+    },
+    "cne_p054": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit Two Numbers Around Us",
+      "chapter": "7 There Are Twelve Basketballs"
+    },
+    "cne_p055": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit Two Numbers Around Us",
+      "chapter": "7 There Are Twelve Basketballs"
+    },
+    "cne_p056": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit Two Numbers Around Us",
+      "chapter": "7 There Are Twelve Basketballs"
+    },
+    "cne_p209": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit Five I Can Do Many Things",
+      "chapter": "17 I Can Sweep the Floor"
+    },
+    "cne_p210": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit Five I Can Do Many Things",
+      "chapter": "17 I Can Sweep the Floor"
+    },
+    "cne_p211": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit Seven Meet My Family",
+      "chapter": "26 I Love My Family"
+    },
+    "cne_p067": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit One Hello, New Friends!",
+      "chapter": "4 I Have New Friends"
+    },
+    "cne_p069": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit One Hello, New Friends!",
+      "chapter": "4 I Have New Friends"
+    },
+    "cne_p070": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit One Hello, New Friends!",
+      "chapter": "4 I Have New Friends"
+    },
+    "cne_p072": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit Seven Meet My Family",
+      "chapter": "23 Welcome to My Home"
+    },
+    "cne_p074": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit Seven Meet My Family",
+      "chapter": "23 Welcome to My Home"
+    },
+    "cne_p075": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit Seven Meet My Family",
+      "chapter": "23 Welcome to My Home"
+    },
+    "cne_p121": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit Five I Can Do Many Things",
+      "chapter": "I Can Dance"
+    },
+    "cne_p122": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit Five I Can Do Many Things",
+      "chapter": "I Can Dance"
+    },
+    "cne_p123": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit Five I Can Do Many Things",
+      "chapter": "I Can Do So Many Things"
+    },
+    "cne_p124": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit Five I Can Do Many Things",
+      "chapter": "I Can Do So Many Things"
+    },
+    "cne_p058": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit One Keep Things in Order",
+      "chapter": "2 My Book Is on My Desk"
+    },
+    "cne_p063": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit One Keep Things in Order",
+      "chapter": "2 My Book Is on My Desk"
+    },
+    "cne_p059": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit One Keep Things in Order",
+      "chapter": "3 Let’s Put Our Clothes in Order"
+    },
+    "cne_p064": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit One Keep Things in Order",
+      "chapter": "2 My Book Is on My Desk"
+    },
+    "cne_p065": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit One Keep Things in Order",
+      "chapter": "2 My Book Is on My Desk"
+    },
+    "cne_p020": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit Seven My Favourite Food",
+      "chapter": "23 What’s for Breakfast?"
+    },
+    "cne_p023": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit Seven My Favourite Food",
+      "chapter": "25 My Favourite Food Is Jiaozi"
+    },
+    "cne_p044": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit One Keep Things in Order",
+      "chapter": "4 I Should Tidy up My Room"
+    },
+    "cne_p045": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit One Keep Things in Order",
+      "chapter": "2 My Book Is on My Desk"
+    },
+    "cne_p046": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit One Keep Things in Order",
+      "chapter": "1 Where Is Your Red Scarf?"
+    },
+    "cne_p047": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit One Keep Things in Order",
+      "chapter": "1 Where Is Your Red Scarf?"
+    },
+    "cne_p073": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit One Keep Things in Order",
+      "chapter": "1 Where Is Your Red Scarf?"
+    },
+    "cne_p092": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit Two Get to Know the Weather",
+      "chapter": "5 What’s the Weather like Today?"
+    },
+    "cne_p093": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit Two Get to Know the Weather",
+      "chapter": "6 It Is Sunny in Sanya Now"
+    },
+    "cne_p095": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit Two Get to Know the Weather",
+      "chapter": "8 The Weather in China"
+    },
+    "cne_p218": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit Two Get to Know the Weather",
+      "chapter": "7 I Like Sunny Days"
+    },
+    "cne_p100": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit Three Seasons in My Eyes",
+      "chapter": "10 What Do We Wear in the Four Seasons?"
+    },
+    "cne_p102": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit Three Seasons in My Eyes",
+      "chapter": "10 What Do We Wear in the Four Seasons?"
+    },
+    "cne_p103": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit One Keep Things in Order",
+      "chapter": "1 Where Is Your Red Scarf?"
+    },
+    "cne_p220": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit Three Seasons in My Eyes",
+      "chapter": "11 I Like the Four Seasons in Beijing"
+    },
+    "cne_p088": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit Five This Is My Day",
+      "chapter": "15 What Time Is It?"
+    },
+    "cne_p089": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit Five This Is My Day",
+      "chapter": "15 What Time Is It?"
+    },
+    "cne_p090": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit Five This Is My Day",
+      "chapter": "17 It’s Time for the Birthday Party"
+    },
+    "cne_p091": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit Five This Is My Day",
+      "chapter": "18 Get to Learn the Time"
+    },
+    "cne_p249": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit Six Get to Know My Week",
+      "chapter": "20 Weekly Plan"
+    },
+    "cne_p254": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit Six Get to Know My Week",
+      "chapter": "21 Wonderful Weekends"
+    },
+    "cne_p256": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit Six Get to Know My Week",
+      "chapter": "21 Wonderful Weekends"
+    },
+    "cne_p257": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit Six Get to Know My Week",
+      "chapter": "20 Weekly Plan"
+    },
+    "cne_p113": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit Six Get to Know My Week",
+      "chapter": "I Go to the Library on Tuesday"
+    },
+    "cne_p114": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit Six Get to Know My Week",
+      "chapter": "I Go to the Library on Tuesday"
+    },
+    "cne_p115": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit Six Get to Know My Week",
+      "chapter": "Wonderful Weekends"
+    },
+    "cne_p116": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit Six Get to Know My Week",
+      "chapter": "Weekly Plan",
+      "note": "按节名对应"
+    },
+    "cne_p117": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit Six Get to Know My Week",
+      "chapter": "Weekly Plan"
+    },
+    "cne_p125": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit One Keep Things in Order",
+      "chapter": "My Book Is on My Desk"
+    },
+    "cne_p126": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit One Keep Things in Order",
+      "chapter": "My Book Is on My Desk"
+    },
+    "cne_p127": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit One Keep Things in Order",
+      "chapter": "I Should Tidy up My Room"
+    },
+    "cne_p128": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit One Keep Things in Order",
+      "chapter": "I Should Tidy up My Room"
+    },
+    "cne_p133": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit Five This Is My Day",
+      "chapter": "Let’s Go to the Basketball Class"
+    },
+    "cne_p134": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit Five This Is My Day",
+      "chapter": "What Time Is It?"
+    },
+    "cne_p135": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit Five This Is My Day",
+      "chapter": "Get to Learn the Time"
+    },
+    "cne_p136": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit Five This Is My Day",
+      "chapter": "Get to Learn the Time"
+    },
+    "cne_p137": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit Three Seasons in My Eyes",
+      "chapter": "There Are Four Seasons in a Year"
+    },
+    "cne_p138": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit Three Seasons in My Eyes",
+      "chapter": "I Like the Four Seasons in Beijing"
+    },
+    "cne_p139": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit Three Seasons in My Eyes",
+      "chapter": "I Love All Seasons"
+    },
+    "cne_p260": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit Three Seasons in My Eyes",
+      "chapter": "What Do We Wear in the Four Seasons?"
+    },
+    "cne_p261": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit Three Seasons in My Eyes",
+      "chapter": "I Like the Four Seasons in Beijing",
+      "note": "按节名对应"
+    },
+    "cne_p262": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit Three Seasons in My Eyes",
+      "chapter": "I Love All Seasons"
+    },
+    "cne_p163": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit Six Get to Know My Week",
+      "chapter": "Weekly Plan"
+    },
+    "cne_p166": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit Six Get to Know My Week",
+      "chapter": "Weekly Plan"
+    },
+    "cne_p241": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit Six Get to Know My Week",
+      "chapter": "Wonderful Weekends"
+    },
+    "cne_p050": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit Five Enjoy Eating",
+      "chapter": "18 How to Make Fruit Salad"
+    },
+    "cne_p057": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit One Share and Care",
+      "chapter": "Letters and Sounds a_e, e, e_e"
+    },
+    "cne_p039": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit Two Be Good Friends",
+      "chapter": "Letters and Sounds i, i_e, o"
+    },
+    "cne_p062": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit Two Be Good Friends",
+      "chapter": "Letters and Sounds i, i_e, o"
+    },
+    "cne_p043": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit Three Be a Nice Person",
+      "chapter": "Letters and Sounds o, o_e, u_e"
+    },
+    "cne_p066": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit Three Be a Nice Person",
+      "chapter": "Letters and Sounds o, o_e, u_e"
+    },
+    "cne_p071": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit Three Be a Nice Person",
+      "chapter": "Letters and Sounds o, o_e, u_e"
+    },
+    "cne_p022": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit Five Enjoy Eating",
+      "chapter": "16 What Would You Like to Have?"
+    },
+    "cne_p078": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit Five Enjoy Eating",
+      "chapter": "16 What Would You Like to Have?"
+    },
+    "cne_p079": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit Five Enjoy Eating",
+      "chapter": "16 What Would You Like to Have?"
+    },
+    "cne_p034": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit One Share and Care",
+      "chapter": "Letters and Sounds a_e, e, e_e"
+    },
+    "cne_p076": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit One Share and Care",
+      "chapter": "Letters and Sounds a_e, e, e_e"
+    },
+    "cne_p212": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit Two Be Good Friends",
+      "chapter": "6 Let Me Help You"
+    },
+    "cne_p221": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit Six Get Close to Nature",
+      "chapter": "22 I Love This Trip"
+    },
+    "cne_p096": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit Six Get Close to Nature",
+      "chapter": "20 Feel Nature on the Farm"
+    },
+    "cne_p097": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit Six Get Close to Nature",
+      "chapter": "20 Feel Nature on the Farm"
+    },
+    "cne_p098": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit Six Get Close to Nature",
+      "chapter": "20 Feel Nature on the Farm"
+    },
+    "cne_p099": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit Six Get Close to Nature",
+      "chapter": "20 Feel Nature on the Farm"
+    },
+    "cne_p252": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit Six Get Close to Nature",
+      "chapter": "20 Feel Nature on the Farm"
+    },
+    "cne_p253": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit Six Get Close to Nature",
+      "chapter": "20 Feel Nature on the Farm"
+    },
+    "cne_p232": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit Six Get Close to Nature",
+      "chapter": "20 Feel Nature on the Farm"
+    },
+    "cne_p233": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit Six Get Close to Nature",
+      "chapter": "20 Feel Nature on the Farm"
+    },
+    "cne_p234": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit Six Get Close to Nature",
+      "chapter": "20 Feel Nature on the Farm"
+    },
+    "cne_p175": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit One Share and Care",
+      "chapter": "How Do You Feel Today?"
+    },
+    "cne_p177": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit One Share and Care",
+      "chapter": "What’s the Matter?",
+      "note": "按节名对应"
+    },
+    "cne_p118": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit Five Enjoy Eating",
+      "chapter": "What Would You Like to Have?"
+    },
+    "cne_p119": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit Five Enjoy Eating",
+      "chapter": "What Would You Like to Have?"
+    },
+    "cne_p120": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit Five Enjoy Eating",
+      "chapter": "What Would You Like to Have?"
+    },
+    "cne_p238": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit Seven Be Together",
+      "chapter": "Happy New Year!"
+    },
+    "cne_p214": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit Seven Welcome to Our Community",
+      "chapter": "24 Is There a Library near Here?"
+    },
+    "cne_p084": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit Seven Welcome to Our Community",
+      "chapter": "25 This Is the Way to Our School"
+    },
+    "cne_p086": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit Seven Welcome to Our Community",
+      "chapter": "25 This Is the Way to Our School"
+    },
+    "cne_p087": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit Seven Welcome to Our Community",
+      "chapter": "25 This Is the Way to Our School"
+    },
+    "cne_p151": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit Two Keep Safe",
+      "chapter": "5 Please Don’t Run Down the Stairs!"
+    },
+    "cne_p152": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit Two Keep Safe",
+      "chapter": "5 Please Don’t Run Down the Stairs!"
+    },
+    "cne_p153": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit Two Keep Safe",
+      "chapter": "5 Please Don’t Run Down the Stairs!"
+    },
+    "cne_p154": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit Two Keep Safe",
+      "chapter": "8 Stop at the Red Light!"
+    },
+    "cne_p130": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit Seven Welcome to Our Community",
+      "chapter": "Is There a Library near Here?"
+    },
+    "cne_p142": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit Five Celebrate Special Holidays",
+      "chapter": "More Special Festivals",
+      "note": "按节名对应"
+    },
+    "cne_p271": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit Two Keep Safe",
+      "chapter": "No Pushing in the Crowd"
+    },
+    "cne_p274": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit Two Keep Safe",
+      "chapter": "No Pushing in the Crowd"
+    },
+    "cne_p275": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit Two Keep Safe",
+      "chapter": "Stop at the Red Light!"
+    },
+    "cne_p155": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit Seven Welcome to Our Community",
+      "chapter": "Could You Tell Me the Way to a Shop?"
+    },
+    "cne_p156": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit Seven Welcome to Our Community",
+      "chapter": "Could You Tell Me the Way to a Shop?"
+    },
+    "cne_p157": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit Seven Welcome to Our Community",
+      "chapter": "Could You Tell Me the Way to a Shop?"
+    },
+    "cne_p158": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit Seven Welcome to Our Community",
+      "chapter": "This Is the Way to Our School"
+    },
+    "cne_p160": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit Two Keep Safe",
+      "chapter": "Stop at the Red Light!"
+    },
+    "cne_p162": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit Two Keep Safe",
+      "chapter": "Stop at the Red Light!"
+    },
+    "cne_p179": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit Seven Welcome to Our Community",
+      "chapter": "Letters and Sounds Word Stress & Intonation",
+      "note": "按节名对应"
+    },
+    "cne_p215": {
+      "grade": 5,
+      "term": 1,
+      "unit": "Unit Three Grow up in Labour",
+      "chapter": "11 We Need Helpers for the Community"
+    },
+    "cne_p216": {
+      "grade": 5,
+      "term": 1,
+      "unit": "Unit Three Grow up in Labour",
+      "chapter": "11 We Need Helpers for the Community"
+    },
+    "cne_p217": {
+      "grade": 5,
+      "term": 1,
+      "unit": "Unit Three Grow up in Labour",
+      "chapter": "12 I Am a Good Helper"
+    },
+    "cne_p108": {
+      "grade": 5,
+      "term": 1,
+      "unit": "Unit Five Travel Around China",
+      "chapter": "Letters and Sounds bl, cl, fl, pl",
+      "note": "按节名对应"
+    },
+    "cne_p198": {
+      "grade": 5,
+      "term": 1,
+      "unit": "Unit One My Favourite Things",
+      "chapter": "Letters and Sounds ai, ay",
+      "note": "按节名对应"
+    },
+    "cne_p167": {
+      "grade": 5,
+      "term": 1,
+      "unit": "Unit One My Favourite Things",
+      "chapter": "My Hobby Is Drawing"
+    },
+    "cne_p165": {
+      "grade": 5,
+      "term": 1,
+      "unit": "Unit Five Travel Around China",
+      "chapter": "What a Nice Travel Plan!"
+    },
+    "cne_p159": {
+      "grade": 5,
+      "term": 1,
+      "unit": "Unit Five Travel Around China",
+      "chapter": "Are We Going There by Plane?"
+    },
+    "cne_p161": {
+      "grade": 5,
+      "term": 1,
+      "unit": "Unit Five Travel Around China",
+      "chapter": "Are We Going There by Plane?"
+    },
+    "cne_p080": {
+      "grade": 5,
+      "term": 2,
+      "unit": "Unit Six Our Dream Jobs",
+      "chapter": "19 Different Jobs"
+    },
+    "cne_p081": {
+      "grade": 5,
+      "term": 2,
+      "unit": "Unit Six Our Dream Jobs",
+      "chapter": "19 Different Jobs"
+    },
+    "cne_p082": {
+      "grade": 5,
+      "term": 2,
+      "unit": "Unit Six Our Dream Jobs",
+      "chapter": "19 Different Jobs"
+    },
+    "cne_p083": {
+      "grade": 5,
+      "term": 2,
+      "unit": "Unit Six Our Dream Jobs",
+      "chapter": "19 Different Jobs"
+    },
+    "cne_p104": {
+      "grade": 5,
+      "term": 2,
+      "unit": "Unit Five Shopping in Different Ways",
+      "chapter": "16 Shop in a Clothing Store"
+    },
+    "cne_p105": {
+      "grade": 5,
+      "term": 2,
+      "unit": "Unit Five Shopping in Different Ways",
+      "chapter": "16 Shop in a Clothing Store"
+    },
+    "cne_p106": {
+      "grade": 5,
+      "term": 2,
+      "unit": "Unit Five Shopping in Different Ways",
+      "chapter": "16 Shop in a Clothing Store"
+    },
+    "cne_p107": {
+      "grade": 5,
+      "term": 2,
+      "unit": "Unit Five Shopping in Different Ways",
+      "chapter": "16 Shop in a Clothing Store"
+    },
+    "cne_p250": {
+      "grade": 5,
+      "term": 2,
+      "unit": "Unit Five Shopping in Different Ways",
+      "chapter": "16 Shop in a Clothing Store"
+    },
+    "cne_p251": {
+      "grade": 5,
+      "term": 2,
+      "unit": "Unit Five Shopping in Different Ways",
+      "chapter": "16 Shop in a Clothing Store"
+    },
+    "cne_p200": {
+      "grade": 5,
+      "term": 2,
+      "unit": "Unit Three Plants and Us",
+      "chapter": "9 Food from Plants"
+    },
+    "cne_p171": {
+      "grade": 5,
+      "term": 2,
+      "unit": "Unit Six Our Dream Jobs",
+      "chapter": "Different Jobs"
+    },
+    "cne_p172": {
+      "grade": 5,
+      "term": 2,
+      "unit": "Unit Six Our Dream Jobs",
+      "chapter": "Different Jobs"
+    },
+    "cne_p173": {
+      "grade": 5,
+      "term": 2,
+      "unit": "Unit Six Our Dream Jobs",
+      "chapter": "Work for My Dream Job"
+    },
+    "cne_p174": {
+      "grade": 5,
+      "term": 2,
+      "unit": "Unit Six Our Dream Jobs",
+      "chapter": "My Hero—Yuan Longping"
+    },
+    "cne_p201": {
+      "grade": 5,
+      "term": 2,
+      "unit": "Unit Five Shopping in Different Ways",
+      "chapter": "Shop in a Clothing Store"
+    },
+    "cne_p202": {
+      "grade": 5,
+      "term": 2,
+      "unit": "Unit Five Shopping in Different Ways",
+      "chapter": "Shop at the Flea Market",
+      "note": "按节名对应"
+    },
+    "cne_p185": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit One A Wonderful Summer Holiday",
+      "chapter": "We All Enjoyed Our Summer Holiday"
+    },
+    "cne_p189": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit One A Wonderful Summer Holiday",
+      "chapter": "All of Us Had a Meaningful Summer Holiday"
+    },
+    "cne_p186": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit One A Wonderful Summer Holiday",
+      "chapter": "We All Enjoyed Our Summer Holiday"
+    },
+    "cne_p190": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit One A Wonderful Summer Holiday",
+      "chapter": "My Summer Holiday"
+    },
+    "cne_p191": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit One A Wonderful Summer Holiday",
+      "chapter": "The Children’s Summer Stories"
+    },
+    "cne_p176": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit Two Stay Safe and Healthy",
+      "chapter": "We Should Ride Bikes Safely"
+    },
+    "cne_p178": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit Two Stay Safe and Healthy",
+      "chapter": "Learn More to Stay Safe and Healthy"
+    },
+    "cne_p235": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit Two Stay Safe and Healthy",
+      "chapter": "It’s Better to Eat Right and Play Smart"
+    },
+    "cne_p236": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit Two Stay Safe and Healthy",
+      "chapter": "It’s Better to Eat Right and Play Smart"
+    },
+    "cne_p237": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit Two Stay Safe and Healthy",
+      "chapter": "Learn More to Stay Safe and Healthy"
+    },
+    "cne_p223": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit One A Wonderful Summer Holiday",
+      "chapter": "My Summer Holiday"
+    },
+    "cne_p224": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit One A Wonderful Summer Holiday",
+      "chapter": "My Summer Holiday"
+    },
+    "cne_p225": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit One A Wonderful Summer Holiday",
+      "chapter": "We All Enjoyed Our Summer Holiday"
+    },
+    "cne_p226": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit One A Wonderful Summer Holiday",
+      "chapter": "My Summer Holiday"
+    },
+    "cne_p227": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit One A Wonderful Summer Holiday",
+      "chapter": "We All Enjoyed Our Summer Holiday"
+    },
+    "cne_p228": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit One A Wonderful Summer Holiday",
+      "chapter": "The Children’s Summer Stories"
+    },
+    "cne_p164": {
+      "grade": 6,
+      "term": 2,
+      "unit": "UNIT FIVE WE'RE GOING TO HIGH SCHOOL",
+      "note": "provisional：现行版依据，待修订版出版后复核。按单元标题对应"
+    },
+    "cne_p207": {
+      "grade": 6,
+      "term": 2,
+      "unit": "UNIT THREE LET'S LIVE A LOW-CARBON LIFE",
+      "note": "provisional：现行版依据，待修订版出版后复核。按单元主题对应"
+    },
+    "cne_p208": {
+      "grade": 6,
+      "term": 2,
+      "unit": "UNIT THREE LET'S LIVE A LOW-CARBON LIFE",
+      "note": "provisional：现行版依据，待修订版出版后复核。按单元主题对应"
+    },
+    "cne_p068": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit One Hello, New Friends!",
+      "chapter": "4 I Have New Friends",
+      "note": "按课名对应"
+    },
+    "cne_p248": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit Five This Is My Day",
+      "chapter": "17 It’s Time for the Birthday Party",
+      "note": "按课名对应"
+    },
+    "cne_p255": {
+      "grade": 5,
+      "term": 1,
+      "unit": "Unit Five Travel Around China",
+      "chapter": "15 We Will See the Pandas in Chengdu",
+      "note": "按课名对应"
+    },
+    "cne_p129": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit Six Enjoy a Happy Life",
+      "chapter": "20 Fun Time in the Park",
+      "note": "按课名对应"
+    },
+    "cne_p131": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit Six Enjoy a Happy Life",
+      "chapter": "20 Fun Time in the Park",
+      "note": "按课名对应"
+    },
+    "cne_p132": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit Six Enjoy a Happy Life",
+      "chapter": "20 Fun Time in the Park",
+      "note": "按课名对应"
+    }
+  }
+}
