@@ -237,7 +237,7 @@ def reduce_new(edges):
 
 
 def chapter_of(spec):
-    vol = "高一" if spec["book"] == 1 else "高二"
+    vol = "必修一" if spec["book"] == 1 else "必修二"
     if spec["chapter"] in ("数学建模", "数学探究"):
         return "%s %s %s" % (vol, spec["chapter"], spec["section"])
     return "%s %s %s" % (vol, spec["chapter"], spec["section"])
