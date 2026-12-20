@@ -1,0 +1,964 @@
+{
+  "version": "yilin",
+  "subject": "english",
+  "stage": "junior",
+  "label": "译林版（译林出版社）英语 · 初中",
+  "status": "draft",
+  "source": "对照依据：国家中小学智慧教育平台电子教材（tch_material 目录），2026-12-20 核对。筛选为版本标签译林版、学段初中、学科英语，恰 6 册（七年级上册至九年级下册，平台七上、七下、八上有多条重复上架，取最新一条），提供方均为译林出版社：七年级上册 9f7701cb-d16d-4b3e-c46d-06c3042dec5c、七年级下册 e87a217b-7e40-4ac1-9531-e6e6fb6cddf3、八年级上册 ec138881-112c-779f-2fdf-c744667107d3、八年级下册 b33b5100-d1f9-427e-a9d6-03336612895a、九年级上册 01b3ebf7-5e9a-471e-a5fe-beb76deb5207、九年级下册 92286669-0bc5-423e-844c-06c4eddffd2e；七上至九上 5 册书名带「（根据2022年版课程标准修订）」，为 2022 课标修订版，九年级下册无此标，为现行版。详情 JSON 的 chapter_tree 为空，Unit 名与 Grammar、Pronunciation、Word power 栏名抄自各册 Contents 页原图，识别后校订，存疑处目视原图复核（文档见 docs/suke-catalog-20261220.md）。unit 写 Unit，chapter 写栏目；词汇、功能、读写按单元主题落点，chapter 写「单元级落点」。目录对不上的知识点不硬塞。",
+  "contributor": "自研（官方目录2026-12-20）",
+  "note": "译林版初中英语分七上、七下、八上、八下、九上、九下六册，grade、term 按实际册次记录；九年级下册为现行版依据（只有 4 个 Unit，语法栏为复习性的 Uses of it、Tenses、Sentences），待修订版出版后复核，该册条目 note 以 provisional 开头，其余 5 册为修订版。小学部分见 yilin-english.json，高中暂未收录。语法与语音只落目录 Grammar、Pronunciation 栏明确对应的点，同一点多处可落时取最早教学落点，不取九下复习栏；词汇、功能、读写按单元主题落点，chapter 为「单元级落点」，note 写明依据的单元主题。本体初中英语 257 个知识点中 136 个有落点（七上 37、七下 35、八上 18、八下 25、九上 19、九下 2），121 个未落点。语法、语音栏目对不上的点：cne_j010 词尾 s 的读音、cne_j107 不完全爆破、cne_j008 指示代词、cne_j009 名词复数、cne_j248 选择疑问句、cne_j059 must 与 have to、cne_j225 be supposed to、cne_j175 already 与 yet、cne_j179 ever 与 never、cne_j201 used to、cne_j188 by 加动名词、cne_j242 动名词与不定式、cne_j233 过去完成时、cne_j243 反意疑问句、cne_j256 主谓一致、cne_j169 比较级与最高级的选用、cne_j063 Why 与 because、cne_j041 because 说明原因、cne_j084 would like、cne_j213 be allowed to、cne_j217 must 表示推测、cne_j229 make 加宾语加动词原形，未写入。其余为词汇、功能、读写点，译林各册单元主题（如七上的家庭成员与外貌、交通方式，七下的校规与点餐、电视节目，八下的发明与材料，九上的青少年规则与推测等）没有对应，不硬塞：cne_j013 学习用品、cne_j016 确认物品是谁的、cne_j017 读物品归属、cne_j020 询问位置、cne_j007 家庭成员、cne_j011 介绍家人、cne_j012 读家庭介绍、cne_j079 外貌、cne_j080 描述外貌、cne_j081 询问长什么样、cne_j082 读人物外貌、cne_j042 谈论最喜欢的学科、cne_j044 才艺与俱乐部、cne_j046 谈论才能与俱乐部、cne_j047 读俱乐部广告、cne_j053 交通方式、cne_j054 How 问交通、cne_j055 谈论怎么上学、cne_j056 读上学方式、cne_j036 月份与序数词、cne_j037 When 问日期、cne_j038 谈论生日、cne_j039 读生日安排、cne_j034 为聚会询价、cne_j035 读聚会购物、cne_j057 校规词汇、cne_j060 说明规则、cne_j061 读校规、cne_j083 点餐食物、cne_j085 点餐用语、cne_j086 读点餐对话、cne_j067 正在进行的活动、cne_j070 读正在发生的事、cne_j093 周末活动、cne_j096 谈论上周末、cne_j097 读周末日记、cne_j099 假期地点、cne_j100 一般过去时叙述假期、cne_j101 谈论假期去向、cne_j102 读假期短文、cne_j150 家务、cne_j153 读家务对话、cne_j111 比较两人、cne_j112 读人物比较、cne_j113 城镇设施、cne_j115 谈论最好的地方、cne_j116 读影院介绍、cne_j129 烹饪用词、cne_j130 顺序词 first、next、then、cne_j131 说明做法、cne_j132 读食谱、cne_j121 职业打算、cne_j123 谈论将来打算、cne_j124 读计划短文、cne_j125 未来生活、cne_j127 预测未来、cne_j128 读未来预测、cne_j138 建议用词、cne_j141 读聚会建议、cne_j133 聚会活动、cne_j135 接受或拒绝邀请、cne_j136 读邀请函、cne_j117 电视节目、cne_j119 谈论想看的节目、cne_j120 读节目选择、cne_j142 身体不适、cne_j144 关心身体、cne_j145 读健康建议、cne_j170 陈述地理事实、cne_j172 选词补全短文、cne_j162 读暴风雨故事、cne_j178 场馆经历、cne_j182 读场馆经历、cne_j183 旧物与回忆、cne_j186 读旧物故事、cne_j196 公共场所、cne_j198 礼貌问路、cne_j199 读问路对话、cne_j204 材料、cne_j206 询问由什么制成、cne_j207 读产品介绍、cne_j208 发明物、cne_j210 询问发明时间、cne_j211 读发明介绍、cne_j257 体育赛事词汇、cne_j212 青少年规则、cne_j214 讨论是否允许、cne_j215 读规则意见、cne_j216 物品主人、cne_j218 推测物品归属、cne_j219 读推测短文、cne_j228 情绪反应、cne_j232 意外事件、cne_j234 叙述意外经过、cne_j235 读意外故事、cne_j240 完形填空、cne_j241 毕业回忆、cne_j244 回忆学校生活、cne_j245 书面表达要点。(I)、(II) 分册的语法栏分工、部分单元级落点按栏目名与单元主题对应、未逐页核对正文，条目 note 里已注明。",
+  "entries": {
+    "cne_j003": {
+      "grade": 7,
+      "term": 1,
+      "unit": "Unit 1 This is me!",
+      "chapter": "单元级落点",
+      "note": "单元级落点：译林七上 Unit 1 This is me!（Welcome to the unit: Greetings；Reading: Welcome to Class 1, Grade 7!），对应姓名与称呼。"
+    },
+    "cne_j005": {
+      "grade": 7,
+      "term": 1,
+      "unit": "Unit 1 This is me!",
+      "chapter": "单元级落点",
+      "note": "单元级落点：译林七上 Unit 1 This is me!（Welcome to the unit: Greetings；Reading: Welcome to Class 1, Grade 7!），对应问候与自我介绍。"
+    },
+    "cne_j006": {
+      "grade": 7,
+      "term": 1,
+      "unit": "Unit 1 This is me!",
+      "chapter": "单元级落点",
+      "note": "单元级落点：译林七上 Unit 1 This is me!（Welcome to the unit: Greetings；Reading: Welcome to Class 1, Grade 7!），对应读自我介绍。"
+    },
+    "cne_j004": {
+      "grade": 7,
+      "term": 1,
+      "unit": "Unit 1 This is me!",
+      "chapter": "Grammar: Simple present tense (I)",
+      "note": "译林七上 Unit 1 This is me! Grammar 栏「Simple present tense (I)」，对应be 动词 am、is、are。Simple present tense (I)、(II) 的分工按常规推定为 be 动词与实义动词，未核正文。"
+    },
+    "cne_j015": {
+      "grade": 7,
+      "term": 1,
+      "unit": "Unit 1 This is me!",
+      "chapter": "Grammar: Simple present tense (I)",
+      "note": "译林七上 Unit 1 This is me! Grammar 栏「Simple present tense (I)」，对应be 动词一般疑问句。Simple present tense (I)、(II) 的分工按常规推定为 be 动词与实义动词，未核正文。"
+    },
+    "cne_j029": {
+      "grade": 7,
+      "term": 1,
+      "unit": "Unit 2 Hobbies",
+      "chapter": "单元级落点",
+      "note": "单元级落点：译林七上 Unit 2 Hobbies（Welcome to the unit: What do you like to do?；Reading: A fan of science），对应like 的句型。"
+    },
+    "cne_j022": {
+      "grade": 7,
+      "term": 1,
+      "unit": "Unit 2 Hobbies",
+      "chapter": "单元级落点",
+      "note": "单元级落点：译林七上 Unit 2 Hobbies（Welcome to the unit: What do you like to do?；Reading: A fan of science），对应球类运动。"
+    },
+    "cne_j025": {
+      "grade": 7,
+      "term": 1,
+      "unit": "Unit 2 Hobbies",
+      "chapter": "单元级落点",
+      "note": "单元级落点：译林七上 Unit 2 Hobbies（Welcome to the unit: What do you like to do?；Reading: A fan of science），对应谈论社团运动。"
+    },
+    "cne_j026": {
+      "grade": 7,
+      "term": 1,
+      "unit": "Unit 2 Hobbies",
+      "chapter": "单元级落点",
+      "note": "单元级落点：译林七上 Unit 2 Hobbies（Welcome to the unit: What do you like to do?；Reading: A fan of science），对应读体育社团短文。"
+    },
+    "cne_j024": {
+      "grade": 7,
+      "term": 1,
+      "unit": "Unit 2 Hobbies",
+      "chapter": "Grammar: Simple present tense (II)",
+      "note": "译林七上 Unit 2 Hobbies Grammar 栏「Simple present tense (II)」，对应do 与 does。Simple present tense (I)、(II) 的分工按常规推定为 be 动词与实义动词，未核正文。"
+    },
+    "cne_j023": {
+      "grade": 7,
+      "term": 1,
+      "unit": "Unit 2 Hobbies",
+      "chapter": "Grammar: Simple present tense (II)",
+      "note": "译林七上 Unit 2 Hobbies Grammar 栏「Simple present tense (II)」，对应have 与 has。Simple present tense (I)、(II) 的分工按常规推定为 be 动词与实义动词，未核正文。"
+    },
+    "cne_j075": {
+      "grade": 7,
+      "term": 1,
+      "unit": "Unit 3 Welcome to our school!",
+      "chapter": "单元级落点",
+      "note": "单元级落点：译林七上 Unit 3 Welcome to our school!（Welcome to the unit: Places at school；Reading: Our wonderful school），对应学校场所。"
+    },
+    "cne_j077": {
+      "grade": 7,
+      "term": 1,
+      "unit": "Unit 3 Welcome to our school!",
+      "chapter": "单元级落点",
+      "note": "单元级落点：译林七上 Unit 3 Welcome to our school!（Welcome to the unit: Places at school；Reading: Our wonderful school），对应询问学校场所。"
+    },
+    "cne_j078": {
+      "grade": 7,
+      "term": 1,
+      "unit": "Unit 3 Welcome to our school!",
+      "chapter": "单元级落点",
+      "note": "单元级落点：译林七上 Unit 3 Welcome to our school!（Welcome to the unit: Places at school；Reading: Our wonderful school），对应读学校位置。"
+    },
+    "cne_j040": {
+      "grade": 7,
+      "term": 1,
+      "unit": "Unit 4 School days",
+      "chapter": "单元级落点",
+      "note": "单元级落点：译林七上 Unit 4 School days（Welcome to the unit: A day at school；Reading: School days），对应学科词汇。"
+    },
+    "cne_j043": {
+      "grade": 7,
+      "term": 1,
+      "unit": "Unit 4 School days",
+      "chapter": "单元级落点",
+      "note": "单元级落点：译林七上 Unit 4 School days（Welcome to the unit: A day at school；Reading: School days），对应读课程介绍。"
+    },
+    "cne_j048": {
+      "grade": 7,
+      "term": 1,
+      "unit": "Unit 4 School days",
+      "chapter": "单元级落点",
+      "note": "单元级落点：译林七上 Unit 4 School days（Welcome to the unit: A day at school；Reading: School days），对应日常作息。"
+    },
+    "cne_j049": {
+      "grade": 7,
+      "term": 1,
+      "unit": "Unit 4 School days",
+      "chapter": "单元级落点",
+      "note": "单元级落点：译林七上 Unit 4 School days（Welcome to the unit: A day at school；Reading: School days），对应时刻表达。"
+    },
+    "cne_j051": {
+      "grade": 7,
+      "term": 1,
+      "unit": "Unit 4 School days",
+      "chapter": "单元级落点",
+      "note": "单元级落点：译林七上 Unit 4 School days（Welcome to the unit: A day at school；Reading: School days），对应谈论作息时间。"
+    },
+    "cne_j052": {
+      "grade": 7,
+      "term": 1,
+      "unit": "Unit 4 School days",
+      "chapter": "单元级落点",
+      "note": "单元级落点：译林七上 Unit 4 School days（Welcome to the unit: A day at school；Reading: School days），对应读一天的安排。"
+    },
+    "cne_j050": {
+      "grade": 7,
+      "term": 1,
+      "unit": "Unit 4 School days",
+      "chapter": "Grammar: B Adverbs of frequency",
+      "note": "译林七上 Unit 4 School days Grammar 栏「B Adverbs of frequency」，对应频度副词。"
+    },
+    "cne_j104": {
+      "grade": 7,
+      "term": 1,
+      "unit": "Unit 4 School days",
+      "chapter": "Grammar: B Adverbs of frequency",
+      "note": "译林七上 Unit 4 School days Grammar 栏「B Adverbs of frequency」，对应How often 问频率。"
+    },
+    "cne_j103": {
+      "grade": 7,
+      "term": 1,
+      "unit": "Unit 5 A healthy lifestyle",
+      "chapter": "单元级落点",
+      "note": "单元级落点：译林七上 Unit 5 A healthy lifestyle（Welcome to the unit: All kinds of food；Reading: Lifestyle: healthy or not?），对应运动习惯。"
+    },
+    "cne_j105": {
+      "grade": 7,
+      "term": 1,
+      "unit": "Unit 5 A healthy lifestyle",
+      "chapter": "单元级落点",
+      "note": "单元级落点：译林七上 Unit 5 A healthy lifestyle（Welcome to the unit: All kinds of food；Reading: Lifestyle: healthy or not?），对应谈论锻炼频率。"
+    },
+    "cne_j106": {
+      "grade": 7,
+      "term": 1,
+      "unit": "Unit 5 A healthy lifestyle",
+      "chapter": "单元级落点",
+      "note": "单元级落点：译林七上 Unit 5 A healthy lifestyle（Welcome to the unit: All kinds of food；Reading: Lifestyle: healthy or not?），对应读锻炼调查。"
+    },
+    "cne_j027": {
+      "grade": 7,
+      "term": 1,
+      "unit": "Unit 5 A healthy lifestyle",
+      "chapter": "单元级落点",
+      "note": "单元级落点：译林七上 Unit 5 A healthy lifestyle（Welcome to the unit: All kinds of food；Reading: Lifestyle: healthy or not?），对应食物。"
+    },
+    "cne_j030": {
+      "grade": 7,
+      "term": 1,
+      "unit": "Unit 5 A healthy lifestyle",
+      "chapter": "单元级落点",
+      "note": "单元级落点：译林七上 Unit 5 A healthy lifestyle（Welcome to the unit: All kinds of food；Reading: Lifestyle: healthy or not?），对应谈论食物。"
+    },
+    "cne_j031": {
+      "grade": 7,
+      "term": 1,
+      "unit": "Unit 5 A healthy lifestyle",
+      "chapter": "单元级落点",
+      "note": "单元级落点：译林七上 Unit 5 A healthy lifestyle（Welcome to the unit: All kinds of food；Reading: Lifestyle: healthy or not?），对应读饮食短文。"
+    },
+    "cne_j028": {
+      "grade": 7,
+      "term": 1,
+      "unit": "Unit 5 A healthy lifestyle",
+      "chapter": "Grammar: Countable and uncountable nouns",
+      "note": "译林七上 Unit 5 A healthy lifestyle Grammar 栏「Countable and uncountable nouns」，对应可数与不可数名词。"
+    },
+    "cne_j033": {
+      "grade": 7,
+      "term": 1,
+      "unit": "Unit 7 Be wise with money",
+      "chapter": "单元级落点",
+      "note": "单元级落点：译林七上 Unit 7 Be wise with money（Welcome to the unit: Gifts around the world；Reading: Family money management），对应How much 问价格。"
+    },
+    "cne_j076": {
+      "grade": 7,
+      "term": 1,
+      "unit": "Unit 7 Be wise with money",
+      "chapter": "Grammar: B Using there be",
+      "note": "译林七上 Unit 7 Be wise with money Grammar 栏「B Using there be」，对应There be 句型。"
+    },
+    "cne_j032": {
+      "grade": 7,
+      "term": 1,
+      "unit": "Unit 8 Let's celebrate!",
+      "chapter": "单元级落点",
+      "note": "单元级落点：译林七上 Unit 8 Let's celebrate!（Welcome to the unit: Festivals around the world；Reading: Happy New Year），对应生日聚会。"
+    },
+    "cne_j191": {
+      "grade": 7,
+      "term": 1,
+      "unit": "Unit 8 Let's celebrate!",
+      "chapter": "单元级落点",
+      "note": "单元级落点：译林七上 Unit 8 Let's celebrate!（Welcome to the unit: Festivals around the world；Reading: Happy New Year），对应节日食物。"
+    },
+    "cne_j194": {
+      "grade": 7,
+      "term": 1,
+      "unit": "Unit 8 Let's celebrate!",
+      "chapter": "单元级落点",
+      "note": "单元级落点：译林七上 Unit 8 Let's celebrate!（Welcome to the unit: Festivals around the world；Reading: Happy New Year），对应谈论节日。"
+    },
+    "cne_j195": {
+      "grade": 7,
+      "term": 1,
+      "unit": "Unit 8 Let's celebrate!",
+      "chapter": "单元级落点",
+      "note": "单元级落点：译林七上 Unit 8 Let's celebrate!（Welcome to the unit: Festivals around the world；Reading: Happy New Year），对应读中秋短文。"
+    },
+    "cne_j068": {
+      "grade": 7,
+      "term": 1,
+      "unit": "Unit 8 Let's celebrate!",
+      "chapter": "Grammar: Present continuous tense",
+      "note": "译林七上 Unit 8 Let's celebrate! Grammar 栏「Present continuous tense」，对应现在进行时的构成。"
+    },
+    "cne_j069": {
+      "grade": 7,
+      "term": 1,
+      "unit": "Unit 8 Let's celebrate!",
+      "chapter": "Grammar: Present continuous tense",
+      "note": "译林七上 Unit 8 Let's celebrate! Grammar 栏「Present continuous tense」，对应询问正在做什么。"
+    },
+    "cne_j018": {
+      "grade": 7,
+      "term": 2,
+      "unit": "Unit 1 Home",
+      "chapter": "单元级落点",
+      "note": "单元级落点：译林七下 Unit 1 Home（Welcome to the unit: Different types of houses；Reading: Homes around the world），对应房间与家具。"
+    },
+    "cne_j021": {
+      "grade": 7,
+      "term": 2,
+      "unit": "Unit 1 Home",
+      "chapter": "单元级落点",
+      "note": "单元级落点：译林七下 Unit 1 Home（Welcome to the unit: Different types of houses；Reading: Homes around the world），对应读房间描述。"
+    },
+    "cne_j126": {
+      "grade": 7,
+      "term": 2,
+      "unit": "Unit 2 Neighbourhood",
+      "chapter": "Grammar: A Simple future tense with will",
+      "note": "译林七下 Unit 2 Neighbourhood Grammar 栏「A Simple future tense with will」，对应will 表示将来。"
+    },
+    "cne_j122": {
+      "grade": 7,
+      "term": 2,
+      "unit": "Unit 2 Neighbourhood",
+      "chapter": "Grammar: B Simple future tense with be going to",
+      "note": "译林七下 Unit 2 Neighbourhood Grammar 栏「B Simple future tense with be going to」，对应be going to 表示打算。"
+    },
+    "cne_j098": {
+      "grade": 7,
+      "term": 2,
+      "unit": "Unit 2 Neighbourhood",
+      "chapter": "Pronunciation: Linking sounds",
+      "note": "译林七下 Unit 2 Neighbourhood Pronunciation 栏「Linking sounds」，对应辅音与元音连读。"
+    },
+    "cne_j019": {
+      "grade": 7,
+      "term": 2,
+      "unit": "Unit 3 My hometown",
+      "chapter": "Grammar: B Prepositions of place",
+      "note": "译林七下 Unit 3 My hometown Grammar 栏「B Prepositions of place」，对应方位介词。"
+    },
+    "cne_j001": {
+      "grade": 7,
+      "term": 2,
+      "unit": "Unit 3 My hometown",
+      "chapter": "Pronunciation: Stress in a word",
+      "note": "译林七下 Unit 3 My hometown Pronunciation 栏「Stress in a word」，对应单词重音。"
+    },
+    "cne_j246": {
+      "grade": 7,
+      "term": 2,
+      "unit": "Unit 4 Chinese folk art",
+      "chapter": "Grammar: A Noun + 's",
+      "note": "译林七下 Unit 4 Chinese folk art Grammar 栏「A Noun + 's」，对应名词所有格 's。"
+    },
+    "cne_j014": {
+      "grade": 7,
+      "term": 2,
+      "unit": "Unit 4 Chinese folk art",
+      "chapter": "Grammar: B Possessive adjectives and pronouns",
+      "note": "译林七下 Unit 4 Chinese folk art Grammar 栏「B Possessive adjectives and pronouns」，对应形容词性物主代词。"
+    },
+    "cne_j247": {
+      "grade": 7,
+      "term": 2,
+      "unit": "Unit 4 Chinese folk art",
+      "chapter": "Grammar: B Possessive adjectives and pronouns",
+      "note": "译林七下 Unit 4 Chinese folk art Grammar 栏「B Possessive adjectives and pronouns」，对应名词性物主代词。"
+    },
+    "cne_j062": {
+      "grade": 7,
+      "term": 2,
+      "unit": "Unit 5 Animal friends",
+      "chapter": "单元级落点",
+      "note": "单元级落点：译林七下 Unit 5 Animal friends（Welcome to the unit: Animal facts；Reading: Poems about pets），对应动物。"
+    },
+    "cne_j065": {
+      "grade": 7,
+      "term": 2,
+      "unit": "Unit 5 Animal friends",
+      "chapter": "单元级落点",
+      "note": "单元级落点：译林七下 Unit 5 Animal friends（Welcome to the unit: Animal facts；Reading: Poems about pets），对应谈论动物。"
+    },
+    "cne_j066": {
+      "grade": 7,
+      "term": 2,
+      "unit": "Unit 5 Animal friends",
+      "chapter": "单元级落点",
+      "note": "单元级落点：译林七下 Unit 5 Animal friends（Welcome to the unit: Animal facts；Reading: Poems about pets），对应读动物介绍。"
+    },
+    "cne_j064": {
+      "grade": 7,
+      "term": 2,
+      "unit": "Unit 5 Animal friends",
+      "chapter": "Grammar: A Using adjectives",
+      "note": "译林七下 Unit 5 Animal friends Grammar 栏「A Using adjectives」，对应描述性形容词。"
+    },
+    "cne_j045": {
+      "grade": 7,
+      "term": 2,
+      "unit": "Unit 5 Animal friends",
+      "chapter": "Grammar: B Using can, could and may",
+      "note": "译林七下 Unit 5 Animal friends Grammar 栏「B Using can, could and may」，对应情态动词 can。"
+    },
+    "cne_j151": {
+      "grade": 7,
+      "term": 2,
+      "unit": "Unit 5 Animal friends",
+      "chapter": "Grammar: B Using can, could and may",
+      "note": "译林七下 Unit 5 Animal friends Grammar 栏「B Using can, could and may」，对应could 表示请求。"
+    },
+    "cne_j152": {
+      "grade": 7,
+      "term": 2,
+      "unit": "Unit 5 Animal friends",
+      "chapter": "Grammar: B Using can, could and may",
+      "note": "译林七下 Unit 5 Animal friends Grammar 栏「B Using can, could and may」，对应礼貌提出请求。"
+    },
+    "cne_j134": {
+      "grade": 7,
+      "term": 2,
+      "unit": "Unit 5 Animal friends",
+      "chapter": "Grammar: B Using can, could and may",
+      "note": "译林七下 Unit 5 Animal friends Grammar 栏「B Using can, could and may」，对应用 can 发出邀请。can 发出邀请归入 Using can, could and may。"
+    },
+    "cne_j168": {
+      "grade": 7,
+      "term": 2,
+      "unit": "Unit 6 Beautiful landscapes",
+      "chapter": "单元级落点",
+      "note": "单元级落点：译林七下 Unit 6 Beautiful landscapes（Welcome to the unit: Different landscapes；Reading: Four main landscapes），对应地理名称。"
+    },
+    "cne_j171": {
+      "grade": 7,
+      "term": 2,
+      "unit": "Unit 6 Beautiful landscapes",
+      "chapter": "单元级落点",
+      "note": "单元级落点：译林七下 Unit 6 Beautiful landscapes（Welcome to the unit: Different landscapes；Reading: Four main landscapes），对应读地理短文。"
+    },
+    "cne_j249": {
+      "grade": 7,
+      "term": 2,
+      "unit": "Unit 6 Beautiful landscapes",
+      "chapter": "Grammar: A Using indefinite pronouns",
+      "note": "译林七下 Unit 6 Beautiful landscapes Grammar 栏「A Using indefinite pronouns」，对应不定代词 something 与 anything。"
+    },
+    "cne_j072": {
+      "grade": 7,
+      "term": 2,
+      "unit": "Unit 6 Beautiful landscapes",
+      "chapter": "Grammar: B Using what and how to express strong feelings",
+      "note": "译林七下 Unit 6 Beautiful landscapes Grammar 栏「B Using what and how to express strong feelings」，对应感叹句。"
+    },
+    "cne_j002": {
+      "grade": 7,
+      "term": 2,
+      "unit": "Unit 6 Beautiful landscapes",
+      "chapter": "Pronunciation: Intonation",
+      "note": "译林七下 Unit 6 Beautiful landscapes Pronunciation 栏「Intonation」，对应句末升降调。"
+    },
+    "cne_j087": {
+      "grade": 7,
+      "term": 2,
+      "unit": "Unit 7 Outdoor fun",
+      "chapter": "单元级落点",
+      "note": "单元级落点：译林七下 Unit 7 Outdoor fun（Welcome to the unit: Let's have fun；Reading: A cycling trip），对应旅行活动。"
+    },
+    "cne_j091": {
+      "grade": 7,
+      "term": 2,
+      "unit": "Unit 7 Outdoor fun",
+      "chapter": "单元级落点",
+      "note": "单元级落点：译林七下 Unit 7 Outdoor fun（Welcome to the unit: Let's have fun；Reading: A cycling trip），对应谈论一次旅行。"
+    },
+    "cne_j092": {
+      "grade": 7,
+      "term": 2,
+      "unit": "Unit 7 Outdoor fun",
+      "chapter": "单元级落点",
+      "note": "单元级落点：译林七下 Unit 7 Outdoor fun（Welcome to the unit: Let's have fun；Reading: A cycling trip），对应读旅行日记。"
+    },
+    "cne_j088": {
+      "grade": 7,
+      "term": 2,
+      "unit": "Unit 7 Outdoor fun",
+      "chapter": "Grammar: Simple past tense (I)",
+      "note": "译林七下 Unit 7 Outdoor fun Grammar 栏「Simple past tense (I)」，对应was 与 were。"
+    },
+    "cne_j089": {
+      "grade": 7,
+      "term": 2,
+      "unit": "Unit 7 Outdoor fun",
+      "chapter": "Grammar: Simple past tense (I)",
+      "note": "译林七下 Unit 7 Outdoor fun Grammar 栏「Simple past tense (I)」，对应规则动词过去式。"
+    },
+    "cne_j094": {
+      "grade": 7,
+      "term": 2,
+      "unit": "Unit 7 Outdoor fun",
+      "chapter": "Grammar: Simple past tense (I)",
+      "note": "译林七下 Unit 7 Outdoor fun Grammar 栏「Simple past tense (I)」，对应Did 提问。Simple past tense (I)、(II) 的分工未核正文，取较早的 (I)。"
+    },
+    "cne_j090": {
+      "grade": 7,
+      "term": 2,
+      "unit": "Unit 7 Outdoor fun",
+      "chapter": "Pronunciation: The -ed ending",
+      "note": "译林七下 Unit 7 Outdoor fun Pronunciation 栏「The -ed ending」，对应过去式 ed 的读音。"
+    },
+    "cne_j163": {
+      "grade": 7,
+      "term": 2,
+      "unit": "Unit 8 Wonderland",
+      "chapter": "单元级落点",
+      "note": "单元级落点：译林七下 Unit 8 Wonderland（Welcome to the unit: A world of fantasy stories；Reading: Down the rabbit hole），对应故事用词。"
+    },
+    "cne_j166": {
+      "grade": 7,
+      "term": 2,
+      "unit": "Unit 8 Wonderland",
+      "chapter": "单元级落点",
+      "note": "单元级落点：译林七下 Unit 8 Wonderland（Welcome to the unit: A world of fantasy stories；Reading: Down the rabbit hole），对应复述故事。"
+    },
+    "cne_j167": {
+      "grade": 7,
+      "term": 2,
+      "unit": "Unit 8 Wonderland",
+      "chapter": "单元级落点",
+      "note": "单元级落点：译林七下 Unit 8 Wonderland（Welcome to the unit: A world of fantasy stories；Reading: Down the rabbit hole），对应读神话故事。"
+    },
+    "cne_j095": {
+      "grade": 7,
+      "term": 2,
+      "unit": "Unit 8 Wonderland",
+      "chapter": "Grammar: Simple past tense (II)",
+      "note": "译林七下 Unit 8 Wonderland Grammar 栏「Simple past tense (II)」，对应不规则动词过去式。Simple past tense (I)、(II) 的分工未核正文。"
+    },
+    "cne_j137": {
+      "grade": 7,
+      "term": 2,
+      "unit": "Unit 8 Wonderland",
+      "chapter": "Pronunciation: Sense groups",
+      "note": "译林七下 Unit 8 Wonderland Pronunciation 栏「Sense groups」，对应意群停顿。"
+    },
+    "cne_j109": {
+      "grade": 8,
+      "term": 1,
+      "unit": "Unit 1 Friendship",
+      "chapter": "Grammar: Comparative and superlative adjectives",
+      "note": "译林八上 Unit 1 Friendship Grammar 栏「Comparative and superlative adjectives」，对应形容词比较级。"
+    },
+    "cne_j110": {
+      "grade": 8,
+      "term": 1,
+      "unit": "Unit 1 Friendship",
+      "chapter": "Grammar: Comparative and superlative adjectives",
+      "note": "译林八上 Unit 1 Friendship Grammar 栏「Comparative and superlative adjectives」，对应用 than 比较。"
+    },
+    "cne_j114": {
+      "grade": 8,
+      "term": 1,
+      "unit": "Unit 1 Friendship",
+      "chapter": "Grammar: Comparative and superlative adjectives",
+      "note": "译林八上 Unit 1 Friendship Grammar 栏「Comparative and superlative adjectives」，对应形容词最高级。"
+    },
+    "cne_j250": {
+      "grade": 8,
+      "term": 1,
+      "unit": "Unit 2 School life",
+      "chapter": "Grammar: B Using as ... as",
+      "note": "译林八上 Unit 2 School life Grammar 栏「B Using as ... as」，对应as ... as 同级比较。"
+    },
+    "cne_j187": {
+      "grade": 8,
+      "term": 1,
+      "unit": "Unit 3 To be a good learner",
+      "chapter": "单元级落点",
+      "note": "单元级落点：译林八上 Unit 3 To be a good learner（Welcome to the unit: Learning to learn；Reading: A love of learning），对应学习方法。"
+    },
+    "cne_j189": {
+      "grade": 8,
+      "term": 1,
+      "unit": "Unit 3 To be a good learner",
+      "chapter": "单元级落点",
+      "note": "单元级落点：译林八上 Unit 3 To be a good learner（Welcome to the unit: Learning to learn；Reading: A love of learning），对应交流学习方法。"
+    },
+    "cne_j190": {
+      "grade": 8,
+      "term": 1,
+      "unit": "Unit 3 To be a good learner",
+      "chapter": "单元级落点",
+      "note": "单元级落点：译林八上 Unit 3 To be a good learner（Welcome to the unit: Learning to learn；Reading: A love of learning），对应读学习建议。"
+    },
+    "cne_j251": {
+      "grade": 8,
+      "term": 1,
+      "unit": "Unit 3 To be a good learner",
+      "chapter": "Grammar: B Reflexive pronouns",
+      "note": "译林八上 Unit 3 To be a good learner Grammar 栏「B Reflexive pronouns」，对应反身代词。"
+    },
+    "cne_j058": {
+      "grade": 8,
+      "term": 1,
+      "unit": "Unit 4 DIY fun",
+      "chapter": "Grammar: A Imperative sentences",
+      "note": "译林八上 Unit 4 DIY fun Grammar 栏「A Imperative sentences」，对应祈使句。"
+    },
+    "cne_j143": {
+      "grade": 8,
+      "term": 1,
+      "unit": "Unit 4 DIY fun",
+      "chapter": "Grammar: B Using should and had better",
+      "note": "译林八上 Unit 4 DIY fun Grammar 栏「B Using should and had better」，对应should 表示建议。"
+    },
+    "cne_j118": {
+      "grade": 8,
+      "term": 1,
+      "unit": "Unit 5 Wild animals",
+      "chapter": "Grammar: A Using verbs + to-infinitives",
+      "note": "译林八上 Unit 5 Wild animals Grammar 栏「A Using verbs + to-infinitives」，对应不定式作宾语。"
+    },
+    "cne_j147": {
+      "grade": 8,
+      "term": 1,
+      "unit": "Unit 5 Wild animals",
+      "chapter": "Grammar: B Using to-infinitives to express purpose",
+      "note": "译林八上 Unit 5 Wild animals Grammar 栏「B Using to-infinitives to express purpose」，对应不定式表示目的。"
+    },
+    "cne_j071": {
+      "grade": 8,
+      "term": 1,
+      "unit": "Unit 6 Seasons",
+      "chapter": "单元级落点",
+      "note": "单元级落点：译林八上 Unit 6 Seasons（Welcome to the unit: Weather and seasons；Reading: A poem about seasons），对应天气。"
+    },
+    "cne_j073": {
+      "grade": 8,
+      "term": 1,
+      "unit": "Unit 6 Seasons",
+      "chapter": "单元级落点",
+      "note": "单元级落点：译林八上 Unit 6 Seasons（Welcome to the unit: Weather and seasons；Reading: A poem about seasons），对应谈论天气。"
+    },
+    "cne_j074": {
+      "grade": 8,
+      "term": 1,
+      "unit": "Unit 6 Seasons",
+      "chapter": "单元级落点",
+      "note": "单元级落点：译林八上 Unit 6 Seasons（Welcome to the unit: Weather and seasons；Reading: A poem about seasons），对应读天气消息。"
+    },
+    "cne_j158": {
+      "grade": 8,
+      "term": 1,
+      "unit": "Unit 6 Seasons",
+      "chapter": "单元级落点",
+      "note": "单元级落点：译林八上 Unit 6 Seasons（Welcome to the unit: Weather and seasons；Reading: A poem about seasons），对应暴风雨。"
+    },
+    "cne_j159": {
+      "grade": 8,
+      "term": 1,
+      "unit": "Unit 8 Safe and sound",
+      "chapter": "Grammar: Past continuous tense",
+      "note": "译林八上 Unit 8 Safe and sound Grammar 栏「Past continuous tense」，对应过去进行时。"
+    },
+    "cne_j161": {
+      "grade": 8,
+      "term": 1,
+      "unit": "Unit 8 Safe and sound",
+      "chapter": "Grammar: Past continuous tense",
+      "note": "译林八上 Unit 8 Safe and sound Grammar 栏「Past continuous tense」，对应描述当时的动作。"
+    },
+    "cne_j200": {
+      "grade": 8,
+      "term": 2,
+      "unit": "Unit 1 Past and present",
+      "chapter": "单元级落点",
+      "note": "单元级落点：译林八下 Unit 1 Past and present（Welcome to the unit: Transport at different times；Reading: The rise of Shenzhen），对应今昔变化。"
+    },
+    "cne_j202": {
+      "grade": 8,
+      "term": 2,
+      "unit": "Unit 1 Past and present",
+      "chapter": "单元级落点",
+      "note": "单元级落点：译林八下 Unit 1 Past and present（Welcome to the unit: Transport at different times；Reading: The rise of Shenzhen），对应比较过去和现在。"
+    },
+    "cne_j203": {
+      "grade": 8,
+      "term": 2,
+      "unit": "Unit 1 Past and present",
+      "chapter": "单元级落点",
+      "note": "单元级落点：译林八下 Unit 1 Past and present（Welcome to the unit: Transport at different times；Reading: The rise of Shenzhen），对应读变化短文。"
+    },
+    "cne_j174": {
+      "grade": 8,
+      "term": 2,
+      "unit": "Unit 1 Past and present",
+      "chapter": "Grammar: Present perfect tense",
+      "note": "译林八下 Unit 1 Past and present Grammar 栏「Present perfect tense」，对应现在完成时。"
+    },
+    "cne_j180": {
+      "grade": 8,
+      "term": 2,
+      "unit": "Unit 2 Amazing China",
+      "chapter": "Grammar: A Using have/has been and have/has gone",
+      "note": "译林八下 Unit 2 Amazing China Grammar 栏「A Using have/has been and have/has gone」，对应been 与 gone。"
+    },
+    "cne_j181": {
+      "grade": 8,
+      "term": 2,
+      "unit": "Unit 2 Amazing China",
+      "chapter": "Grammar: A Using have/has been and have/has gone",
+      "note": "译林八下 Unit 2 Amazing China Grammar 栏「A Using have/has been and have/has gone」，对应询问去过哪里。"
+    },
+    "cne_j184": {
+      "grade": 8,
+      "term": 2,
+      "unit": "Unit 2 Amazing China",
+      "chapter": "Grammar: B Verbs with for and since",
+      "note": "译林八下 Unit 2 Amazing China Grammar 栏「B Verbs with for and since」，对应for 与 since。"
+    },
+    "cne_j185": {
+      "grade": 8,
+      "term": 2,
+      "unit": "Unit 2 Amazing China",
+      "chapter": "Grammar: B Verbs with for and since",
+      "note": "译林八下 Unit 2 Amazing China Grammar 栏「B Verbs with for and since」，对应谈论拥有多久。"
+    },
+    "cne_j252": {
+      "grade": 8,
+      "term": 2,
+      "unit": "Unit 3 The world at one click",
+      "chapter": "Grammar: Simple past tense and present perfect tense",
+      "note": "译林八下 Unit 3 The world at one click Grammar 栏「Simple past tense and present perfect tense」，对应一般过去时与现在完成时。"
+    },
+    "cne_j173": {
+      "grade": 8,
+      "term": 2,
+      "unit": "Unit 4 A good read",
+      "chapter": "单元级落点",
+      "note": "单元级落点：译林八下 Unit 4 A good read（Welcome to the unit: Choosing what to read；Reading: Gulliver in Lilliput），对应书籍与阅读。"
+    },
+    "cne_j176": {
+      "grade": 8,
+      "term": 2,
+      "unit": "Unit 4 A good read",
+      "chapter": "单元级落点",
+      "note": "单元级落点：译林八下 Unit 4 A good read（Welcome to the unit: Choosing what to read；Reading: Gulliver in Lilliput），对应谈论读过的书。"
+    },
+    "cne_j177": {
+      "grade": 8,
+      "term": 2,
+      "unit": "Unit 4 A good read",
+      "chapter": "单元级落点",
+      "note": "单元级落点：译林八下 Unit 4 A good read（Welcome to the unit: Choosing what to read；Reading: Gulliver in Lilliput），对应读阅读记录。"
+    },
+    "cne_j224": {
+      "grade": 8,
+      "term": 2,
+      "unit": "Unit 5 Good manners",
+      "chapter": "单元级落点",
+      "note": "单元级落点：译林八下 Unit 5 Good manners（Welcome to the unit: Doing the right things；Reading: When in Rome, do as the Romans do），对应社交习俗。"
+    },
+    "cne_j226": {
+      "grade": 8,
+      "term": 2,
+      "unit": "Unit 5 Good manners",
+      "chapter": "单元级落点",
+      "note": "单元级落点：译林八下 Unit 5 Good manners（Welcome to the unit: Doing the right things；Reading: When in Rome, do as the Romans do），对应说明该怎么做。"
+    },
+    "cne_j227": {
+      "grade": 8,
+      "term": 2,
+      "unit": "Unit 5 Good manners",
+      "chapter": "单元级落点",
+      "note": "单元级落点：译林八下 Unit 5 Good manners（Welcome to the unit: Doing the right things；Reading: When in Rome, do as the Romans do），对应读习俗说明。"
+    },
+    "cne_j146": {
+      "grade": 8,
+      "term": 2,
+      "unit": "Unit 6 Sunshine for all",
+      "chapter": "单元级落点",
+      "note": "单元级落点：译林八下 Unit 6 Sunshine for all（Welcome to the unit: People in need；Reading: A volunteering experience），对应志愿服务。"
+    },
+    "cne_j148": {
+      "grade": 8,
+      "term": 2,
+      "unit": "Unit 6 Sunshine for all",
+      "chapter": "单元级落点",
+      "note": "单元级落点：译林八下 Unit 6 Sunshine for all（Welcome to the unit: People in need；Reading: A volunteering experience），对应主动提供帮助。"
+    },
+    "cne_j149": {
+      "grade": 8,
+      "term": 2,
+      "unit": "Unit 6 Sunshine for all",
+      "chapter": "单元级落点",
+      "note": "单元级落点：译林八下 Unit 6 Sunshine for all（Welcome to the unit: People in need；Reading: A volunteering experience），对应读志愿活动。"
+    },
+    "cne_j253": {
+      "grade": 8,
+      "term": 2,
+      "unit": "Unit 6 Sunshine for all",
+      "chapter": "Grammar: B It is + adjective + for ... + to-infinitive",
+      "note": "译林八下 Unit 6 Sunshine for all Grammar 栏「B It is + adjective + for ... + to-infinitive」，对应It is ... (for sb) to do。该栏分 A、B、C 三种句型，含 for sb 的取 B，未核正文。"
+    },
+    "cne_j205": {
+      "grade": 8,
+      "term": 2,
+      "unit": "Unit 7 Charities",
+      "chapter": "Grammar: Passive voice in the simple present and past tenses",
+      "note": "译林八下 Unit 7 Charities Grammar 栏「Passive voice in the simple present and past tenses」，对应一般现在时被动语态。"
+    },
+    "cne_j209": {
+      "grade": 8,
+      "term": 2,
+      "unit": "Unit 7 Charities",
+      "chapter": "Grammar: Passive voice in the simple present and past tenses",
+      "note": "译林八下 Unit 7 Charities Grammar 栏「Passive voice in the simple present and past tenses」，对应一般过去时被动语态。"
+    },
+    "cne_j236": {
+      "grade": 8,
+      "term": 2,
+      "unit": "Unit 8 A green world",
+      "chapter": "单元级落点",
+      "note": "单元级落点：译林八下 Unit 8 A green world（Welcome to the unit: Four types of pollution；Reading: A green country），对应环境保护。"
+    },
+    "cne_j238": {
+      "grade": 8,
+      "term": 2,
+      "unit": "Unit 8 A green world",
+      "chapter": "单元级落点",
+      "note": "单元级落点：译林八下 Unit 8 A green world（Welcome to the unit: Four types of pollution；Reading: A green country），对应谈论环保做法。"
+    },
+    "cne_j239": {
+      "grade": 8,
+      "term": 2,
+      "unit": "Unit 8 A green world",
+      "chapter": "单元级落点",
+      "note": "单元级落点：译林八下 Unit 8 A green world（Welcome to the unit: Four types of pollution；Reading: A green country），对应读环保倡议。"
+    },
+    "cne_j254": {
+      "grade": 8,
+      "term": 2,
+      "unit": "Unit 8 A green world",
+      "chapter": "Grammar: Passive voice in the simple future tense",
+      "note": "译林八下 Unit 8 A green world Grammar 栏「Passive voice in the simple future tense」，对应一般将来时的被动语态。"
+    },
+    "cne_j108": {
+      "grade": 9,
+      "term": 1,
+      "unit": "Unit 1 Know yourself",
+      "chapter": "单元级落点",
+      "note": "单元级落点：译林九上 Unit 1 Know yourself（Welcome to the unit: Different personalities；Reading: People who are happy with their jobs），对应性格形容词。"
+    },
+    "cne_j192": {
+      "grade": 9,
+      "term": 1,
+      "unit": "Unit 1 Know yourself",
+      "chapter": "Grammar: B Object clauses introduced by that",
+      "note": "译林九上 Unit 1 Know yourself Grammar 栏「B Object clauses introduced by that」，对应that 引导宾语从句。"
+    },
+    "cne_j154": {
+      "grade": 9,
+      "term": 1,
+      "unit": "Unit 2 Teenage problems",
+      "chapter": "单元级落点",
+      "note": "单元级落点：译林九上 Unit 2 Teenage problems（Welcome to the unit: Common teenage problems；Reading: What should I do?），对应情绪与压力。"
+    },
+    "cne_j156": {
+      "grade": 9,
+      "term": 1,
+      "unit": "Unit 2 Teenage problems",
+      "chapter": "单元级落点",
+      "note": "单元级落点：译林九上 Unit 2 Teenage problems（Welcome to the unit: Common teenage problems；Reading: What should I do?），对应用 Why don't you 提建议。"
+    },
+    "cne_j157": {
+      "grade": 9,
+      "term": 1,
+      "unit": "Unit 2 Teenage problems",
+      "chapter": "单元级落点",
+      "note": "单元级落点：译林九上 Unit 2 Teenage problems（Welcome to the unit: Common teenage problems；Reading: What should I do?），对应读建议信。"
+    },
+    "cne_j193": {
+      "grade": 9,
+      "term": 1,
+      "unit": "Unit 2 Teenage problems",
+      "chapter": "Grammar: A Object clauses introduced by if or whether",
+      "note": "译林九上 Unit 2 Teenage problems Grammar 栏「A Object clauses introduced by if or whether」，对应if 与 whether 宾语从句。"
+    },
+    "cne_j197": {
+      "grade": 9,
+      "term": 1,
+      "unit": "Unit 2 Teenage problems",
+      "chapter": "Grammar: B Object clauses introduced by question words",
+      "note": "译林九上 Unit 2 Teenage problems Grammar 栏「B Object clauses introduced by question words」，对应疑问词宾语从句。"
+    },
+    "cne_j160": {
+      "grade": 9,
+      "term": 1,
+      "unit": "Unit 3 Never give up",
+      "chapter": "Grammar: A Using before, after, when and while",
+      "note": "译林九上 Unit 3 Never give up Grammar 栏「A Using before, after, when and while」，对应when 与 while。"
+    },
+    "cne_j220": {
+      "grade": 9,
+      "term": 1,
+      "unit": "Unit 5 Music speaks",
+      "chapter": "单元级落点",
+      "note": "单元级落点：译林九上 Unit 5 Music speaks（Welcome to the unit: Musical instruments around the world；Reading: Tan Dun's music），对应音乐类型。"
+    },
+    "cne_j222": {
+      "grade": 9,
+      "term": 1,
+      "unit": "Unit 5 Music speaks",
+      "chapter": "单元级落点",
+      "note": "单元级落点：译林九上 Unit 5 Music speaks（Welcome to the unit: Musical instruments around the world；Reading: Tan Dun's music），对应说明喜欢的音乐。"
+    },
+    "cne_j223": {
+      "grade": 9,
+      "term": 1,
+      "unit": "Unit 5 Music speaks",
+      "chapter": "单元级落点",
+      "note": "单元级落点：译林九上 Unit 5 Music speaks（Welcome to the unit: Musical instruments around the world；Reading: Tan Dun's music），对应读音乐偏好。"
+    },
+    "cne_j221": {
+      "grade": 9,
+      "term": 1,
+      "unit": "Unit 6 The art of the brush",
+      "chapter": "Grammar: A Defining relative clauses",
+      "note": "译林九上 Unit 6 The art of the brush Grammar 栏「A Defining relative clauses」，对应定语从句。"
+    },
+    "cne_j230": {
+      "grade": 9,
+      "term": 1,
+      "unit": "Unit 7 The big screen",
+      "chapter": "单元级落点",
+      "note": "单元级落点：译林九上 Unit 7 The big screen（Welcome to the unit: Films for every taste；Reading: A great film star），对应表达电影感受。"
+    },
+    "cne_j231": {
+      "grade": 9,
+      "term": 1,
+      "unit": "Unit 7 The big screen",
+      "chapter": "单元级落点",
+      "note": "单元级落点：译林九上 Unit 7 The big screen（Welcome to the unit: Films for every taste；Reading: A great film star），对应读观后感。"
+    },
+    "cne_j155": {
+      "grade": 9,
+      "term": 1,
+      "unit": "Unit 7 The big screen",
+      "chapter": "Grammar: A Using although/though",
+      "note": "译林九上 Unit 7 The big screen Grammar 栏「A Using although/though」，对应although 引导让步。"
+    },
+    "cne_j165": {
+      "grade": 9,
+      "term": 1,
+      "unit": "Unit 7 The big screen",
+      "chapter": "Grammar: C Using so that",
+      "note": "译林九上 Unit 7 The big screen Grammar 栏「C Using so that」，对应so that 表示目的。"
+    },
+    "cne_j139": {
+      "grade": 9,
+      "term": 1,
+      "unit": "Unit 8 The world of literature",
+      "chapter": "Grammar: A Using if",
+      "note": "译林九上 Unit 8 The world of literature Grammar 栏「A Using if」，对应if 条件状语从句。"
+    },
+    "cne_j140": {
+      "grade": 9,
+      "term": 1,
+      "unit": "Unit 8 The world of literature",
+      "chapter": "Grammar: A Using if",
+      "note": "译林九上 Unit 8 The world of literature Grammar 栏「A Using if」，对应用条件句给建议。"
+    },
+    "cne_j164": {
+      "grade": 9,
+      "term": 1,
+      "unit": "Unit 8 The world of literature",
+      "chapter": "Grammar: B Using unless",
+      "note": "译林九上 Unit 8 The world of literature Grammar 栏「B Using unless」，对应unless 表示除非。"
+    },
+    "cne_j237": {
+      "grade": 9,
+      "term": 2,
+      "unit": "Unit 2 Great people",
+      "chapter": "Grammar: Tenses",
+      "note": "provisional：现行版依据，待修订版出版后复核。译林九下 Unit 2 Great people Grammar 栏「Tenses」，对应时态选择。九下语法栏为复习性 Tenses，时态选择只在此栏有对应。"
+    },
+    "cne_j255": {
+      "grade": 9,
+      "term": 2,
+      "unit": "Unit 4 Life on Mars",
+      "chapter": "单元级落点",
+      "note": "provisional：现行版依据，待修订版出版后复核。单元级落点：译林九下 Unit 4 Life on Mars（Welcome to the unit: Life in space；Reading: Life on another planet），对应太空探索词汇。"
+    }
+  }
+}

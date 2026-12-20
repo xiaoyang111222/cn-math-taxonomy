@@ -80,3 +80,4 @@
 - 本文这些下划线文件，前端**不读取**。图谱、诊断读的是 `data/mappings/hujiao-math.json`（见 `docs/hujiao-mapping-plan.md`）；站点里的「教材版本」选择属于站点功能，不在本仓范围。
 - 缺映射的知识点不会被隐藏：描述、先修、题库照常，目录里归入「该版本暂未覆盖」，不显示人教版的年级册次；先修回溯不看版本。
 - 对照表覆盖不全是正常状态，不要为了凑满而填占位值。
+- 江苏线三套教材的初中映射在 `data/mappings/` 下，按「版本-学科-学段」命名：苏科版数学、物理、生物（`suke-math-junior.json`、`suke-physics-junior.json`、`suke-biology-junior.json`）、苏教版生物（`sujiao-biology-junior.json`）、译林版英语初中（`yilin-english-junior.json`，与小学 `yilin-english.json` 合并加载）。目录依据与审核裁决见 `docs/suke-catalog-20261220.md`；现行版（苏科版数学九下、译林版九下）的条目 note 以「provisional：现行版依据，待修订版出版后复核。」开头。
