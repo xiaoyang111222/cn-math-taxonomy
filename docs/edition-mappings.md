@@ -81,3 +81,4 @@
 - 缺映射的知识点不会被隐藏：描述、先修、题库照常，目录里归入「该版本暂未覆盖」，不显示人教版的年级册次；先修回溯不看版本。
 - 对照表覆盖不全是正常状态，不要为了凑满而填占位值。
 - 江苏线三套教材的初中映射在 `data/mappings/` 下，按「版本-学科-学段」命名：苏科版数学、物理、生物（`suke-math-junior.json`、`suke-physics-junior.json`、`suke-biology-junior.json`）、苏教版生物（`sujiao-biology-junior.json`）、译林版英语初中（`yilin-english-junior.json`，与小学 `yilin-english.json` 合并加载）。目录依据与审核裁决见 `docs/suke-catalog-20261220.md`；现行版（苏科版数学九下、译林版九下）的条目 note 以「provisional：现行版依据，待修订版出版后复核。」开头。
+- 沪科技版（`hukeji`，上海科学技术出版社）初中数学映射为 `hukeji-math-junior.json`（292 条，章号第1至26章贯通，grade 7–9），与同版本键下已有的物理、化学、生物映射并存；平台无沪科技版小学与高中数学册，不收录。目录依据与存疑复核见 `docs/hukeji-math-catalog-20261221.md`；现行版九下条目 note 以「provisional：现行版依据，待修订版出版后复核。」开头。
