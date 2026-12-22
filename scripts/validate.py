@@ -201,7 +201,7 @@ MAPPING_FILE_STATUS = ("example", "draft", "reviewed")
 # 运行时映射文件（连字符文件名，规则见 docs/hujiao-mapping-plan.md 第 2 节）：{version}-{subject}[-{stage}].json
 RT_VERSION_RE = re.compile(r"^[a-z][a-z0-9]*(?:-old)?$")  # 同一出版社的旧版教材在版本键后加 -old（如 waiyan-old），文件名里的连字符照写
 RT_FILE_RE = re.compile(r"^([a-z][a-z0-9]*(?:-old)?)-([a-z]+)(?:-([a-z]+))?\.json$")
-RT_VERSIONS = ("hujiao", "hukeji", "zhongtu", "zhejiao", "waiyan", "waiyan-old", "beishida", "sujiao", "jijiao", "lujiao", "yilin", "jiaoke", "beijing", "suke")  # 沪科技版 2026-12-21 起扩展初中数学（grade 7–9，与已有物理、化学、生物同一版本键）；苏科版自 2026-12-20 起（只有初中，数学 grade 7–9、物理 grade 8–9、生物 grade 7–8）；苏教版 2026-12-20 起扩展初中生物（grade 7–8）；译林版 2026-12-20 起扩展初中英语（grade 7–9）；北京版自 2026-12-19 起（小学数学为 6-3 学制，小学 grade 1–6；英语小学三至六年级 grade 3–6；初中 grade 7–9）；教科版自 2026-12-19 起（小学科学为 6-3 学制，grade 1–6；初中物理 grade 8–9）；译林版自 2026-12-18 起（小学为三年级起点，英语小学 grade 3–6）；鲁教版自 2026-12-17 起（五四制初中 grade 6–9）；冀教版自 2026-12-16 起（小学为 6-3 学制，小学 grade 1–6，初中 grade 7–9）；苏教版自 2026-12-14 起（小学为 6-3 学制，小学 grade 1–6）；北师大版自 2026-12-12 起（小学为 6-3 学制，小学 grade 1–6）；中华中图版自 2026-12-04 起；浙教版、外研版自 2026-12-09 起；外研版旧版（Module 制）自 2026-12-09 起
+RT_VERSIONS = ("hujiao", "hukeji", "zhongtu", "zhejiao", "waiyan", "waiyan-old", "beishida", "sujiao", "jijiao", "lujiao", "yilin", "jiaoke", "beijing", "suke", "qingdao")  # 2026-12-22 青岛版数学小学+初中、科学小学（小学为 6-3 学制，grade 1–6；初中数学 grade 7–9）；沪科技版 2026-12-21 起扩展初中数学（grade 7–9，与已有物理、化学、生物同一版本键）；苏科版自 2026-12-20 起（只有初中，数学 grade 7–9、物理 grade 8–9、生物 grade 7–8）；苏教版 2026-12-20 起扩展初中生物（grade 7–8）；译林版 2026-12-20 起扩展初中英语（grade 7–9）；北京版自 2026-12-19 起（小学数学为 6-3 学制，小学 grade 1–6；英语小学三至六年级 grade 3–6；初中 grade 7–9）；教科版自 2026-12-19 起（小学科学为 6-3 学制，grade 1–6；初中物理 grade 8–9）；译林版自 2026-12-18 起（小学为三年级起点，英语小学 grade 3–6）；鲁教版自 2026-12-17 起（五四制初中 grade 6–9）；冀教版自 2026-12-16 起（小学为 6-3 学制，小学 grade 1–6，初中 grade 7–9）；苏教版自 2026-12-14 起（小学为 6-3 学制，小学 grade 1–6）；北师大版自 2026-12-12 起（小学为 6-3 学制，小学 grade 1–6）；中华中图版自 2026-12-04 起；浙教版、外研版自 2026-12-09 起；外研版旧版（Module 制）自 2026-12-09 起
 RT_SUBJECTS = ("math", "english", "physics", "chemistry", "geography", "biology", "science")  # 数学自一期；科学映射自 2026-12-19 起（教科版小学科学，本体即教科版）；英语映射自 2026-11-28 起；物理映射自 2026-11-30 起；化学映射自 2026-12-02 起；地理映射自 2026-12-04 起，版本含中华中图版；生物映射自 2026-12-05 起
 RT_STAGE_GRADES = {"primary": (1, 5), "junior": (6, 9), "senior": (10, 12)}  # 一期小学；二期初中（2026-11-29 起），grade 6–9；高中映射自 2026-12-01 起，grade 10–12
 RT_HEAD_FIELDS = {"version", "subject", "stage", "label", "status", "source", "contributor", "note", "entries"}
@@ -546,7 +546,7 @@ def check_runtime_mapping_files(ids):
         if status == "reviewed" and not entries:
             err("%s status 为 reviewed 时 entries 至少一条" % where)
         lo, hi = RT_STAGE_GRADES.get(stage, (1, 5))
-        if version in ("beishida", "sujiao", "jijiao", "yilin", "jiaoke", "beijing") and stage == "primary":
+        if version in ("beishida", "sujiao", "jijiao", "yilin", "jiaoke", "beijing", "qingdao") and stage == "primary":
             hi = 6
         for tid, e in entries.items():
             ew = "%s entries.%s" % (where, tid)
