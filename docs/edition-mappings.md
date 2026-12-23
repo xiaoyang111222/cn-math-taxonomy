@@ -83,6 +83,7 @@
 - 江苏线三套教材的初中映射在 `data/mappings/` 下，按「版本-学科-学段」命名：苏科版数学、物理、生物（`suke-math-junior.json`、`suke-physics-junior.json`、`suke-biology-junior.json`）、苏教版生物（`sujiao-biology-junior.json`）、译林版英语初中（`yilin-english-junior.json`，与小学 `yilin-english.json` 合并加载）。目录依据与审核裁决见 `docs/suke-catalog-20261220.md`；现行版（苏科版数学九下、译林版九下）的条目 note 以「provisional：现行版依据，待修订版出版后复核。」开头。
 - 沪科技版（`hukeji`，上海科学技术出版社）初中数学映射为 `hukeji-math-junior.json`（292 条，章号第1至26章贯通，grade 7–9），与同版本键下已有的物理、化学、生物映射并存；平台无沪科技版小学与高中数学册，不收录。目录依据与存疑复核见 `docs/hukeji-math-catalog-20261221.md`；现行版九下条目 note 以「provisional：现行版依据，待修订版出版后复核。」开头。
 - 青岛版（`qingdao`，青岛出版社）已收录 2026-12-22：数学小学映射 `qingdao-math.json`（250 条，六三制 12 册，grade 1–6，单元级）、数学初中映射 `qingdao-math-junior.json`（292 条，6 册，grade 7–9，章/节）、科学小学映射 `qingdao-science.json`（99 条，六三制 12 册，grade 1–6，只落课名相同或内容对应的课）。五四制数学 10 册、科学 10 册未收录；平台无青岛版高中数学与初中科学。站点只为数学提供青岛版版本选择，科学无版本选择器，科学映射文件随站发布供对照使用。目录留档见 `docs/qingdao-catalog-20261222.md`。
+- 湘教版（`xiangjiao`，湖南教育出版社）已收录 2026-12-23：数学初中映射 `xiangjiao-math-junior.json`（273 条，6 册，grade 7–9，章/节）、数学高中映射 `xiangjiao-math-senior.json`（249 条，4 册，grade 10–11，章/节）、地理初中映射 `xiangjiao-geography-junior.json`（51 条，4 册，grade 7–8，章/节）、地理高中映射 `xiangjiao-geography-senior.json`（94 条，5 册，grade 10–12，章/节），共 19 册全收录。平台没有湘教版小学，数学高中没有选择性必修第三册（本体选必三的计数原理、概率统计只在目录实际覆盖时落到选必第一册、第二册）。数学九下无修订标，按现行版处理，该册条目 note 以「provisional：现行版依据，待修订版出版后复核。」开头；九上第4章与九下第1章同为二次函数，二次函数本体点落九上。高中年级、学期按册序推断。目录依据与存疑复核见 `docs/xiangjiao-catalog-20261223.md`。
 
 ## 版本排期记录（2026-12-21，来源：用户反馈）
 
