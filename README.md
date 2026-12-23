@@ -86,6 +86,10 @@ print([topics[p]["name"] for p in pre])  # 「配方法」的先修知识点
 >
 > **册次标注：** 人教 A 版必修第二册通常在高一下学期讲授。本仓库为了把两册分成两个 `grade`，把必修第一册标成 10 / 高一，必修第二册标成 11 / 高二必修。选择性必修三册继续用 12 / 选必一、13 / 选必二、14 / 选必三，页面上不写成高三、高四。英语高中的 grade 10–12 是必修第一至三册，13–16 是选择性必修第一至四册，页面写成必修一至必修三、选必一至选必四，不写成高一到高四。这都不是教学进度的规定，待教师调整。
 
+## MCP server（智能体调用）
+
+`mcp/` 下有一个零依赖 Node MCP server，让 Claude Code、Cursor 等智能体直接查本仓数据：`search_topics` 搜知识点、`get_topic` 查详情与先修/后继链、`get_questions` 按知识点抽题。克隆本仓后 `node mcp/smoke-test.mjs` 可自检，接入配置见 [mcp/README.md](mcp/README.md)。非商业使用按 CC BY-NC 4.0 保留署名；商业使用需单独授权，联系方式见 mcp/README.md。
+
 ## 仓库拆分说明（2026-11-25）
 
 网站源码（诊断页、知识图谱页、孩子档案、错题本、英语每日一句、后端 API、PWA 与部署脚本等）已迁至私有仓维护。线上站点 [math.pansgo.com](https://math.pansgo.com/) 不受影响，访问与功能照旧。
