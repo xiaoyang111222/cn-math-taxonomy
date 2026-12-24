@@ -16053,7 +16053,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第一章 集合与常用逻辑用语 1.1",
+    "chapter": "必修一 第一章 集合与常用逻辑用语 1.1",
     "type": "conceptual",
     "description": "知道集合由确定的对象组成，这些对象叫做元素。",
     "mastery_criteria": [
@@ -16078,7 +16078,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第一章 集合与常用逻辑用语 1.1",
+    "chapter": "必修一 第一章 集合与常用逻辑用语 1.1",
     "type": "conceptual",
     "description": "会用属于、不属于表示元素和集合的关系，并知道同一集合里元素不重复。",
     "mastery_criteria": [
@@ -16104,7 +16104,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第一章 集合与常用逻辑用语 1.1",
+    "chapter": "必修一 第一章 集合与常用逻辑用语 1.1",
     "type": "procedural",
     "description": "能用列举法表示有限集合，并会数出元素个数。",
     "mastery_criteria": [
@@ -16130,7 +16130,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第一章 集合与常用逻辑用语 1.1",
+    "chapter": "必修一 第一章 集合与常用逻辑用语 1.1",
     "type": "conceptual",
     "description": "能用描述法表示集合，并会在列举法和描述法之间选择。",
     "mastery_criteria": [
@@ -16156,7 +16156,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第一章 集合与常用逻辑用语 1.2",
+    "chapter": "必修一 第一章 集合与常用逻辑用语 1.2",
     "type": "conceptual",
     "description": "认识自然数集、整数集、有理数集、实数集及其包含关系。本图谱按人教 A 版把 0 算进自然数集。",
     "mastery_criteria": [
@@ -16182,7 +16182,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第一章 集合与常用逻辑用语 1.2",
+    "chapter": "必修一 第一章 集合与常用逻辑用语 1.2",
     "type": "conceptual",
     "description": "能判断子集和集合相等，知道空集是任何集合的子集。",
     "mastery_criteria": [
@@ -16207,7 +16207,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第一章 集合与常用逻辑用语 1.2",
+    "chapter": "必修一 第一章 集合与常用逻辑用语 1.2",
     "type": "procedural",
     "description": "知道真子集是不等于自身的子集，会计算有限集的真子集个数。",
     "mastery_criteria": [
@@ -16233,7 +16233,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第一章 集合与常用逻辑用语 1.3",
+    "chapter": "必修一 第一章 集合与常用逻辑用语 1.3",
     "type": "procedural",
     "description": "会求两个集合的交集，并知道交集里的元素同时属于两个集合。",
     "mastery_criteria": [
@@ -16258,7 +16258,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第一章 集合与常用逻辑用语 1.3",
+    "chapter": "必修一 第一章 集合与常用逻辑用语 1.3",
     "type": "procedural",
     "description": "会求两个集合的并集，并用 |A|+|B|−|A∩B| 计算有限并集的元素个数。",
     "mastery_criteria": [
@@ -16284,7 +16284,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第一章 集合与常用逻辑用语 1.3",
+    "chapter": "必修一 第一章 集合与常用逻辑用语 1.3",
     "type": "procedural",
     "description": "在给定全集中会求补集，知道补集与原集合没有公共元素、并且合并后是全集。",
     "mastery_criteria": [
@@ -16310,7 +16310,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第一章 集合与常用逻辑用语 1.3",
+    "chapter": "必修一 第一章 集合与常用逻辑用语 1.3",
     "type": "procedural",
     "description": "能在具体的有限全集中完成交、并、补的混合运算。",
     "mastery_criteria": [
@@ -16336,7 +16336,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第一章 集合与常用逻辑用语 1.4",
+    "chapter": "必修一 第一章 集合与常用逻辑用语 1.4",
     "type": "reasoning",
     "description": "能判断 p 是 q 的充分条件、必要条件，还是两者都不是。",
     "mastery_criteria": [
@@ -16361,7 +16361,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第一章 集合与常用逻辑用语 1.4",
+    "chapter": "必修一 第一章 集合与常用逻辑用语 1.4",
     "type": "reasoning",
     "description": "知道充要条件是既能推出也能反推，会判断简单命题的充要关系。",
     "mastery_criteria": [
@@ -16387,7 +16387,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第一章 集合与常用逻辑用语 1.5",
+    "chapter": "必修一 第一章 集合与常用逻辑用语 1.5",
     "type": "conceptual",
     "description": "能区分「所有」和「存在」，并判断只含一个量词的简单命题的真假。",
     "mastery_criteria": [
@@ -16412,7 +16412,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第一章 集合与常用逻辑用语 1.5",
+    "chapter": "必修一 第一章 集合与常用逻辑用语 1.5",
     "type": "reasoning",
     "description": "会否定只含一个量词的命题：全称的否定是存在，存在的否定是全称。",
     "mastery_criteria": [
@@ -16438,7 +16438,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第二章 一元二次函数、方程和不等式 2.1",
+    "chapter": "必修一 第二章 一元二次函数、方程和不等式 2.1",
     "type": "conceptual",
     "description": "能区分等式和不等式，知道不等式表示两个实数的大小关系。",
     "mastery_criteria": [
@@ -16463,7 +16463,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第二章 一元二次函数、方程和不等式 2.1",
+    "chapter": "必修一 第二章 一元二次函数、方程和不等式 2.1",
     "type": "procedural",
     "description": "能求简单一元一次不等式的解集，并说出解集中的整数。",
     "mastery_criteria": [
@@ -16489,7 +16489,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第二章 一元二次函数、方程和不等式 2.1",
+    "chapter": "必修一 第二章 一元二次函数、方程和不等式 2.1",
     "type": "reasoning",
     "description": "会用不等式的基本性质：两边加同一个数、乘正数方向不变，乘负数方向改变。",
     "mastery_criteria": [
@@ -16515,7 +16515,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第二章 一元二次函数、方程和不等式 2.1",
+    "chapter": "必修一 第二章 一元二次函数、方程和不等式 2.1",
     "type": "procedural",
     "description": "会把两个式子作差，用差的符号判断大小。",
     "mastery_criteria": [
@@ -16541,7 +16541,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第二章 一元二次函数、方程和不等式 2.1",
+    "chapter": "必修一 第二章 一元二次函数、方程和不等式 2.1",
     "type": "procedural",
     "description": "能在指定范围内列出不等式的整数解，并做简单计数。",
     "mastery_criteria": [
@@ -16567,7 +16567,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第二章 一元二次函数、方程和不等式 2.2",
+    "chapter": "必修一 第二章 一元二次函数、方程和不等式 2.2",
     "type": "procedural",
     "description": "知道两个正数的算术平均数不小于几何平均数，等号当且仅当两数相等。",
     "mastery_criteria": [
@@ -16592,7 +16592,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第二章 一元二次函数、方程和不等式 2.2",
+    "chapter": "必修一 第二章 一元二次函数、方程和不等式 2.2",
     "type": "application",
     "description": "能在积或和为定值时，用基本不等式求正数的最值，并检查等号能否取到。",
     "mastery_criteria": [
@@ -16618,7 +16618,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第二章 一元二次函数、方程和不等式 2.3",
+    "chapter": "必修一 第二章 一元二次函数、方程和不等式 2.3",
     "type": "reasoning",
     "description": "能把一元二次方程的根看成二次函数图象与 x 轴的交点。",
     "mastery_criteria": [
@@ -16643,7 +16643,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第二章 一元二次函数、方程和不等式 2.3",
+    "chapter": "必修一 第二章 一元二次函数、方程和不等式 2.3",
     "type": "procedural",
     "description": "会借助因式分解或函数图象解一元二次不等式，并统计整数解。",
     "mastery_criteria": [
@@ -16668,7 +16668,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第二章 一元二次函数、方程和不等式 2.3",
+    "chapter": "必修一 第二章 一元二次函数、方程和不等式 2.3",
     "type": "reasoning",
     "description": "能根据二次函数开口和图象，讨论简单参数使不等式恒成立或有解。",
     "mastery_criteria": [
@@ -16694,7 +16694,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第二章 一元二次函数、方程和不等式 2.3",
+    "chapter": "必修一 第二章 一元二次函数、方程和不等式 2.3",
     "type": "application",
     "description": "能把简单的利润、面积等实际限制写成不等式，并求正整数解的个数。",
     "mastery_criteria": [
@@ -16720,7 +16720,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第三章 函数的概念与性质 3.1",
+    "chapter": "必修一 第三章 函数的概念与性质 3.1",
     "type": "conceptual",
     "description": "用集合与对应理解函数：定义域中每个 x 都对应唯一的 y。",
     "mastery_criteria": [
@@ -16745,7 +16745,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第三章 函数的概念与性质 3.1",
+    "chapter": "必修一 第三章 函数的概念与性质 3.1",
     "type": "procedural",
     "description": "会求分式、偶次根式等简单函数的定义域，并用整数点检查。",
     "mastery_criteria": [
@@ -16770,7 +16770,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第三章 函数的概念与性质 3.1",
+    "chapter": "必修一 第三章 函数的概念与性质 3.1",
     "type": "procedural",
     "description": "能根据解析式或给定的有限定义域求出简单函数的值域和最值。",
     "mastery_criteria": [
@@ -16796,7 +16796,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第三章 函数的概念与性质 3.1",
+    "chapter": "必修一 第三章 函数的概念与性质 3.1",
     "type": "conceptual",
     "description": "知道函数可以用解析式、图象、列表表示，并能在列表和图象上读值。",
     "mastery_criteria": [
@@ -16822,7 +16822,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第三章 函数的概念与性质 3.1",
+    "chapter": "必修一 第三章 函数的概念与性质 3.1",
     "type": "procedural",
     "description": "会按自变量所在的段选择解析式求值，并能处理简单的分段计费。",
     "mastery_criteria": [
@@ -16848,7 +16848,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第三章 函数的概念与性质 3.2",
+    "chapter": "必修一 第三章 函数的概念与性质 3.2",
     "type": "conceptual",
     "description": "能用图象和定义判断一次函数、二次函数在指定区间上的增减。",
     "mastery_criteria": [
@@ -16873,7 +16873,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第三章 函数的概念与性质 3.2",
+    "chapter": "必修一 第三章 函数的概念与性质 3.2",
     "type": "reasoning",
     "description": "会在区间上任取 x1<x2，用作差判断 f(x1) 与 f(x2) 的大小。",
     "mastery_criteria": [
@@ -16899,7 +16899,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第三章 函数的概念与性质 3.2",
+    "chapter": "必修一 第三章 函数的概念与性质 3.2",
     "type": "procedural",
     "description": "能求二次函数在闭区间上的最大、最小值。",
     "mastery_criteria": [
@@ -16925,7 +16925,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第三章 函数的概念与性质 3.2",
+    "chapter": "必修一 第三章 函数的概念与性质 3.2",
     "type": "conceptual",
     "description": "知道奇函数满足 f(−x)=−f(x)，偶函数满足 f(−x)=f(x)，并且定义域关于原点对称。",
     "mastery_criteria": [
@@ -16950,7 +16950,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第三章 函数的概念与性质 3.2",
+    "chapter": "必修一 第三章 函数的概念与性质 3.2",
     "type": "reasoning",
     "description": "知道偶函数图象关于 y 轴对称，奇函数图象关于原点对称，并能由此求对称点的函数值。",
     "mastery_criteria": [
@@ -16976,7 +16976,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第三章 函数的概念与性质 3.3",
+    "chapter": "必修一 第三章 函数的概念与性质 3.3",
     "type": "conceptual",
     "description": "能区分五个基本幂函数在第一象限的增减，并计算整数点的函数值。",
     "mastery_criteria": [
@@ -17001,7 +17001,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第三章 函数的概念与性质 3.4",
+    "chapter": "必修一 第三章 函数的概念与性质 3.4",
     "type": "application",
     "description": "能把单价、路程等简单数量关系写成函数，并求值。",
     "mastery_criteria": [
@@ -17027,7 +17027,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第四章 指数函数与对数函数 4.1",
+    "chapter": "必修一 第四章 指数函数与对数函数 4.1",
     "type": "procedural",
     "description": "能把根式写成分数指数幂，并计算可开尽的有理数指数幂。",
     "mastery_criteria": [
@@ -17052,7 +17052,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第四章 指数函数与对数函数 4.1",
+    "chapter": "必修一 第四章 指数函数与对数函数 4.1",
     "type": "procedural",
     "description": "会用同底数幂相乘、相除和幂的乘方计算整数指数幂。",
     "mastery_criteria": [
@@ -17078,7 +17078,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第四章 指数函数与对数函数 4.2",
+    "chapter": "必修一 第四章 指数函数与对数函数 4.2",
     "type": "conceptual",
     "description": "知道 y=a^x（a>0 且 a≠1）是指数函数，会求具体的函数值。",
     "mastery_criteria": [
@@ -17103,7 +17103,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第四章 指数函数与对数函数 4.2",
+    "chapter": "必修一 第四章 指数函数与对数函数 4.2",
     "type": "reasoning",
     "description": "能按底数大于 1 或介于 0 与 1 之间判断指数函数的单调性，并比较大小。",
     "mastery_criteria": [
@@ -17129,7 +17129,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第四章 指数函数与对数函数 4.3",
+    "chapter": "必修一 第四章 指数函数与对数函数 4.3",
     "type": "procedural",
     "description": "知道 log_a N 是 a 的多少次方等于 N，会求简单对数。",
     "mastery_criteria": [
@@ -17154,7 +17154,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第四章 指数函数与对数函数 4.3",
+    "chapter": "必修一 第四章 指数函数与对数函数 4.3",
     "type": "procedural",
     "description": "会用对数的加法、减法和数乘性质计算。",
     "mastery_criteria": [
@@ -17180,7 +17180,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第四章 指数函数与对数函数 4.3",
+    "chapter": "必修一 第四章 指数函数与对数函数 4.3",
     "type": "procedural",
     "description": "会用换底公式把对数化为以 2 或 10 为底的对数。",
     "mastery_criteria": [
@@ -17206,7 +17206,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第四章 指数函数与对数函数 4.4",
+    "chapter": "必修一 第四章 指数函数与对数函数 4.4",
     "type": "conceptual",
     "description": "知道 y=log_a x（a>0 且 a≠1）的定义域是正实数，会求具体函数值。",
     "mastery_criteria": [
@@ -17231,7 +17231,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第四章 指数函数与对数函数 4.4",
+    "chapter": "必修一 第四章 指数函数与对数函数 4.4",
     "type": "reasoning",
     "description": "能按底数判断对数函数的单调性，并比较两个对数的大小。",
     "mastery_criteria": [
@@ -17257,7 +17257,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第四章 指数函数与对数函数 4.4",
+    "chapter": "必修一 第四章 指数函数与对数函数 4.4",
     "type": "reasoning",
     "description": "知道 y=a^x 与 y=log_a x 互为反函数，会用这个关系求值。",
     "mastery_criteria": [
@@ -17283,7 +17283,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第四章 指数函数与对数函数 4.5",
+    "chapter": "必修一 第四章 指数函数与对数函数 4.5",
     "type": "procedural",
     "description": "知道函数零点就是方程 f(x)=0 的实根，也是图象与 x 轴交点的横坐标。",
     "mastery_criteria": [
@@ -17308,7 +17308,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第四章 指数函数与对数函数 4.5",
+    "chapter": "必修一 第四章 指数函数与对数函数 4.5",
     "type": "procedural",
     "description": "能用二分法把含根区间缩小一半，并计算中点的函数值。",
     "mastery_criteria": [
@@ -17334,7 +17334,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第四章 指数函数与对数函数 4.5",
+    "chapter": "必修一 第四章 指数函数与对数函数 4.5",
     "type": "application",
     "description": "能根据增减快慢，区分一次、二次和指数模型，并代入计算。",
     "mastery_criteria": [
@@ -17359,7 +17359,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第四章 指数函数与对数函数 4.5",
+    "chapter": "必修一 第四章 指数函数与对数函数 4.5",
     "type": "application",
     "description": "能用给定的函数模型做一步预测，并知道预测需要回到实际中检验。",
     "mastery_criteria": [
@@ -17385,7 +17385,7 @@
     "domain": "综合与实践",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 数学建模 建立函数模型",
+    "chapter": "必修一 数学建模 建立函数模型",
     "type": "modeling",
     "description": "知道数学建模包括提出问题、收集数据、建立模型、求解和检验。",
     "mastery_criteria": [
@@ -17410,7 +17410,7 @@
     "domain": "综合与实践",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 数学建模 建立函数模型",
+    "chapter": "必修一 数学建模 建立函数模型",
     "type": "modeling",
     "description": "能选择一次或指数函数描述一组简单数据，并计算预测值。",
     "mastery_criteria": [
@@ -17436,7 +17436,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第五章 三角函数 5.1",
+    "chapter": "必修一 第五章 三角函数 5.1",
     "type": "conceptual",
     "description": "知道角可以按旋转方向分正角、负角和零角，大小可以超过一周。",
     "mastery_criteria": [
@@ -17461,7 +17461,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第五章 三角函数 5.1",
+    "chapter": "必修一 第五章 三角函数 5.1",
     "type": "procedural",
     "description": "知道与角 α 终边相同的角可以写成 α+k·360°，k 为整数。",
     "mastery_criteria": [
@@ -17487,7 +17487,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第五章 三角函数 5.1",
+    "chapter": "必修一 第五章 三角函数 5.1",
     "type": "conceptual",
     "description": "知道弧度是弧长与半径的比，1 弧度约等于半径长的弧所对的圆心角。",
     "mastery_criteria": [
@@ -17513,7 +17513,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第五章 三角函数 5.1",
+    "chapter": "必修一 第五章 三角函数 5.1",
     "type": "procedural",
     "description": "会把特殊角在角度和弧度之间换算。",
     "mastery_criteria": [
@@ -17539,7 +17539,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第五章 三角函数 5.1",
+    "chapter": "必修一 第五章 三角函数 5.1",
     "type": "procedural",
     "description": "在弧度制下会用弧长等于半径乘圆心角。",
     "mastery_criteria": [
@@ -17565,7 +17565,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第五章 三角函数 5.2",
+    "chapter": "必修一 第五章 三角函数 5.2",
     "type": "conceptual",
     "description": "借助单位圆，用终边与单位圆交点的坐标定义正弦和余弦。",
     "mastery_criteria": [
@@ -17590,7 +17590,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第五章 三角函数 5.2",
+    "chapter": "必修一 第五章 三角函数 5.2",
     "type": "procedural",
     "description": "能按象限判断正弦、余弦的符号，并求轴上的特殊值。",
     "mastery_criteria": [
@@ -17616,7 +17616,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第五章 三角函数 5.2",
+    "chapter": "必修一 第五章 三角函数 5.2",
     "type": "reasoning",
     "description": "会用 sin²θ+cos²θ=1，以及用一个三角函数表示另一个。",
     "mastery_criteria": [
@@ -17641,7 +17641,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第五章 三角函数 5.2",
+    "chapter": "必修一 第五章 三角函数 5.2",
     "type": "procedural",
     "description": "在已知角所在象限时，能由一个三角函数值求出其他值。",
     "mastery_criteria": [
@@ -17667,7 +17667,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第五章 三角函数 5.3",
+    "chapter": "必修一 第五章 三角函数 5.3",
     "type": "conceptual",
     "description": "知道终边相同、以及与 π±α、π/2±α 有关的诱导公式，能说出正弦、余弦如何变化。",
     "mastery_criteria": [
@@ -17693,7 +17693,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第五章 三角函数 5.3",
+    "chapter": "必修一 第五章 三角函数 5.3",
     "type": "procedural",
     "description": "能把 120°、150°、180°、210°、270°、360° 的三角函数化为特殊值。",
     "mastery_criteria": [
@@ -17719,7 +17719,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第五章 三角函数 5.4",
+    "chapter": "必修一 第五章 三角函数 5.4",
     "type": "conceptual",
     "description": "知道 y=sin x 的定义域、值域、最大最小值和周期性。",
     "mastery_criteria": [
@@ -17744,7 +17744,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第五章 三角函数 5.4",
+    "chapter": "必修一 第五章 三角函数 5.4",
     "type": "reasoning",
     "description": "能在 [−π/2，π/2] 一类区间上判断正弦的增减，并求端点函数值。",
     "mastery_criteria": [
@@ -17770,7 +17770,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第五章 三角函数 5.4",
+    "chapter": "必修一 第五章 三角函数 5.4",
     "type": "conceptual",
     "description": "知道 y=cos x 是偶函数，最大值为 1，最小值为 −1，最小正周期是 2π。",
     "mastery_criteria": [
@@ -17796,7 +17796,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第五章 三角函数 5.4",
+    "chapter": "必修一 第五章 三角函数 5.4",
     "type": "procedural",
     "description": "知道正切在余弦为 0 时没有定义，会求 0° 和 45° 的正切。",
     "mastery_criteria": [
@@ -17822,7 +17822,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第五章 三角函数 5.5",
+    "chapter": "必修一 第五章 三角函数 5.5",
     "type": "procedural",
     "description": "会用 sin(α−β)=sinα cosβ−cosα sinβ 计算可以化成特殊角的值。",
     "mastery_criteria": [
@@ -17847,7 +17847,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第五章 三角函数 5.5",
+    "chapter": "必修一 第五章 三角函数 5.5",
     "type": "procedural",
     "description": "会用和角公式计算能化成 0、±1/2、±1 的值。",
     "mastery_criteria": [
@@ -17873,7 +17873,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第五章 三角函数 5.5",
+    "chapter": "必修一 第五章 三角函数 5.5",
     "type": "procedural",
     "description": "会用正切的和差公式计算分母不为 0 的特殊值。",
     "mastery_criteria": [
@@ -17899,7 +17899,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第五章 三角函数 5.5",
+    "chapter": "必修一 第五章 三角函数 5.5",
     "type": "procedural",
     "description": "会用 cos2α=2cos²α−1=1−2sin²α 计算特殊角。",
     "mastery_criteria": [
@@ -17925,7 +17925,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第五章 三角函数 5.5",
+    "chapter": "必修一 第五章 三角函数 5.5",
     "type": "procedural",
     "description": "能把同角关系和二倍角用在求值里，结果保持为整数或分数。",
     "mastery_criteria": [
@@ -17951,7 +17951,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第五章 三角函数 5.6",
+    "chapter": "必修一 第五章 三角函数 5.6",
     "type": "conceptual",
     "description": "知道 y=Asin(ωx+φ) 中 A 影响振幅，ω 影响周期。",
     "mastery_criteria": [
@@ -17976,7 +17976,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第五章 三角函数 5.6",
+    "chapter": "必修一 第五章 三角函数 5.6",
     "type": "procedural",
     "description": "能从解析式读出振幅、周期和初相。",
     "mastery_criteria": [
@@ -18002,7 +18002,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第五章 三角函数 5.6",
+    "chapter": "必修一 第五章 三角函数 5.6",
     "type": "procedural",
     "description": "能由最大值、最小值和周期求出振幅、平衡位置和 ω。",
     "mastery_criteria": [
@@ -18028,7 +18028,7 @@
     "domain": "数与代数",
     "grade": 10,
     "semester": "上",
-    "chapter": "高一 第五章 三角函数 5.7",
+    "chapter": "必修一 第五章 三角函数 5.7",
     "type": "application",
     "description": "能用正弦型函数描述温度、摩天轮高度等简单周期现象。",
     "mastery_criteria": [
@@ -18054,7 +18054,7 @@
     "domain": "图形与几何",
     "grade": 11,
     "semester": "上",
-    "chapter": "高二 第六章 平面向量及其应用 6.1",
+    "chapter": "必修二 第六章 平面向量及其应用 6.1",
     "type": "conceptual",
     "description": "知道向量既有大小又有方向，长度叫做模。",
     "mastery_criteria": [
@@ -18079,7 +18079,7 @@
     "domain": "图形与几何",
     "grade": 11,
     "semester": "上",
-    "chapter": "高二 第六章 平面向量及其应用 6.1",
+    "chapter": "必修二 第六章 平面向量及其应用 6.1",
     "type": "conceptual",
     "description": "知道相等向量方向相同且模相等，共线向量方向相同或相反。",
     "mastery_criteria": [
@@ -18105,7 +18105,7 @@
     "domain": "图形与几何",
     "grade": 11,
     "semester": "上",
-    "chapter": "高二 第六章 平面向量及其应用 6.2",
+    "chapter": "必修二 第六章 平面向量及其应用 6.2",
     "type": "procedural",
     "description": "会用三角形法则和平行四边形法则作向量加法，并在坐标下相加。",
     "mastery_criteria": [
@@ -18130,7 +18130,7 @@
     "domain": "图形与几何",
     "grade": 11,
     "semester": "上",
-    "chapter": "高二 第六章 平面向量及其应用 6.2",
+    "chapter": "必修二 第六章 平面向量及其应用 6.2",
     "type": "procedural",
     "description": "知道 a−b=a+(−b)，会在坐标下做减法。",
     "mastery_criteria": [
@@ -18156,7 +18156,7 @@
     "domain": "图形与几何",
     "grade": 11,
     "semester": "上",
-    "chapter": "高二 第六章 平面向量及其应用 6.2",
+    "chapter": "必修二 第六章 平面向量及其应用 6.2",
     "type": "procedural",
     "description": "会把向量乘以实数：正数不改方向，负数改成相反方向，模乘以绝对值。",
     "mastery_criteria": [
@@ -18182,7 +18182,7 @@
     "domain": "图形与几何",
     "grade": 11,
     "semester": "上",
-    "chapter": "高二 第六章 平面向量及其应用 6.2",
+    "chapter": "必修二 第六章 平面向量及其应用 6.2",
     "type": "reasoning",
     "description": "知道非零向量 b 与 a 共线，当且仅当存在实数 λ 使 b=λa。",
     "mastery_criteria": [
@@ -18208,7 +18208,7 @@
     "domain": "图形与几何",
     "grade": 11,
     "semester": "上",
-    "chapter": "高二 第六章 平面向量及其应用 6.3",
+    "chapter": "必修二 第六章 平面向量及其应用 6.3",
     "type": "conceptual",
     "description": "知道不共线的两个向量可以作基底，平面内任一向量都能唯一分解到这组基底上。",
     "mastery_criteria": [
@@ -18233,7 +18233,7 @@
     "domain": "图形与几何",
     "grade": 11,
     "semester": "上",
-    "chapter": "高二 第六章 平面向量及其应用 6.3",
+    "chapter": "必修二 第六章 平面向量及其应用 6.3",
     "type": "procedural",
     "description": "会在平面直角坐标系里用起点和终点的坐标表示向量。",
     "mastery_criteria": [
@@ -18259,7 +18259,7 @@
     "domain": "图形与几何",
     "grade": 11,
     "semester": "上",
-    "chapter": "高二 第六章 平面向量及其应用 6.3",
+    "chapter": "必修二 第六章 平面向量及其应用 6.3",
     "type": "procedural",
     "description": "会用坐标做加法、减法和数乘。",
     "mastery_criteria": [
@@ -18285,7 +18285,7 @@
     "domain": "图形与几何",
     "grade": 11,
     "semester": "上",
-    "chapter": "高二 第六章 平面向量及其应用 6.4",
+    "chapter": "必修二 第六章 平面向量及其应用 6.4",
     "type": "procedural",
     "description": "知道 a·b=|a||b|cosθ，也会用坐标计算 x1x2+y1y2。",
     "mastery_criteria": [
@@ -18310,7 +18310,7 @@
     "domain": "图形与几何",
     "grade": 11,
     "semester": "上",
-    "chapter": "高二 第六章 平面向量及其应用 6.4",
+    "chapter": "必修二 第六章 平面向量及其应用 6.4",
     "type": "procedural",
     "description": "会用分配律把数量积拆开，并知道 a·a 等于模的平方。",
     "mastery_criteria": [
@@ -18336,7 +18336,7 @@
     "domain": "图形与几何",
     "grade": 11,
     "semester": "上",
-    "chapter": "高二 第六章 平面向量及其应用 6.4",
+    "chapter": "必修二 第六章 平面向量及其应用 6.4",
     "type": "procedural",
     "description": "能由坐标求模，并判断两个向量是否垂直。",
     "mastery_criteria": [
@@ -18362,7 +18362,7 @@
     "domain": "图形与几何",
     "grade": 11,
     "semester": "上",
-    "chapter": "高二 第六章 平面向量及其应用 6.4",
+    "chapter": "必修二 第六章 平面向量及其应用 6.4",
     "type": "procedural",
     "description": "会用余弦定理求第三边的平方，已知两边及其夹角的余弦。",
     "mastery_criteria": [
@@ -18387,7 +18387,7 @@
     "domain": "图形与几何",
     "grade": 11,
     "semester": "上",
-    "chapter": "高二 第六章 平面向量及其应用 6.4",
+    "chapter": "必修二 第六章 平面向量及其应用 6.4",
     "type": "procedural",
     "description": "会用 a/sinA=2R 在特殊角下求边或直径。",
     "mastery_criteria": [
@@ -18413,7 +18413,7 @@
     "domain": "图形与几何",
     "grade": 11,
     "semester": "上",
-    "chapter": "高二 第六章 平面向量及其应用 6.4",
+    "chapter": "必修二 第六章 平面向量及其应用 6.4",
     "type": "application",
     "description": "能选择正弦或余弦定理，求出三角形中未知的边或角的相关数值。",
     "mastery_criteria": [
@@ -18439,7 +18439,7 @@
     "domain": "图形与几何",
     "grade": 11,
     "semester": "上",
-    "chapter": "高二 第六章 平面向量及其应用 6.4",
+    "chapter": "必修二 第六章 平面向量及其应用 6.4",
     "type": "application",
     "description": "能把简单的测量问题归结为求三角形的边或角。",
     "mastery_criteria": [
@@ -18465,7 +18465,7 @@
     "domain": "图形与几何",
     "grade": 11,
     "semester": "上",
-    "chapter": "高二 第六章 平面向量及其应用 6.4",
+    "chapter": "必修二 第六章 平面向量及其应用 6.4",
     "type": "reasoning",
     "description": "会用向量的模和数量积说明垂直、长度等简单几何事实。",
     "mastery_criteria": [
@@ -18491,7 +18491,7 @@
     "domain": "综合与实践",
     "grade": 11,
     "semester": "上",
-    "chapter": "高二 数学探究 用向量研究三角形",
+    "chapter": "必修二 数学探究 用向量研究三角形",
     "type": "modeling",
     "description": "能按探究步骤用向量重写三角形的边角关系，并计算一个具体例子。",
     "mastery_criteria": [
@@ -18516,7 +18516,7 @@
     "domain": "数与代数",
     "grade": 11,
     "semester": "上",
-    "chapter": "高二 第七章 复数 7.1",
+    "chapter": "必修二 第七章 复数 7.1",
     "type": "conceptual",
     "description": "知道复数 z=a+bi（a、b 为实数，i²=−1），a 是实部，b 是虚部。",
     "mastery_criteria": [
@@ -18541,7 +18541,7 @@
     "domain": "数与代数",
     "grade": 11,
     "semester": "上",
-    "chapter": "高二 第七章 复数 7.1",
+    "chapter": "必修二 第七章 复数 7.1",
     "type": "conceptual",
     "description": "知道复数 a+bi 对应复平面上的点 (a，b)，模是该点到原点的距离。",
     "mastery_criteria": [
@@ -18567,7 +18567,7 @@
     "domain": "数与代数",
     "grade": 11,
     "semester": "上",
-    "chapter": "高二 第七章 复数 7.1",
+    "chapter": "必修二 第七章 复数 7.1",
     "type": "procedural",
     "description": "知道 a+bi=c+di 当且仅当 a=c 且 b=d。",
     "mastery_criteria": [
@@ -18593,7 +18593,7 @@
     "domain": "数与代数",
     "grade": 11,
     "semester": "上",
-    "chapter": "高二 第七章 复数 7.2",
+    "chapter": "必修二 第七章 复数 7.2",
     "type": "procedural",
     "description": "会把实部与实部相加减，虚部与虚部相加减。",
     "mastery_criteria": [
@@ -18618,7 +18618,7 @@
     "domain": "数与代数",
     "grade": 11,
     "semester": "上",
-    "chapter": "高二 第七章 复数 7.2",
+    "chapter": "必修二 第七章 复数 7.2",
     "type": "reasoning",
     "description": "知道复数加减对应向量加减，和的模不超过模的和。",
     "mastery_criteria": [
@@ -18644,7 +18644,7 @@
     "domain": "数与代数",
     "grade": 11,
     "semester": "上",
-    "chapter": "高二 第七章 复数 7.2",
+    "chapter": "必修二 第七章 复数 7.2",
     "type": "procedural",
     "description": "会按分配律做复数乘法，并把 i² 换成 −1。",
     "mastery_criteria": [
@@ -18670,7 +18670,7 @@
     "domain": "数与代数",
     "grade": 11,
     "semester": "上",
-    "chapter": "高二 第七章 复数 7.2",
+    "chapter": "必修二 第七章 复数 7.2",
     "type": "procedural",
     "description": "会用分母的共轭把除法化成乘法，并计算结果的实部或虚部。",
     "mastery_criteria": [
@@ -18696,7 +18696,7 @@
     "domain": "数与代数",
     "grade": 11,
     "semester": "上",
-    "chapter": "高二 第七章 复数 7.2",
+    "chapter": "必修二 第七章 复数 7.2",
     "type": "procedural",
     "description": "会计算 i 的整数次幂，以及实系数下可化为整数的简单幂。",
     "mastery_criteria": [
@@ -18722,7 +18722,7 @@
     "domain": "图形与几何",
     "grade": 11,
     "semester": "上",
-    "chapter": "高二 第八章 立体几何初步 8.1",
+    "chapter": "必修二 第八章 立体几何初步 8.1",
     "type": "conceptual",
     "description": "认识棱柱的底面、侧面、侧棱和顶点，会数简单棱柱的顶点数、棱数和面数。",
     "mastery_criteria": [
@@ -18747,7 +18747,7 @@
     "domain": "图形与几何",
     "grade": 11,
     "semester": "上",
-    "chapter": "高二 第八章 立体几何初步 8.1",
+    "chapter": "必修二 第八章 立体几何初步 8.1",
     "type": "conceptual",
     "description": "能说出圆柱、圆锥、球的主要元素，并和棱柱区分开。",
     "mastery_criteria": [
@@ -18773,7 +18773,7 @@
     "domain": "图形与几何",
     "grade": 11,
     "semester": "上",
-    "chapter": "高二 第八章 立体几何初步 8.1",
+    "chapter": "必修二 第八章 立体几何初步 8.1",
     "type": "procedural",
     "description": "能把简单组合体拆成柱、锥、球，并数出可见的简单个数。",
     "mastery_criteria": [
@@ -18799,7 +18799,7 @@
     "domain": "图形与几何",
     "grade": 11,
     "semester": "上",
-    "chapter": "高二 第八章 立体几何初步 8.2",
+    "chapter": "必修二 第八章 立体几何初步 8.2",
     "type": "procedural",
     "description": "知道水平放置的图形在斜二测直观图里，平行于横轴的线段长度不变，平行于纵轴的线段画成一半。",
     "mastery_criteria": [
@@ -18825,7 +18825,7 @@
     "domain": "图形与几何",
     "grade": 11,
     "semester": "上",
-    "chapter": "高二 第八章 立体几何初步 8.2",
+    "chapter": "必修二 第八章 立体几何初步 8.2",
     "type": "procedural",
     "description": "能根据斜二测规则，计算直观图里已知线段对应的长度。",
     "mastery_criteria": [
@@ -18851,7 +18851,7 @@
     "domain": "图形与几何",
     "grade": 11,
     "semester": "上",
-    "chapter": "高二 第八章 立体几何初步 8.3",
+    "chapter": "必修二 第八章 立体几何初步 8.3",
     "type": "procedural",
     "description": "会计算棱柱、正方体的表面积；圆柱、圆锥在已知底面积或侧面展开数据时能代入。",
     "mastery_criteria": [
@@ -18876,7 +18876,7 @@
     "domain": "图形与几何",
     "grade": 11,
     "semester": "上",
-    "chapter": "高二 第八章 立体几何初步 8.3",
+    "chapter": "必修二 第八章 立体几何初步 8.3",
     "type": "procedural",
     "description": "会用底面积乘高求柱体体积，并用三分之一求锥体体积。",
     "mastery_criteria": [
@@ -18902,7 +18902,7 @@
     "domain": "图形与几何",
     "grade": 11,
     "semester": "上",
-    "chapter": "高二 第八章 立体几何初步 8.3",
+    "chapter": "必修二 第八章 立体几何初步 8.3",
     "type": "reasoning",
     "description": "知道球的体积与半径的立方成正比，表面积与半径的平方成正比，会比较不同半径的倍数。",
     "mastery_criteria": [
@@ -18928,7 +18928,7 @@
     "domain": "图形与几何",
     "grade": 11,
     "semester": "上",
-    "chapter": "高二 第八章 立体几何初步 8.4",
+    "chapter": "必修二 第八章 立体几何初步 8.4",
     "type": "conceptual",
     "description": "了解确定平面的基本事实，以及两个平面相交的基本事实。",
     "mastery_criteria": [
@@ -18953,7 +18953,7 @@
     "domain": "图形与几何",
     "grade": 11,
     "semester": "上",
-    "chapter": "高二 第八章 立体几何初步 8.4",
+    "chapter": "必修二 第八章 立体几何初步 8.4",
     "type": "conceptual",
     "description": "能区分相交、平行和异面，知道异面直线既不平行也不相交。",
     "mastery_criteria": [
@@ -18979,7 +18979,7 @@
     "domain": "图形与几何",
     "grade": 11,
     "semester": "上",
-    "chapter": "高二 第八章 立体几何初步 8.4",
+    "chapter": "必修二 第八章 立体几何初步 8.4",
     "type": "conceptual",
     "description": "能区分线面相交、线面平行、线在面内，以及面面平行、面面相交。",
     "mastery_criteria": [
@@ -19005,7 +19005,7 @@
     "domain": "图形与几何",
     "grade": 11,
     "semester": "上",
-    "chapter": "高二 第八章 立体几何初步 8.5",
+    "chapter": "必修二 第八章 立体几何初步 8.5",
     "type": "reasoning",
     "description": "会用「平面外一条直线平行于平面内一条直线」判定线面平行。",
     "mastery_criteria": [
@@ -19030,7 +19030,7 @@
     "domain": "图形与几何",
     "grade": 11,
     "semester": "上",
-    "chapter": "高二 第八章 立体几何初步 8.5",
+    "chapter": "必修二 第八章 立体几何初步 8.5",
     "type": "reasoning",
     "description": "知道过这条直线的平面若与已知平面相交，则交线与该直线平行。",
     "mastery_criteria": [
@@ -19056,7 +19056,7 @@
     "domain": "图形与几何",
     "grade": 11,
     "semester": "上",
-    "chapter": "高二 第八章 立体几何初步 8.5",
+    "chapter": "必修二 第八章 立体几何初步 8.5",
     "type": "reasoning",
     "description": "会用「一个平面内的两条相交直线都平行于另一个平面」判定面面平行。",
     "mastery_criteria": [
@@ -19082,7 +19082,7 @@
     "domain": "图形与几何",
     "grade": 11,
     "semester": "上",
-    "chapter": "高二 第八章 立体几何初步 8.5",
+    "chapter": "必修二 第八章 立体几何初步 8.5",
     "type": "reasoning",
     "description": "知道两个平行平面被第三个平面所截，两条交线互相平行。",
     "mastery_criteria": [
@@ -19108,7 +19108,7 @@
     "domain": "图形与几何",
     "grade": 11,
     "semester": "上",
-    "chapter": "高二 第八章 立体几何初步 8.6",
+    "chapter": "必修二 第八章 立体几何初步 8.6",
     "type": "reasoning",
     "description": "会用「垂直于平面内两条相交直线」判定直线与平面垂直。",
     "mastery_criteria": [
@@ -19133,7 +19133,7 @@
     "domain": "图形与几何",
     "grade": 11,
     "semester": "上",
-    "chapter": "高二 第八章 立体几何初步 8.6",
+    "chapter": "必修二 第八章 立体几何初步 8.6",
     "type": "reasoning",
     "description": "知道垂直于同一平面的两条直线互相平行。",
     "mastery_criteria": [
@@ -19159,7 +19159,7 @@
     "domain": "图形与几何",
     "grade": 11,
     "semester": "上",
-    "chapter": "高二 第八章 立体几何初步 8.6",
+    "chapter": "必修二 第八章 立体几何初步 8.6",
     "type": "reasoning",
     "description": "知道若一个平面过另一个平面的垂线，则这两个平面垂直。不计算二面角的大小。",
     "mastery_criteria": [
@@ -19185,7 +19185,7 @@
     "domain": "统计与概率",
     "grade": 11,
     "semester": "上",
-    "chapter": "高二 第九章 统计 9.1",
+    "chapter": "必修二 第九章 统计 9.1",
     "type": "conceptual",
     "description": "知道可以通过调查、试验、观察和资料获取数据，并能按问题选择途径。",
     "mastery_criteria": [
@@ -19210,7 +19210,7 @@
     "domain": "统计与概率",
     "grade": 11,
     "semester": "上",
-    "chapter": "高二 第九章 统计 9.1",
+    "chapter": "必修二 第九章 统计 9.1",
     "type": "procedural",
     "description": "会用抽签或随机数做简单随机抽样，知道每个个体被抽到的机会相同。",
     "mastery_criteria": [
@@ -19235,7 +19235,7 @@
     "domain": "统计与概率",
     "grade": 11,
     "semester": "上",
-    "chapter": "高二 第九章 统计 9.1",
+    "chapter": "必修二 第九章 统计 9.1",
     "type": "procedural",
     "description": "能按各层的个体数比例分配样本。",
     "mastery_criteria": [
@@ -19261,7 +19261,7 @@
     "domain": "统计与概率",
     "grade": 11,
     "semester": "上",
-    "chapter": "高二 第九章 统计 9.1",
+    "chapter": "必修二 第九章 统计 9.1",
     "type": "reasoning",
     "description": "能根据总体是否分层，选择简单随机抽样或分层抽样。",
     "mastery_criteria": [
@@ -19287,7 +19287,7 @@
     "domain": "统计与概率",
     "grade": 11,
     "semester": "上",
-    "chapter": "高二 第九章 统计 9.2",
+    "chapter": "必修二 第九章 统计 9.2",
     "type": "procedural",
     "description": "知道小长方形的面积表示频率，高是频率除以组距，各面积之和为 1。",
     "mastery_criteria": [
@@ -19312,7 +19312,7 @@
     "domain": "统计与概率",
     "grade": 11,
     "semester": "上",
-    "chapter": "高二 第九章 统计 9.2",
+    "chapter": "必修二 第九章 统计 9.2",
     "type": "procedural",
     "description": "能从频率和组距还原频数，并比较哪一组更多。",
     "mastery_criteria": [
@@ -19338,7 +19338,7 @@
     "domain": "统计与概率",
     "grade": 11,
     "semester": "上",
-    "chapter": "高二 第九章 统计 9.2",
+    "chapter": "必修二 第九章 统计 9.2",
     "type": "procedural",
     "description": "会按人教练习中常见的做法求百分位数：数据从小到大排好，i=n×p%。i 不是整数时取第 ceil(i) 个数；i 是整数时取第 i 个和第 i+1 个的平均数。",
     "mastery_criteria": [
@@ -19364,7 +19364,7 @@
     "domain": "统计与概率",
     "grade": 11,
     "semester": "上",
-    "chapter": "高二 第九章 统计 9.2",
+    "chapter": "必修二 第九章 统计 9.2",
     "type": "procedural",
     "description": "会计算样本平均数和中位数，并用来估计总体的中心。",
     "mastery_criteria": [
@@ -19389,7 +19389,7 @@
     "domain": "统计与概率",
     "grade": 11,
     "semester": "上",
-    "chapter": "高二 第九章 统计 9.2",
+    "chapter": "必修二 第九章 统计 9.2",
     "type": "procedural",
     "description": "会用极差和总体方差（除以 n）比较数据的波动。题干若说方差，都指除以 n。",
     "mastery_criteria": [
@@ -19415,7 +19415,7 @@
     "domain": "统计与概率",
     "grade": 11,
     "semester": "上",
-    "chapter": "高二 第九章 统计 9.2",
+    "chapter": "必修二 第九章 统计 9.2",
     "type": "reasoning",
     "description": "能根据问题选择条形图、折线图、扇形图或直方图。",
     "mastery_criteria": [
@@ -19441,7 +19441,7 @@
     "domain": "统计与概率",
     "grade": 11,
     "semester": "上",
-    "chapter": "高二 第九章 统计 9.3",
+    "chapter": "必修二 第九章 统计 9.3",
     "type": "application",
     "description": "能在简单案例中比较两组样本的平均数，并说明结论是估计。",
     "mastery_criteria": [
@@ -19467,7 +19467,7 @@
     "domain": "统计与概率",
     "grade": 11,
     "semester": "上",
-    "chapter": "高二 第十章 概率 10.1",
+    "chapter": "必修二 第十章 概率 10.1",
     "type": "conceptual",
     "description": "知道一次试验的每个可能结果是样本点，全体样本点组成样本空间。",
     "mastery_criteria": [
@@ -19492,7 +19492,7 @@
     "domain": "统计与概率",
     "grade": 11,
     "semester": "上",
-    "chapter": "高二 第十章 概率 10.1",
+    "chapter": "必修二 第十章 概率 10.1",
     "type": "conceptual",
     "description": "知道事件是样本空间的子集，必然事件是样本空间本身，不可能事件是空集。",
     "mastery_criteria": [
@@ -19518,7 +19518,7 @@
     "domain": "统计与概率",
     "grade": 11,
     "semester": "上",
-    "chapter": "高二 第十章 概率 10.1",
+    "chapter": "必修二 第十章 概率 10.1",
     "type": "procedural",
     "description": "会用交、并、补表示事件同时发生、至少一个发生和对立事件。",
     "mastery_criteria": [
@@ -19544,7 +19544,7 @@
     "domain": "统计与概率",
     "grade": 11,
     "semester": "上",
-    "chapter": "高二 第十章 概率 10.1",
+    "chapter": "必修二 第十章 概率 10.1",
     "type": "procedural",
     "description": "在有限且等可能的样本空间里，用事件的样本点数除以总数求概率。",
     "mastery_criteria": [
@@ -19569,7 +19569,7 @@
     "domain": "统计与概率",
     "grade": 11,
     "semester": "上",
-    "chapter": "高二 第十章 概率 10.1",
+    "chapter": "必修二 第十章 概率 10.1",
     "type": "procedural",
     "description": "会用互斥事件的加法：P(A∪B)=P(A)+P(B)。也会用容斥处理不互斥的情形。",
     "mastery_criteria": [
@@ -19595,7 +19595,7 @@
     "domain": "统计与概率",
     "grade": 11,
     "semester": "上",
-    "chapter": "高二 第十章 概率 10.1",
+    "chapter": "必修二 第十章 概率 10.1",
     "type": "reasoning",
     "description": "能区分互斥和对立：对立一定互斥，互斥不一定对立。",
     "mastery_criteria": [
@@ -19621,7 +19621,7 @@
     "domain": "统计与概率",
     "grade": 11,
     "semester": "上",
-    "chapter": "高二 第十章 概率 10.2",
+    "chapter": "必修二 第十章 概率 10.2",
     "type": "conceptual",
     "description": "知道若 P(A∩B)=P(A)P(B)，则 A 与 B 相互独立。独立不是互斥。",
     "mastery_criteria": [
@@ -19646,7 +19646,7 @@
     "domain": "统计与概率",
     "grade": 11,
     "semester": "上",
-    "chapter": "高二 第十章 概率 10.2",
+    "chapter": "必修二 第十章 概率 10.2",
     "type": "procedural",
     "description": "会计算多次独立重复中「都发生」或「至少一次」的概率。条件概率不在必修范围。",
     "mastery_criteria": [
@@ -19672,7 +19672,7 @@
     "domain": "统计与概率",
     "grade": 11,
     "semester": "上",
-    "chapter": "高二 第十章 概率 10.3",
+    "chapter": "必修二 第十章 概率 10.3",
     "type": "conceptual",
     "description": "知道频率会在试验次数增多时稳定到概率附近，频率本身不是概率。",
     "mastery_criteria": [
@@ -19697,7 +19697,7 @@
     "domain": "统计与概率",
     "grade": 11,
     "semester": "上",
-    "chapter": "高二 第十章 概率 10.3",
+    "chapter": "必修二 第十章 概率 10.3",
     "type": "application",
     "description": "能用大量重复试验的频率估计概率，并比较哪一个估计用的试验更多。",
     "mastery_criteria": [
