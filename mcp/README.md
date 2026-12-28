@@ -66,6 +66,14 @@ Cursor：把下面的 JSON 写进项目级配置文件 `.cursor/mcp.json`，或�
 
 接入后可以直接问：「查一下分数加减法的先修知识点」「给光合作用出 4 道题，先别给答案」。
 
+## MCP Registry
+
+本服务已发布到官方 MCP Registry，名称 `io.github.xiaoyang111222/cn-math-taxonomy`，以 MCPB 包（.mcpb，内含服务与数据）分发，支持 MCPB 的客户端可直接安装，无需克隆仓库。发布流水线在 `.github/workflows/publish-mcp-registry.yml`：推送 `mcp-v*` 标签后自动打包、建 GitHub Release 并以 OIDC 发布到 Registry。本地打包：
+
+```bash
+bash mcp/build-bundle.sh
+```
+
 ## 许可
 
 本仓库的代码（包括 `mcp/` 下的代码）与数据（知识图谱数据、题库、数据脚本及文档）均按 CC BY-NC 4.0 开放：个人学习、教研与非商业用途免费使用并保留署名。商业使用（接入收费产品、机构系统等）需要单独授权，联系方式：

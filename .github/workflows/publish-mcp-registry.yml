@@ -1,0 +1,100 @@
+name: Publish MCP server to MCP Registry
+
+on:
+  push:
+    tags: ["mcp-v*"]
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    permissions:
+      id-token: write # OIDC authentication to the MCP Registry
+      contents: write # create the GitHub release holding the .mcpb bundle
+    env:
+      MCP_PUBLISHER_VERSION: v1.8.28
+      BUNDLE: cn-math-taxonomy-mcp.mcpb
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v5
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v5
+        with:
+          node-version: "22"
+
+      - name: Resolve version from tag
+        run: echo "VERSION=${GITHUB_REF_NAME#mcp-v}" >> "$GITHUB_ENV"
+
+      - name: Build or reuse the MCPB bundle
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1; then
+            # Reuse the exact asset already published so its SHA-256 stays stable.
+            gh release download "$GITHUB_REF_NAME" --pattern "$BUNDLE" --clobber
+          else
+            bash mcp/build-bundle.sh "$BUNDLE"
+            gh release create "$GITHUB_REF_NAME" "$BUNDLE" \
+              --title "cn-math-taxonomy MCP v$VERSION" \
+              --notes "MCP server bundle (.mcpb) for the official MCP Registry. Tools: search_topics / get_topic / get_questions over 13 subjects, 4,422 topics and 17,856 questions. Read-only, zero dependencies, Node.js 18+. Data and code under CC BY-NC 4.0; commercial use needs separate authorization (see mcp/README.md)."
+          fi
+          ls -lh "$BUNDLE"
+
+      - name: Generate server.json
+        run: |
+          set -euo pipefail
+          SHA="$(sha256sum "$BUNDLE" | cut -d' ' -f1)"
+          jq -n \
+            --arg version "$VERSION" \
+            --arg identifier "https://github.com/${GITHUB_REPOSITORY}/releases/download/${GITHUB_REF_NAME}/${BUNDLE}" \
+            --arg sha "$SHA" \
+            '{
+              "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+              "name": "io.github.xiaoyang111222/cn-math-taxonomy",
+              "title": "cn-math-taxonomy 知识图谱",
+              "description": "中国中小学13学科知识图谱MCP：查知识点、先修关系与配套练习题，只读零依赖。",
+              "repository": {
+                "url": "https://github.com/xiaoyang111222/cn-math-taxonomy",
+                "source": "github"
+              },
+              "version": $version,
+              "packages": [
+                {
+                  "registryType": "mcpb",
+                  "identifier": $identifier,
+                  "fileSha256": $sha,
+                  "transport": { "type": "stdio" }
+                }
+              ]
+            }' > server.json
+          cat server.json
+
+      - name: Install cosign
+        uses: sigstore/cosign-installer@6f9f17788090df1f26f669e9d70d6ae9567deba6 # v4.1.2
+
+      - name: Download and verify mcp-publisher
+        run: |
+          set -euo pipefail
+          os="$(uname -s | tr '[:upper:]' '[:lower:]')"
+          arch="$(uname -m | sed 's/x86_64/amd64/;s/aarch64/arm64/')"
+          archive="mcp-publisher_${os}_${arch}.tar.gz"
+          base_url="https://github.com/modelcontextprotocol/registry/releases/download/${MCP_PUBLISHER_VERSION}"
+          curl --fail --location --silent --show-error --output "$archive" "$base_url/$archive"
+          curl --fail --location --silent --show-error --output "$archive.sigstore.json" "$base_url/$archive.sigstore.json"
+          cosign verify-blob \
+            --bundle "$archive.sigstore.json" \
+            --certificate-identity "https://github.com/modelcontextprotocol/registry/.github/workflows/release.yml@refs/tags/${MCP_PUBLISHER_VERSION}" \
+            --certificate-oidc-issuer "https://token.actions.githubusercontent.com" \
+            "$archive"
+          tar xzf "$archive" mcp-publisher
+          rm -f "$archive" "$archive.sigstore.json"
+
+      - name: Validate server.json
+        run: ./mcp-publisher validate
+
+      - name: Authenticate to MCP Registry
+        run: ./mcp-publisher login github-oidc
+
+      - name: Publish server to MCP Registry
+        run: ./mcp-publisher publish
