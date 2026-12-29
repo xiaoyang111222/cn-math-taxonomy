@@ -42502,5 +42502,59 @@
     "prerequisiteId": "cnm_p060",
     "strength": "soft",
     "reason": "学习「探索规律」可以先回顾「简单的变化规律」。"
+  },
+  {
+    "topicId": "cnm_p301",
+    "prerequisiteId": "cnm_p221",
+    "strength": "hard",
+    "reason": "学习「观察的范围」需要先掌握「观察简单的立体积木」，能从不同方向辨认物体形状。"
+  },
+  {
+    "topicId": "cnm_p301",
+    "prerequisiteId": "cnm_p099",
+    "strength": "soft",
+    "reason": "判断观察范围时需要用直的视线分析遮挡，先了解「线段、射线、直线的概念」有助于画视线。"
+  },
+  {
+    "topicId": "cnm_p302",
+    "prerequisiteId": "cnm_p014",
+    "strength": "hard",
+    "reason": "学习「立体图形的截面」需要先掌握「认识长方体、正方体、圆柱和球」。"
+  },
+  {
+    "topicId": "cnm_p302",
+    "prerequisiteId": "cnm_p023",
+    "strength": "hard",
+    "reason": "辨认切开立体图形后得到的平面截面形状，需要先掌握「认识平面图形」。"
+  },
+  {
+    "topicId": "cnm_p302",
+    "prerequisiteId": "cnm_p221",
+    "strength": "soft",
+    "reason": "想象立体图形的内部切面时，先学过「观察简单的立体积木」有助于建立空间观念。"
+  },
+  {
+    "topicId": "cnm_p303",
+    "prerequisiteId": "cnm_p221",
+    "strength": "hard",
+    "reason": "学习「正方体翻滚与立体积木搭建」需要先掌握「观察简单的立体积木」。"
+  },
+  {
+    "topicId": "cnm_p303",
+    "prerequisiteId": "cnm_p222",
+    "strength": "soft",
+    "reason": "推理正方体翻滚后的相对面与邻面关系时，先学过「长方体纸盒的展开」有帮助。"
+  },
+  {
+    "topicId": "cnm_316",
+    "prerequisiteId": "cnm_183",
+    "strength": "hard",
+    "reason": "菱形、矩形和正方形都是特殊的平行四边形，认识它们需要先掌握平行四边形的性质"
+  },
+  {
+    "topicId": "cnm_316",
+    "prerequisiteId": "cnm_184",
+    "strength": "soft",
+    "reason": "在平行四边形基础上附加条件认识特殊平行四边形时，先掌握平行四边形的判定有帮助"
   }
 ]
