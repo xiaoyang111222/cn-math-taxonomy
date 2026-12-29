@@ -219578,69 +219578,6 @@
   {
     "difficulty": "basic",
     "type": "numeric",
-    "prompt": "自行车前齿轮 48 齿、后齿轮 16 齿。脚蹬转 1 圈，后轮大约转几圈？",
-    "answer": "3",
-    "explanation": "48÷16＝3。",
-    "verify": "48/16",
-    "id": "cnm_p250_q1",
-    "topicId": "cnm_p250",
-    "max_items": 1,
-    "single_value": true
-  },
-  {
-    "difficulty": "basic",
-    "type": "numeric",
-    "prompt": "后轮周长约 2 米。脚蹬转 1 圈后轮转 3 圈，大约前进多少米？",
-    "answer": "6",
-    "explanation": "2×3＝6。",
-    "verify": "2*3",
-    "id": "cnm_p250_q2",
-    "topicId": "cnm_p250",
-    "max_items": 1,
-    "single_value": true
-  },
-  {
-    "difficulty": "standard",
-    "type": "choice",
-    "prompt": "同一辆变速车，后齿轮齿数变多（前齿轮不变）时，一般会怎样？",
-    "choices": [
-      {
-        "key": "A",
-        "text": "脚蹬一圈，车轮转得更少，骑起来更省力"
-      },
-      {
-        "key": "B",
-        "text": "脚蹬一圈，车轮转得更多"
-      },
-      {
-        "key": "C",
-        "text": "齿数比对骑行没有影响"
-      },
-      {
-        "key": "D",
-        "text": "车轮周长会变长"
-      }
-    ],
-    "answer": "A",
-    "explanation": "后齿轮变多，传动比变小，脚蹬一圈车轮转得少，更省力但更慢。",
-    "id": "cnm_p250_q3",
-    "topicId": "cnm_p250"
-  },
-  {
-    "difficulty": "challenge",
-    "type": "numeric",
-    "prompt": "前齿轮 48 齿、后齿轮 16 齿，后轮周长约 2 米。脚蹬转 10 圈，自行车大约前进多少米？",
-    "answer": "60",
-    "explanation": "脚蹬 1 圈后轮转 3 圈，10 圈转 30 圈，前进 30×2＝60 米。",
-    "verify": "10*(48/16)*2",
-    "id": "cnm_p250_q4",
-    "topicId": "cnm_p250",
-    "max_items": 1,
-    "single_value": true
-  },
-  {
-    "difficulty": "basic",
-    "type": "numeric",
     "prompt": "4 个红球，又拿来 9 个蓝球。一共有多少个？",
     "answer": "13",
     "explanation": "先看成 9＋4。9＋1＝10，再加 3，得 13。",
@@ -226635,118 +226572,6 @@
     "answer": "B",
     "explanation": "用过去式回答。",
     "verify": "\"I read a book at home.\""
-  },
-  {
-    "id": "cne_p245_q1",
-    "topicId": "cne_p245",
-    "difficulty": "basic",
-    "type": "choice",
-    "prompt": "读一读：Mike is taller than before. Last weekend he cleaned his room. 迈克上周末做什么？",
-    "choices": [
-      {
-        "key": "A",
-        "text": "打扫房间"
-      },
-      {
-        "key": "B",
-        "text": "去旅行"
-      },
-      {
-        "key": "C",
-        "text": "洗衣服"
-      },
-      {
-        "key": "D",
-        "text": "看电影"
-      }
-    ],
-    "answer": "A",
-    "explanation": "cleaned his room。",
-    "verify": "\"打扫房间\""
-  },
-  {
-    "id": "cne_p245_q2",
-    "topicId": "cne_p245",
-    "difficulty": "basic",
-    "type": "choice",
-    "prompt": "读一读：He went to the park and rode a bike. 他去了哪里？",
-    "choices": [
-      {
-        "key": "A",
-        "text": "学校"
-      },
-      {
-        "key": "B",
-        "text": "医院"
-      },
-      {
-        "key": "C",
-        "text": "商店"
-      },
-      {
-        "key": "D",
-        "text": "公园"
-      }
-    ],
-    "answer": "D",
-    "explanation": "went to the park。",
-    "verify": "\"公园\""
-  },
-  {
-    "id": "cne_p245_q3",
-    "topicId": "cne_p245",
-    "difficulty": "standard",
-    "type": "choice",
-    "prompt": "读一读：Mike was short then. Now he is taller than his friend. 哪一句一致？",
-    "choices": [
-      {
-        "key": "A",
-        "text": "迈克没有朋友。"
-      },
-      {
-        "key": "B",
-        "text": "迈克从不长高。"
-      },
-      {
-        "key": "C",
-        "text": "迈克现在比朋友高。"
-      },
-      {
-        "key": "D",
-        "text": "迈克现在更矮。"
-      }
-    ],
-    "answer": "C",
-    "explanation": "taller than his friend。",
-    "verify": "\"迈克现在比朋友高。\""
-  },
-  {
-    "id": "cne_p245_q4",
-    "topicId": "cne_p245",
-    "difficulty": "standard",
-    "type": "choice",
-    "prompt": "读一读：Over the holiday Mike went to Sanya with his parents. 假期他和谁去的？",
-    "choices": [
-      {
-        "key": "A",
-        "text": "独自一人"
-      },
-      {
-        "key": "B",
-        "text": "父母"
-      },
-      {
-        "key": "C",
-        "text": "老师"
-      },
-      {
-        "key": "D",
-        "text": "同学"
-      }
-    ],
-    "answer": "B",
-    "explanation": "with his parents。",
-    "verify": "\"父母\""
   },
   {
     "id": "cnd_p001_q1",
@@ -452429,5 +452254,1685 @@
     "topicId": "cnm_316",
     "max_items": 1,
     "single_value": true
+  },
+  {
+    "id": "cne_p276_q1",
+    "topicId": "cne_p276",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "读一读：Last Sunday, Lin Tao visited the Science Museum. He saw a model of a space station there. 林涛上周日去了哪里？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "动物园"
+      },
+      {
+        "key": "B",
+        "text": "科学博物馆"
+      },
+      {
+        "key": "C",
+        "text": "植物园"
+      },
+      {
+        "key": "D",
+        "text": "图书馆"
+      }
+    ],
+    "answer": "B",
+    "explanation": "visited the Science Museum 表示参观了科学博物馆。",
+    "verify": "\"科学博物馆\""
+  },
+  {
+    "id": "cne_p276_q2",
+    "topicId": "cne_p276",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "读一读博物馆告示：Ticket: 20 yuan for adults, 10 yuan for students. Don't run in the hall. 学生票多少钱？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "10 元"
+      },
+      {
+        "key": "B",
+        "text": "20 元"
+      },
+      {
+        "key": "C",
+        "text": "30 元"
+      },
+      {
+        "key": "D",
+        "text": "免费"
+      }
+    ],
+    "answer": "A",
+    "explanation": "告示写明 10 yuan for students，所以学生票是 10 元。",
+    "verify": "\"10 元\""
+  },
+  {
+    "id": "cne_p276_q3",
+    "topicId": "cne_p276",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "读一读导览牌：In the Nature Hall, you can learn how solar energy helps save electricity. Please turn off taps after washing hands. 这段展区介绍主要倡导什么？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "多买纪念品"
+      },
+      {
+        "key": "B",
+        "text": "探索太空飞船"
+      },
+      {
+        "key": "C",
+        "text": "节约能源与水资源"
+      },
+      {
+        "key": "D",
+        "text": "锻炼身体"
+      }
+    ],
+    "answer": "C",
+    "explanation": "save electricity 和 turn off taps 都在倡导节约能源与水资源。",
+    "verify": "\"节约能源与水资源\""
+  },
+  {
+    "id": "cne_p276_q4",
+    "topicId": "cne_p276",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "读一读参观笔记：I went to the Health Hall yesterday. A guide told us we should sleep early and eat more vegetables. Next week, I will visit the Space Hall with my cousin. 哪一句与笔记一致？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "作者昨天和表哥去了太空展厅。"
+      },
+      {
+        "key": "B",
+        "text": "讲解员建议大家晚睡多吃糖。"
+      },
+      {
+        "key": "C",
+        "text": "作者已经参观完太空展厅了。"
+      },
+      {
+        "key": "D",
+        "text": "作者昨天去了健康展厅，打算下周参观太空展厅。"
+      }
+    ],
+    "answer": "D",
+    "explanation": "went to the Health Hall yesterday 表示昨天去了健康展厅，Next week, I will visit the Space Hall 表示下周打算去太空展厅。",
+    "verify": "\"作者昨天去了健康展厅，打算下周参观太空展厅。\""
+  },
+  {
+    "id": "cne_p277_q1",
+    "topicId": "cne_p277",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "单词 language 的意思是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "国家"
+      },
+      {
+        "key": "B",
+        "text": "语言"
+      },
+      {
+        "key": "C",
+        "text": "营地"
+      },
+      {
+        "key": "D",
+        "text": "地图"
+      }
+    ],
+    "answer": "B",
+    "explanation": "language 表示「语言」。",
+    "verify": "\"语言\""
+  },
+  {
+    "id": "cne_p277_q2",
+    "topicId": "cne_p277",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "在国际冬令营里，来自俄罗斯的同学说俄语，「俄语 / 俄罗斯人」对应的英语词是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "Japanese"
+      },
+      {
+        "key": "B",
+        "text": "French"
+      },
+      {
+        "key": "C",
+        "text": "Russian"
+      },
+      {
+        "key": "D",
+        "text": "Chinese"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Russian 表示俄语或俄罗斯的/俄罗斯人；Japanese 是日语，French 是法语，Chinese 是中文。",
+    "verify": "\"Russian\""
+  },
+  {
+    "id": "cne_p277_q3",
+    "topicId": "cne_p277",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "选出合适的一词填空：Ken comes from Japan. He can speak ______ and a little Chinese.",
+    "choices": [
+      {
+        "key": "A",
+        "text": "Japanese"
+      },
+      {
+        "key": "B",
+        "text": "Japan"
+      },
+      {
+        "key": "C",
+        "text": "camp"
+      },
+      {
+        "key": "D",
+        "text": "country"
+      }
+    ],
+    "answer": "A",
+    "explanation": "speak 后接语言名称，Japan 是国家，Japanese 才是日语。",
+    "verify": "\"Japanese\""
+  },
+  {
+    "id": "cne_p277_q4",
+    "topicId": "cne_p277",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "读一读冬令营自我介绍：Our winter camp has students from four countries. We share stories in different languages. 文中 winter camp 和 languages 分别指？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "夏令营；课程"
+      },
+      {
+        "key": "B",
+        "text": "冬令营；歌曲"
+      },
+      {
+        "key": "C",
+        "text": "运动会；国家"
+      },
+      {
+        "key": "D",
+        "text": "冬令营；语言"
+      }
+    ],
+    "answer": "D",
+    "explanation": "winter camp 是冬令营，languages 是 language（语言）的复数形式。",
+    "verify": "\"冬令营；语言\""
+  },
+  {
+    "id": "cne_p278_q1",
+    "topicId": "cne_p278",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "想问同学「谁是你心目中的英雄？」，应选哪一句？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "Who is your hero?"
+      },
+      {
+        "key": "B",
+        "text": "Where is your hero?"
+      },
+      {
+        "key": "C",
+        "text": "When is your hero?"
+      },
+      {
+        "key": "D",
+        "text": "How tall is your hero?"
+      }
+    ],
+    "answer": "A",
+    "explanation": "询问「谁」要用疑问词 Who，所以是 Who is your hero?",
+    "verify": "\"Who is your hero?\""
+  },
+  {
+    "id": "cne_p278_q2",
+    "topicId": "cne_p278",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "别人问 Why do you admire that firefighter? 下列哪一句回答最恰当？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "He is in the library."
+      },
+      {
+        "key": "B",
+        "text": "I went there yesterday."
+      },
+      {
+        "key": "C",
+        "text": "Because he is brave and helpful."
+      },
+      {
+        "key": "D",
+        "text": "It is thirty yuan."
+      }
+    ],
+    "answer": "C",
+    "explanation": "Why 提问原因，应使用 Because 引导的句子作答，且 brave and helpful 贴合消防员品质。",
+    "verify": "\"Because he is brave and helpful.\""
+  },
+  {
+    "id": "cne_p278_q3",
+    "topicId": "cne_p278",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "选出合适的一词填空：My grandma is a village doctor. She is very ______ because she helps sick people even on snowy nights.",
+    "choices": [
+      {
+        "key": "A",
+        "text": "lazy"
+      },
+      {
+        "key": "B",
+        "text": "brave"
+      },
+      {
+        "key": "C",
+        "text": "noisy"
+      },
+      {
+        "key": "D",
+        "text": "sleepy"
+      }
+    ],
+    "answer": "B",
+    "explanation": "雪夜仍出门看病体现了勇敢（brave），其余选项含义不符。",
+    "verify": "\"brave\""
+  },
+  {
+    "id": "cne_p278_q4",
+    "topicId": "cne_p278",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "读一读对话：A: Who is your hero? B: My hero is a scientist. She works hard to make clean water for dry villages. B 敬佩这位科学家的原因是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "她会说很多种语言"
+      },
+      {
+        "key": "B",
+        "text": "她擅长画画和唱歌"
+      },
+      {
+        "key": "C",
+        "text": "她经常参加冬令营"
+      },
+      {
+        "key": "D",
+        "text": "她努力为缺水村庄解决干净饮水问题"
+      }
+    ],
+    "answer": "D",
+    "explanation": "works hard to make clean water for dry villages 意为努力为缺水村庄提供干净饮水。",
+    "verify": "\"她努力为缺水村庄解决干净饮水问题\""
+  },
+  {
+    "id": "cne_p279_q1",
+    "topicId": "cne_p279",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "读一读：Wang Lei is a rescue worker. Last month, he helped three hikers get out of a rainy mountain safely. 王磊的职业是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "厨师"
+      },
+      {
+        "key": "B",
+        "text": "救援人员"
+      },
+      {
+        "key": "C",
+        "text": "画家"
+      },
+      {
+        "key": "D",
+        "text": "邮递员"
+      }
+    ],
+    "answer": "B",
+    "explanation": "rescue worker 的意思是救援人员。",
+    "verify": "\"救援人员\""
+  },
+  {
+    "id": "cne_p279_q2",
+    "topicId": "cne_p279",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "读一读：Nurse Chen works in a community clinic. Every winter, she visits old people who live alone and checks their health. 陈护士冬天常为独居老人做什么？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "上门检查健康"
+      },
+      {
+        "key": "B",
+        "text": "教英语课"
+      },
+      {
+        "key": "C",
+        "text": "修理电脑"
+      },
+      {
+        "key": "D",
+        "text": "举办音乐会"
+      }
+    ],
+    "answer": "A",
+    "explanation": "visits old people who live alone and checks their health 意为探望独居老人并检查健康。",
+    "verify": "\"上门检查健康\""
+  },
+  {
+    "id": "cne_p279_q3",
+    "topicId": "cne_p279",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "读一读：At our winter camp, Olga from Russia told us about her uncle. He is a pilot who brings food and medicine to cold snowy towns. 哪一句符合短文？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "奥尔加的叔叔在海边开饭店。"
+      },
+      {
+        "key": "B",
+        "text": "奥尔加来自日本。"
+      },
+      {
+        "key": "C",
+        "text": "奥尔加的叔叔开飞机往雪地小镇送食物和药品。"
+      },
+      {
+        "key": "D",
+        "text": "短文发生在一场足球赛上。"
+      }
+    ],
+    "answer": "C",
+    "explanation": "pilot 是飞行员，brings food and medicine to cold snowy towns 表示向雪地小镇运送食物和药品。",
+    "verify": "\"奥尔加的叔叔开飞机往雪地小镇送食物和药品。\""
+  },
+  {
+    "id": "cne_p279_q4",
+    "topicId": "cne_p279",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "读一读：Heroes do not only live in movies. A bus driver who drives safely every day and a volunteer who cleans the park are everyday heroes too. 这段话想表达的主要意思是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "只有电影里才有英雄"
+      },
+      {
+        "key": "B",
+        "text": "只有科学家能被称为英雄"
+      },
+      {
+        "key": "C",
+        "text": "公园志愿者不需要工作"
+      },
+      {
+        "key": "D",
+        "text": "普通人在日常岗位上认真助人也是英雄"
+      }
+    ],
+    "answer": "D",
+    "explanation": "短文指出英雄不只在电影里，每天安全开车的司机和清理公园的志愿者都是身边的平凡英雄。",
+    "verify": "\"普通人在日常岗位上认真助人也是英雄\""
+  },
+  {
+    "id": "cne_p280_q1",
+    "topicId": "cne_p280",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "单词 wisdom 的意思是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "速度"
+      },
+      {
+        "key": "B",
+        "text": "方向"
+      },
+      {
+        "key": "C",
+        "text": "智慧"
+      },
+      {
+        "key": "D",
+        "text": "天气"
+      }
+    ],
+    "answer": "C",
+    "explanation": "wisdom 表示「智慧」。",
+    "verify": "\"智慧\""
+  },
+  {
+    "id": "cne_p280_q2",
+    "topicId": "cne_p280",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "单词 tradition 对应的中文意思是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "传统"
+      },
+      {
+        "key": "B",
+        "text": "机器"
+      },
+      {
+        "key": "C",
+        "text": "发明"
+      },
+      {
+        "key": "D",
+        "text": "城市"
+      }
+    ],
+    "answer": "A",
+    "explanation": "tradition 的意思是「传统」。",
+    "verify": "\"传统\""
+  },
+  {
+    "id": "cne_p280_q3",
+    "topicId": "cne_p280",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "选出合适的一词填空：In the old story, people worked together to dig a long ______ through the rocky hills to bring water to their farms.",
+    "choices": [
+      {
+        "key": "A",
+        "text": "postcard"
+      },
+      {
+        "key": "B",
+        "text": "canal"
+      },
+      {
+        "key": "C",
+        "text": "museum"
+      },
+      {
+        "key": "D",
+        "text": "helmet"
+      }
+    ],
+    "answer": "B",
+    "explanation": "引水灌溉农田需要开凿水渠，canal 表示运河或水渠。",
+    "verify": "\"canal\""
+  },
+  {
+    "id": "cne_p280_q4",
+    "topicId": "cne_p280",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "读一读：Ancient folk stories often show traditional wisdom and teach us never to give up. 句子里 never to give up 的意思是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "立刻停止"
+      },
+      {
+        "key": "B",
+        "text": "忘记过去"
+      },
+      {
+        "key": "C",
+        "text": "独自离开"
+      },
+      {
+        "key": "D",
+        "text": "永不放弃"
+      }
+    ],
+    "answer": "D",
+    "explanation": "give up 表示放弃，never to give up 表示永不放弃。",
+    "verify": "\"永不放弃\""
+  },
+  {
+    "id": "cne_p281_q1",
+    "topicId": "cne_p281",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "读一读：Long ago, an old man decided to move two huge mountains in front of his house. He said his children and grandchildren would keep digging. 这位老人决定做什么？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "移走家门前的两座大山"
+      },
+      {
+        "key": "B",
+        "text": "在山顶建一座新桥"
+      },
+      {
+        "key": "C",
+        "text": "搬到海边居住"
+      },
+      {
+        "key": "D",
+        "text": "寻找丢失的羊群"
+      }
+    ],
+    "answer": "A",
+    "explanation": "decided to move two huge mountains in front of his house 意为决定移走家门前的两座大山。",
+    "verify": "\"移走家门前的两座大山\""
+  },
+  {
+    "id": "cne_p281_q2",
+    "topicId": "cne_p281",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "读一读：A clever boy saw his friend fall into a big water jar. He picked up a stone and broke the jar so the water ran out. 小男孩用什么办法救了朋友？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "跳进水缸一起游泳"
+      },
+      {
+        "key": "B",
+        "text": "跑回家睡觉"
+      },
+      {
+        "key": "C",
+        "text": "用石头砸破水缸让水流出来"
+      },
+      {
+        "key": "D",
+        "text": "用绳子把水缸吊起来"
+      }
+    ],
+    "answer": "C",
+    "explanation": "picked up a stone and broke the jar so the water ran out 说明他用石头砸破水缸放水救人。",
+    "verify": "\"用石头砸破水缸让水流出来\""
+  },
+  {
+    "id": "cne_p281_q3",
+    "topicId": "cne_p281",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "读一读：Years ago, villagers in a dry mountain area spent ten years cutting a water channel along the cliffs with simple tools. After that, their fields had water. 村民们坚持十年修渠是为了？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "修一条去海边的公路"
+      },
+      {
+        "key": "B",
+        "text": "把水引到干旱山区的农田里"
+      },
+      {
+        "key": "C",
+        "text": "在悬崖上建一座学校"
+      },
+      {
+        "key": "D",
+        "text": "举办传统节日比赛"
+      }
+    ],
+    "answer": "B",
+    "explanation": "cutting a water channel... After that, their fields had water 表明修渠是为了给干旱农田引水。",
+    "verify": "\"把水引到干旱山区的农田里\""
+  },
+  {
+    "id": "cne_p281_q4",
+    "topicId": "cne_p281",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "读一读：In the story of weighing an elephant, Cao Chong put the elephant on a boat, marked the waterline, and then weighed stones instead. 这个故事主要体现了什么品质？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "靠力气直接搬起大象"
+      },
+      {
+        "key": "B",
+        "text": "害怕困难选择放弃"
+      },
+      {
+        "key": "C",
+        "text": "只听大人说不自己想"
+      },
+      {
+        "key": "D",
+        "text": "遇事动脑筋、善用智慧转化问题"
+      }
+    ],
+    "answer": "D",
+    "explanation": "用船吃水线和石头等量代换称出大象重量，体现了动脑筋、用智慧转化问题。",
+    "verify": "\"遇事动脑筋、善用智慧转化问题\""
+  },
+  {
+    "id": "cne_p282_q1",
+    "topicId": "cne_p282",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "读英文故事时，要想知道故事的「人物」是谁，应该抓哪一个要素问题？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "Where"
+      },
+      {
+        "key": "B",
+        "text": "Who"
+      },
+      {
+        "key": "C",
+        "text": "When"
+      },
+      {
+        "key": "D",
+        "text": "How many"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Who 用来提问人物，When 问时间，Where 问地点。",
+    "verify": "\"Who\""
+  },
+  {
+    "id": "cne_p282_q2",
+    "topicId": "cne_p282",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "读一读：One autumn evening, a young farmer found a lost lamb near a small river. 这句话中 near a small river 回答了故事的哪一个要素？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "Who（人物）"
+      },
+      {
+        "key": "B",
+        "text": "When（时间）"
+      },
+      {
+        "key": "C",
+        "text": "Where（地点）"
+      },
+      {
+        "key": "D",
+        "text": "Why（道理）"
+      }
+    ],
+    "answer": "C",
+    "explanation": "near a small river（在一条小河边）表示故事发生的地点 Where。",
+    "verify": "\"Where（地点）\""
+  },
+  {
+    "id": "cne_p282_q3",
+    "topicId": "cne_p282",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "读一读：Long ago, in a mountain village, two brothers shared their harvest with hungry neighbours. People praised them for their kindness. 这则短故事中的「事件（What happened）」是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "两兄弟把收成分给饥饿的邻居"
+      },
+      {
+        "key": "B",
+        "text": "很久以前"
+      },
+      {
+        "key": "C",
+        "text": "在一个山村里"
+      },
+      {
+        "key": "D",
+        "text": "善良待人"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Long ago 是时间，in a mountain village 是地点，「两兄弟分享收成」才是发生的主要事件。",
+    "verify": "\"两兄弟把收成分给饥饿的邻居\""
+  },
+  {
+    "id": "cne_p282_q4",
+    "topicId": "cne_p282",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "读一读：Last winter, Mei lost her notebook in the park. A cleaner kept it safe and returned it to her school the next day. Mei learned to check her bag carefully. 下面哪一项把「时间、人物、收获」都说对了？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "去年夏天；梅和老师；学会画画"
+      },
+      {
+        "key": "B",
+        "text": "去年冬天；梅和弟弟；买了一个新书包"
+      },
+      {
+        "key": "C",
+        "text": "昨天早上；清洁工和医生；去公园散步"
+      },
+      {
+        "key": "D",
+        "text": "去年冬天；梅和清洁工；学会仔细检查书包"
+      }
+    ],
+    "answer": "D",
+    "explanation": "时间是 Last winter（去年冬天），人物是 Mei 和 cleaner（清洁工），收获是 learned to check her bag carefully（学会仔细检查书包）。",
+    "verify": "\"去年冬天；梅和清洁工；学会仔细检查书包\""
+  },
+  {
+    "id": "cne_p283_q1",
+    "topicId": "cne_p283",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "单词 communication 的中文意思是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "通信；交流"
+      },
+      {
+        "key": "B",
+        "text": "交通；出行"
+      },
+      {
+        "key": "C",
+        "text": "发明；创造"
+      },
+      {
+        "key": "D",
+        "text": "季节；气候"
+      }
+    ],
+    "answer": "A",
+    "explanation": "communication 表示「通信；交流」。",
+    "verify": "\"通信；交流\""
+  },
+  {
+    "id": "cne_p283_q2",
+    "topicId": "cne_p283",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "下列哪一组词全部表示通信方式或通信工具？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "mountain, river, forest"
+      },
+      {
+        "key": "B",
+        "text": "apple, bread, milk"
+      },
+      {
+        "key": "C",
+        "text": "letter, email, smartphone"
+      },
+      {
+        "key": "D",
+        "text": "subway, ship, plane"
+      }
+    ],
+    "answer": "C",
+    "explanation": "letter（信件）、email（电子邮件）、smartphone（智能手机）都属于通信工具或方式。",
+    "verify": "\"letter, email, smartphone\""
+  },
+  {
+    "id": "cne_p283_q3",
+    "topicId": "cne_p283",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "选出合适的一词填空：Now my aunt lives in another city. We often make a ______ on Sunday so we can see and talk to each other.",
+    "choices": [
+      {
+        "key": "A",
+        "text": "postcard"
+      },
+      {
+        "key": "B",
+        "text": "video call"
+      },
+      {
+        "key": "C",
+        "text": "bookshelf"
+      },
+      {
+        "key": "D",
+        "text": "notebook"
+      }
+    ],
+    "answer": "B",
+    "explanation": "既能看见又能交谈（see and talk to each other）的是视频通话 video call。",
+    "verify": "\"video call\""
+  },
+  {
+    "id": "cne_p283_q4",
+    "topicId": "cne_p283",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "读一读：Twenty years ago, people sent paper letters. Today, we send messages on the Internet in seconds. 句中 messages 和 Internet 分别指？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "邮票；邮局"
+      },
+      {
+        "key": "B",
+        "text": "报纸；图书馆"
+      },
+      {
+        "key": "C",
+        "text": "电话线；电视机"
+      },
+      {
+        "key": "D",
+        "text": "消息；互联网"
+      }
+    ],
+    "answer": "D",
+    "explanation": "messages 是消息，Internet 是互联网。",
+    "verify": "\"消息；互联网\""
+  },
+  {
+    "id": "cne_p284_q1",
+    "topicId": "cne_p284",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "读一读：In the past, my grandpa wrote letters to his friend in Beijing. It took about a week for a letter to arrive. 过去一封信大约要多久才能寄到？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "几秒钟"
+      },
+      {
+        "key": "B",
+        "text": "大约一周"
+      },
+      {
+        "key": "C",
+        "text": "一整年"
+      },
+      {
+        "key": "D",
+        "text": "半小时"
+      }
+    ],
+    "answer": "B",
+    "explanation": "原文写 It took about a week for a letter to arrive，即大约一周。",
+    "verify": "\"大约一周\""
+  },
+  {
+    "id": "cne_p284_q2",
+    "topicId": "cne_p284",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "读一读：Sending an email is much faster than mailing a paper letter. 这句话在比较什么？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "发电子邮件比寄纸质信快得多"
+      },
+      {
+        "key": "B",
+        "text": "写信比发邮件更便宜"
+      },
+      {
+        "key": "C",
+        "text": "纸质信比电子邮件更重"
+      },
+      {
+        "key": "D",
+        "text": "电子邮件比电话更慢"
+      }
+    ],
+    "answer": "A",
+    "explanation": "much faster than 表示「比……快得多」。",
+    "verify": "\"发电子邮件比寄纸质信快得多\""
+  },
+  {
+    "id": "cne_p284_q3",
+    "topicId": "cne_p284",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "读一读：Thirty years ago, there were no smartphones in our town. People waited at a public telephone booth to call faraway relatives. Now almost every family uses mobile phones. 下面哪一句与短文一致？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "三十年前镇上家家都有智能手机。"
+      },
+      {
+        "key": "B",
+        "text": "人们现在只去公用电话亭打电话。"
+      },
+      {
+        "key": "C",
+        "text": "三十年前镇上没有智能手机，人们曾用公用电话亭联系远方亲友。"
+      },
+      {
+        "key": "D",
+        "text": "现在镇上已经没有人联系亲友了。"
+      }
+    ],
+    "answer": "C",
+    "explanation": "短文说明三十年前没有智能手机，人们在公用电话亭打电话，现在几乎家家都用手机。",
+    "verify": "\"三十年前镇上没有智能手机，人们曾用公用电话亭联系远方亲友。\""
+  },
+  {
+    "id": "cne_p284_q4",
+    "topicId": "cne_p284",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "读一读：Modern communication makes our lives easier and faster, but my grandma still likes writing postcards on trips because handwriting feels warm. 奶奶旅行时仍喜欢寄明信片的原因是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "明信片比视频通话更快"
+      },
+      {
+        "key": "B",
+        "text": "奶奶不知道什么是明信片"
+      },
+      {
+        "key": "C",
+        "text": "明信片可以当成地图用"
+      },
+      {
+        "key": "D",
+        "text": "手写文字让人觉得温暖"
+      }
+    ],
+    "answer": "D",
+    "explanation": "because handwriting feels warm 说明奶奶觉得手写文字很温暖。",
+    "verify": "\"手写文字让人觉得温暖\""
+  },
+  {
+    "id": "cne_p285_q1",
+    "topicId": "cne_p285",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "单词 invention 的意思是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "比赛"
+      },
+      {
+        "key": "B",
+        "text": "发明；发明物"
+      },
+      {
+        "key": "C",
+        "text": "假期"
+      },
+      {
+        "key": "D",
+        "text": "规则"
+      }
+    ],
+    "answer": "B",
+    "explanation": "invention 表示「发明；发明物」。",
+    "verify": "\"发明；发明物\""
+  },
+  {
+    "id": "cne_p285_q2",
+    "topicId": "cne_p285",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "古代四大发明中，「指南针」对应的英语词是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "gunpowder"
+      },
+      {
+        "key": "B",
+        "text": "paper"
+      },
+      {
+        "key": "C",
+        "text": "compass"
+      },
+      {
+        "key": "D",
+        "text": "printing"
+      }
+    ],
+    "answer": "C",
+    "explanation": "compass 是指南针，paper 是纸，printing 是印刷术，gunpowder 是火药。",
+    "verify": "\"compass\""
+  },
+  {
+    "id": "cne_p285_q3",
+    "topicId": "cne_p285",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "选出合适的一词填空：Printing is a great ______ in history. It helped more people read books.",
+    "choices": [
+      {
+        "key": "A",
+        "text": "invention"
+      },
+      {
+        "key": "B",
+        "text": "holiday"
+      },
+      {
+        "key": "C",
+        "text": "weather"
+      },
+      {
+        "key": "D",
+        "text": "festival"
+      }
+    ],
+    "answer": "A",
+    "explanation": "印刷术是历史上的一项伟大发明，应填 invention。",
+    "verify": "\"invention\""
+  },
+  {
+    "id": "cne_p285_q4",
+    "topicId": "cne_p285",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "读一读：Papermaking, printing, the compass and gunpowder are four great ancient inventions from China. 句中 gunpowder 指的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "造纸术"
+      },
+      {
+        "key": "B",
+        "text": "印刷术"
+      },
+      {
+        "key": "C",
+        "text": "指南针"
+      },
+      {
+        "key": "D",
+        "text": "火药"
+      }
+    ],
+    "answer": "D",
+    "explanation": "gunpowder 指中国古代四大发明之一的「火药」。",
+    "verify": "\"火药\""
+  },
+  {
+    "id": "cne_p286_q1",
+    "topicId": "cne_p286",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "想表达「指南针很重要，因为它帮助人们辨别方向」，应选哪一句？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "The compass is important because it helps people find the way."
+      },
+      {
+        "key": "B",
+        "text": "The compass is delicious because people eat it."
+      },
+      {
+        "key": "C",
+        "text": "The compass is sleepy because it goes to bed."
+      },
+      {
+        "key": "D",
+        "text": "The compass is taller because it can swim."
+      }
+    ],
+    "answer": "A",
+    "explanation": "helps people find the way 意为帮助人们辨别方向、找路。",
+    "verify": "\"The compass is important because it helps people find the way.\""
+  },
+  {
+    "id": "cne_p286_q2",
+    "topicId": "cne_p286",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "同学问 Why is paper useful? 下列哪一句回答最合理？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "Because it is on Tuesday."
+      },
+      {
+        "key": "B",
+        "text": "Because I went to Shanghai."
+      },
+      {
+        "key": "C",
+        "text": "Because we can write and print books on it."
+      },
+      {
+        "key": "D",
+        "text": "Because it is cold today."
+      }
+    ],
+    "answer": "C",
+    "explanation": "纸张的用途是写字和印书，Because we can write and print books on it 最合理。",
+    "verify": "\"Because we can write and print books on it.\""
+  },
+  {
+    "id": "cne_p286_q3",
+    "topicId": "cne_p286",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "想用英语说「我将来想发明一个帮助老人的机器人」，应选哪一句？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "I invented a robot yesterday morning."
+      },
+      {
+        "key": "B",
+        "text": "I want to invent a robot to help old people."
+      },
+      {
+        "key": "C",
+        "text": "I am older than a robot now."
+      },
+      {
+        "key": "D",
+        "text": "There is no robot in my bag."
+      }
+    ],
+    "answer": "B",
+    "explanation": "want to invent 表示「想要发明」，to help old people 表示「来帮助老人」。",
+    "verify": "\"I want to invent a robot to help old people.\""
+  },
+  {
+    "id": "cne_p286_q4",
+    "topicId": "cne_p286",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "读一读对话：A: Which invention changed daily life a lot? B: I think the electric light did, because people can read and work safely at night. B 认为电灯影响深远的原因是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "电灯让书本变轻了"
+      },
+      {
+        "key": "B",
+        "text": "电灯能指明南北方向"
+      },
+      {
+        "key": "C",
+        "text": "电灯让人不用再睡觉"
+      },
+      {
+        "key": "D",
+        "text": "人们晚上也能安全地读书和工作"
+      }
+    ],
+    "answer": "D",
+    "explanation": "because people can read and work safely at night 说明电灯让人们夜间也能安全读书和工作。",
+    "verify": "\"人们晚上也能安全地读书和工作\""
+  },
+  {
+    "id": "cne_p287_q1",
+    "topicId": "cne_p287",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "读一读：Before paper appeared, people wrote on heavy bamboo slips. After paper was invented, books became much lighter and easier to carry. 纸发明之后，书本有什么变化？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "更重、更难打开"
+      },
+      {
+        "key": "B",
+        "text": "更轻、更容易携带"
+      },
+      {
+        "key": "C",
+        "text": "只能在晚上阅读"
+      },
+      {
+        "key": "D",
+        "text": "必须刻在石头上"
+      }
+    ],
+    "answer": "B",
+    "explanation": "much lighter and easier to carry 意为更轻、更容易携带。",
+    "verify": "\"更轻、更容易携带\""
+  },
+  {
+    "id": "cne_p287_q2",
+    "topicId": "cne_p287",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "读一读：To become a young inventor, Leo sets a clear goal and makes a study plan every term. 短语 set a goal 和 make a plan 分别表示？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "设定目标；制定计划"
+      },
+      {
+        "key": "B",
+        "text": "修理电脑；打扫教室"
+      },
+      {
+        "key": "C",
+        "text": "寄明信片；写日记"
+      },
+      {
+        "key": "D",
+        "text": "购买车票；问路指路"
+      }
+    ],
+    "answer": "A",
+    "explanation": "set a goal 是设定目标，make a plan 是制定计划。",
+    "verify": "\"设定目标；制定计划\""
+  },
+  {
+    "id": "cne_p287_q3",
+    "topicId": "cne_p287",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "读一读：Nora wants to invent a solar backpack that can charge a small lamp for campers. First, she will learn basic science. Then she plans to draw a model with her club. 诺拉想发明的背包有什么功能？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "自动做饭和洗衣服"
+      },
+      {
+        "key": "B",
+        "text": "像飞机一样飞上太空"
+      },
+      {
+        "key": "C",
+        "text": "利用太阳能给露营者的小灯充电"
+      },
+      {
+        "key": "D",
+        "text": "把纸质书变成地图"
+      }
+    ],
+    "answer": "C",
+    "explanation": "solar backpack that can charge a small lamp for campers 表示可利用太阳能给露营小灯充电的背包。",
+    "verify": "\"利用太阳能给露营者的小灯充电\""
+  },
+  {
+    "id": "cne_p287_q4",
+    "topicId": "cne_p287",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "读一读：Great inventions often start from small daily problems. If we stay curious, set goals and make plans step by step, we can solve real problems in the future. 这段话给我们的启发是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "只有古代人才能做出伟大发明"
+      },
+      {
+        "key": "B",
+        "text": "日常小问题不值得研究"
+      },
+      {
+        "key": "C",
+        "text": "不需要学习也能完成发明"
+      },
+      {
+        "key": "D",
+        "text": "保持好奇心并按目标和计划行动，有助于用发明解决实际问题"
+      }
+    ],
+    "answer": "D",
+    "explanation": "stay curious、set goals and make plans step by step 与 solve real problems 共同表达了保持好奇心并按计划行动解决实际问题。",
+    "verify": "\"保持好奇心并按目标和计划行动，有助于用发明解决实际问题\""
+  },
+  {
+    "id": "cne_p288_q1",
+    "topicId": "cne_p288",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "读一读毕业留言：I am 15 cm taller and much stronger than I was in Grade 1. 这句话用了什么语法结构来描述成长变化？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "一般将来时"
+      },
+      {
+        "key": "B",
+        "text": "现在进行时"
+      },
+      {
+        "key": "C",
+        "text": "形容词比较级与 than"
+      },
+      {
+        "key": "D",
+        "text": "祈使句"
+      }
+    ],
+    "answer": "C",
+    "explanation": "taller、stronger 是形容词比较级，与 than 搭配比较现在和一年级的变化。",
+    "verify": "\"形容词比较级与 than\""
+  },
+  {
+    "id": "cne_p288_q2",
+    "topicId": "cne_p288",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "读一读毕业周日程：On Monday, we took class photos. On Wednesday, we wrote thank-you cards to our teachers. 同学们周三做了什么？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "拍了班级合照"
+      },
+      {
+        "key": "B",
+        "text": "给老师写了感谢卡"
+      },
+      {
+        "key": "C",
+        "text": "去了科学博物馆"
+      },
+      {
+        "key": "D",
+        "text": "参加了冬令营"
+      }
+    ],
+    "answer": "B",
+    "explanation": "On Wednesday, we wrote thank-you cards to our teachers 意为周三给老师写了感谢卡。",
+    "verify": "\"给老师写了感谢卡\""
+  },
+  {
+    "id": "cne_p288_q3",
+    "topicId": "cne_p288",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "选出合适的一项补全毕业计划：Last week we ______ a farewell show, and next September we will start middle school and set new goals.",
+    "choices": [
+      {
+        "key": "A",
+        "text": "had"
+      },
+      {
+        "key": "B",
+        "text": "have"
+      },
+      {
+        "key": "C",
+        "text": "having"
+      },
+      {
+        "key": "D",
+        "text": "has"
+      }
+    ],
+    "answer": "A",
+    "explanation": "时间状语 Last week 表示过去，动词 have 应使用过去式 had。",
+    "verify": "\"had\""
+  },
+  {
+    "id": "cne_p288_q4",
+    "topicId": "cne_p288",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "读一读毕业发言：Six years ago, I was shy and spoke quietly. Now I am braver and better at English than before. This summer, I am going to make a reading plan for middle school. 下列哪一项完整概括了发言中的三个时间段？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "过去擅长英语→现在很害羞→暑假去旅游"
+      },
+      {
+        "key": "B",
+        "text": "过去在中学→现在上一年级→明年学游泳"
+      },
+      {
+        "key": "C",
+        "text": "过去写明信片→现在修水渠→暑假做实验"
+      },
+      {
+        "key": "D",
+        "text": "过去害羞→现在更勇敢擅长英语→暑假制定中学阅读计划"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Six years ago（过去害羞说话小声）→ Now（现在更勇敢且英语更好）→ This summer（暑假打算制定中学阅读计划）。",
+    "verify": "\"过去害羞→现在更勇敢擅长英语→暑假制定中学阅读计划\""
+  },
+  {
+    "difficulty": "basic",
+    "type": "numeric",
+    "prompt": "在一根等臂刻度竹竿上，左边刻度 4 处挂了 3 个相同的棋子。要在右边刻度 2 处挂几个相同的棋子，竹竿才能保持平衡？",
+    "answer": "6",
+    "explanation": "平衡时满足「左边刻度数×棋子数＝右边刻度数×棋子数」。左边乘积为 4×3＝12，右边刻度 2 处需要挂 12÷2＝6 个棋子。",
+    "verify": "Fraction(4 * 3, 2)",
+    "id": "cnm_p304_q1",
+    "topicId": "cnm_p304",
+    "max_items": 1,
+    "single_value": true
+  },
+  {
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "竹竿左边刻度 3 处挂了 4 个相同的棋子，保持左边不动，在右边不同刻度处挂棋子使竹竿平衡。右边的刻度数和所挂棋子数之间成什么比例关系？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "正比例关系"
+      },
+      {
+        "key": "B",
+        "text": "反比例关系"
+      },
+      {
+        "key": "C",
+        "text": "不成比例"
+      },
+      {
+        "key": "D",
+        "text": "无法判断"
+      }
+    ],
+    "answer": "B",
+    "explanation": "左边乘积固定为 3×4＝12，要使竹竿平衡，右边「刻度数×棋子数＝12」乘积一定，因此成反比例关系。",
+    "verify": "'反比例关系'",
+    "id": "cnm_p304_q2",
+    "topicId": "cnm_p304"
+  },
+  {
+    "difficulty": "standard",
+    "type": "numeric",
+    "prompt": "一根等臂刻度竹竿上，左边刻度 5 处挂 6 个相同的棋子。如果右边只准备挂 10 个同样的棋子，应挂在右边刻度几处才能平衡？",
+    "answer": "3",
+    "explanation": "左边刻度数与棋子数的乘积为 5×6＝30，右边挂 10 个棋子时，应挂在刻度 30÷10＝3 处。",
+    "verify": "Fraction(5 * 6, 10)",
+    "id": "cnm_p304_q3",
+    "topicId": "cnm_p304",
+    "max_items": 1,
+    "single_value": true
+  },
+  {
+    "difficulty": "challenge",
+    "type": "numeric",
+    "prompt": "实验竹竿左边刻度 6 处挂 4 个相同棋子，右边刻度 3 处已经挂了 2 个相同棋子。若右边刻度 3 处保持 2 个不动，还要在右边刻度 6 处挂几个同样的棋子才能使竹竿平衡？",
+    "answer": "3",
+    "explanation": "左边刻度与棋子数乘积为 6×4＝24；右边刻度 3 处贡献 3×2＝6，还差 24－6＝18，在刻度 6 处需要再挂 18÷6＝3 个棋子。",
+    "verify": "Fraction(6 * 4 - 3 * 2, 6)",
+    "id": "cnm_p304_q4",
+    "topicId": "cnm_p304",
+    "max_items": 1,
+    "single_value": true
+  },
+  {
+    "difficulty": "basic",
+    "type": "numeric",
+    "prompt": "一幅校园平面图的比例尺是 1:1000。量得校门口到教学楼的图上距离是 6 厘米，它们之间的实际距离是多少米？",
+    "answer": "60",
+    "explanation": "实际距离＝图上距离÷比例尺＝6×1000＝6000 厘米，换算成米是 6000÷100＝60 米。",
+    "verify": "Fraction(6 * 1000, 100)",
+    "id": "cnm_p305_q1",
+    "topicId": "cnm_p305",
+    "max_items": 1,
+    "single_value": true
+  },
+  {
+    "difficulty": "basic",
+    "type": "numeric",
+    "prompt": "学校长方形操场的实际长是 120 米。如果按 1:2000 的比例尺画在校园平面图上，操场的图上长度应画多少厘米？",
+    "answer": "6",
+    "explanation": "先把 120 米换算成 12000 厘米，图上长度＝12000÷2000＝6 厘米。",
+    "verify": "Fraction(120 * 100, 2000)",
+    "id": "cnm_p305_q2",
+    "topicId": "cnm_p305",
+    "max_items": 1,
+    "single_value": true
+  },
+  {
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "在一幅比例尺为 1:500 的校园平面图上，图书馆位于旗杆的北偏东 30° 方向，图上距离为 4 厘米。关于图书馆实际位置的描述，哪一项是正确的？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "在旗杆北偏东 30° 方向 200 米处"
+      },
+      {
+        "key": "B",
+        "text": "在旗杆东偏北 30° 方向 20 米处"
+      },
+      {
+        "key": "C",
+        "text": "在旗杆北偏东 30° 方向 20 米处"
+      },
+      {
+        "key": "D",
+        "text": "在旗杆南偏西 30° 方向 20 米处"
+      }
+    ],
+    "answer": "C",
+    "explanation": "比例尺 1:500 下，图上 4 厘米对应实际 4×500＝2000 厘米＝20 米，方向仍为旗杆北偏东 30°。",
+    "verify": "'在旗杆北偏东 30° 方向 20 米处'",
+    "id": "cnm_p305_q3",
+    "topicId": "cnm_p305"
+  },
+  {
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "某小学东西长 180 米、南北宽 120 米，要把整个校园完整画在一张长 25 厘米、宽 18 厘米的图纸上，并给图名和图例留出适当边距，选用下面哪个比例尺最合适？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "1:200"
+      },
+      {
+        "key": "B",
+        "text": "1:500"
+      },
+      {
+        "key": "C",
+        "text": "1:1000"
+      },
+      {
+        "key": "D",
+        "text": "1:10000"
+      }
+    ],
+    "answer": "C",
+    "explanation": "180 米＝18000 厘米，120 米＝12000 厘米。用 1:200（90×60 厘米）和 1:500（36×24 厘米）都超出图纸；用 1:10000（1.8×1.2 厘米）画面过小；用 1:1000 得 18×12 厘米，放进 25×18 厘米图纸并留边距最合适。",
+    "verify": "'1:1000'",
+    "id": "cnm_p305_q4",
+    "topicId": "cnm_p305"
+  },
+  {
+    "difficulty": "basic",
+    "type": "numeric",
+    "prompt": "一份 500 克的营养午餐中，主食占总质量的 40%，蔬菜占 30%，肉蛋豆制品占 20%，汤品占 10%。这份午餐中蔬菜有多少克？",
+    "answer": "150",
+    "explanation": "蔬菜质量＝500×30%＝500×(30/100)＝150 克。",
+    "verify": "500 * Fraction(30, 100)",
+    "id": "cnm_p306_q1",
+    "topicId": "cnm_p306",
+    "max_items": 1,
+    "single_value": true
+  },
+  {
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "某营养午餐建议儿童一餐热量不少于 2900 千焦、脂肪不超过 50 克。下面哪一套三菜搭配同时满足这两项标准？（甲：热量 3100 千焦、脂肪 42 克；乙：热量 2600 千焦、脂肪 35 克；丙：热量 3400 千焦、脂肪 58 克；丁：热量 2750 千焦、脂肪 52 克）",
+    "choices": [
+      {
+        "key": "A",
+        "text": "甲"
+      },
+      {
+        "key": "B",
+        "text": "乙"
+      },
+      {
+        "key": "C",
+        "text": "丙"
+      },
+      {
+        "key": "D",
+        "text": "丁"
+      }
+    ],
+    "answer": "A",
+    "explanation": "乙热量不足 2900 千焦，丙脂肪超过 50 克，丁两项都不达标；只有甲满足热量 3100≥2900 且脂肪 42≤50。",
+    "verify": "'甲'",
+    "id": "cnm_p306_q2",
+    "topicId": "cnm_p306"
+  },
+  {
+    "difficulty": "standard",
+    "type": "numeric",
+    "prompt": "六（1）班 40 名同学投票选最喜欢的营养午餐套餐，统计结果画成扇形统计图：A 套餐占 45%，B 套餐占 35%，C 套餐占 20%。喜欢 A 套餐的比喜欢 C 套餐的多多少人？",
+    "answer": "10",
+    "explanation": "A 套餐比 C 套餐多占 45%－20%＝25%，人数差为 40×25%＝10 人（A 套餐 18 人、C 套餐 8 人）。",
+    "verify": "40 * Fraction(45 - 20, 100)",
+    "id": "cnm_p306_q3",
+    "topicId": "cnm_p306",
+    "max_items": 1,
+    "single_value": true
+  },
+  {
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "一份午餐里蛋白质质量是 24 克，占这份午餐三大供能营养素总质量的 15%，碳水化合物占 65%，其余是脂肪。那么脂肪的质量占三大供能营养素总质量的百分之几，质量是多少克？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "20%，32 克"
+      },
+      {
+        "key": "B",
+        "text": "20%，24 克"
+      },
+      {
+        "key": "C",
+        "text": "25%，40 克"
+      },
+      {
+        "key": "D",
+        "text": "15%，32 克"
+      }
+    ],
+    "answer": "A",
+    "explanation": "脂肪占比为 1－15%－65%＝20%；三大供能营养素总质量为 24÷15%＝160 克，所以脂肪质量为 160×20%＝32 克。",
+    "verify": "'20%，32 克'",
+    "id": "cnm_p306_q4",
+    "topicId": "cnm_p306"
   }
 ]

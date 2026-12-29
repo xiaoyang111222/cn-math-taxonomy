@@ -8671,9 +8671,9 @@
   },
   {
     "topicId": "cne_p163",
-    "prerequisiteId": "cne_p191",
+    "prerequisiteId": "cne_p162",
     "strength": "soft",
-    "reason": "按人教版 PEP 新版的单元顺序，先学「读懂旅行日记」，再学「周末计划」。"
+    "reason": "按新版五下顺序，先学「读懂交通规则」，再学「周末计划」与旅行计划（待原书核对）。"
   },
   {
     "topicId": "cne_p164",
@@ -8799,7 +8799,7 @@
     "topicId": "cne_p185",
     "prerequisiteId": "cne_p158",
     "strength": "soft",
-    "reason": "按人教版 PEP 新版的单元顺序，先学「读懂指路」，再学「规则动词过去式」。"
+    "reason": "先学五下「读懂指路」，再学六上「规则动词过去式」。"
   },
   {
     "topicId": "cne_p187",
@@ -21546,24 +21546,6 @@
     "reason": "理解对应边成比例，宜先熟悉「比例的意义和基本性质」。"
   },
   {
-    "topicId": "cnm_p250",
-    "prerequisiteId": "cnm_p185",
-    "strength": "hard",
-    "reason": "齿数比是比，需先掌握「比的意义」。"
-  },
-  {
-    "topicId": "cnm_p250",
-    "prerequisiteId": "cnm_p190",
-    "strength": "hard",
-    "reason": "车轮周长用圆的周长，需先掌握「圆的周长」。"
-  },
-  {
-    "topicId": "cnm_p250",
-    "prerequisiteId": "cnm_p213",
-    "strength": "soft",
-    "reason": "档位与行进关系可联系正比例思考。"
-  },
-  {
     "topicId": "cnm_p251",
     "prerequisiteId": "cnm_p021",
     "strength": "hard",
@@ -22456,24 +22438,6 @@
     "prerequisiteId": "cne_p187",
     "strength": "hard",
     "reason": "与谈论上周末综合。"
-  },
-  {
-    "topicId": "cne_p245",
-    "prerequisiteId": "cne_p183",
-    "strength": "soft",
-    "reason": "先会询问身高比较。"
-  },
-  {
-    "topicId": "cne_p245",
-    "prerequisiteId": "cne_p244",
-    "strength": "soft",
-    "reason": "先会说周末安排。"
-  },
-  {
-    "topicId": "cne_p245",
-    "prerequisiteId": "cne_p227",
-    "strength": "soft",
-    "reason": "先会谈论假期旅行。"
   },
   {
     "topicId": "cne_p188",
@@ -42556,5 +42520,185 @@
     "prerequisiteId": "cnm_184",
     "strength": "soft",
     "reason": "在平行四边形基础上附加条件认识特殊平行四边形时，先掌握平行四边形的判定有帮助"
+  },
+  {
+    "topicId": "cne_p276",
+    "prerequisiteId": "cne_p191",
+    "strength": "soft",
+    "reason": "博物馆参观回顾需先会读懂旅行经历短文。"
+  },
+  {
+    "topicId": "cne_p276",
+    "prerequisiteId": "cne_p206",
+    "strength": "soft",
+    "reason": "科技与航天展区语篇衔接太空探索阅读。"
+  },
+  {
+    "topicId": "cne_p276",
+    "prerequisiteId": "cne_p208",
+    "strength": "soft",
+    "reason": "自然与能源展区语篇衔接能源节约阅读。"
+  },
+  {
+    "topicId": "cne_p277",
+    "prerequisiteId": "cne_p030",
+    "strength": "soft",
+    "reason": "在已学国家词汇基础上拓展冬令营常见国家与语言表达。"
+  },
+  {
+    "topicId": "cne_p278",
+    "prerequisiteId": "cne_p277",
+    "strength": "soft",
+    "reason": "先掌握冬令营与国家语言词汇，再谈论不同背景的英雄人物。"
+  },
+  {
+    "topicId": "cne_p278",
+    "prerequisiteId": "cne_p261",
+    "strength": "hard",
+    "reason": "说明为什么敬佩某位英雄需要用到 Why 和 because。"
+  },
+  {
+    "topicId": "cne_p279",
+    "prerequisiteId": "cne_p278",
+    "strength": "hard",
+    "reason": "读懂英雄人物短文前需先会谈论英雄品质与原因。"
+  },
+  {
+    "topicId": "cne_p279",
+    "prerequisiteId": "cne_p191",
+    "strength": "soft",
+    "reason": "阅读英雄事迹短文承接六上一般过去时语篇理解。"
+  },
+  {
+    "topicId": "cne_p280",
+    "prerequisiteId": "cne_p189",
+    "strength": "soft",
+    "reason": "结合已学不规则动词过去式理解传统故事主题词汇。"
+  },
+  {
+    "topicId": "cne_p281",
+    "prerequisiteId": "cne_p280",
+    "strength": "hard",
+    "reason": "读懂传统故事需先掌握传统文化与故事关键词汇。"
+  },
+  {
+    "topicId": "cne_p281",
+    "prerequisiteId": "cne_p185",
+    "strength": "hard",
+    "reason": "传统故事以一般过去时叙述，需先掌握动词过去式。"
+  },
+  {
+    "topicId": "cne_p282",
+    "prerequisiteId": "cne_p281",
+    "strength": "hard",
+    "reason": "归纳故事的五要素建立在读懂传统故事内容的基础上。"
+  },
+  {
+    "topicId": "cne_p283",
+    "prerequisiteId": "cne_p192",
+    "strength": "soft",
+    "reason": "在今昔词汇基础上拓展不同时期的通信方式词汇。"
+  },
+  {
+    "topicId": "cne_p284",
+    "prerequisiteId": "cne_p283",
+    "strength": "hard",
+    "reason": "读懂通信演变短文需先认识常见通信方式词汇。"
+  },
+  {
+    "topicId": "cne_p284",
+    "prerequisiteId": "cne_p182",
+    "strength": "hard",
+    "reason": "比较古今通信快慢与便利需要用到比较级与 than。"
+  },
+  {
+    "topicId": "cne_p284",
+    "prerequisiteId": "cne_p195",
+    "strength": "soft",
+    "reason": "通信方式演变阅读承接一般今昔对比短文阅读。"
+  },
+  {
+    "topicId": "cne_p285",
+    "prerequisiteId": "cne_p283",
+    "strength": "soft",
+    "reason": "承接通信科技词汇，拓展重要发明相关词汇。"
+  },
+  {
+    "topicId": "cne_p286",
+    "prerequisiteId": "cne_p285",
+    "strength": "hard",
+    "reason": "谈论发明为何重要需先掌握重要发明相关词汇。"
+  },
+  {
+    "topicId": "cne_p286",
+    "prerequisiteId": "cne_p261",
+    "strength": "soft",
+    "reason": "说明发明的重要作用常用 because 表达原因。"
+  },
+  {
+    "topicId": "cne_p287",
+    "prerequisiteId": "cne_p286",
+    "strength": "hard",
+    "reason": "读懂发明短文需先能理解与表达发明的重要性。"
+  },
+  {
+    "topicId": "cne_p287",
+    "prerequisiteId": "cne_p205",
+    "strength": "soft",
+    "reason": "短文中设想未来发明与制定目标计划承接 will 的将来表达。"
+  },
+  {
+    "topicId": "cne_p288",
+    "prerequisiteId": "cne_p182",
+    "strength": "soft",
+    "reason": "毕业成长对比需综合运用形容词比较级与 than。"
+  },
+  {
+    "topicId": "cne_p288",
+    "prerequisiteId": "cne_p194",
+    "strength": "soft",
+    "reason": "回顾小学六年变化承接今昔对比表达。"
+  },
+  {
+    "topicId": "cne_p288",
+    "prerequisiteId": "cne_p287",
+    "strength": "soft",
+    "reason": "制定中学目标与计划衔接 set goals 与 make plans 表达。"
+  },
+  {
+    "topicId": "cnm_p304",
+    "prerequisiteId": "cnm_p214",
+    "strength": "hard",
+    "reason": "竹竿平衡中乘积一定时棋子数与刻度数成反比例关系，需先掌握「反比例」。"
+  },
+  {
+    "topicId": "cnm_p304",
+    "prerequisiteId": "cnm_p213",
+    "strength": "soft",
+    "reason": "对比正比例与反比例的变化规律有助于理解平衡实验。"
+  },
+  {
+    "topicId": "cnm_p305",
+    "prerequisiteId": "cnm_p212",
+    "strength": "hard",
+    "reason": "绘制与读懂校园平面图需先掌握「比例尺」的换算方法。"
+  },
+  {
+    "topicId": "cnm_p305",
+    "prerequisiteId": "cnm_p180",
+    "strength": "hard",
+    "reason": "在平面图上标注各建筑方位需先掌握「用方向和距离确定位置」。"
+  },
+  {
+    "topicId": "cnm_p306",
+    "prerequisiteId": "cnm_p196",
+    "strength": "hard",
+    "reason": "按百分数计算午餐中各类营养成分的质量，需先掌握「求一个数的百分之几」。"
+  },
+  {
+    "topicId": "cnm_p306",
+    "prerequisiteId": "cnm_p199",
+    "strength": "hard",
+    "reason": "读懂午餐营养成分占比图并提取数据，需先掌握「扇形统计图」。"
   }
 ]
