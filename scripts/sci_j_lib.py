@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """初中科学（浙教版）数据的登记接口。由 scripts/sci_j_build.py 调用，内容在 sci_j_g7a.py（七上）/ sci_j_g7b.py（七下）/ sci_j_g8a.py（八上）/ sci_j_g8b.py（八下）/ sci_j_g9a.py（九上）/ sci_j_g9b.py（九下）。
 
-目录依据：六册（七上至九上为 2022 课标修订版、九下为 2013 审定版）目录最初于 2026-12-09/10 直读国家中小学智慧教育平台公开预览图，
+目录依据：六册（七上至九上为 2022 课标修订版、九下为 2022 课标修订新版（目录据 2026-2027 学年教学资源交叉、平台原书待核））目录最初于 2026-12-09/10 直读国家中小学智慧教育平台公开预览图，
 2026-12-15 经同版教材全本内部核对副本（不公开链接）逐册复核版次、全书目录、末节页数及七上四个拆点节内小标题。
 课标依据：《义务教育科学课程标准（2022年版）》第四学段（7~9 年级）内容要求，抄自教育部官网 PDF；
 七上条款 2026-12-09 抄录，七下、八上、八下、九上、九下条款 2026-12-10 对照 PDF 页面图逐条抄录（该 PDF 无文字层），
@@ -10,7 +10,10 @@
 
 TOPICS = []
 EDGES = []   # (key, prereq, strength, reason)；prereq 可为本册 key，或以 cns_p 开头的小学科学 id
-RETIRED = {"j_dianneng": 86}   # 退役知识点 key → 原 cns_j 编号：删点时在此登记，编号永不复用，保证其余点编号稳定
+RETIRED = {"j_dianneng": 86,
+           # 2026-12-29 九下换新版：旧版第1章演化的自然 7 点退役，编号永不复用
+           "j9b_xiandai": 122, "j9b_xingyun": 123, "j9b_hengxing": 124,
+           "j9b_dizhi": 125, "j9b_renlei": 126, "j9b_dna": 127, "j9b_keleng": 128}   # 退役知识点 key → 原 cns_j 编号：删点时在此登记，编号永不复用，保证其余点编号稳定
 STD_ROWS = []
 
 # 第四学段（7~9 年级）83 条课标印刷页码（2026-12-15 对照教育部官网《义务教育科学课程标准（2022年版）》PDF 实读页脚定位；跨页连续条目记起始页）
@@ -132,10 +135,11 @@ UNITS = {
     (9, "上", 3): ("生命的稳态与调节", "生命科学"),
     (9, "上", 4): ("生命的起源与进化", "生命科学"),
     (9, "上", 5): ("能源及其利用", "物质科学"),
-    (9, "下", 1): ("演化的自然", "地球与宇宙科学"),
-    (9, "下", 2): ("生物与环境", "生命科学"),
-    (9, "下", 3): ("人的健康", "生命科学"),
-    (9, "下", 4): ("可持续发展", "地球与宇宙科学"),
+    (9, "下", 1): ("材料及其利用", "物质科学"),
+    (9, "下", 2): ("机械与动力工程", "物质科学"),
+    (9, "下", 3): ("生态系统的结构与稳定", "生命科学"),
+    (9, "下", 4): ("健康地生活", "生命科学"),
+    (9, "下", 5): ("人与自然和谐共生", "地球与宇宙科学"),
 }
 DOMAINS = ("物质科学", "生命科学", "地球与宇宙科学", "技术与工程")
 TYPES = ("conceptual", "procedural", "reasoning", "application", "modeling")
@@ -150,8 +154,8 @@ NOTE = ("浙教版该节的常见教学内容；课标对应按节名和课标 7
         "条目是公开转述，不是逐页核对的原文。")
 
 
-NOTE_G9B = ("浙教版 2013 旧版该节的常见教学内容；课标对应按节名和 2022 课标 7~9 学段内容要求推断，未读到节内正文（旧版九下，新版未上平台）。"
-          "条目是公开转述，不是逐页核对的原文。")
+NOTE_G9B = ("浙教版九年级下册新版该节的常见教学内容；目录据 2026-2027 学年教学资源多家交叉整理，国家平台原书尚未上架、待原书核对；"
+          "课标对应按节名和 2022 课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。")
 
 
 def std(symbol, code, section, text):
@@ -161,7 +165,7 @@ def std(symbol, code, section, text):
     STD_ROWS.append((symbol, code, section, text))
 
 
-def T(key, name, unit, typ, desc, qs, stds=(), root=None, domain=None, vol="上", grade=7):
+def T(key, name, unit, typ, desc, qs, stds=(), root=None, domain=None, vol="上", grade=7, seq=0):
     if (grade, vol, unit) not in UNITS:
         raise SystemExit("%s 章未登记：%s年级%s 第%s章" % (key, grade, vol, unit))
     if typ not in TYPES:
@@ -176,7 +180,7 @@ def T(key, name, unit, typ, desc, qs, stds=(), root=None, domain=None, vol="上"
         raise SystemExit("%s 领域非法：%s" % (key, dom))
     TOPICS.append({"key": key, "name": name, "unit": unit, "domain": dom, "type": typ,
                    "vol": vol, "grade": grade, "description": desc, "mastery_criteria": list(CRIT[dom]),
-                   "stds": list(stds), "root": root, "qs": qs})
+                   "stds": list(stds), "root": root, "qs": qs, "seq": seq})
 
 
 def E(key, prereq, strength, reason):

@@ -36,7 +36,8 @@ SCIENCE_STAGE = "第一至第四学段（1–2、3–4、5–6、7–9年级）"
 SCIENCE_NOTE_TAIL = ("第四学段（7~9年级）条目 css-2022:4.* 于 2026-12-09（七上）、2026-12-10（七下、八上、八下、九上、九下）补入，抄自教育部官网课标 PDF，"
                      "2026-12-15 对照同一教育部官网课标 PDF 定位全部 83 条印刷页码；"
                      "初中科学按浙教版《科学》七年级上册（2024 审定新版，5 章 17 节）、七年级下册（2024 审定新版，5 章 18 节）、八年级上册（2025 年 8 月第 1 版，5 章 21 节）、八年级下册（2024 审定，5 章 20 节）、九年级上册（2026 年第 1 版，5 章 17 节）编排，"
-                     "九年级下册为 2013 审定旧版（4 章 20 节，新版九下尚未发布），只收与新版九上不重复的旧版独有内容，新版发布后需返工；2026-12-15 经同版教材全本内部核对副本复核六册目录与末节页码。")
+                     "九年级下册为 2022 课标修订新版（5 章 16 节），目录据 2026-2027 学年教学资源多家交叉整理、国家平台原书尚未上架待核；"
+                     "七上至九上五册 2026-12-15 经同版教材全本内部核对副本复核目录与末节页码，九下新版不在该次复核范围内。")
 BANNED_START = re.compile(r"^(同一|上题|该题|同上)")
 BANNED_META = re.compile(r"本知识点|课标|是否要求")
 SUBJECT_WORDS = re.compile(r"物理课|化学课|生物课|地理课|教材|本节|本课|课本")
@@ -182,7 +183,7 @@ def main():
                 used_src[item["src"]] = tid
                 q = {"id": "%s_q%d" % (tid, n), "topicId": tid}
                 for k, v in src.items():
-                    if k not in ("id", "topicId"):
+                    if k not in ("id", "topicId", "percent"):
                         q[k] = copy.deepcopy(v)
                 changes = []
                 if item["prompt"]:
@@ -233,6 +234,14 @@ def main():
             topic["root_reason"] = spec["root"]
         new_topics.append(topic)
         new_questions.extend(built)
+
+    _vol_rank = {"上": 0, "下": 1}
+    _seq_of = {t["key"]: t.get("seq", 0) for t in TOPICS}
+    _key_of_id = {v: k for k, v in id_of.items()}
+    new_topics = [t for _i, t in sorted(enumerate(new_topics),
+                  key=lambda p: (p[1]["grade"], _vol_rank.get(p[1]["semester"], 0),
+                                 int(re.search(r"第(\d+)章", p[1]["chapter"]).group(1)),
+                                 _seq_of.get(_key_of_id.get(p[1]["id"]), 0), p[0]))]
 
     # ---- 先修边
     raw = []
