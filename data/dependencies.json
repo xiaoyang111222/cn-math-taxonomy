@@ -42484,5 +42484,23 @@
     "prerequisiteId": "cnpr_p009",
     "strength": "hard",
     "reason": "综合挑战需要融会贯通顺序执行、循环与条件判断完成多段路线规划"
+  },
+  {
+    "topicId": "cnm_p299",
+    "prerequisiteId": "cnm_p142",
+    "strength": "hard",
+    "reason": "学习「用字母表示数量关系」需要先掌握「用字母表示数」。"
+  },
+  {
+    "topicId": "cnm_p300",
+    "prerequisiteId": "cnm_p299",
+    "strength": "hard",
+    "reason": "学习「探索规律」需要先会用含字母的式子表示数量关系。"
+  },
+  {
+    "topicId": "cnm_p300",
+    "prerequisiteId": "cnm_p060",
+    "strength": "soft",
+    "reason": "学习「探索规律」可以先回顾「简单的变化规律」。"
   }
 ]

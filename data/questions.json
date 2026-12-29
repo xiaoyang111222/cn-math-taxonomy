@@ -451917,5 +451917,165 @@
     "explanation": "第 1 段第 1 轮无石头走 1 次，第 2 轮和第 3 轮各因遇到石头进入分支多走 2 次即每轮 3 次（共 1 + 3 + 3 = 7 次）；第 3 段再走 2 次，累计执行 7 + 2 = 9 次「前进」。",
     "verify": "1+3+3+2",
     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 336 286\"><defs><marker id=\"b1cnprp010q4\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3.2\" orient=\"auto\"><path d=\"M0,0.4 L7,3.2 L0,6 Z\" fill=\"currentColor\"/></marker></defs><text x=\"59\" y=\"24\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"14\" text-anchor=\"middle\">1</text><text x=\"105\" y=\"24\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"14\" text-anchor=\"middle\">2</text><text x=\"151\" y=\"24\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"14\" text-anchor=\"middle\">3</text><text x=\"197\" y=\"24\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"14\" text-anchor=\"middle\">4</text><text x=\"243\" y=\"24\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"14\" text-anchor=\"middle\">5</text><text x=\"289\" y=\"24\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"14\" text-anchor=\"middle\">6</text><text x=\"314\" y=\"24\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"12\" text-anchor=\"start\">列</text><text x=\"26\" y=\"62\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"14\" text-anchor=\"end\">1</text><text x=\"26\" y=\"108\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"14\" text-anchor=\"end\">2</text><text x=\"26\" y=\"154\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"14\" text-anchor=\"end\">3</text><text x=\"26\" y=\"200\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"14\" text-anchor=\"end\">4</text><text x=\"26\" y=\"246\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"14\" text-anchor=\"end\">5</text><text x=\"26\" y=\"276\" fill=\"currentColor\" font-family=\"Noto Sans CJK SC, Noto Sans SC, sans-serif\" font-weight=\"650\" font-size=\"12\" text-anchor=\"end\">行</text><line x1=\"36\" y1=\"34\" x2=\"36\" y2=\"264\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"82\" y1=\"34\" x2=\"82\" y2=\"264\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"128\" y1=\"34\" x2=\"128\" y2=\"264\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"174\" y1=\"34\" x2=\"174\" y2=\"264\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"220\" y1=\"34\" x2=\"220\" y2=\"264\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"266\" y1=\"34\" x2=\"266\" y2=\"264\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"312\" y1=\"34\" x2=\"312\" y2=\"264\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"36\" y1=\"34\" x2=\"312\" y2=\"34\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"36\" y1=\"80\" x2=\"312\" y2=\"80\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"36\" y1=\"126\" x2=\"312\" y2=\"126\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"36\" y1=\"172\" x2=\"312\" y2=\"172\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"36\" y1=\"218\" x2=\"312\" y2=\"218\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"36\" y1=\"264\" x2=\"312\" y2=\"264\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><rect x=\"36\" y=\"34\" width=\"276\" height=\"230\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polygon points=\"135.4,251.9 139.3,232.4 149.4,225.4 163.5,231.6 166.6,248 158,254.3\" fill=\"currentColor\" fill-opacity=\"0.32\" stroke=\"none\"/><polygon points=\"135.4,251.9 139.3,232.4 149.4,225.4 163.5,231.6 166.6,248 158,254.3\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polygon points=\"227.4,205.9 231.3,186.4 241.4,179.4 255.5,185.6 258.6,202 250,208.3\" fill=\"currentColor\" fill-opacity=\"0.32\" stroke=\"none\"/><polygon points=\"227.4,205.9 231.3,186.4 241.4,179.4 255.5,185.6 258.6,202 250,208.3\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"48\" y=\"237\" width=\"20\" height=\"15\" fill=\"currentColor\" fill-opacity=\"0.16\" stroke=\"none\"/><rect x=\"48\" y=\"237\" width=\"20\" height=\"15\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"58\" cy=\"230\" r=\"8\" fill=\"currentColor\" fill-opacity=\"0.16\" stroke=\"none\"/><circle cx=\"58\" cy=\"230\" r=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"61\" cy=\"230\" r=\"1.8\" fill=\"currentColor\"/><line x1=\"70\" y1=\"244\" x2=\"79\" y2=\"244\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" marker-end=\"url(#b1cnprp010q4)\"/></svg>"
+  },
+  {
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "小明今年 a 岁，爸爸比小明大 28 岁，爸爸今年多少岁？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "28a 岁"
+      },
+      {
+        "key": "B",
+        "text": "a+28 岁"
+      },
+      {
+        "key": "C",
+        "text": "a-28 岁"
+      },
+      {
+        "key": "D",
+        "text": "28-a 岁"
+      }
+    ],
+    "answer": "B",
+    "explanation": "爸爸的年龄等于小明的年龄加上年龄差，所以是 a+28 岁。",
+    "verify": "'a+28 岁'",
+    "id": "cnm_p299_q1",
+    "topicId": "cnm_p299"
+  },
+  {
+    "difficulty": "basic",
+    "type": "numeric",
+    "prompt": "每本练习本 a 元，买 4 本应付多少元？当 a=3.5 时，应付多少元？",
+    "answer": "14",
+    "explanation": "总价＝单价×数量，应付 4a 元；代入 a=3.5，得 4×3.5=14 元。",
+    "verify": "4*3.5",
+    "id": "cnm_p299_q2",
+    "topicId": "cnm_p299",
+    "max_items": 1,
+    "single_value": true
+  },
+  {
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "一个长方形的长是 a 厘米，宽比长少 3 厘米，这个长方形的周长是多少厘米？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "2a-3 厘米"
+      },
+      {
+        "key": "B",
+        "text": "2a+3 厘米"
+      },
+      {
+        "key": "C",
+        "text": "4a-6 厘米"
+      },
+      {
+        "key": "D",
+        "text": "4a+6 厘米"
+      }
+    ],
+    "answer": "C",
+    "explanation": "宽是 a-3 厘米，周长=2×(a+a-3)=4a-6 厘米。",
+    "verify": "'4a-6 厘米'",
+    "id": "cnm_p299_q3",
+    "topicId": "cnm_p299"
+  },
+  {
+    "difficulty": "challenge",
+    "type": "numeric",
+    "prompt": "一个长方形的长是宽的 2 倍，宽为 x 厘米。当 x=4.5 时，这个长方形的周长是多少厘米？",
+    "answer": "27",
+    "explanation": "长是 2x 厘米，周长=2×(2x+x)=6x 厘米；代入 x=4.5，得 6×4.5=27 厘米。",
+    "verify": "6*4.5",
+    "id": "cnm_p299_q4",
+    "topicId": "cnm_p299",
+    "max_items": 1,
+    "single_value": true
+  },
+  {
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "观察数列 3，5，7，9，…，第 n 项是（ ）。",
+    "choices": [
+      {
+        "key": "A",
+        "text": "2n+1"
+      },
+      {
+        "key": "B",
+        "text": "2n-1"
+      },
+      {
+        "key": "C",
+        "text": "n+2"
+      },
+      {
+        "key": "D",
+        "text": "2n+3"
+      }
+    ],
+    "answer": "A",
+    "explanation": "每一项都比序号的 2 倍多 1，第 n 项是 2n+1。",
+    "verify": "'2n+1'",
+    "id": "cnm_p300_q1",
+    "topicId": "cnm_p300"
+  },
+  {
+    "difficulty": "basic",
+    "type": "numeric",
+    "prompt": "用小棒连续摆一排正方形，摆 1 个正方形用 4 根，以后每多摆 1 个正方形就多用 3 根。摆 n 个正方形用（3n+1）根。摆 10 个这样的正方形共用多少根小棒？",
+    "answer": "31",
+    "explanation": "把 n=10 代入 3n+1，得 3×10+1=31 根。",
+    "verify": "3*10+1",
+    "id": "cnm_p300_q2",
+    "topicId": "cnm_p300",
+    "max_items": 1,
+    "single_value": true
+  },
+  {
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "日历中横排连续三个日期，第一个日期是 n，这三个日期的和是（ ）。",
+    "choices": [
+      {
+        "key": "A",
+        "text": "3n"
+      },
+      {
+        "key": "B",
+        "text": "3n+1"
+      },
+      {
+        "key": "C",
+        "text": "3n+3"
+      },
+      {
+        "key": "D",
+        "text": "n+3"
+      }
+    ],
+    "answer": "C",
+    "explanation": "三个日期分别是 n、n+1、n+2，和是 n+(n+1)+(n+2)=3n+3。",
+    "verify": "'3n+3'",
+    "id": "cnm_p300_q3",
+    "topicId": "cnm_p300"
+  },
+  {
+    "difficulty": "challenge",
+    "type": "numeric",
+    "prompt": "用小棒连续摆三角形，摆 1 个三角形用 3 根，以后每多摆 1 个三角形就多用 2 根。用 101 根小棒可以摆多少个连续三角形？",
+    "answer": "50",
+    "explanation": "摆 n 个三角形用 3+2(n-1)=2n+1 根。2n+1=101，解得 n=50。",
+    "verify": "(101-1)//2",
+    "id": "cnm_p300_q4",
+    "topicId": "cnm_p300",
+    "max_items": 1,
+    "single_value": true
   }
 ]

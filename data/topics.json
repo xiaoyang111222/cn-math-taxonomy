@@ -120648,5 +120648,57 @@
     "subject": "coding",
     "standards": [],
     "coding_level": 10
+  },
+  {
+    "id": "cnm_p299",
+    "name": "用字母表示数量关系",
+    "domain": "数与代数",
+    "grade": 6,
+    "semester": "上",
+    "chapter": "六年级上册 综合与实践 用字母表示（二）",
+    "type": "conceptual",
+    "description": "能用含字母的式子表示年龄、价格、路程、图形周长等数量关系，并能代入求值或说明式子含义。",
+    "mastery_criteria": [
+      "能根据具体情境写出表示两量之间数量关系的含字母式子",
+      "能代入给定字母的值求结果，并能根据式子说出对应的数量关系"
+    ],
+    "diagnostic_question": {
+      "question": "小明今年 a 岁，爸爸比小明大 28 岁，爸爸今年多少岁？",
+      "answer": "a+28 岁"
+    },
+    "external": false,
+    "standards": [
+      {
+        "id": "cms-2022:3.NA.07",
+        "confidence": "inferred",
+        "note": "用字母表示数量关系，北师大六上第三单元用字母表示（二）对应，待核。"
+      }
+    ]
+  },
+  {
+    "id": "cnm_p300",
+    "name": "探索规律",
+    "domain": "数与代数",
+    "grade": 6,
+    "semester": "上",
+    "chapter": "六年级上册 综合与实践 用字母表示（二）",
+    "type": "conceptual",
+    "description": "能观察数列、图形和日历中的变化规律，用含字母的式子概括第 n 项或一般关系并验证。",
+    "mastery_criteria": [
+      "能找出数列、图形排列中的变化规律",
+      "能用含字母的式子表示第 n 项或一般关系，并代入验证"
+    ],
+    "diagnostic_question": {
+      "question": "观察数列 3，5，7，9，…，第 n 项是（ ）。",
+      "answer": "2n+1"
+    },
+    "external": false,
+    "standards": [
+      {
+        "id": "cms-2022:3.NA.07",
+        "confidence": "inferred",
+        "note": "探索规律并用字母概括，北师大六上第三单元用字母表示（二）对应，待核。"
+      }
+    ]
   }
 ]
