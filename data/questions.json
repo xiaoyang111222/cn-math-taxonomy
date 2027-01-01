@@ -456734,5 +456734,725 @@
     "answer": "B",
     "explanation": "通过清洁技术与污染治理实现绿色发展，才能兼顾经济社会进步与生态环境安全。",
     "verify": "\"采用清洁生产工艺和达标治污设施，在保护生态前提下绿色发展\""
+  },
+  {
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "把多项式 5 - 3x² + 2x 按 x 的降幂排列，正确的是（ ）。",
+    "choices": [
+      {
+        "key": "A",
+        "text": "-3x² + 2x + 5"
+      },
+      {
+        "key": "B",
+        "text": "3x² + 2x + 5"
+      },
+      {
+        "key": "C",
+        "text": "5 + 2x - 3x²"
+      },
+      {
+        "key": "D",
+        "text": "2x - 3x² + 5"
+      }
+    ],
+    "answer": "A",
+    "explanation": "按 x 的指数从大到小（2 次、1 次、0 次）排列，并连同每项前面的符号一起移动，得到 -3x² + 2x + 5。",
+    "verify": "'-3x² + 2x + 5'",
+    "id": "cnm_317_q1",
+    "topicId": "cnm_317"
+  },
+  {
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "把多项式 4a³ - 7 + a - 2a² 按 a 的升幂排列，排在最前面的一项和最后面的一项分别是（ ）。",
+    "choices": [
+      {
+        "key": "A",
+        "text": "4a³ 与 -7"
+      },
+      {
+        "key": "B",
+        "text": "-7 与 4a³"
+      },
+      {
+        "key": "C",
+        "text": "7 与 4a³"
+      },
+      {
+        "key": "D",
+        "text": "a 与 4a³"
+      }
+    ],
+    "answer": "B",
+    "explanation": "常数项 -7 视为 a 的 0 次项，按 a 的升幂排列为 -7 + a - 2a² + 4a³，最前项是 -7，最后项是 4a³。",
+    "verify": "'-7 与 4a³'",
+    "id": "cnm_317_q2",
+    "topicId": "cnm_317"
+  },
+  {
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "把多项式 x²y - 3y³ + 2x³ - 4xy² 按 y 的降幂排列，正确的是（ ）。",
+    "choices": [
+      {
+        "key": "A",
+        "text": "2x³ + x²y - 4xy² - 3y³"
+      },
+      {
+        "key": "B",
+        "text": "-3y³ - 4xy² + x²y + 2x³"
+      },
+      {
+        "key": "C",
+        "text": "3y³ - 4xy² + x²y + 2x³"
+      },
+      {
+        "key": "D",
+        "text": "-3y³ + x²y - 4xy² + 2x³"
+      }
+    ],
+    "answer": "B",
+    "explanation": "各项中 y 的次数依次为：-3y³（3 次）、-4xy²（2 次）、x²y（1 次）、2x³（0 次），按 y 的降幂排列为 -3y³ - 4xy² + x²y + 2x³。",
+    "verify": "'-3y³ - 4xy² + x²y + 2x³'",
+    "id": "cnm_317_q3",
+    "topicId": "cnm_317"
+  },
+  {
+    "difficulty": "challenge",
+    "type": "numeric",
+    "prompt": "多项式 6x⁴ - 5x² + 3x⁵ - 2x + 8 - x³ 按 x 的降幂排列后，从左数第 4 项的系数是多少？",
+    "answer": "-5",
+    "explanation": "按 x 的降幂排列为 3x⁵ + 6x⁴ - x³ - 5x² - 2x + 8，从左数第 4 项是 -5x²，它的系数是 -5。",
+    "verify": "sorted([(-4,6),(-2,-5),(-5,3),(-1,-2),(0,8),(-3,-1)])[3][1]",
+    "id": "cnm_317_q4",
+    "topicId": "cnm_317",
+    "max_items": 1,
+    "single_value": true
+  },
+  {
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "下列添括号变形正确的是（ ）。",
+    "choices": [
+      {
+        "key": "A",
+        "text": "a - b - c = a - (b - c)"
+      },
+      {
+        "key": "B",
+        "text": "a - b + c = a - (b - c)"
+      },
+      {
+        "key": "C",
+        "text": "a + b - c = a - (b + c)"
+      },
+      {
+        "key": "D",
+        "text": "a - b + c = a + (b - c)"
+      }
+    ],
+    "answer": "B",
+    "explanation": "所添括号前是「-」号，括入的各项都要变号：-b + c = -(b - c)，去括号验证得 a - b + c，正确。",
+    "verify": "'a - b + c = a - (b - c)'",
+    "id": "cnm_318_q1",
+    "topicId": "cnm_318"
+  },
+  {
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "把多项式 x² - 2x + 3y - 1 写成 x² - (　　) 的形式，括号内应填（ ）。",
+    "choices": [
+      {
+        "key": "A",
+        "text": "2x + 3y - 1"
+      },
+      {
+        "key": "B",
+        "text": "2x - 3y + 1"
+      },
+      {
+        "key": "C",
+        "text": "-2x + 3y - 1"
+      },
+      {
+        "key": "D",
+        "text": "2x - 3y - 1"
+      }
+    ],
+    "answer": "B",
+    "explanation": "括号前是「-」号，将 -2x、+3y、-1 各项变号后放入括号内，得 2x - 3y + 1。",
+    "verify": "'2x - 3y + 1'",
+    "id": "cnm_318_q2",
+    "topicId": "cnm_318"
+  },
+  {
+    "difficulty": "standard",
+    "type": "numeric",
+    "prompt": "已知 m - n = 4，利用添括号求代数式 15 - 2m + 2n 的值。",
+    "answer": "7",
+    "explanation": "15 - 2m + 2n = 15 - (2m - 2n) = 15 - 2(m - n) = 15 - 2×4 = 7。",
+    "verify": "15 - 2*4",
+    "id": "cnm_318_q3",
+    "topicId": "cnm_318",
+    "max_items": 1,
+    "single_value": true
+  },
+  {
+    "difficulty": "challenge",
+    "type": "numeric",
+    "prompt": "已知 x² - 3x = 5，求代数式 20 - 3x² + 9x 的值。",
+    "answer": "5",
+    "explanation": "20 - 3x² + 9x = 20 - (3x² - 9x) = 20 - 3(x² - 3x) = 20 - 3×5 = 5。",
+    "verify": "20 - 3*5",
+    "id": "cnm_318_q4",
+    "topicId": "cnm_318",
+    "max_items": 1,
+    "single_value": true
+  },
+  {
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "只用下面哪一种正多边形地砖，不能单独无缝隙、不重叠地铺满地面？（ ）",
+    "choices": [
+      {
+        "key": "A",
+        "text": "正三角形"
+      },
+      {
+        "key": "B",
+        "text": "正方形"
+      },
+      {
+        "key": "C",
+        "text": "正五边形"
+      },
+      {
+        "key": "D",
+        "text": "正六边形"
+      }
+    ],
+    "answer": "C",
+    "explanation": "正五边形每个内角是 108°，360° 不能被 108° 整除，因此不能单独铺满平面；正三角形（60°）、正方形（90°）、正六边形（120°）的内角均能整除 360°。",
+    "verify": "'正五边形'",
+    "id": "cnm_319_q1",
+    "topicId": "cnm_319"
+  },
+  {
+    "difficulty": "basic",
+    "type": "numeric",
+    "prompt": "用边长相等的正六边形地砖单独铺满地面时，每个公共顶点处恰好拼接几块正六边形地砖？",
+    "answer": "3",
+    "explanation": "正六边形的每个内角为 (6-2)×180°÷6 = 120°，公共顶点处拼满 360° 需要 360°÷120° = 3 块。",
+    "verify": "360 // ((6-2)*180 // 6)",
+    "id": "cnm_319_q2",
+    "topicId": "cnm_319",
+    "max_items": 1,
+    "single_value": true
+  },
+  {
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "用边长相等的两种正多边形组合铺设地面，下列组合中能在公共顶点处无缝隙、不重叠铺满平面的是（ ）。",
+    "choices": [
+      {
+        "key": "A",
+        "text": "正五边形和正方形"
+      },
+      {
+        "key": "B",
+        "text": "正五边形和正六边形"
+      },
+      {
+        "key": "C",
+        "text": "正方形和正八边形"
+      },
+      {
+        "key": "D",
+        "text": "正六边形和正八边形"
+      }
+    ],
+    "answer": "C",
+    "explanation": "正方形每个内角 90°，正八边形每个内角 135°，1×90° + 2×135° = 360°，可以在平面上无缝隙、不重叠铺满；其余三组均找不到正整数解使内角之和为 360°。",
+    "verify": "'正方形和正八边形'",
+    "id": "cnm_319_q3",
+    "topicId": "cnm_319"
+  },
+  {
+    "difficulty": "challenge",
+    "type": "numeric",
+    "prompt": "用边长相等的正三角形和正方形组合铺设地面，如果在每个公共顶点处恰好用到 2 块正方形，那么同一顶点处还需要几块正三角形才能无缝隙、不重叠地凑满 360°？",
+    "answer": "3",
+    "explanation": "2 块正方形的内角和为 2×90° = 180°，剩余 360° - 180° = 180°，正三角形每个内角为 60°，需要 180°÷60° = 3 块。",
+    "verify": "(360 - 2*90) // 60",
+    "id": "cnm_319_q4",
+    "topicId": "cnm_319",
+    "max_items": 1,
+    "single_value": true
+  },
+  {
+    "difficulty": "basic",
+    "type": "numeric",
+    "prompt": "正五边形是旋转对称图形，它绕中心至少旋转多少度才能与自身完全重合？（只填数字，不写度数符号）",
+    "answer": "72",
+    "explanation": "正五边形有 5 条相等的边和 5 个相等的中心角，绕中心至少旋转 360°÷5 = 72° 即可与自身重合。",
+    "verify": "360 // 5",
+    "id": "cnm_320_q1",
+    "topicId": "cnm_320",
+    "max_items": 1,
+    "single_value": true
+  },
+  {
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "关于旋转对称图形和中心对称图形，下列说法正确的是（ ）。",
+    "choices": [
+      {
+        "key": "A",
+        "text": "所有旋转对称图形都是中心对称图形"
+      },
+      {
+        "key": "B",
+        "text": "所有中心对称图形都是旋转对称图形"
+      },
+      {
+        "key": "C",
+        "text": "等边三角形既是旋转对称图形，也是中心对称图形"
+      },
+      {
+        "key": "D",
+        "text": "等腰直角三角形是旋转对称图形"
+      }
+    ],
+    "answer": "B",
+    "explanation": "中心对称图形绕中心旋转 180° 后与自身重合，180° 小于 360°，因此一定是旋转对称图形；但旋转对称图形不一定旋转 180° 重合（如等边三角形最小旋转角为 120°）。",
+    "verify": "'所有中心对称图形都是旋转对称图形'",
+    "id": "cnm_320_q2",
+    "topicId": "cnm_320"
+  },
+  {
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "下列图形中，是旋转对称图形但不是中心对称图形的是（ ）。",
+    "choices": [
+      {
+        "key": "A",
+        "text": "平行四边形"
+      },
+      {
+        "key": "B",
+        "text": "正方形"
+      },
+      {
+        "key": "C",
+        "text": "正六边形"
+      },
+      {
+        "key": "D",
+        "text": "等边三角形"
+      }
+    ],
+    "answer": "D",
+    "explanation": "等边三角形绕中心旋转 120° 与自身重合，是旋转对称图形，但旋转 180° 不能与自身重合，不是中心对称图形；其余三个都是中心对称图形。",
+    "verify": "'等边三角形'",
+    "id": "cnm_320_q3",
+    "topicId": "cnm_320"
+  },
+  {
+    "difficulty": "challenge",
+    "type": "numeric",
+    "prompt": "一个由 8 片完全相同且均匀分布的叶片组成的风车图案绕中心旋转，如果它绕中心旋转 k°（0 < k < 360）后能与自身重合，满足条件的 k 共有多少个不同的取值？",
+    "answer": "7",
+    "explanation": "该图案的最小旋转角为 360°÷8 = 45°，在 0° 与 360° 之间，45° 的正整数倍依次有 45°、90°、135°、180°、225°、270°、315°，共 7 个。",
+    "verify": "len([45*i for i in range(1, 8)])",
+    "id": "cnm_320_q4",
+    "topicId": "cnm_320",
+    "max_items": 1,
+    "single_value": true
+  },
+  {
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "计算 18x⁵ ÷ 6x² 的结果是（ ）。",
+    "choices": [
+      {
+        "key": "A",
+        "text": "3x³"
+      },
+      {
+        "key": "B",
+        "text": "3x⁷"
+      },
+      {
+        "key": "C",
+        "text": "12x³"
+      },
+      {
+        "key": "D",
+        "text": "3x²"
+      }
+    ],
+    "answer": "A",
+    "explanation": "系数相除 18÷6 = 3，同底数幂相除 x⁵÷x² = x⁵⁻² = x³，结果为 3x³。",
+    "verify": "'3x³'",
+    "id": "cnm_321_q1",
+    "topicId": "cnm_321"
+  },
+  {
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "计算 (-15a⁴b²c) ÷ (3a²b) 的结果是（ ）。",
+    "choices": [
+      {
+        "key": "A",
+        "text": "-5a²b"
+      },
+      {
+        "key": "B",
+        "text": "-5a²bc"
+      },
+      {
+        "key": "C",
+        "text": "5a²bc"
+      },
+      {
+        "key": "D",
+        "text": "-5a⁶b³c"
+      }
+    ],
+    "answer": "B",
+    "explanation": "系数 (-15)÷3 = -5，a⁴÷a² = a²，b²÷b = b，只在被除式里含有的字母 c 连同指数保留在商中，结果为 -5a²bc。",
+    "verify": "'-5a²bc'",
+    "id": "cnm_321_q2",
+    "topicId": "cnm_321"
+  },
+  {
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "计算 (2x²y)³ ÷ (-4x⁴y²) 的结果是（ ）。",
+    "choices": [
+      {
+        "key": "A",
+        "text": "-2x²y"
+      },
+      {
+        "key": "B",
+        "text": "-2x²y²"
+      },
+      {
+        "key": "C",
+        "text": "2x²y"
+      },
+      {
+        "key": "D",
+        "text": "-4x²y"
+      }
+    ],
+    "answer": "A",
+    "explanation": "先算乘方 (2x²y)³ = 8x⁶y³，再相除：8÷(-4) = -2，x⁶÷x⁴ = x²，y³÷y² = y，结果为 -2x²y。",
+    "verify": "'-2x²y'",
+    "id": "cnm_321_q3",
+    "topicId": "cnm_321"
+  },
+  {
+    "difficulty": "challenge",
+    "type": "numeric",
+    "prompt": "若 24aᵐb⁵ ÷ (6a³bⁿ) = 4a²b²，则 m + n 的值是多少？",
+    "answer": "8",
+    "explanation": "由同底数幂的除法得 m - 3 = 2，解得 m = 5；5 - n = 2，解得 n = 3；所以 m + n = 5 + 3 = 8。",
+    "verify": "(2+3) + (5-2)",
+    "id": "cnm_321_q4",
+    "topicId": "cnm_321",
+    "max_items": 1,
+    "single_value": true
+  },
+  {
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "计算 (8a³ - 4a²) ÷ 4a 的结果是（ ）。",
+    "choices": [
+      {
+        "key": "A",
+        "text": "2a² - a"
+      },
+      {
+        "key": "B",
+        "text": "2a² - 1"
+      },
+      {
+        "key": "C",
+        "text": "2a³ - a²"
+      },
+      {
+        "key": "D",
+        "text": "4a² - a"
+      }
+    ],
+    "answer": "A",
+    "explanation": "逐项相除：8a³÷4a = 2a²，(-4a²)÷4a = -a，相加得 2a² - a。",
+    "verify": "'2a² - a'",
+    "id": "cnm_322_q1",
+    "topicId": "cnm_322"
+  },
+  {
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "计算 (9x³y - 6x²y² + 3xy) ÷ 3xy 的结果是（ ）。",
+    "choices": [
+      {
+        "key": "A",
+        "text": "3x² - 2xy"
+      },
+      {
+        "key": "B",
+        "text": "3x² - 2xy + 1"
+      },
+      {
+        "key": "C",
+        "text": "3x² - 2xy + 3"
+      },
+      {
+        "key": "D",
+        "text": "3x²y - 2xy + 1"
+      }
+    ],
+    "answer": "B",
+    "explanation": "逐项除以 3xy 得 3x² - 2xy + 1，注意第三项 3xy÷3xy = 1 不能漏写。",
+    "verify": "'3x² - 2xy + 1'",
+    "id": "cnm_322_q2",
+    "topicId": "cnm_322"
+  },
+  {
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "计算 (12m³ - 6m² + 3m) ÷ (-3m) 的结果是（ ）。",
+    "choices": [
+      {
+        "key": "A",
+        "text": "-4m² + 2m - 1"
+      },
+      {
+        "key": "B",
+        "text": "-4m² - 2m + 1"
+      },
+      {
+        "key": "C",
+        "text": "-4m² + 2m + 1"
+      },
+      {
+        "key": "D",
+        "text": "-4m² + 2m"
+      }
+    ],
+    "answer": "A",
+    "explanation": "除以负单项式 -3m 时各项均变号：12m³÷(-3m) = -4m²，(-6m²)÷(-3m) = +2m，3m÷(-3m) = -1，结果为 -4m² + 2m - 1。",
+    "verify": "'-4m² + 2m - 1'",
+    "id": "cnm_322_q3",
+    "topicId": "cnm_322"
+  },
+  {
+    "difficulty": "challenge",
+    "type": "numeric",
+    "prompt": "先化简再求值：当 x = 3 时，代数式 [(4x³ - 6x² + 2x) ÷ 2x] - (2x² - 5x) 的值是多少？",
+    "answer": "7",
+    "explanation": "先化简：(4x³ - 6x² + 2x) ÷ 2x = 2x² - 3x + 1，再减去 (2x² - 5x) 得 2x + 1；代入 x = 3，得 2×3 + 1 = 7。",
+    "verify": "(4*3**3 - 6*3**2 + 2*3)//(2*3) - (2*3**2 - 5*3)",
+    "id": "cnm_322_q4",
+    "topicId": "cnm_322",
+    "max_items": 1,
+    "single_value": true
+  },
+  {
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "命题「如果 a = b，那么 a² = b²」的逆命题是（ ）。",
+    "choices": [
+      {
+        "key": "A",
+        "text": "如果 a ≠ b，那么 a² ≠ b²"
+      },
+      {
+        "key": "B",
+        "text": "如果 a² = b²，那么 a = b"
+      },
+      {
+        "key": "C",
+        "text": "如果 a² ≠ b²，那么 a ≠ b"
+      },
+      {
+        "key": "D",
+        "text": "如果 a = -b，那么 a² = b²"
+      }
+    ],
+    "answer": "B",
+    "explanation": "把原命题的条件「a = b」和结论「a² = b²」互换，得到逆命题「如果 a² = b²，那么 a = b」。",
+    "verify": "'如果 a² = b²，那么 a = b'",
+    "id": "cnm_323_q1",
+    "topicId": "cnm_323"
+  },
+  {
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "下列命题中，原命题是真命题，但它的逆命题是假命题的是（ ）。",
+    "choices": [
+      {
+        "key": "A",
+        "text": "两直线平行，同位角相等"
+      },
+      {
+        "key": "B",
+        "text": "全等三角形的对应边相等"
+      },
+      {
+        "key": "C",
+        "text": "对顶角相等"
+      },
+      {
+        "key": "D",
+        "text": "等腰三角形的两个底角相等"
+      }
+    ],
+    "answer": "C",
+    "explanation": "「对顶角相等」的逆命题是「相等的角是对顶角」，这是假命题（例如等腰三角形的两个底角相等但不是对顶角）；其余三项的逆命题均成立。",
+    "verify": "'对顶角相等'",
+    "id": "cnm_323_q2",
+    "topicId": "cnm_323"
+  },
+  {
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "下列定理中，没有逆定理的是（ ）。",
+    "choices": [
+      {
+        "key": "A",
+        "text": "两直线平行，内错角相等"
+      },
+      {
+        "key": "B",
+        "text": "线段垂直平分线上的点到线段两端的距离相等"
+      },
+      {
+        "key": "C",
+        "text": "直角三角形两直角边的平方和等于斜边的平方"
+      },
+      {
+        "key": "D",
+        "text": "全等三角形的对应角相等"
+      }
+    ],
+    "answer": "D",
+    "explanation": "「全等三角形的对应角相等」的逆命题是「三个角对应相等的两个三角形全等」，这是假命题（两个大小不同的等边三角形对应角相等但不全等），所以没有逆定理。",
+    "verify": "'全等三角形的对应角相等'",
+    "id": "cnm_323_q3",
+    "topicId": "cnm_323"
+  },
+  {
+    "difficulty": "challenge",
+    "type": "numeric",
+    "prompt": "考虑下面 4 个真命题：① 如果 x > 0，那么 x² > 0；② 两直线平行，同旁内角互补；③ 等边三角形的三个内角都是 60°；④ 在四边形中，如果它是矩形，那么它的四个内角都是直角。其中，逆命题也是真命题的共有几个？",
+    "answer": "3",
+    "explanation": "① 的逆命题「如果 x² > 0，那么 x > 0」是假命题（反例 x = -1）；②、③、④ 的逆命题都是真命题（平行线判定、等边三角形判定、矩形判定），共 3 个。",
+    "verify": "0+1+1+1",
+    "id": "cnm_323_q4",
+    "topicId": "cnm_323",
+    "max_items": 1,
+    "single_value": true
+  },
+  {
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "用反证法证明命题「在 △ABC 中，如果 AB ≠ AC，那么 ∠B ≠ ∠C」时，第一步应假设（ ）。",
+    "choices": [
+      {
+        "key": "A",
+        "text": "AB = AC"
+      },
+      {
+        "key": "B",
+        "text": "∠B = ∠C"
+      },
+      {
+        "key": "C",
+        "text": "∠B > ∠C"
+      },
+      {
+        "key": "D",
+        "text": "AB > AC"
+      }
+    ],
+    "answer": "B",
+    "explanation": "反证法的第一步是否定原命题的结论，而不是否定条件；原结论为「∠B ≠ ∠C」，故应假设「∠B = ∠C」。",
+    "verify": "'∠B = ∠C'",
+    "id": "cnm_324_q1",
+    "topicId": "cnm_324"
+  },
+  {
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "用反证法证明「在同一个三角形中，至少有两个锐角」时，应先假设这个三角形中（ ）。",
+    "choices": [
+      {
+        "key": "A",
+        "text": "至少有两个钝角"
+      },
+      {
+        "key": "B",
+        "text": "没有锐角"
+      },
+      {
+        "key": "C",
+        "text": "至多有一个锐角"
+      },
+      {
+        "key": "D",
+        "text": "三个角都是锐角"
+      }
+    ],
+    "answer": "C",
+    "explanation": "「至少有两个」的反面是「少于两个」，即「至多有一个（0 个或 1 个）锐角」。",
+    "verify": "'至多有一个锐角'",
+    "id": "cnm_324_q2",
+    "topicId": "cnm_324"
+  },
+  {
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "用反证法证明「在同一平面内，若直线 a ∥ c 且 b ∥ c，则 a ∥ b」时，先假设 a 与 b 相交于点 P，这一假设推出的结果与下列哪条基本事实相矛盾？（ ）",
+    "choices": [
+      {
+        "key": "A",
+        "text": "两点确定一条直线"
+      },
+      {
+        "key": "B",
+        "text": "两点之间线段最短"
+      },
+      {
+        "key": "C",
+        "text": "过直线外一点有且只有一条直线与这条直线平行"
+      },
+      {
+        "key": "D",
+        "text": "对顶角相等"
+      }
+    ],
+    "answer": "C",
+    "explanation": "若 a 与 b 交于点 P，则过直线 c 外一点 P 有两条不同直线 a、b 同时平行于 c，与平行公理「过直线外一点有且只有一条直线与这条直线平行」矛盾。",
+    "verify": "'过直线外一点有且只有一条直线与这条直线平行'",
+    "id": "cnm_324_q3",
+    "topicId": "cnm_324"
+  },
+  {
+    "difficulty": "challenge",
+    "type": "numeric",
+    "prompt": "下面 4 组原结论与反证法第一步的反面假设中，写法完全正确的有几组？① 原结论「a > 0」→ 假设「a < 0」；② 原结论「a ≥ b」→ 假设「a < b」；③ 原结论「x、y 都不为 0」→ 假设「x、y 至少有一个为 0」；④ 原结论「至多有一个交点」→ 假设「至少有两个交点」。",
+    "answer": "3",
+    "explanation": "① 遗漏了 a = 0，正确反设应为「a ≤ 0」；②、③、④ 的反面假设都完整准确，共有 3 组正确。",
+    "verify": "0+1+1+1",
+    "id": "cnm_324_q4",
+    "topicId": "cnm_324",
+    "max_items": 1,
+    "single_value": true
   }
 ]

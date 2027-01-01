@@ -42994,5 +42994,89 @@
     "prerequisiteId": "cns_p179",
     "strength": "hard",
     "reason": "理解合理利用资源对可持续发展的作用，需要先区分可再生与不可再生资源。"
+  },
+  {
+    "topicId": "cnm_317",
+    "prerequisiteId": "cnm_032",
+    "strength": "hard",
+    "reason": "按升幂或降幂排列多项式需要先认识多项式的项、系数、次数和常数项。"
+  },
+  {
+    "topicId": "cnm_318",
+    "prerequisiteId": "cnm_035",
+    "strength": "hard",
+    "reason": "添括号是去括号的逆过程，需要先掌握去括号的符号变化法则。"
+  },
+  {
+    "topicId": "cnm_319",
+    "prerequisiteId": "cnm_p124",
+    "strength": "hard",
+    "reason": "求正多边形每个内角的度数需要利用三角形内角和并推导多边形内角和。"
+  },
+  {
+    "topicId": "cnm_319",
+    "prerequisiteId": "cnm_p232",
+    "strength": "hard",
+    "reason": "判断平面镶嵌条件需要知道公共顶点处各内角之和必须等于周角 360°。"
+  },
+  {
+    "topicId": "cnm_319",
+    "prerequisiteId": "cnm_p239",
+    "strength": "soft",
+    "reason": "小学阶段的直观密铺活动有助于理解无缝隙、不重叠铺满平面的含义。"
+  },
+  {
+    "topicId": "cnm_320",
+    "prerequisiteId": "cnm_p171",
+    "strength": "hard",
+    "reason": "认识旋转对称图形需要先理解图形的旋转中心、旋转方向和旋转角。"
+  },
+  {
+    "topicId": "cnm_320",
+    "prerequisiteId": "cnm_p232",
+    "strength": "soft",
+    "reason": "求旋转对称图形的最小旋转角需要用到周角 360° 的等分关系。"
+  },
+  {
+    "topicId": "cnm_321",
+    "prerequisiteId": "cnm_163",
+    "strength": "hard",
+    "reason": "单项式除以单项式需要运用同底数幂的除法法则求商中字母的指数。"
+  },
+  {
+    "topicId": "cnm_321",
+    "prerequisiteId": "cnm_144",
+    "strength": "soft",
+    "reason": "单项式除以单项式是单项式乘单项式的逆运算，可用乘法检验结果。"
+  },
+  {
+    "topicId": "cnm_322",
+    "prerequisiteId": "cnm_321",
+    "strength": "hard",
+    "reason": "多项式除以单项式需转化为若干个单项式除以单项式分别求解。"
+  },
+  {
+    "topicId": "cnm_322",
+    "prerequisiteId": "cnm_145",
+    "strength": "soft",
+    "reason": "多项式除以单项式与单项式乘多项式互为逆运算，均体现逐项分配思想。"
+  },
+  {
+    "topicId": "cnm_323",
+    "prerequisiteId": "cnm_071",
+    "strength": "hard",
+    "reason": "写出逆命题并判断真假需要先分清命题的条件、结论以及真假命题。"
+  },
+  {
+    "topicId": "cnm_324",
+    "prerequisiteId": "cnm_071",
+    "strength": "hard",
+    "reason": "运用反证法需要先准确识别命题的条件与结论并否定结论。"
+  },
+  {
+    "topicId": "cnm_324",
+    "prerequisiteId": "cnm_118",
+    "strength": "hard",
+    "reason": "反证法属于间接证明，需要先掌握几何证明的逻辑推导规范。"
   }
 ]
