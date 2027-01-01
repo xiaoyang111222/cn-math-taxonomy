@@ -91255,6 +91255,682 @@
     ]
   },
   {
+    "id": "cns_p270",
+    "name": "用前后左右和东南西北描述位置",
+    "domain": "地球与宇宙科学",
+    "grade": 1,
+    "semester": "上",
+    "chapter": "一年级上册 第三单元 我在哪里",
+    "type": "conceptual",
+    "description": "能以前后左右描述身边物体的相对位置，知道东、南、西、北四个基本方向及其相对关系。",
+    "mastery_criteria": [
+      "能以自己或指定物体为参照，用前后左右说出物体的位置",
+      "能说出东与西相对、南与北相对，并在给定一个方向时辨认其余三个方向"
+    ],
+    "diagnostic_question": {
+      "question": "早晨面向太阳升起的东方站立时，你的身后是什么方向？",
+      "answer": "西方"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:1.DQ.01",
+        "confidence": "inferred",
+        "note": "大象版小学科学该课的常见教学内容。条目是公开转述，不是逐页核对的原文。"
+      }
+    ],
+    "root_reason": "一年级科学从描述身边的方位与方向开始，前面没有更早的小学科学知识点。"
+  },
+  {
+    "id": "cns_p271",
+    "name": "推力、拉力与物体形变",
+    "domain": "物质科学",
+    "grade": 2,
+    "semester": "上",
+    "chapter": "二年级上册 第四单元 力和形变",
+    "type": "conceptual",
+    "description": "认识生活中常见的推力和拉力，知道推、拉、压、弯、拧等用力方式可以改变物体的形状。",
+    "mastery_criteria": [
+      "能分辨生活中拉抽屉、推门等常见动作分别用到拉力还是推力",
+      "知道对橡皮泥、海绵、橡皮筋等物体施加力可以使它们的形状发生变化"
+    ],
+    "diagnostic_question": {
+      "question": "拉动装满书的拉杆箱向前走时，手给拉杆箱施加的主要是什么力？",
+      "answer": "拉力"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:1.WZ.01",
+        "confidence": "inferred",
+        "note": "大象版小学科学该课的常见教学内容。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_p272",
+    "name": "鸟类和哺乳动物的特征",
+    "domain": "生命科学",
+    "grade": 3,
+    "semester": "上",
+    "chapter": "三年级上册 第三单元 动物的分类",
+    "type": "conceptual",
+    "description": "认识鸟类体表覆盖羽毛、有翅膀和喙、卵生，以及哺乳动物体表有毛、胎生、用乳汁哺育幼崽的主要特征。",
+    "mastery_criteria": [
+      "能说出鸟类有羽毛、喙、翅膀和卵生等共同特征",
+      "能根据胎生、哺乳、体表有毛等特征辨认常见哺乳动物"
+    ],
+    "diagnostic_question": {
+      "question": "下列哪一组特征最符合鸟类的共同特点？",
+      "answer": "体表有羽毛、有喙、卵生"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:2.SM.02",
+        "confidence": "inferred",
+        "note": "大象版小学科学该课的常见教学内容。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_p273",
+    "name": "固体、液体和气体的性质",
+    "domain": "物质科学",
+    "grade": 3,
+    "semester": "上",
+    "chapter": "三年级上册 第四单元 不一样的物体",
+    "type": "conceptual",
+    "description": "比较固体、液体和气体在形状、体积和流动性上的异同，知道用天平测质量、用量筒测液体体积。",
+    "mastery_criteria": [
+      "能说出固体有固定形状和体积、液体无固定形状但有固定体积、气体无固定形状和体积",
+      "能正确读取量筒液面凹液面最低处刻度并区分常见三态物体"
+    ],
+    "diagnostic_question": {
+      "question": "下面哪种物体既有固定形状又有固定体积？",
+      "answer": "木块"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:2.WZ.02",
+        "confidence": "inferred",
+        "note": "大象版小学科学该课的常见教学内容。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_p274",
+    "name": "速度的意义与测算",
+    "domain": "物质科学",
+    "grade": 3,
+    "semester": "下",
+    "chapter": "三年级下册 第五单元 运动",
+    "type": "procedural",
+    "description": "知道用单位时间内通过的路程（速度=路程÷时间）表示物体运动的快慢，了解常见交通工具的大致速度。",
+    "mastery_criteria": [
+      "能用速度等于路程除以时间计算简单直线运动的速度",
+      "能比较不同速度数值并说出步行、自行车、高铁、飞机等大致快慢顺序"
+    ],
+    "diagnostic_question": {
+      "question": "物体运动的速度可以通过下面哪一个关系式来计算？",
+      "answer": "速度 = 路程 ÷ 时间"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:2.WZ.03",
+        "confidence": "inferred",
+        "note": "大象版小学科学该课的常见教学内容。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_p275",
+    "name": "物体的热胀冷缩",
+    "domain": "物质科学",
+    "grade": 4,
+    "semester": "上",
+    "chapter": "四年级上册 第一单元 冷与热",
+    "type": "conceptual",
+    "description": "知道气体、液体和固体一般都具有受热体积膨胀、遇冷体积缩小的性质，能解释常见生活现象。",
+    "mastery_criteria": [
+      "能用热胀冷缩解释瘪乒乓球泡热水鼓起、液体温度计液柱升降等现象",
+      "能说出铁轨留伸缩缝、架空电线夏天略松等工程防胀缩做法的道理"
+    ],
+    "diagnostic_question": {
+      "question": "把踩瘪但没有漏气的乒乓球放进热水里，乒乓球很快鼓起来了，原因是？",
+      "answer": "球内空气受热体积膨胀"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:2.WZ.02",
+        "confidence": "inferred",
+        "note": "大象版小学科学该课的常见教学内容。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_p276",
+    "name": "动物的感知本领与季节适应",
+    "domain": "生命科学",
+    "grade": 4,
+    "semester": "上",
+    "chapter": "四年级上册 第三单元 动物与环境",
+    "type": "conceptual",
+    "description": "知道动物依靠眼、耳、鼻、触角、侧线等感官感知环境，并通过迁徙、冬眠、换毛、储粮等方式适应季节变化。",
+    "mastery_criteria": [
+      "能举例说明不同动物利用特化感官寻找食物或躲避危险的本领",
+      "能举例说明迁徙、冬眠、换毛等动物行为与季节变化的关系"
+    ],
+    "diagnostic_question": {
+      "question": "狗能够追踪气味找到目标，主要依靠哪一种特别灵敏的感觉器官？",
+      "answer": "鼻子"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:1.DQ.01",
+        "confidence": "inferred",
+        "note": "大象版小学科学该课的常见教学内容。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_p277",
+    "name": "陆地上的主要水体",
+    "domain": "地球与宇宙科学",
+    "grade": 4,
+    "semester": "下",
+    "chapter": "四年级下册 第二单元 自然界的水",
+    "type": "conceptual",
+    "description": "认识河流、湖泊、冰川、地下水等主要陆地水体类型及其特点，知道人类日常淡水主要来自陆地淡水资源。",
+    "mastery_criteria": [
+      "能说出河流、湖泊、冰川、地下水等陆地水体的基本特征",
+      "知道冰川储存了地球大部分淡水，可直接利用的河湖水和浅层地下水占比很少"
+    ],
+    "diagnostic_question": {
+      "question": "下列哪一项属于陆地上的水体？",
+      "answer": "长江"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:2.DQ.02",
+        "confidence": "inferred",
+        "note": "大象版小学科学该课的常见教学内容。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_p278",
+    "name": "浮力的认识",
+    "domain": "物质科学",
+    "grade": 5,
+    "semester": "上",
+    "chapter": "五年级上册 第二单元 玩转游乐场",
+    "type": "conceptual",
+    "description": "知道浸入水中的物体都受到水对它竖直向上的托力即浮力，了解浮力与排开水体积及沉浮的关系。",
+    "mastery_criteria": [
+      "能说出浮力的方向是竖直向上，沉在水底的物体也受到浮力",
+      "能用增大排开水体积的方法解释橡皮泥做成船形后能浮在水面"
+    ],
+    "diagnostic_question": {
+      "question": "把一个充气皮球按进水里，手会感到水把皮球往上托，这个向上的托力叫什么？",
+      "answer": "浮力"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:3.WZ.01",
+        "confidence": "inferred",
+        "note": "大象版小学科学该课的常见教学内容。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_p279",
+    "name": "月相的变化规律",
+    "domain": "地球与宇宙科学",
+    "grade": 5,
+    "semester": "上",
+    "chapter": "五年级上册 第三单元 浩瀚宇宙",
+    "type": "conceptual",
+    "description": "知道月相是月球被太阳照亮的部分在地球上看到的形状变化，农历一个月内按新月、上弦月、满月、下弦月周期变化。",
+    "mastery_criteria": [
+      "能说出农历上半月亮面朝西逐渐变圆、下半月亮面朝东逐渐变亏的规律",
+      "知道农历十五前后可见满月，初一前后几乎看不到月亮"
+    ],
+    "diagnostic_question": {
+      "question": "我们在地球上看到月亮的形状有时像镰刀、有时像圆盘，这种现象叫做什么？",
+      "answer": "月相变化"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:3.DQ.02",
+        "confidence": "inferred",
+        "note": "大象版小学科学该课的常见教学内容。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_p280",
+    "name": "动物和植物的遗传与变异",
+    "domain": "生命科学",
+    "grade": 5,
+    "semester": "上",
+    "chapter": "五年级上册 第四单元 遗传和变异",
+    "type": "conceptual",
+    "description": "知道动物和植物的子代与亲代之间既有相似特征（遗传），也存在个体差异（变异），了解其在育种中的应用。",
+    "mastery_criteria": [
+      "能区分动植物亲代与子代特征中的遗传现象与变异现象",
+      "知道科学家可利用遗传和变异培育高产抗病等优良动植物品种"
+    ],
+    "diagnostic_question": {
+      "question": "「种瓜得瓜，种豆得豆」这句俗语描述的是生物的哪一种现象？",
+      "answer": "遗传"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:3.SM.04",
+        "confidence": "inferred",
+        "note": "大象版小学科学该课的常见教学内容。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_p281",
+    "name": "食物发霉的条件与防霉",
+    "domain": "生命科学",
+    "grade": 5,
+    "semester": "上",
+    "chapter": "五年级上册 第五单元 显微镜下的世界",
+    "type": "conceptual",
+    "description": "知道食物发霉是由霉菌生长繁殖引起的，温暖、潮湿的环境容易使食物发霉，掌握干燥、低温、真空等防霉方法。",
+    "mastery_criteria": [
+      "能用对比实验说明温暖和潮湿是促进食物发霉的重要条件",
+      "能说出晾晒干燥、冰箱冷藏、真空包装等防霉措施的科学依据"
+    ],
+    "diagnostic_question": {
+      "question": "馒头放久后表面长出绿黑色绒毛状斑点，主要是由什么引起的？",
+      "answer": "霉菌生长繁殖"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:3.SM.01",
+        "confidence": "inferred",
+        "note": "大象版小学科学该课的常见教学内容。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_p282",
+    "name": "微生物与传染病预防",
+    "domain": "生命科学",
+    "grade": 5,
+    "semester": "上",
+    "chapter": "五年级上册 第五单元 显微镜下的世界",
+    "type": "conceptual",
+    "description": "知道流感、普通感冒、细菌性痢疾等常见传染病是由病毒或细菌引起的，掌握勤洗手、通风、戴口罩、接种疫苗等预防措施。",
+    "mastery_criteria": [
+      "知道部分病毒和细菌会引发传染病，并能说出飞沫、接触等常见传播方式",
+      "能列举勤洗手、常通风、接种疫苗等日常预防传染病的有效做法"
+    ],
+    "diagnostic_question": {
+      "question": "流行性感冒容易在班级里传播，它主要是由哪一类微生物引起的？",
+      "answer": "病毒"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:3.SM.01",
+        "confidence": "inferred",
+        "note": "大象版小学科学该课的常见教学内容。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_p283",
+    "name": "电磁铁的性质与应用",
+    "domain": "物质科学",
+    "grade": 5,
+    "semester": "下",
+    "chapter": "五年级下册 第二单元 能量",
+    "type": "conceptual",
+    "description": "知道电磁铁通电产生磁性、断电磁性消失，磁力大小与线圈匝数和电流大小有关，磁极方向可通过改变电流方向或绕线方向来改变。",
+    "mastery_criteria": [
+      "能说出电磁铁通电有磁、断电失磁以及磁极可控的特点",
+      "能说出增加电池节数或增加线圈匝数可以增强电磁铁的磁力"
+    ],
+    "diagnostic_question": {
+      "question": "接通电流时电磁铁能吸引大头针，断开电流后大头针掉落，这说明电磁铁有什么特点？",
+      "answer": "通电有磁性，断电磁性消失"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:2.WZ.04",
+        "confidence": "inferred",
+        "note": "大象版小学科学该课的常见教学内容。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_p284",
+    "name": "电动机与能量的转化",
+    "domain": "物质科学",
+    "grade": 5,
+    "semester": "下",
+    "chapter": "五年级下册 第二单元 能量",
+    "type": "conceptual",
+    "description": "认识电能、机械能、热能、光能、声能、化学能等多种能量形式，知道电动机把电能转化为动能以及各种发电方式的能量转化。",
+    "mastery_criteria": [
+      "能说出电动机工作时把电能转化为机械能（动能）",
+      "能举例说明电灯、水力发电、风力发电等过程中的能量转化方向"
+    ],
+    "diagnostic_question": {
+      "question": "玩具小车里的电动机通电后转动起来，主要把电能转化成了什么能？",
+      "answer": "机械能（动能）"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:3.WZ.02",
+        "confidence": "inferred",
+        "note": "大象版小学科学该课的常见教学内容。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_p285",
+    "name": "生物启示与仿生设计",
+    "domain": "技术与工程",
+    "grade": 5,
+    "semester": "下",
+    "chapter": "五年级下册 第五单元 大自然里的老师",
+    "type": "application",
+    "description": "了解人们从生物形态、结构和功能中获得启示开展发明创造的仿生思想，能模仿生物特点进行简单工程设计。",
+    "mastery_criteria": [
+      "能举例说出苍耳与尼龙搭扣、鸟翼与机翼、蛋壳与薄壳屋顶等仿生实例",
+      "能针对防震、减阻等需求，从生物结构寻找原型并提出改进思路"
+    ],
+    "diagnostic_question": {
+      "question": "人们模仿苍耳果实表面带小倒钩的结构，发明了下面哪一种日常用品？",
+      "answer": "尼龙搭扣（魔术贴）"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:3.JG.02",
+        "confidence": "inferred",
+        "note": "大象版小学科学该课的常见教学内容。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_p286",
+    "name": "光的折射现象",
+    "domain": "物质科学",
+    "grade": 6,
+    "semester": "上",
+    "chapter": "六年级上册 第一单元 探寻光的路线",
+    "type": "conceptual",
+    "description": "知道光从一种透明介质斜射进入另一种透明介质时传播方向会发生偏折，能用光的折射解释水中筷子变弯等现象。",
+    "mastery_criteria": [
+      "能说出光从空气斜射入水或玻璃时会发生传播方向偏折",
+      "能用光的折射解释斜插水中的铅笔看似折断、池水看起来变浅等现象"
+    ],
+    "diagnostic_question": {
+      "question": "把一支铅笔斜插进盛满水的透明杯中，从侧面看铅笔好像在水面处「折断」了，这是由于什么？",
+      "answer": "光的折射"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:3.WZ.02",
+        "confidence": "inferred",
+        "note": "大象版小学科学该课的常见教学内容。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_p287",
+    "name": "雾、云、雨、雪的形成与水循环",
+    "domain": "地球与宇宙科学",
+    "grade": 6,
+    "semester": "上",
+    "chapter": "六年级上册 第二单元 水循环与天气",
+    "type": "conceptual",
+    "description": "知道水蒸气遇冷凝结成小水滴或小冰晶形成雾和云，液滴或冰晶增大下落形成雨和雪，理解海洋、大气与陆地间的水循环过程。",
+    "mastery_criteria": [
+      "能区分近地面的雾和高空的云都是水蒸气遇冷凝结成的小水滴或小冰晶",
+      "能用蒸发、凝结、降水、径流说明自然界的水循环过程"
+    ],
+    "diagnostic_question": {
+      "question": "高空飘浮的云和清晨地面附近的雾，主要都是由空气中的水蒸气遇冷发生什么变化形成的？",
+      "answer": "凝结成极小的水滴或小冰晶"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:3.DQ.01",
+        "confidence": "inferred",
+        "note": "大象版小学科学该课的常见教学内容。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_p288",
+    "name": "常见气象灾害与防灾减灾",
+    "domain": "地球与宇宙科学",
+    "grade": 6,
+    "semester": "上",
+    "chapter": "六年级上册 第二单元 水循环与天气",
+    "type": "application",
+    "description": "认识台风、暴雨洪涝、干旱、冰雹、寒潮等常见气象灾害的危害，掌握关注预警信号和科学避险的基本方法。",
+    "mastery_criteria": [
+      "能说出常见气象灾害对生产生活造成的危害",
+      "知道遇到台风、雷暴、暴雨洪涝等灾害时应采取的安全避险措施"
+    ],
+    "diagnostic_question": {
+      "question": "下列哪一项属于常见的气象灾害？",
+      "answer": "台风"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:3.DQ.03",
+        "confidence": "inferred",
+        "note": "大象版小学科学该课的常见教学内容。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_p289",
+    "name": "植物的光合作用",
+    "domain": "生命科学",
+    "grade": 6,
+    "semester": "上",
+    "chapter": "六年级上册 第四单元 食物与能量",
+    "type": "conceptual",
+    "description": "知道绿色植物的叶片在阳光照射下能把水和二氧化碳转化为自身生长所需的养料并释放氧气，是生态系统能量的起点。",
+    "mastery_criteria": [
+      "能说出绿色植物进行光合作用需要阳光、水和二氧化碳，生成养料和氧气",
+      "知道植物通过光合作用将光能转化为储存在食物中的化学能"
+    ],
+    "diagnostic_question": {
+      "question": "绿色植物进行光合作用的主要器官是什么？",
+      "answer": "绿色的叶"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:3.SM.03",
+        "confidence": "inferred",
+        "note": "大象版小学科学该课的常见教学内容。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_p290",
+    "name": "日晷的原理与计时",
+    "domain": "技术与工程",
+    "grade": 6,
+    "semester": "上",
+    "chapter": "六年级上册 第五单元 计时工具的发展",
+    "type": "conceptual",
+    "description": "知道日晷由晷针和晷面组成，利用一天中太阳位置变化引起晷针影子方向有规律移动的原理来计量白天时间。",
+    "mastery_criteria": [
+      "能说出日晷靠观察阳光下晷针影子的位置来读取时刻",
+      "知道日晷只能在晴朗的白天使用，阴雨天和夜晚无法计时"
+    ],
+    "diagnostic_question": {
+      "question": "古代日晷主要是利用什么自然现象来计量时间的？",
+      "answer": "一天中阳光下晷针影子的方向和位置有规律地移动"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:3.JG.01",
+        "confidence": "inferred",
+        "note": "大象版小学科学该课的常见教学内容。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_p291",
+    "name": "海洋资源的种类与利用",
+    "domain": "地球与宇宙科学",
+    "grade": 6,
+    "semester": "下",
+    "chapter": "六年级下册 第二单元 自然资源",
+    "type": "conceptual",
+    "description": "了解海洋蕴藏着丰富的生物资源、矿产资源、化学资源（如海盐）和潮汐能等能源，知道要合理开发并保护海洋环境。",
+    "mastery_criteria": [
+      "能列举海产品、海盐、海底油气、潮汐能等不同类型的海洋资源",
+      "知道过度捕捞和海洋污染会破坏海洋生态，应当合理利用与保护"
+    ],
+    "diagnostic_question": {
+      "question": "从海水中晒制食盐、提取镁等化学物质，开发利用的是哪类海洋资源？",
+      "answer": "海洋化学资源"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:3.DQ.03",
+        "confidence": "inferred",
+        "note": "大象版小学科学该课的常见教学内容。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_p292",
+    "name": "铁生锈的条件与防锈方法",
+    "domain": "物质科学",
+    "grade": 6,
+    "semester": "下",
+    "chapter": "六年级下册 第三单元 物质的变化",
+    "type": "conceptual",
+    "description": "知道铁锈是与铁不同的新物质（化学变化），铁生锈需要水和空气共同作用，可通过刷漆、涂油、镀金属、保持干燥等方法防锈。",
+    "mastery_criteria": [
+      "能根据铁锈红褐色、疏松、不能被磁铁吸引等特点判断铁生锈是化学变化",
+      "能用隔绝水或空气的道理说明刷漆、涂油、擦干存放等防锈方法"
+    ],
+    "diagnostic_question": {
+      "question": "铁钉生锈后变成红褐色疏松的铁锈，且铁锈不能被磁铁吸引，这说明铁生锈属于什么变化？",
+      "answer": "产生新物质的化学变化"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:3.WZ.03",
+        "confidence": "inferred",
+        "note": "大象版小学科学该课的常见教学内容。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_p293",
+    "name": "空气的成分",
+    "domain": "物质科学",
+    "grade": 6,
+    "semester": "下",
+    "chapter": "六年级下册 第三单元 物质的变化",
+    "type": "conceptual",
+    "description": "知道空气是由多种气体组成的混合物，按体积计氮气约占 78%、氧气约占 21%、二氧化碳等其他气体约占 1%，氧气能支持燃烧。",
+    "mastery_criteria": [
+      "能说出空气中体积占比最大的气体是氮气，其次是支持燃烧和呼吸的氧气",
+      "能用蜡烛在密闭杯中燃烧熄灭后水面上升的实验解释空气中约五分之一是氧气"
+    ],
+    "diagnostic_question": {
+      "question": "按体积计算，空气中占比最大的气体是哪一种？",
+      "answer": "氮气"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:3.WZ.03",
+        "confidence": "inferred",
+        "note": "大象版小学科学该课的常见教学内容。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_p294",
+    "name": "可持续发展与环境保护",
+    "domain": "地球与宇宙科学",
+    "grade": 6,
+    "semester": "下",
+    "chapter": "六年级下册 第四单元 人类发展与环境保护",
+    "type": "application",
+    "description": "理解人类发展与生态环境保护相互依存的关系，知道走绿色低碳、节约资源、保护生态的可持续发展道路的重要性。",
+    "mastery_criteria": [
+      "能说明既满足当代人需要又不损害后代人发展条件的可持续发展含义",
+      "能从绿色出行、垃圾分类、节约水电、保护植被等方面提出环保行动建议"
+    ],
+    "diagnostic_question": {
+      "question": "下面哪一种理念最符合「可持续发展」的要求？",
+      "answer": "既满足当代人生活需要，又保护好生态环境供后代持续发展"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:3.DQ.03",
+        "confidence": "inferred",
+        "note": "大象版小学科学该课的常见教学内容。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
     "id": "cns_j001",
     "name": "科学并不神秘",
     "domain": "物质科学",

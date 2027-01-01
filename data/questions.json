@@ -453934,5 +453934,2805 @@
     "verify": "'20%，32 克'",
     "id": "cnm_p306_q4",
     "topicId": "cnm_p306"
+  },
+  {
+    "id": "cns_p270_q1",
+    "topicId": "cns_p270",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "早晨面向太阳升起的东方站立时，你的身后是什么方向？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "北方"
+      },
+      {
+        "key": "B",
+        "text": "南方"
+      },
+      {
+        "key": "C",
+        "text": "西方"
+      },
+      {
+        "key": "D",
+        "text": "东方"
+      }
+    ],
+    "answer": "C",
+    "explanation": "东与西相对，面向东方时身后就是西方。",
+    "verify": "\"西方\""
+  },
+  {
+    "id": "cns_p270_q2",
+    "topicId": "cns_p270",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "小红站在小明的前面，那么小明站在小红的哪一边？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "左面"
+      },
+      {
+        "key": "B",
+        "text": "右面"
+      },
+      {
+        "key": "C",
+        "text": "前面"
+      },
+      {
+        "key": "D",
+        "text": "后面"
+      }
+    ],
+    "answer": "D",
+    "explanation": "前后是相对的位置关系，小红在小明前面，小明就在小红后面。",
+    "verify": "\"后面\""
+  },
+  {
+    "id": "cns_p270_q3",
+    "topicId": "cns_p270",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "傍晚面向落日所在的西方站立，你的左手边是什么方向？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "南方"
+      },
+      {
+        "key": "B",
+        "text": "北方"
+      },
+      {
+        "key": "C",
+        "text": "东方"
+      },
+      {
+        "key": "D",
+        "text": "西方"
+      }
+    ],
+    "answer": "A",
+    "explanation": "面向西方时，背后是东方，左边是南方，右边是北方。",
+    "verify": "\"南方\""
+  },
+  {
+    "id": "cns_p270_q4",
+    "topicId": "cns_p270",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "在操场上要向同学准确说明自己所站的位置，下面哪种说法最清楚？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "我离门口不太远"
+      },
+      {
+        "key": "B",
+        "text": "我在旗杆正东边约 10 步远"
+      },
+      {
+        "key": "C",
+        "text": "我站在一块空地上"
+      },
+      {
+        "key": "D",
+        "text": "我在校园里面"
+      }
+    ],
+    "answer": "B",
+    "explanation": "说明位置时要说清参照物、方向和大致距离，「在旗杆正东边约 10 步远」最准确。",
+    "verify": "\"我在旗杆正东边约 10 步远\""
+  },
+  {
+    "id": "cns_p271_q1",
+    "topicId": "cns_p271",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "拉动装满书的拉杆箱向前走时，手给拉杆箱施加的主要是什么力？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "推力"
+      },
+      {
+        "key": "B",
+        "text": "磁力"
+      },
+      {
+        "key": "C",
+        "text": "浮力"
+      },
+      {
+        "key": "D",
+        "text": "拉力"
+      }
+    ],
+    "answer": "D",
+    "explanation": "把物体朝自己这边拉动，施加的是拉力。",
+    "verify": "\"拉力\""
+  },
+  {
+    "id": "cns_p271_q2",
+    "topicId": "cns_p271",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "用手捏一块海绵，海绵变扁了，这说明力可以改变物体的什么？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "形状"
+      },
+      {
+        "key": "B",
+        "text": "材料种类"
+      },
+      {
+        "key": "C",
+        "text": "颜色"
+      },
+      {
+        "key": "D",
+        "text": "气味"
+      }
+    ],
+    "answer": "A",
+    "explanation": "用手挤压海绵使它变扁，说明力能改变物体的形状。",
+    "verify": "\"形状\""
+  },
+  {
+    "id": "cns_p271_q3",
+    "topicId": "cns_p271",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "以下哪一个动作主要用到推力？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "放风筝时收紧风筝线"
+      },
+      {
+        "key": "B",
+        "text": "用力把衣柜门合上"
+      },
+      {
+        "key": "C",
+        "text": "拉起窗帘的拉绳"
+      },
+      {
+        "key": "D",
+        "text": "拔河时使劲往回拽绳子"
+      }
+    ],
+    "answer": "B",
+    "explanation": "合上衣柜门是把门向外推离自己，主要用到推力；其余三项都是拉力。",
+    "verify": "\"用力把衣柜门合上\""
+  },
+  {
+    "id": "cns_p271_q4",
+    "topicId": "cns_p271",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "把橡皮筋拉长后松手它会恢复原状，把橡皮泥捏扁后松手它保持扁平，这说明什么？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "只有拉力才能让物体形变"
+      },
+      {
+        "key": "B",
+        "text": "橡皮泥不受力的作用"
+      },
+      {
+        "key": "C",
+        "text": "不同物体受力形变后，松手时的恢复情况不同"
+      },
+      {
+        "key": "D",
+        "text": "橡皮筋没有发生形变"
+      }
+    ],
+    "answer": "C",
+    "explanation": "橡皮筋发生弹性形变松手能恢复，橡皮泥松手不能自动恢复，说明不同物体受力形变后的恢复特性不同。",
+    "verify": "\"不同物体受力形变后，松手时的恢复情况不同\""
+  },
+  {
+    "id": "cns_p272_q1",
+    "topicId": "cns_p272",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "下列哪一组特征最符合鸟类的共同特点？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "体表有羽毛、有喙、卵生"
+      },
+      {
+        "key": "B",
+        "text": "体表有鳞片、用鳃呼吸"
+      },
+      {
+        "key": "C",
+        "text": "胎生、用乳汁哺育幼崽"
+      },
+      {
+        "key": "D",
+        "text": "身体分头胸腹、有三对足"
+      }
+    ],
+    "answer": "A",
+    "explanation": "鸟类体表覆盖羽毛，有翅膀和喙，通过产卵繁殖后代。",
+    "verify": "\"体表有羽毛、有喙、卵生\""
+  },
+  {
+    "id": "cns_p272_q2",
+    "topicId": "cns_p272",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "下面哪一种动物属于哺乳动物？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "金鱼"
+      },
+      {
+        "key": "B",
+        "text": "家猫"
+      },
+      {
+        "key": "C",
+        "text": "蜜蜂"
+      },
+      {
+        "key": "D",
+        "text": "麻雀"
+      }
+    ],
+    "answer": "B",
+    "explanation": "家猫体表有毛、胎生并用乳汁哺育幼猫，是哺乳动物。",
+    "verify": "\"家猫\""
+  },
+  {
+    "id": "cns_p272_q3",
+    "topicId": "cns_p272",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "企鹅不会飞，但体表覆盖羽毛且通过产卵繁殖，企鹅属于哪一类动物？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "昆虫"
+      },
+      {
+        "key": "B",
+        "text": "鱼类"
+      },
+      {
+        "key": "C",
+        "text": "鸟类"
+      },
+      {
+        "key": "D",
+        "text": "哺乳动物"
+      }
+    ],
+    "answer": "C",
+    "explanation": "会不会飞不是判断鸟类的唯一标准，企鹅有羽毛、喙且卵生，属于鸟类。",
+    "verify": "\"鸟类\""
+  },
+  {
+    "id": "cns_p272_q4",
+    "topicId": "cns_p272",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "鲸生活在海洋里，外形像鱼，但它用肺呼吸、胎生并哺乳，因此鲸属于哪一类动物？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "鱼类"
+      },
+      {
+        "key": "B",
+        "text": "鸟类"
+      },
+      {
+        "key": "C",
+        "text": "昆虫"
+      },
+      {
+        "key": "D",
+        "text": "哺乳动物"
+      }
+    ],
+    "answer": "D",
+    "explanation": "胎生和哺乳是哺乳动物的典型特征，鲸用肺呼吸、胎生哺乳，属于哺乳动物。",
+    "verify": "\"哺乳动物\""
+  },
+  {
+    "id": "cns_p273_q1",
+    "topicId": "cns_p273",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "下面哪种物体既有固定形状又有固定体积？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "牛奶"
+      },
+      {
+        "key": "B",
+        "text": "木块"
+      },
+      {
+        "key": "C",
+        "text": "自来水"
+      },
+      {
+        "key": "D",
+        "text": "空气"
+      }
+    ],
+    "answer": "B",
+    "explanation": "木块是固体，有固定的形状和体积；水和牛奶是液体，空气是气体。",
+    "verify": "\"木块\""
+  },
+  {
+    "id": "cns_p273_q2",
+    "topicId": "cns_p273",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "把一杯水倒进不同形状的瓶子里，水的形状会随瓶子改变，但水的体积会怎样？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "变大很多"
+      },
+      {
+        "key": "B",
+        "text": "变小很多"
+      },
+      {
+        "key": "C",
+        "text": "保持不变"
+      },
+      {
+        "key": "D",
+        "text": "完全消失"
+      }
+    ],
+    "answer": "C",
+    "explanation": "液体没有固定形状，但有一定的体积，倒入不同容器体积不变。",
+    "verify": "\"保持不变\""
+  },
+  {
+    "id": "cns_p273_q3",
+    "topicId": "cns_p273",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "用量筒测量一杯水的体积时，读数时视线应当怎样？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "任意角度看都可以"
+      },
+      {
+        "key": "B",
+        "text": "从上方俯视液面"
+      },
+      {
+        "key": "C",
+        "text": "从下方仰视液面"
+      },
+      {
+        "key": "D",
+        "text": "与凹液面的最低处保持水平"
+      }
+    ],
+    "answer": "D",
+    "explanation": "读取量筒刻度时，视线要与凹液面最低处相平，避免俯视偏大或仰视偏小。",
+    "verify": "\"与凹液面的最低处保持水平\""
+  },
+  {
+    "id": "cns_p273_q4",
+    "topicId": "cns_p273",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "下面关于固体、液体和气体的比较，哪一项说法正确？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "气体没有固定形状，但很容易被压缩改变体积"
+      },
+      {
+        "key": "B",
+        "text": "液体和固体都能流动"
+      },
+      {
+        "key": "C",
+        "text": "所有固体都比液体重"
+      },
+      {
+        "key": "D",
+        "text": "只有固体有质量，气体没有质量"
+      }
+    ],
+    "answer": "A",
+    "explanation": "气体无固定形状也无固定体积，容易被压缩；三态物质都有质量，固体不易流动。",
+    "verify": "\"气体没有固定形状，但很容易被压缩改变体积\""
+  },
+  {
+    "id": "cns_p274_q1",
+    "topicId": "cns_p274",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "物体运动的速度可以通过下面哪一个关系式来计算？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "速度 = 时间 ÷ 路程"
+      },
+      {
+        "key": "B",
+        "text": "速度 = 路程 + 时间"
+      },
+      {
+        "key": "C",
+        "text": "速度 = 路程 ÷ 时间"
+      },
+      {
+        "key": "D",
+        "text": "速度 = 路程 × 时间"
+      }
+    ],
+    "answer": "C",
+    "explanation": "速度表示单位时间内通过的路程，计算公式为速度 = 路程 ÷ 时间。",
+    "verify": "\"速度 = 路程 ÷ 时间\""
+  },
+  {
+    "id": "cns_p274_q2",
+    "topicId": "cns_p274",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "一辆电动小车 4 秒沿直线跑了 12 米，它的运动速度是多少？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "8 米/秒"
+      },
+      {
+        "key": "B",
+        "text": "48 米/秒"
+      },
+      {
+        "key": "C",
+        "text": "2 米/秒"
+      },
+      {
+        "key": "D",
+        "text": "3 米/秒"
+      }
+    ],
+    "answer": "D",
+    "explanation": "速度 = 路程 ÷ 时间 = 12 ÷ 4 = 3（米/秒）。",
+    "verify": "\"3 米/秒\""
+  },
+  {
+    "id": "cns_p274_q3",
+    "topicId": "cns_p274",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "小明 10 秒跑了 50 米，小红 8 秒跑了 48 米，谁跑得更快？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "小红更快"
+      },
+      {
+        "key": "B",
+        "text": "两人一样快"
+      },
+      {
+        "key": "C",
+        "text": "无法比较"
+      },
+      {
+        "key": "D",
+        "text": "小明更快"
+      }
+    ],
+    "answer": "A",
+    "explanation": "小明速度是 50÷10=5 米/秒，小红速度是 48÷8=6 米/秒，6 > 5，小红更快。",
+    "verify": "\"小红更快\""
+  },
+  {
+    "id": "cns_p274_q4",
+    "topicId": "cns_p274",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "将正常步行、普通自行车、高铁和民航客机按速度从慢到快排列，正确的是哪一项？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "民航客机、高铁、自行车、步行"
+      },
+      {
+        "key": "B",
+        "text": "步行、自行车、高铁、民航客机"
+      },
+      {
+        "key": "C",
+        "text": "自行车、步行、高铁、民航客机"
+      },
+      {
+        "key": "D",
+        "text": "步行、高铁、自行车、民航客机"
+      }
+    ],
+    "answer": "B",
+    "explanation": "常见速度大致为步行约 4–5 km/h、自行车约 15 km/h、高铁约 300 km/h、客机约 800–900 km/h。",
+    "verify": "\"步行、自行车、高铁、民航客机\""
+  },
+  {
+    "id": "cns_p275_q1",
+    "topicId": "cns_p275",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "把踩瘪但没有漏气的乒乓球放进热水里，乒乓球很快鼓起来了，原因是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "热水钻进了球里面"
+      },
+      {
+        "key": "B",
+        "text": "球内空气遇冷收缩"
+      },
+      {
+        "key": "C",
+        "text": "球壳变重了"
+      },
+      {
+        "key": "D",
+        "text": "球内空气受热体积膨胀"
+      }
+    ],
+    "answer": "D",
+    "explanation": "乒乓球里的空气受热膨胀，向外顶起凹陷的球壁使球复原。",
+    "verify": "\"球内空气受热体积膨胀\""
+  },
+  {
+    "id": "cns_p275_q2",
+    "topicId": "cns_p275",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "常用液体温度计能够测量温度高低，主要利用了液体的什么性质？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "热胀冷缩"
+      },
+      {
+        "key": "B",
+        "text": "容易溶解"
+      },
+      {
+        "key": "C",
+        "text": "能导电"
+      },
+      {
+        "key": "D",
+        "text": "会流动"
+      }
+    ],
+    "answer": "A",
+    "explanation": "温度计玻璃泡里的液体受热膨胀液柱上升，遇冷收缩液柱下降。",
+    "verify": "\"热胀冷缩\""
+  },
+  {
+    "id": "cns_p275_q3",
+    "topicId": "cns_p275",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "把套着气球的空玻璃瓶先放进热水、再放进冷水，气球会怎样变化？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "先变瘪后鼓起"
+      },
+      {
+        "key": "B",
+        "text": "先鼓起后变瘪"
+      },
+      {
+        "key": "C",
+        "text": "一直不变"
+      },
+      {
+        "key": "D",
+        "text": "两杯水里都一直鼓起"
+      }
+    ],
+    "answer": "B",
+    "explanation": "瓶内空气在热水中受热膨胀使气球鼓起，放入冷水后空气遇冷收缩使气球变瘪。",
+    "verify": "\"先鼓起后变瘪\""
+  },
+  {
+    "id": "cns_p275_q4",
+    "topicId": "cns_p275",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "铺设铁轨或修筑水泥路面时，工人在接缝处留出窄缝主要是为了防止什么？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "车辆行驶时太安静"
+      },
+      {
+        "key": "B",
+        "text": "雨水流走太快"
+      },
+      {
+        "key": "C",
+        "text": "夏天温度升高时材料受热膨胀拱起损坏"
+      },
+      {
+        "key": "D",
+        "text": "冬天路面结冰"
+      }
+    ],
+    "answer": "C",
+    "explanation": "钢铁和混凝土等固体也会热胀冷缩，预留伸缩缝可防止夏季受热膨胀造成路面或铁轨变形损坏。",
+    "verify": "\"夏天温度升高时材料受热膨胀拱起损坏\""
+  },
+  {
+    "id": "cns_p276_q1",
+    "topicId": "cns_p276",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "狗能够追踪气味找到目标，主要依靠哪一种特别灵敏的感觉器官？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "鼻子"
+      },
+      {
+        "key": "B",
+        "text": "眼睛"
+      },
+      {
+        "key": "C",
+        "text": "爪子"
+      },
+      {
+        "key": "D",
+        "text": "尾巴"
+      }
+    ],
+    "answer": "A",
+    "explanation": "狗的嗅觉十分发达，主要靠鼻子感知空气中微弱的气味。",
+    "verify": "\"鼻子\""
+  },
+  {
+    "id": "cns_p276_q2",
+    "topicId": "cns_p276",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "天气转冷后，青蛙和刺猬躲进洞穴里不吃不动直到春天苏醒，这种行为叫什么？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "迁徙"
+      },
+      {
+        "key": "B",
+        "text": "冬眠"
+      },
+      {
+        "key": "C",
+        "text": "换毛"
+      },
+      {
+        "key": "D",
+        "text": "筑巢"
+      }
+    ],
+    "answer": "B",
+    "explanation": "冬季气温降低、食物减少，青蛙、刺猬等动物通过冬眠减少能量消耗以度过寒冬。",
+    "verify": "\"冬眠\""
+  },
+  {
+    "id": "cns_p276_q3",
+    "topicId": "cns_p276",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "小狗、绵羊等动物在秋冬到来前会长出更厚密的绒毛，这样做的主要作用是什么？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "更容易寻找食物"
+      },
+      {
+        "key": "B",
+        "text": "跑得更快"
+      },
+      {
+        "key": "C",
+        "text": "帮助保暖过冬"
+      },
+      {
+        "key": "D",
+        "text": "方便游泳"
+      }
+    ],
+    "answer": "C",
+    "explanation": "动物秋冬换上厚密的冬毛可以减少热量散失，帮助适应寒冷季节。",
+    "verify": "\"帮助保暖过冬\""
+  },
+  {
+    "id": "cns_p276_q4",
+    "topicId": "cns_p276",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "鱼类身体两侧的侧线主要帮助它们在水中完成什么？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "咀嚼食物"
+      },
+      {
+        "key": "B",
+        "text": "储存脂肪"
+      },
+      {
+        "key": "C",
+        "text": "呼吸空气"
+      },
+      {
+        "key": "D",
+        "text": "感知水流方向和周围物体的振动"
+      }
+    ],
+    "answer": "D",
+    "explanation": "鱼类的侧线是重要的感觉器官，能敏锐感知水流方向、水压变化与物体振动。",
+    "verify": "\"感知水流方向和周围物体的振动\""
+  },
+  {
+    "id": "cns_p277_q1",
+    "topicId": "cns_p277",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "下列哪一项属于陆地上的水体？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "太平洋"
+      },
+      {
+        "key": "B",
+        "text": "长江"
+      },
+      {
+        "key": "C",
+        "text": "大西洋"
+      },
+      {
+        "key": "D",
+        "text": "印度洋"
+      }
+    ],
+    "answer": "B",
+    "explanation": "长江是陆地上的河流，属于陆地水体；其余三项都是海洋。",
+    "verify": "\"长江\""
+  },
+  {
+    "id": "cns_p277_q2",
+    "topicId": "cns_p277",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "陆地上的淡水资源中，储水量最大的是哪一种水体？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "河流"
+      },
+      {
+        "key": "B",
+        "text": "湖泊"
+      },
+      {
+        "key": "C",
+        "text": "冰川"
+      },
+      {
+        "key": "D",
+        "text": "池塘"
+      }
+    ],
+    "answer": "C",
+    "explanation": "地球上的淡水绝大多数以冰川形式储存在两极和高山地区。",
+    "verify": "\"冰川\""
+  },
+  {
+    "id": "cns_p277_q3",
+    "topicId": "cns_p277",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "雨水渗入土壤和岩层缝隙中，在地下积聚形成的水体叫什么？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "海水"
+      },
+      {
+        "key": "B",
+        "text": "冰川"
+      },
+      {
+        "key": "C",
+        "text": "云层"
+      },
+      {
+        "key": "D",
+        "text": "地下水"
+      }
+    ],
+    "answer": "D",
+    "explanation": "降水渗入地下透水层积聚起来的水称为地下水，是重要的陆地水体。",
+    "verify": "\"地下水\""
+  },
+  {
+    "id": "cns_p277_q4",
+    "topicId": "cns_p277",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "地球表面约七成被水覆盖，但人类仍要十分珍惜淡水，最主要的原因是什么？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "地球上的水大部分是咸的海水，可直接利用的陆地淡水占比极少"
+      },
+      {
+        "key": "B",
+        "text": "淡水不能用来浇灌农田"
+      },
+      {
+        "key": "C",
+        "text": "河水不会流动"
+      },
+      {
+        "key": "D",
+        "text": "海洋里没有任何生物"
+      }
+    ],
+    "answer": "A",
+    "explanation": "地球上约 97% 是海洋咸水，淡水中又大部分是难直接利用的冰川和深层地下水，人类可直接利用的河湖水与浅层地下水极少。",
+    "verify": "\"地球上的水大部分是咸的海水，可直接利用的陆地淡水占比极少\""
+  },
+  {
+    "id": "cns_p278_q1",
+    "topicId": "cns_p278",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "把一个充气皮球按进水里，手会感到水把皮球往上托，这个向上的托力叫什么？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "弹力"
+      },
+      {
+        "key": "B",
+        "text": "重力"
+      },
+      {
+        "key": "C",
+        "text": "浮力"
+      },
+      {
+        "key": "D",
+        "text": "摩擦力"
+      }
+    ],
+    "answer": "C",
+    "explanation": "水对浸入其中的物体有竖直向上的托力，叫做浮力。",
+    "verify": "\"浮力\""
+  },
+  {
+    "id": "cns_p278_q2",
+    "topicId": "cns_p278",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "浸入水中的物体受到的浮力方向总是怎样的？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "水平向左"
+      },
+      {
+        "key": "B",
+        "text": "朝任意方向"
+      },
+      {
+        "key": "C",
+        "text": "竖直向下"
+      },
+      {
+        "key": "D",
+        "text": "竖直向上"
+      }
+    ],
+    "answer": "D",
+    "explanation": "无论物体是漂浮还是下沉，水对它施加的浮力方向始终竖直向上。",
+    "verify": "\"竖直向上\""
+  },
+  {
+    "id": "cns_p278_q3",
+    "topicId": "cns_p278",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "一块沉在水底的石块是否受到水的浮力？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "受到浮力，只是浮力小于重力"
+      },
+      {
+        "key": "B",
+        "text": "完全不受浮力"
+      },
+      {
+        "key": "C",
+        "text": "浮力大于重力"
+      },
+      {
+        "key": "D",
+        "text": "只有木头才受浮力"
+      }
+    ],
+    "answer": "A",
+    "explanation": "浸入水中的石块同样受到竖直向上的浮力，因为重力大于浮力所以沉在水中。",
+    "verify": "\"受到浮力，只是浮力小于重力\""
+  },
+  {
+    "id": "cns_p278_q4",
+    "topicId": "cns_p278",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "一团橡皮泥放进水里会下沉，把它捏成空心小船后却能浮在水面，主要原因是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "橡皮泥的质量变轻了"
+      },
+      {
+        "key": "B",
+        "text": "船形增大了排开水的体积，获得的浮力变大"
+      },
+      {
+        "key": "C",
+        "text": "水的颜色改变了"
+      },
+      {
+        "key": "D",
+        "text": "橡皮泥变成了木头"
+      }
+    ],
+    "answer": "B",
+    "explanation": "做成空心船形后质量未变，但浸入水时排开水的体积明显增大，所受浮力增大从而浮在水面。",
+    "verify": "\"船形增大了排开水的体积，获得的浮力变大\""
+  },
+  {
+    "id": "cns_p279_q1",
+    "topicId": "cns_p279",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "我们在地球上看到月亮的形状有时像镰刀、有时像圆盘，这种现象叫做什么？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "彩虹"
+      },
+      {
+        "key": "B",
+        "text": "昼夜交替"
+      },
+      {
+        "key": "C",
+        "text": "日食"
+      },
+      {
+        "key": "D",
+        "text": "月相变化"
+      }
+    ],
+    "answer": "D",
+    "explanation": "月亮在圆缺变化过程中呈现出的各种形状叫做月相。",
+    "verify": "\"月相变化\""
+  },
+  {
+    "id": "cns_p279_q2",
+    "topicId": "cns_p279",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "农历一个月里，月相从新月到满月再回到新月，大致经历多长时间？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "约一个月"
+      },
+      {
+        "key": "B",
+        "text": "一年"
+      },
+      {
+        "key": "C",
+        "text": "一天"
+      },
+      {
+        "key": "D",
+        "text": "一周"
+      }
+    ],
+    "answer": "A",
+    "explanation": "月球绕地球公转一周并形成一次完整月相变化周期大约是一个农历月（约 29.5 天）。",
+    "verify": "\"约一个月\""
+  },
+  {
+    "id": "cns_p279_q3",
+    "topicId": "cns_p279",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "农历初七、初八傍晚在西方天空看到的半圆形月亮（上弦月），它的亮面朝向哪一边？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "朝东"
+      },
+      {
+        "key": "B",
+        "text": "朝西"
+      },
+      {
+        "key": "C",
+        "text": "朝北"
+      },
+      {
+        "key": "D",
+        "text": "整圈全亮"
+      }
+    ],
+    "answer": "B",
+    "explanation": "农历上半月（初一到十五），月相由缺变圆，亮面朝西。",
+    "verify": "\"朝西\""
+  },
+  {
+    "id": "cns_p279_q4",
+    "topicId": "cns_p279",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "下面哪一项正确说明了月相变化的原因？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "地球自己停止了转动"
+      },
+      {
+        "key": "B",
+        "text": "月球自己忽大忽小"
+      },
+      {
+        "key": "C",
+        "text": "月球绕地球转动，太阳照亮月球的那一半从地球看角度不断变化"
+      },
+      {
+        "key": "D",
+        "text": "云层每天按固定形状遮挡月亮"
+      }
+    ],
+    "answer": "C",
+    "explanation": "月球本身不发光，随月球绕地球公转，日、地、月三者相对位置周期性改变，使我们看到的月球被照亮部分形状随之变化。",
+    "verify": "\"月球绕地球转动，太阳照亮月球的那一半从地球看角度不断变化\""
+  },
+  {
+    "id": "cns_p280_q1",
+    "topicId": "cns_p280",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "「种瓜得瓜，种豆得豆」这句俗语描述的是生物的哪一种现象？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "遗传"
+      },
+      {
+        "key": "B",
+        "text": "变异"
+      },
+      {
+        "key": "C",
+        "text": "冬眠"
+      },
+      {
+        "key": "D",
+        "text": "迁徙"
+      }
+    ],
+    "answer": "A",
+    "explanation": "子代保留了亲代的相似特征，称为遗传。",
+    "verify": "\"遗传\""
+  },
+  {
+    "id": "cns_p280_q2",
+    "topicId": "cns_p280",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "一只母猫生下的几只小猫毛色花纹不完全相同，这体现了生物的什么现象？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "遗传"
+      },
+      {
+        "key": "B",
+        "text": "变异"
+      },
+      {
+        "key": "C",
+        "text": "光合作用"
+      },
+      {
+        "key": "D",
+        "text": "蒸发"
+      }
+    ],
+    "answer": "B",
+    "explanation": "亲代与子代之间或同代个体之间存在的差异叫做变异。",
+    "verify": "\"变异\""
+  },
+  {
+    "id": "cns_p280_q3",
+    "topicId": "cns_p280",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "关于动植物的遗传和变异，下面哪一项说法正确？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "变异一定对生物有害"
+      },
+      {
+        "key": "B",
+        "text": "只有人类有遗传和变异，动植物没有"
+      },
+      {
+        "key": "C",
+        "text": "动植物都普遍存在遗传和变异现象"
+      },
+      {
+        "key": "D",
+        "text": "植物只有遗传，没有变异"
+      }
+    ],
+    "answer": "C",
+    "explanation": "遗传和变异是所有生物界普遍存在的生命现象，人类、动物和植物都有。",
+    "verify": "\"动植物都普遍存在遗传和变异现象\""
+  },
+  {
+    "id": "cns_p280_q4",
+    "topicId": "cns_p280",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "农业科学家通过杂交选育出高产抗倒伏的水稻新品种，主要利用了生物的什么规律？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "水的三态变化"
+      },
+      {
+        "key": "B",
+        "text": "热胀冷缩"
+      },
+      {
+        "key": "C",
+        "text": "光的反射"
+      },
+      {
+        "key": "D",
+        "text": "遗传和变异"
+      }
+    ],
+    "answer": "D",
+    "explanation": "杂交育种通过组合亲本优良基因产生有利变异，再稳定遗传给后代，培育出优良新品种。",
+    "verify": "\"遗传和变异\""
+  },
+  {
+    "id": "cns_p281_q1",
+    "topicId": "cns_p281",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "馒头放久后表面长出绿黑色绒毛状斑点，主要是由什么引起的？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "铁锈附着"
+      },
+      {
+        "key": "B",
+        "text": "霉菌生长繁殖"
+      },
+      {
+        "key": "C",
+        "text": "盐粒结晶"
+      },
+      {
+        "key": "D",
+        "text": "阳光晒干"
+      }
+    ],
+    "answer": "B",
+    "explanation": "食物发霉是由霉菌（真菌的一类微生物）大量生长繁殖造成的。",
+    "verify": "\"霉菌生长繁殖\""
+  },
+  {
+    "id": "cns_p281_q2",
+    "topicId": "cns_p281",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "在以下哪种环境里，新鲜面包最容易在几天内长出霉斑？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "高温烘干密封"
+      },
+      {
+        "key": "B",
+        "text": "寒冷干燥"
+      },
+      {
+        "key": "C",
+        "text": "温暖潮湿"
+      },
+      {
+        "key": "D",
+        "text": "低温冷冻"
+      }
+    ],
+    "answer": "C",
+    "explanation": "霉菌适宜在温暖、潮湿且有养分的环境中快速生长繁殖。",
+    "verify": "\"温暖潮湿\""
+  },
+  {
+    "id": "cns_p281_q3",
+    "topicId": "cns_p281",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "人们把香菇晒干、把剩菜放进冰箱冷藏，这些做法能防霉的主要道理是什么？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "让食物变成金属"
+      },
+      {
+        "key": "B",
+        "text": "增加空气中的霉菌孢子"
+      },
+      {
+        "key": "C",
+        "text": "增加水分和温度"
+      },
+      {
+        "key": "D",
+        "text": "破坏霉菌生长所需的潮湿或温暖条件"
+      }
+    ],
+    "answer": "D",
+    "explanation": "晒干去除了水分，冷藏降低了温度，都能有效抑制霉菌繁殖从而延长保质期。",
+    "verify": "\"破坏霉菌生长所需的潮湿或温暖条件\""
+  },
+  {
+    "id": "cns_p281_q4",
+    "topicId": "cns_p281",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "要做对比实验验证「水分是否会影响馒头发霉」，两片相同的馒头应该怎样设置条件？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "一片滴水、一片干燥，两片都放在相同温度的温暖处"
+      },
+      {
+        "key": "B",
+        "text": "一片滴水放温暖处，一片干燥放冰箱里"
+      },
+      {
+        "key": "C",
+        "text": "两片都不滴水，分别放温暖处和寒冷处"
+      },
+      {
+        "key": "D",
+        "text": "一片用馒头，一片用苹果，都滴水"
+      }
+    ],
+    "answer": "A",
+    "explanation": "对比实验只能改变要研究的那一个条件（水分），温度、食物种类等其他条件必须保持相同。",
+    "verify": "\"一片滴水、一片干燥，两片都放在相同温度的温暖处\""
+  },
+  {
+    "id": "cns_p282_q1",
+    "topicId": "cns_p282",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "流行性感冒容易在班级里传播，它主要是由哪一类微生物引起的？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "细沙"
+      },
+      {
+        "key": "B",
+        "text": "铁屑"
+      },
+      {
+        "key": "C",
+        "text": "病毒"
+      },
+      {
+        "key": "D",
+        "text": "植物花粉"
+      }
+    ],
+    "answer": "C",
+    "explanation": "流行性感冒由流感病毒引起，可通过飞沫和接触传播。",
+    "verify": "\"病毒\""
+  },
+  {
+    "id": "cns_p282_q2",
+    "topicId": "cns_p282",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "在呼吸道传染病高发季节，下面哪一项是正确的日常预防习惯？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "对着同学近距离打喷嚏"
+      },
+      {
+        "key": "B",
+        "text": "与病人共用水杯和毛巾"
+      },
+      {
+        "key": "C",
+        "text": "教室紧闭门窗从不通风"
+      },
+      {
+        "key": "D",
+        "text": "勤用肥皂洗手、室内常开窗通风"
+      }
+    ],
+    "answer": "D",
+    "explanation": "勤洗手、常通风能有效减少病原体聚集与传播，是科学预防传染病的好习惯。",
+    "verify": "\"勤用肥皂洗手、室内常开窗通风\""
+  },
+  {
+    "id": "cns_p282_q3",
+    "topicId": "cns_p282",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "按计划接种疫苗能帮助预防多种传染病，疫苗的主要作用是什么？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "让人体产生针对特定病原体的抵抗力"
+      },
+      {
+        "key": "B",
+        "text": "代替每天吃饭和睡觉"
+      },
+      {
+        "key": "C",
+        "text": "让体温永远保持不变"
+      },
+      {
+        "key": "D",
+        "text": "直接把教室里的灰尘吹走"
+      }
+    ],
+    "answer": "A",
+    "explanation": "接种疫苗可刺激人体免疫系统产生保护性免疫力，降低感染或发展为重症的风险。",
+    "verify": "\"让人体产生针对特定病原体的抵抗力\""
+  },
+  {
+    "id": "cns_p282_q4",
+    "topicId": "cns_p282",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "生病同学戴口罩居家休息、健康同学勤洗手和接种疫苗，这些做法合起来体现了预防传染病的什么思路？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "完全不需要隔离和通风"
+      },
+      {
+        "key": "B",
+        "text": "控制传染源、切断传播途径和保护易感人群"
+      },
+      {
+        "key": "C",
+        "text": "只靠多喝热水就行"
+      },
+      {
+        "key": "D",
+        "text": "只有吃抗生素才能防病毒"
+      }
+    ],
+    "answer": "B",
+    "explanation": "居家休息与戴口罩控制传染源、勤洗手通风切断传播途径、接种疫苗保护易感人群，是预防传染病的三个关键环节。",
+    "verify": "\"控制传染源、切断传播途径和保护易感人群\""
+  },
+  {
+    "id": "cns_p283_q1",
+    "topicId": "cns_p283",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "接通电流时电磁铁能吸引大头针，断开电流后大头针掉落，这说明电磁铁有什么特点？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "永远都有磁性"
+      },
+      {
+        "key": "B",
+        "text": "通电后磁性消失"
+      },
+      {
+        "key": "C",
+        "text": "只能吸引塑料"
+      },
+      {
+        "key": "D",
+        "text": "通电有磁性，断电磁性消失"
+      }
+    ],
+    "answer": "D",
+    "explanation": "电磁铁的磁性由电流控制，通电时产生磁性，断电时磁性基本消失。",
+    "verify": "\"通电有磁性，断电磁性消失\""
+  },
+  {
+    "id": "cns_p283_q2",
+    "topicId": "cns_p283",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "制作一个简易电磁铁，通常需要把绝缘导线缠绕在下面哪一种材料上？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "铁钉"
+      },
+      {
+        "key": "B",
+        "text": "玻璃棒"
+      },
+      {
+        "key": "C",
+        "text": "塑料管"
+      },
+      {
+        "key": "D",
+        "text": "木棍"
+      }
+    ],
+    "answer": "A",
+    "explanation": "铁芯能被通电线圈磁化从而大大增强磁性，通常选用铁钉作铁芯。",
+    "verify": "\"铁钉\""
+  },
+  {
+    "id": "cns_p283_q3",
+    "topicId": "cns_p283",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "其他条件不变时，想让电磁铁吸起更多大头针，下面哪种做法可行？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "减少线圈匝数"
+      },
+      {
+        "key": "B",
+        "text": "增加线圈匝数或串联增加电池节数"
+      },
+      {
+        "key": "C",
+        "text": "把铁钉换成木筷"
+      },
+      {
+        "key": "D",
+        "text": "减少电池节数"
+      }
+    ],
+    "answer": "B",
+    "explanation": "电磁铁的磁力大小与电流大小和线圈匝数有关，增加电池节数或线圈匝数可增强磁力。",
+    "verify": "\"增加线圈匝数或串联增加电池节数\""
+  },
+  {
+    "id": "cns_p283_q4",
+    "topicId": "cns_p283",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "如果把电磁铁两端的电池正负极对调连接，电磁铁会发生什么变化？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "铁钉熔化"
+      },
+      {
+        "key": "B",
+        "text": "变成不能导电的绝缘体"
+      },
+      {
+        "key": "C",
+        "text": "南北极对调"
+      },
+      {
+        "key": "D",
+        "text": "彻底失去磁性"
+      }
+    ],
+    "answer": "C",
+    "explanation": "改变通入线圈的电流方向（对调电池正负极），电磁铁的 N 极和 S 极就会互换。",
+    "verify": "\"南北极对调\""
+  },
+  {
+    "id": "cns_p284_q1",
+    "topicId": "cns_p284",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "玩具小车里的电动机通电后转动起来，主要把电能转化成了什么能？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "机械能（动能）"
+      },
+      {
+        "key": "B",
+        "text": "化学能"
+      },
+      {
+        "key": "C",
+        "text": "核能"
+      },
+      {
+        "key": "D",
+        "text": "太阳能"
+      }
+    ],
+    "answer": "A",
+    "explanation": "电动机通电转动对外做功，主要将电能转化为机械能（动能）。",
+    "verify": "\"机械能（动能）\""
+  },
+  {
+    "id": "cns_p284_q2",
+    "topicId": "cns_p284",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "风力发电机转动叶片发出电能，主要实现了怎样的能量转化？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "电能转化为风能"
+      },
+      {
+        "key": "B",
+        "text": "风能（机械能）转化为电能"
+      },
+      {
+        "key": "C",
+        "text": "热能转化为光能"
+      },
+      {
+        "key": "D",
+        "text": "化学能转化为声能"
+      }
+    ],
+    "answer": "B",
+    "explanation": "风力发电机利用流动空气的机械能推动叶轮旋转发电，将风能转化为电能。",
+    "verify": "\"风能（机械能）转化为电能\""
+  },
+  {
+    "id": "cns_p284_q3",
+    "topicId": "cns_p284",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "家用电水壶通电把冷水烧开，这一过程主要是把电能转化成什么能？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "磁能"
+      },
+      {
+        "key": "B",
+        "text": "声能"
+      },
+      {
+        "key": "C",
+        "text": "热能"
+      },
+      {
+        "key": "D",
+        "text": "光能"
+      }
+    ],
+    "answer": "C",
+    "explanation": "电水壶内的电热丝通电发热，将电能主要转化为热能。",
+    "verify": "\"热能\""
+  },
+  {
+    "id": "cns_p284_q4",
+    "topicId": "cns_p284",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "反复快速搓手时双手会发热，这个过程体现了能量之间怎样的转化？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "电能转化为光能"
+      },
+      {
+        "key": "B",
+        "text": "能量凭空产生"
+      },
+      {
+        "key": "C",
+        "text": "热能转化为机械能"
+      },
+      {
+        "key": "D",
+        "text": "机械能转化为热能"
+      }
+    ],
+    "answer": "D",
+    "explanation": "搓手克服摩擦做功消耗机械能并产生热量，说明机械能可以转化为热能，能量不会凭空产生。",
+    "verify": "\"机械能转化为热能\""
+  },
+  {
+    "id": "cns_p285_q1",
+    "topicId": "cns_p285",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "人们模仿苍耳果实表面带小倒钩的结构，发明了下面哪一种日常用品？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "指南针"
+      },
+      {
+        "key": "B",
+        "text": "尼龙搭扣（魔术贴）"
+      },
+      {
+        "key": "C",
+        "text": "白炽灯泡"
+      },
+      {
+        "key": "D",
+        "text": "玻璃体温计"
+      }
+    ],
+    "answer": "B",
+    "explanation": "尼龙搭扣一面布满微小钩刺、一面是细密绒圈，正是受苍耳钩刺启发发明的仿生产品。",
+    "verify": "\"尼龙搭扣（魔术贴）\""
+  },
+  {
+    "id": "cns_p285_q2",
+    "topicId": "cns_p285",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "飞机机翼的外形设计最初主要受到哪一类生物的启发？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "蜗牛"
+      },
+      {
+        "key": "B",
+        "text": "蘑菇"
+      },
+      {
+        "key": "C",
+        "text": "鸟类"
+      },
+      {
+        "key": "D",
+        "text": "蚯蚓"
+      }
+    ],
+    "answer": "C",
+    "explanation": "人类观察鸟类展翅滑翔的翼型结构，从中获得灵感设计了飞机机翼。",
+    "verify": "\"鸟类\""
+  },
+  {
+    "id": "cns_p285_q3",
+    "topicId": "cns_p285",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "薄薄的鸡蛋壳能承受较大的均匀压力，建筑师受此启发设计出的薄壳屋顶有什么优点？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "完全不需要地基"
+      },
+      {
+        "key": "B",
+        "text": "比普通屋顶更重更费料"
+      },
+      {
+        "key": "C",
+        "text": "只能用鸡蛋壳建造"
+      },
+      {
+        "key": "D",
+        "text": "用料较省且结构稳固、跨度大"
+      }
+    ],
+    "answer": "D",
+    "explanation": "薄壳结构能将外力沿曲面均匀分散，因此用较薄的材料就能实现大跨度、高承重。",
+    "verify": "\"用料较省且结构稳固、跨度大\""
+  },
+  {
+    "id": "cns_p285_q4",
+    "topicId": "cns_p285",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "设计一个从高处落下能保护鸡蛋不破的空投包时，模仿蒲公英种子带绒毛伞状结构的主要目的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "增大空气阻力，减慢下落速度"
+      },
+      {
+        "key": "B",
+        "text": "让空投包发光"
+      },
+      {
+        "key": "C",
+        "text": "让空投包防水"
+      },
+      {
+        "key": "D",
+        "text": "让空投包更重下落更快"
+      }
+    ],
+    "answer": "A",
+    "explanation": "蒲公英冠毛像降落伞一样增大迎风面积和空气阻力，模仿这种结构可有效减慢下落着地速度，起到防震保护作用。",
+    "verify": "\"增大空气阻力，减慢下落速度\""
+  },
+  {
+    "id": "cns_p286_q1",
+    "topicId": "cns_p286",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "把一支铅笔斜插进盛满水的透明杯中，从侧面看铅笔好像在水面处「折断」了，这是由于什么？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "光的直线传播"
+      },
+      {
+        "key": "B",
+        "text": "磁铁吸引"
+      },
+      {
+        "key": "C",
+        "text": "光的折射"
+      },
+      {
+        "key": "D",
+        "text": "铅笔真的断了"
+      }
+    ],
+    "answer": "C",
+    "explanation": "水下铅笔反射的光从水斜射入空气时传播方向发生偏折，人眼沿直线反向看去感觉水下部分错位，这是光的折射。",
+    "verify": "\"光的折射\""
+  },
+  {
+    "id": "cns_p286_q2",
+    "topicId": "cns_p286",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "光从空气斜射进入水中或玻璃中时，它的传播路线会怎样？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "立刻停止传播"
+      },
+      {
+        "key": "B",
+        "text": "一定原路返回"
+      },
+      {
+        "key": "C",
+        "text": "完全不发生任何改变"
+      },
+      {
+        "key": "D",
+        "text": "在两种介质交界处发生偏折"
+      }
+    ],
+    "answer": "D",
+    "explanation": "光从一种透明介质斜射入另一种透明介质时，在分界面处会发生折射偏折。",
+    "verify": "\"在两种介质交界处发生偏折\""
+  },
+  {
+    "id": "cns_p286_q3",
+    "topicId": "cns_p286",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "站在清澈的小溪边看水底的鹅卵石，看到的石头位置比实际位置怎样？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "比实际位置浅一些"
+      },
+      {
+        "key": "B",
+        "text": "比实际位置深很多"
+      },
+      {
+        "key": "C",
+        "text": "和实际位置完全重合"
+      },
+      {
+        "key": "D",
+        "text": "看不见水底石头"
+      }
+    ],
+    "answer": "A",
+    "explanation": "水底石头反射的光从水斜射入空气时向水面偏折，逆着折射光线看去，石头的虚像显得比实际位置更浅。",
+    "verify": "\"比实际位置浅一些\""
+  },
+  {
+    "id": "cns_p286_q4",
+    "topicId": "cns_p286",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "下面哪一种常见现象不是由光的折射引起的？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "太阳光通过三棱镜分成七色光"
+      },
+      {
+        "key": "B",
+        "text": "平静湖面映出岸边柳树的清晰倒影"
+      },
+      {
+        "key": "C",
+        "text": "水中的鱼看起来比实际位置偏高"
+      },
+      {
+        "key": "D",
+        "text": "盛水碗底的硬币在加水后重新被看见"
+      }
+    ],
+    "answer": "B",
+    "explanation": "平静湖面的倒影属于光的反射（平面镜成像）；其余三项均涉及光的折射。",
+    "verify": "\"平静湖面映出岸边柳树的清晰倒影\""
+  },
+  {
+    "id": "cns_p287_q1",
+    "topicId": "cns_p287",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "高空飘浮的云和清晨地面附近的雾，主要都是由空气中的水蒸气遇冷发生什么变化形成的？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "蒸发变成氧气"
+      },
+      {
+        "key": "B",
+        "text": "溶解在尘土里"
+      },
+      {
+        "key": "C",
+        "text": "燃烧变成烟雾"
+      },
+      {
+        "key": "D",
+        "text": "凝结成极小的水滴或小冰晶"
+      }
+    ],
+    "answer": "D",
+    "explanation": "空气中的水蒸气遇冷在微小尘埃上凝结成大量小水滴或小冰晶，飘在近地面就是雾，在高空聚集就是云。",
+    "verify": "\"凝结成极小的水滴或小冰晶\""
+  },
+  {
+    "id": "cns_p287_q2",
+    "topicId": "cns_p287",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "云中的小水滴不断合并变大，重到空气托不住时落到地面，就形成了什么天气现象？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "下雨"
+      },
+      {
+        "key": "B",
+        "text": "起风"
+      },
+      {
+        "key": "C",
+        "text": "地震"
+      },
+      {
+        "key": "D",
+        "text": "日食"
+      }
+    ],
+    "answer": "A",
+    "explanation": "当云里的水滴增大到上升气流托不住时，就会降落到地面形成雨。",
+    "verify": "\"下雨\""
+  },
+  {
+    "id": "cns_p287_q3",
+    "topicId": "cns_p287",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "冬季高空温度低于 0℃，云层中的水蒸气直接凝华或水滴结成六角形冰晶落到地面，就形成了什么？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "沙尘"
+      },
+      {
+        "key": "B",
+        "text": "雪"
+      },
+      {
+        "key": "C",
+        "text": "露水"
+      },
+      {
+        "key": "D",
+        "text": "雾"
+      }
+    ],
+    "answer": "B",
+    "explanation": "高空低温条件下形成的冰晶聚集飘落到地面，气温较低未融化时就是雪。",
+    "verify": "\"雪\""
+  },
+  {
+    "id": "cns_p287_q4",
+    "topicId": "cns_p287",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "地球上的水在海洋、大气和陆地之间不断循环，推动地表水蒸发上升的最主要能量来源是什么？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "电磁铁"
+      },
+      {
+        "key": "B",
+        "text": "火山灰"
+      },
+      {
+        "key": "C",
+        "text": "太阳能"
+      },
+      {
+        "key": "D",
+        "text": "月光"
+      }
+    ],
+    "answer": "C",
+    "explanation": "太阳照射给地表水体提供热量，促使海洋和陆地水蒸发进入大气，驱动整个自然界水循环。",
+    "verify": "\"太阳能\""
+  },
+  {
+    "id": "cns_p288_q1",
+    "topicId": "cns_p288",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "下列哪一项属于常见的气象灾害？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "台风"
+      },
+      {
+        "key": "B",
+        "text": "地震"
+      },
+      {
+        "key": "C",
+        "text": "火山喷发"
+      },
+      {
+        "key": "D",
+        "text": "日食"
+      }
+    ],
+    "answer": "A",
+    "explanation": "台风、暴雨洪涝、干旱、冰雹、寒潮等属于气象灾害；地震和火山属于地质灾害。",
+    "verify": "\"台风\""
+  },
+  {
+    "id": "cns_p288_q2",
+    "topicId": "cns_p288",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "户外突然遭遇强雷电天气时，下面哪一种躲避方式最安全？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "躲在高大孤立的大树下"
+      },
+      {
+        "key": "B",
+        "text": "尽快进入有防雷设施的室内建筑"
+      },
+      {
+        "key": "C",
+        "text": "举着金属伞柄在空旷草地奔跑"
+      },
+      {
+        "key": "D",
+        "text": "站到高坡铁塔旁边"
+      }
+    ],
+    "answer": "B",
+    "explanation": "雷暴时大树、高塔和空旷处极易遭雷击，应尽快进入有防雷装置的室内躲避。",
+    "verify": "\"尽快进入有防雷设施的室内建筑\""
+  },
+  {
+    "id": "cns_p288_q3",
+    "topicId": "cns_p288",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "连续特大暴雨引发城市低洼路段严重积水时，行人应当怎样做？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "下水游泳抄近路"
+      },
+      {
+        "key": "B",
+        "text": "涉水走过积水较深的下穿立交桥"
+      },
+      {
+        "key": "C",
+        "text": "远离积水深处、下水道井盖和带电设施，向高处安全转移"
+      },
+      {
+        "key": "D",
+        "text": "靠在路边通电灯杆旁避雨"
+      }
+    ],
+    "answer": "C",
+    "explanation": "暴雨积水路段可能隐藏无盖井口或漏电风险，应远离低洼深水和电力设施并向高处转移。",
+    "verify": "\"远离积水深处、下水道井盖和带电设施，向高处安全转移\""
+  },
+  {
+    "id": "cns_p288_q4",
+    "topicId": "cns_p288",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "气象台发布暴雨或台风红色预警信号时，这意味着什么？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "天气即将放晴"
+      },
+      {
+        "key": "B",
+        "text": "适合去山区河谷露营"
+      },
+      {
+        "key": "C",
+        "text": "只是微风小雨，无需在意"
+      },
+      {
+        "key": "D",
+        "text": "灾害级别最高、危险性极大，应立即停课停工并采取防护避险措施"
+      }
+    ],
+    "answer": "D",
+    "explanation": "我国气象灾害预警信号一般分为蓝、黄、橙、红四级，红色为最高级别，表示危害极其严重，需立即避险。",
+    "verify": "\"灾害级别最高、危险性极大，应立即停课停工并采取防护避险措施\""
+  },
+  {
+    "id": "cns_p289_q1",
+    "topicId": "cns_p289",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "绿色植物进行光合作用的主要器官是什么？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "花瓣"
+      },
+      {
+        "key": "B",
+        "text": "绿色的叶"
+      },
+      {
+        "key": "C",
+        "text": "干枯的种子"
+      },
+      {
+        "key": "D",
+        "text": "地下的根毛"
+      }
+    ],
+    "answer": "B",
+    "explanation": "植物绿叶中含有大量叶绿体，是进行光合作用的主要器官。",
+    "verify": "\"绿色的叶\""
+  },
+  {
+    "id": "cns_p289_q2",
+    "topicId": "cns_p289",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "绿色植物在阳光下进行光合作用时，吸收的两种原料是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "淀粉和氮气"
+      },
+      {
+        "key": "B",
+        "text": "沙子和空气"
+      },
+      {
+        "key": "C",
+        "text": "水和二氧化碳"
+      },
+      {
+        "key": "D",
+        "text": "氧气和食盐"
+      }
+    ],
+    "answer": "C",
+    "explanation": "光合作用以水和二氧化碳为原料，在阳光照射下制造淀粉等养料并释放氧气。",
+    "verify": "\"水和二氧化碳\""
+  },
+  {
+    "id": "cns_p289_q3",
+    "topicId": "cns_p289",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "关于植物光合作用中的能量转化，下面哪一项描述正确？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "把声音能转化为电能"
+      },
+      {
+        "key": "B",
+        "text": "不需要任何能量"
+      },
+      {
+        "key": "C",
+        "text": "把养料全部烧成灰"
+      },
+      {
+        "key": "D",
+        "text": "把光能转化为储存在养料中的化学能"
+      }
+    ],
+    "answer": "D",
+    "explanation": "绿色植物利用光能将无机物合成有机物，把光能转化为化学能储存在养料中。",
+    "verify": "\"把光能转化为储存在养料中的化学能\""
+  },
+  {
+    "id": "cns_p289_q4",
+    "topicId": "cns_p289",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "为什么说绿色植物是食物链和生态系统能量的重要起点？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "绿色植物能通过光合作用自己制造食物，并为动物提供食物和氧气"
+      },
+      {
+        "key": "B",
+        "text": "所有植物都吃小昆虫"
+      },
+      {
+        "key": "C",
+        "text": "植物不需要阳光也能无限生长"
+      },
+      {
+        "key": "D",
+        "text": "植物跑得比动物快"
+      }
+    ],
+    "answer": "A",
+    "explanation": "绿色植物作为生产者通过光合作用制造有机物并释放氧气，是食草动物及整个食物网物质与能量的基础来源。",
+    "verify": "\"绿色植物能通过光合作用自己制造食物，并为动物提供食物和氧气\""
+  },
+  {
+    "id": "cns_p290_q1",
+    "topicId": "cns_p290",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "古代日晷主要是利用什么自然现象来计量时间的？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "金属摆锤来回摆动"
+      },
+      {
+        "key": "B",
+        "text": "沙粒从漏斗漏下"
+      },
+      {
+        "key": "C",
+        "text": "一天中阳光下晷针影子的方向和位置有规律地移动"
+      },
+      {
+        "key": "D",
+        "text": "水流从孔中滴落"
+      }
+    ],
+    "answer": "C",
+    "explanation": "日晷借助太阳东升西落引起的晷针投影规律移动来指示白天时刻。",
+    "verify": "\"一天中阳光下晷针影子的方向和位置有规律地移动\""
+  },
+  {
+    "id": "cns_p290_q2",
+    "topicId": "cns_p290",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "使用日晷计时有一个明显的局限，是什么？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "中午太阳高时完全没有影子"
+      },
+      {
+        "key": "B",
+        "text": "只能在冬天使用"
+      },
+      {
+        "key": "C",
+        "text": "每天只能用一次"
+      },
+      {
+        "key": "D",
+        "text": "阴雨天和夜晚没有阳光照射时无法使用"
+      }
+    ],
+    "answer": "D",
+    "explanation": "日晷依赖太阳光投下清晰影子，因此在阴雨天或夜晚不能计时。",
+    "verify": "\"阴雨天和夜晚没有阳光照射时无法使用\""
+  },
+  {
+    "id": "cns_p290_q3",
+    "topicId": "cns_p290",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "在北半球晴朗的白天，从早晨到正午再到傍晚，直立木杆或晷针影子的朝向总体上怎样移动？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "从偏西转向偏北再转向偏东"
+      },
+      {
+        "key": "B",
+        "text": "从偏东转向偏南再转向偏西"
+      },
+      {
+        "key": "C",
+        "text": "始终朝正南不动"
+      },
+      {
+        "key": "D",
+        "text": "杂乱无章地乱转"
+      }
+    ],
+    "answer": "A",
+    "explanation": "北半球太阳东升、正午偏南、西落，影子与太阳方向相反，因此由偏西经偏北移向偏东。",
+    "verify": "\"从偏西转向偏北再转向偏东\""
+  },
+  {
+    "id": "cns_p290_q4",
+    "topicId": "cns_p290",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "为了弥补日晷在夜晚和阴雨天不能计时的不足，古人后来发明了哪类不受光照限制的计时工具？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "温度计"
+      },
+      {
+        "key": "B",
+        "text": "水钟（漏刻）和机械摆钟"
+      },
+      {
+        "key": "C",
+        "text": "望远镜"
+      },
+      {
+        "key": "D",
+        "text": "放大镜"
+      }
+    ],
+    "answer": "B",
+    "explanation": "水钟利用均匀滴水、机械摆钟利用摆的等时性，均可全天候连续计时，克服了日晷依赖阳光的局限。",
+    "verify": "\"水钟（漏刻）和机械摆钟\""
+  },
+  {
+    "id": "cns_p291_q1",
+    "topicId": "cns_p291",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "从海水中晒制食盐、提取镁等化学物质，开发利用的是哪类海洋资源？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "海洋生物资源"
+      },
+      {
+        "key": "B",
+        "text": "森林资源"
+      },
+      {
+        "key": "C",
+        "text": "风能资源"
+      },
+      {
+        "key": "D",
+        "text": "海洋化学资源"
+      }
+    ],
+    "answer": "D",
+    "explanation": "海水中溶解了大量盐类和化学元素，晒盐和提炼化学物质属于利用海洋化学资源。",
+    "verify": "\"海洋化学资源\""
+  },
+  {
+    "id": "cns_p291_q2",
+    "topicId": "cns_p291",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "带鱼、海带、对虾等海产品属于海洋中的哪一类资源？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "海洋生物资源"
+      },
+      {
+        "key": "B",
+        "text": "海底矿产资源"
+      },
+      {
+        "key": "C",
+        "text": "煤炭资源"
+      },
+      {
+        "key": "D",
+        "text": "核能资源"
+      }
+    ],
+    "answer": "A",
+    "explanation": "海洋鱼类、贝类、藻类等属于海洋生物资源。",
+    "verify": "\"海洋生物资源\""
+  },
+  {
+    "id": "cns_p291_q3",
+    "topicId": "cns_p291",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "利用海水有规律的涨潮和落潮推动水轮机发电，这是在利用哪一种清洁海洋能源？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "地热能"
+      },
+      {
+        "key": "B",
+        "text": "潮汐能"
+      },
+      {
+        "key": "C",
+        "text": "石油能"
+      },
+      {
+        "key": "D",
+        "text": "天然气"
+      }
+    ],
+    "answer": "B",
+    "explanation": "潮汐发电把海水涨落蕴含的机械能（潮汐能）转化为电能，属于可再生清洁能源。",
+    "verify": "\"潮汐能\""
+  },
+  {
+    "id": "cns_p291_q4",
+    "topicId": "cns_p291",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "为了长期合理利用海洋渔业资源，我国沿海每年设立伏季休渔期的主要目的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "让海水变得更咸"
+      },
+      {
+        "key": "B",
+        "text": "禁止人们以后再吃海鱼"
+      },
+      {
+        "key": "C",
+        "text": "让鱼群有繁殖和生长的时间，防止过度捕捞导致资源枯竭"
+      },
+      {
+        "key": "D",
+        "text": "避免渔船在夏天被晒黑"
+      }
+    ],
+    "answer": "C",
+    "explanation": "伏季休渔保护鱼类产卵和幼鱼成长，是维持海洋生物资源可持续利用的重要措施。",
+    "verify": "\"让鱼群有繁殖和生长的时间，防止过度捕捞导致资源枯竭\""
+  },
+  {
+    "id": "cns_p292_q1",
+    "topicId": "cns_p292",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "铁钉生锈后变成红褐色疏松的铁锈，且铁锈不能被磁铁吸引，这说明铁生锈属于什么变化？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "产生新物质的化学变化"
+      },
+      {
+        "key": "B",
+        "text": "只改变形状的物理变化"
+      },
+      {
+        "key": "C",
+        "text": "水结成冰一样的变化"
+      },
+      {
+        "key": "D",
+        "text": "把铁涂上了红颜料"
+      }
+    ],
+    "answer": "A",
+    "explanation": "铁锈的颜色、质地和磁性都与铁不同，说明生成了新物质，因此铁生锈是化学变化。",
+    "verify": "\"产生新物质的化学变化\""
+  },
+  {
+    "id": "cns_p292_q2",
+    "topicId": "cns_p292",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "把三枚同样的铁钉分别放在「干燥空气」「浸没在煮沸冷却并封油的水中」「一半露在空气中一半浸在水里」，哪一枚最容易生锈？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "三枚生锈速度完全一样"
+      },
+      {
+        "key": "B",
+        "text": "一半露在空气中一半浸在水里的铁钉"
+      },
+      {
+        "key": "C",
+        "text": "放在干燥空气里的铁钉"
+      },
+      {
+        "key": "D",
+        "text": "浸没在封油无空气水中的铁钉"
+      }
+    ],
+    "answer": "B",
+    "explanation": "铁生锈需要水和空气共同作用，同时接触水和空气的铁钉最容易生锈。",
+    "verify": "\"一半露在空气中一半浸在水里的铁钉\""
+  },
+  {
+    "id": "cns_p292_q3",
+    "topicId": "cns_p292",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "给铁栏杆刷油漆、给自行车链条涂抹机油，主要通过什么原理来防止生锈？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "吸引更多水分"
+      },
+      {
+        "key": "B",
+        "text": "提高铁栏杆的温度"
+      },
+      {
+        "key": "C",
+        "text": "隔绝水和空气与铁表面接触"
+      },
+      {
+        "key": "D",
+        "text": "让铁变得更软"
+      }
+    ],
+    "answer": "C",
+    "explanation": "油漆和机油在铁表面形成保护层，隔绝水分和空气，破坏生锈所需条件从而防锈。",
+    "verify": "\"隔绝水和空气与铁表面接触\""
+  },
+  {
+    "id": "cns_p292_q4",
+    "topicId": "cns_p292",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "厨房里的铁锅洗完后为什么最好立刻擦干或烘干存放？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "擦干后铁锅会变成塑料"
+      },
+      {
+        "key": "B",
+        "text": "水分会让铁锅立刻熔化"
+      },
+      {
+        "key": "C",
+        "text": "铁锅遇水会立刻发光"
+      },
+      {
+        "key": "D",
+        "text": "去除铁锅表面水分，减少铁与水、空气同时接触而生锈"
+      }
+    ],
+    "answer": "D",
+    "explanation": "保持表面干燥可以缺少铁生锈所需的水分条件，有效延缓铁锅生锈。",
+    "verify": "\"去除铁锅表面水分，减少铁与水、空气同时接触而生锈\""
+  },
+  {
+    "id": "cns_p293_q1",
+    "topicId": "cns_p293",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "按体积计算，空气中占比最大的气体是哪一种？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "水蒸气"
+      },
+      {
+        "key": "B",
+        "text": "氮气"
+      },
+      {
+        "key": "C",
+        "text": "氧气"
+      },
+      {
+        "key": "D",
+        "text": "二氧化碳"
+      }
+    ],
+    "answer": "B",
+    "explanation": "干燥空气按体积计，氮气约占 78%，氧气约占 21%，其他气体约占 1%。",
+    "verify": "\"氮气\""
+  },
+  {
+    "id": "cns_p293_q2",
+    "topicId": "cns_p293",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "空气中能够支持蜡烛燃烧、供给人类和动物呼吸的气体是哪一种？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "二氧化碳"
+      },
+      {
+        "key": "B",
+        "text": "氩气"
+      },
+      {
+        "key": "C",
+        "text": "氧气"
+      },
+      {
+        "key": "D",
+        "text": "氮气"
+      }
+    ],
+    "answer": "C",
+    "explanation": "氧气具有助燃性并供给生物呼吸，约占空气体积的五分之一。",
+    "verify": "\"氧气\""
+  },
+  {
+    "id": "cns_p293_q3",
+    "topicId": "cns_p293",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "把点燃的蜡烛固定在装有少量水的盘中，再用玻璃杯倒扣罩住，蜡烛熄灭后杯内水面会怎样？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "全部下降排空"
+      },
+      {
+        "key": "B",
+        "text": "水面上升到完全装满整只杯子"
+      },
+      {
+        "key": "C",
+        "text": "水面完全不会变化"
+      },
+      {
+        "key": "D",
+        "text": "上升约杯内空气体积的五分之一"
+      }
+    ],
+    "answer": "D",
+    "explanation": "蜡烛燃烧消耗了杯中约占五分之一体积的氧气，杯内气压减小，外界大气压把水压入杯中使水面上升约五分之一。",
+    "verify": "\"上升约杯内空气体积的五分之一\""
+  },
+  {
+    "id": "cns_p293_q4",
+    "topicId": "cns_p293",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "食品包装袋里常常充入氮气来保鲜防变质，主要利用了氮气的什么特点？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "氮气化学性质较稳定、不支持燃烧，能隔绝氧气延缓食品氧化变质"
+      },
+      {
+        "key": "B",
+        "text": "氮气比氧气更容易助燃"
+      },
+      {
+        "key": "C",
+        "text": "氮气有很强的香味"
+      },
+      {
+        "key": "D",
+        "text": "氮气能让食物立刻结冰"
+      }
+    ],
+    "answer": "A",
+    "explanation": "氮气性质稳定且不助燃，充氮包装能排走氧气、减缓食品氧化和微生物繁殖。",
+    "verify": "\"氮气化学性质较稳定、不支持燃烧，能隔绝氧气延缓食品氧化变质\""
+  },
+  {
+    "id": "cns_p294_q1",
+    "topicId": "cns_p294",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "下面哪一种理念最符合「可持续发展」的要求？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "把所有森林砍光换取木材"
+      },
+      {
+        "key": "B",
+        "text": "停止一切科学技术和生产活动"
+      },
+      {
+        "key": "C",
+        "text": "既满足当代人生活需要，又保护好生态环境供后代持续发展"
+      },
+      {
+        "key": "D",
+        "text": "只追求眼前利益，先污染再不管"
+      }
+    ],
+    "answer": "C",
+    "explanation": "可持续发展强调经济发展、资源利用与生态环境保护协调共进，不透支后代人的生存条件。",
+    "verify": "\"既满足当代人生活需要，又保护好生态环境供后代持续发展\""
+  },
+  {
+    "id": "cns_p294_q2",
+    "topicId": "cns_p294",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "作为小学生，以下哪一项日常行动最有助于践行绿色低碳生活？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "每次出门都大量使用一次性餐具"
+      },
+      {
+        "key": "B",
+        "text": "把废旧电池随手丢进河里"
+      },
+      {
+        "key": "C",
+        "text": "夏天把空调开到最低同时敞开门窗"
+      },
+      {
+        "key": "D",
+        "text": "外出优先步行或乘公交，离开教室随手关灯关水龙头"
+      }
+    ],
+    "answer": "D",
+    "explanation": "绿色出行、随手节能节水能直接减少能源消耗和环境污染。",
+    "verify": "\"外出优先步行或乘公交，离开教室随手关灯关水龙头\""
+  },
+  {
+    "id": "cns_p294_q3",
+    "topicId": "cns_p294",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "大量使用一次性塑料制品且随意丢弃，会带来怎样的环境问题？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "白色污染，塑料难以降解会危害土壤、水体和野生动物"
+      },
+      {
+        "key": "B",
+        "text": "能够大幅增加土壤肥力"
+      },
+      {
+        "key": "C",
+        "text": "塑料遇水几分钟就会完全消失"
+      },
+      {
+        "key": "D",
+        "text": "可以彻底消除空气污染"
+      }
+    ],
+    "answer": "A",
+    "explanation": "普通塑料在自然环境中极难降解，随意丢弃会造成长期白色污染，破坏生态平衡。",
+    "verify": "\"白色污染，塑料难以降解会危害土壤、水体和野生动物\""
+  },
+  {
+    "id": "cns_p294_q4",
+    "topicId": "cns_p294",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "在规划建设一座工厂时，怎样处理「发展经济」和「保护环境」的关系最合理？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "只要产量高就不用考虑空气和水质"
+      },
+      {
+        "key": "B",
+        "text": "采用清洁生产工艺和达标治污设施，在保护生态前提下绿色发展"
+      },
+      {
+        "key": "C",
+        "text": "为了省钱直接把未经处理的污水排入河流"
+      },
+      {
+        "key": "D",
+        "text": "把污染物偷偷埋进农田地下"
+      }
+    ],
+    "answer": "B",
+    "explanation": "通过清洁技术与污染治理实现绿色发展，才能兼顾经济社会进步与生态环境安全。",
+    "verify": "\"采用清洁生产工艺和达标治污设施，在保护生态前提下绿色发展\""
   }
 ]

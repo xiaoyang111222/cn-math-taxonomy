@@ -42700,5 +42700,299 @@
     "prerequisiteId": "cnm_p199",
     "strength": "hard",
     "reason": "读懂午餐营养成分占比图并提取数据，需先掌握「扇形统计图」。"
+  },
+  {
+    "topicId": "cns_p271",
+    "prerequisiteId": "cns_p019",
+    "strength": "hard",
+    "reason": "判断物体用力后形状发生的变化，需要先认识常见的物体形状。"
+  },
+  {
+    "topicId": "cns_p271",
+    "prerequisiteId": "cns_p016",
+    "strength": "soft",
+    "reason": "观察物体形变前后的不同特征，先掌握观察物体的特征有帮助。"
+  },
+  {
+    "topicId": "cns_p272",
+    "prerequisiteId": "cns_p024",
+    "strength": "hard",
+    "reason": "归纳鸟类和哺乳动物的共同特征，需要先认识周围常见动物。"
+  },
+  {
+    "topicId": "cns_p272",
+    "prerequisiteId": "cns_p025",
+    "strength": "soft",
+    "reason": "从体表、运动、繁殖等方面比较动物类别，先有观察一种动物的经验有帮助。"
+  },
+  {
+    "topicId": "cns_p273",
+    "prerequisiteId": "cns_p016",
+    "strength": "hard",
+    "reason": "比较固体、液体和气体的性质，需要先会观察物体的外部特征。"
+  },
+  {
+    "topicId": "cns_p273",
+    "prerequisiteId": "cns_p020",
+    "strength": "hard",
+    "reason": "总结液体流动性与无固定形状的特点，需要以观察水作为基础。"
+  },
+  {
+    "topicId": "cns_p273",
+    "prerequisiteId": "cns_p040",
+    "strength": "soft",
+    "reason": "认识气体无固定形状和体积的性质，先了解周围存在空气有帮助。"
+  },
+  {
+    "topicId": "cns_p274",
+    "prerequisiteId": "cns_p079",
+    "strength": "hard",
+    "reason": "理解速度等于路程除以时间，需要先掌握相同距离比快慢。"
+  },
+  {
+    "topicId": "cns_p274",
+    "prerequisiteId": "cns_p262",
+    "strength": "hard",
+    "reason": "建立单位时间路程的速度概念，需要先掌握相同时间比快慢。"
+  },
+  {
+    "topicId": "cns_p275",
+    "prerequisiteId": "cns_p273",
+    "strength": "hard",
+    "reason": "比较气体、液体和固体的热胀冷缩现象，需要先区分三态物体的基本性质。"
+  },
+  {
+    "topicId": "cns_p275",
+    "prerequisiteId": "cns_p062",
+    "strength": "soft",
+    "reason": "理解液体温度计利用热胀冷缩工作，先认识气温计的结构有帮助。"
+  },
+  {
+    "topicId": "cns_p276",
+    "prerequisiteId": "cns_p042",
+    "strength": "hard",
+    "reason": "理解动物迁徙、冬眠和换毛等季节适应行为，需要先认识春夏秋冬四季特点。"
+  },
+  {
+    "topicId": "cns_p276",
+    "prerequisiteId": "cns_p012",
+    "strength": "soft",
+    "reason": "了解动物通过感官感知环境，先认识人的五种感官有帮助。"
+  },
+  {
+    "topicId": "cns_p277",
+    "prerequisiteId": "cns_p094",
+    "strength": "hard",
+    "reason": "区分河流、湖泊、冰川和地下水等陆地水体，需要先了解地球海陆分布与淡水占比。"
+  },
+  {
+    "topicId": "cns_p278",
+    "prerequisiteId": "cns_p151",
+    "strength": "hard",
+    "reason": "分析物体在水中受到浮力与重力的关系，需要先认识重力方向竖直向下。"
+  },
+  {
+    "topicId": "cns_p278",
+    "prerequisiteId": "cns_p020",
+    "strength": "soft",
+    "reason": "探究水对物体的托举作用，先熟悉水的基本特征有帮助。"
+  },
+  {
+    "topicId": "cns_p279",
+    "prerequisiteId": "cns_p044",
+    "strength": "hard",
+    "reason": "总结农历一个月内月相变化规律，需要先观察过月亮形状会变化且自身不发光。"
+  },
+  {
+    "topicId": "cns_p279",
+    "prerequisiteId": "cns_p095",
+    "strength": "hard",
+    "reason": "解释月相周期变化，需要先知道月球是绕地球转动的卫星。"
+  },
+  {
+    "topicId": "cns_p280",
+    "prerequisiteId": "cns_p088",
+    "strength": "hard",
+    "reason": "认识动物子代与亲代的遗传和变异，需要先了解动物的繁殖。"
+  },
+  {
+    "topicId": "cns_p280",
+    "prerequisiteId": "cns_p124",
+    "strength": "soft",
+    "reason": "认识植物亲代与子代的遗传和变异，先了解植物通过果实和种子繁殖有帮助。"
+  },
+  {
+    "topicId": "cns_p281",
+    "prerequisiteId": "cns_p143",
+    "strength": "hard",
+    "reason": "探究食物发霉的条件与防霉方法，需要先知道霉菌属于微生物。"
+  },
+  {
+    "topicId": "cns_p282",
+    "prerequisiteId": "cns_p143",
+    "strength": "hard",
+    "reason": "认识部分病毒和细菌会引起传染病，需要先了解微生物与人类的关系。"
+  },
+  {
+    "topicId": "cns_p282",
+    "prerequisiteId": "cns_p113",
+    "strength": "soft",
+    "reason": "养成预防呼吸道与消化道传染病的习惯，先学过呵护身体器官有帮助。"
+  },
+  {
+    "topicId": "cns_p283",
+    "prerequisiteId": "cns_p085",
+    "strength": "hard",
+    "reason": "探究电磁铁的南北极和磁力变化，需要先掌握磁铁两极的性质。"
+  },
+  {
+    "topicId": "cns_p283",
+    "prerequisiteId": "cns_p129",
+    "strength": "hard",
+    "reason": "组装并控制电磁铁通断电，需要先会连接简易闭合电路。"
+  },
+  {
+    "topicId": "cns_p284",
+    "prerequisiteId": "cns_p080",
+    "strength": "hard",
+    "reason": "认识多种能量形式及其相互转化，需要先知道运动物体具有能量。"
+  },
+  {
+    "topicId": "cns_p284",
+    "prerequisiteId": "cns_p283",
+    "strength": "hard",
+    "reason": "理解小电动机通电转动的原理，需要先认识电磁铁通电产生磁性的性质。"
+  },
+  {
+    "topicId": "cns_p285",
+    "prerequisiteId": "cns_p144",
+    "strength": "soft",
+    "reason": "模仿生物结构设计实用工具，先了解不同工具解决不同问题有帮助。"
+  },
+  {
+    "topicId": "cns_p285",
+    "prerequisiteId": "cns_p166",
+    "strength": "soft",
+    "reason": "从生物适应环境的本领中获得设计启示，先了解生物对环境的适应有帮助。"
+  },
+  {
+    "topicId": "cns_p286",
+    "prerequisiteId": "cns_p192",
+    "strength": "hard",
+    "reason": "认识光进入不同透明介质发生偏折，需要先掌握光在同种均匀介质中沿直线传播。"
+  },
+  {
+    "topicId": "cns_p286",
+    "prerequisiteId": "cns_p194",
+    "strength": "soft",
+    "reason": "区分光的折射与反射现象，先学过光的反射现象有帮助。"
+  },
+  {
+    "topicId": "cns_p287",
+    "prerequisiteId": "cns_p067",
+    "strength": "hard",
+    "reason": "理解自然界水循环的起点，需要先知道地表水会蒸发成水蒸气。"
+  },
+  {
+    "topicId": "cns_p287",
+    "prerequisiteId": "cns_p068",
+    "strength": "hard",
+    "reason": "理解雾和云的形成原因，需要先知道水蒸气遇冷凝结成小水珠。"
+  },
+  {
+    "topicId": "cns_p287",
+    "prerequisiteId": "cns_p181",
+    "strength": "hard",
+    "reason": "综合解释雾、云、雨、雪与水循环，需要先掌握蒸发吸热与凝结放热。"
+  },
+  {
+    "topicId": "cns_p288",
+    "prerequisiteId": "cns_p261",
+    "strength": "hard",
+    "reason": "认识气象灾害的危害与防御，需要先了解天气对生产生活的影响。"
+  },
+  {
+    "topicId": "cns_p288",
+    "prerequisiteId": "cns_p066",
+    "strength": "soft",
+    "reason": "及时获取并看懂气象灾害预警，先会读天气预报有帮助。"
+  },
+  {
+    "topicId": "cns_p289",
+    "prerequisiteId": "cns_p122",
+    "strength": "hard",
+    "reason": "系统学习光合作用的原料、条件和产物，需要先知道叶是制造养料的器官。"
+  },
+  {
+    "topicId": "cns_p289",
+    "prerequisiteId": "cns_p164",
+    "strength": "hard",
+    "reason": "理解阳光是光合作用的必要条件，需要先探究过绿豆苗生长需要阳光。"
+  },
+  {
+    "topicId": "cns_p290",
+    "prerequisiteId": "cns_p097",
+    "strength": "hard",
+    "reason": "理解日晷计时的科学原理，需要先掌握一天中太阳影子的变化规律。"
+  },
+  {
+    "topicId": "cns_p290",
+    "prerequisiteId": "cns_p202",
+    "strength": "hard",
+    "reason": "把日晷放进计时工具演变中认识，需要先知道可用有规律现象计量时间。"
+  },
+  {
+    "topicId": "cns_p290",
+    "prerequisiteId": "cns_p270",
+    "strength": "soft",
+    "reason": "摆放日晷并辨认晷针投影朝向，先掌握东南西北方向有帮助。"
+  },
+  {
+    "topicId": "cns_p291",
+    "prerequisiteId": "cns_p094",
+    "strength": "hard",
+    "reason": "认识多样的海洋资源，需要先知道地球表面大部分被海洋覆盖。"
+  },
+  {
+    "topicId": "cns_p291",
+    "prerequisiteId": "cns_p175",
+    "strength": "soft",
+    "reason": "理解海洋对人类生存的重要价值，先了解地球提供生命条件有帮助。"
+  },
+  {
+    "topicId": "cns_p292",
+    "prerequisiteId": "cns_p219",
+    "strength": "hard",
+    "reason": "判断铁生锈属于化学变化，需要先能区分物理变化和化学变化。"
+  },
+  {
+    "topicId": "cns_p292",
+    "prerequisiteId": "cns_p221",
+    "strength": "hard",
+    "reason": "确认铁锈不同于铁，需要先学会通过特征比较判断是否生成新物质。"
+  },
+  {
+    "topicId": "cns_p293",
+    "prerequisiteId": "cns_p100",
+    "strength": "hard",
+    "reason": "探究空气是由多种气体组成的混合物，需要先认识空气的基本特征。"
+  },
+  {
+    "topicId": "cns_p293",
+    "prerequisiteId": "cns_p221",
+    "strength": "soft",
+    "reason": "理解蜡烛燃烧消耗氧气并生成新物质，先认识化学变化有帮助。"
+  },
+  {
+    "topicId": "cns_p294",
+    "prerequisiteId": "cns_p176",
+    "strength": "hard",
+    "reason": "思考可持续发展方案，需要先认识人类面临的主要环境问题。"
+  },
+  {
+    "topicId": "cns_p294",
+    "prerequisiteId": "cns_p179",
+    "strength": "hard",
+    "reason": "理解合理利用资源对可持续发展的作用，需要先区分可再生与不可再生资源。"
   }
 ]
