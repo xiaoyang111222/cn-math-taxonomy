@@ -1,0 +1,1571 @@
+{
+  "version": "kepu",
+  "subject": "english",
+  "stage": "primary",
+  "label": "科普版（科学普及出版社）英语 · 小学",
+  "status": "draft",
+  "source": "科学普及出版社《义务教育教科书·英语》（三年级起点，北京市现代教学研究所编著）三年级上册至六年级下册共 8 册，2027-01-02 逐册目视目录页核对抄录（目录留档见 docs/kepu-english-catalog-20270102.md）。三上、三下、四上、四下、五上、六上共 6 册为 2022 课标修订版；五年级下册、六年级下册共 2 册为现行版（provisional）。目录对不上的知识点不硬塞，不含教材正文。",
+  "contributor": "自研（官方目录2027-01-02）",
+  "note": "小学三至六年级 8 册（三年级起点），三上、三下、四上、四下、五上、六上共 6 册为 2022 课标修订版；五年级下册、六年级下册共 2 册为现行版（provisional），条目 note 均以「provisional：现行版依据，待修订版出版后复核。」开头。一、二年级无科普版英语教材；初中、高中段不在本文件收录范围，站内选科普版时一、二年级与初中/高中回退本体，不误标未覆盖。unit 写 Unit（2022 修订版 6 册）或 Lesson（现行版五下、六下），chapter 写栏目名（Get Ready、Let's Learn、Let's Read、Phonics/Pronunciation 或 Let's talk、Let's learn）。entries 书写顺序即教学顺序。小学英语共 304 个知识点（含本次为科普版增补的 cne_p289–cne_p305 共 17 点），本文件落点 246 个（246/304，覆盖率 80.9%），各册落点数：三上 41、三下 35、四上 45、四下 40、五上 32、五下 4、六上 44、六下 5。同主题在修订版册与现行版五下/六下重复出现时优先落修订版册次。未落点知识点共 58 个及原因分类：（1）月份、日期、生日与更多序数词（12 点：cne_p140–cne_p146、cne_p263–cne_p267，当前 8 册目录均无月份/校历/日期专题，待五下/六下修订版复核）；（2）形容词比较级与身高体重（5 点：cne_p180–cne_p184，当前 8 册目录未设比较级单元，待六下修订版复核）；（3）名词性物主代词与综合图景（3 点：cne_p147、cne_p149、cne_p269，四上 Unit 7 仅教 Whose 与名词所有格，未单列 mine/yours/hers）；（4）人教版特定主题：家规 have to（4 点：cne_p199、cne_p229–cne_p231）、农场劳动与食物来源（4 点：cne_p200、cne_p232–cne_p234）、社区帮手/选友/坏天气提醒/帮忙复习（6 点：cne_p213、cne_p215–cne_p217、cne_p219、cne_p222）、笔友介绍（2 点：cne_p169–cne_p170）、班级海报/安静副词/排队轮流（4 点：cne_p247、cne_p270、cne_p273–cne_p274）；（5）六上/六下人教新版独有或待六下修订版核对主题：未来太空 will（2 点：cne_p205、cne_p240，科普版六上 Unit 9 以过去时讲述火星探测史实）、能源节约（2 点：cne_p207–cne_p208）、博物馆复习（1 点：cne_p276）、冬令营与英雄（3 点：cne_p277–cne_p279）、传统文化故事与五要素（3 点：cne_p280–cne_p282，现行版六下前言提及传统故事阅读但超出预览范围且目录未列名，不硬塞）、重要发明（3 点：cne_p285–cne_p287）、易混词与短信/毕业周复习（3 点：cne_p196–cne_p197、cne_p288）。完整未落点清单（57 点）：cne_p213 介绍并选择朋友、cne_p215 社区里人们做什么、cne_p216 年轻人如何帮助社区、cne_p217 读懂学校帮手介绍、cne_p219 恶劣天气提醒、cne_p222 复习：一起帮忙、cne_p199 家规：have to 与 can't、cne_p200 从农场到餐桌的食物、cne_p229 家规用词、cne_p230 用 have to 说家规、cne_p231 读懂家规短文、cne_p232 农场活动、cne_p233 在农场做什么、cne_p234 读懂农场劳动短文、cne_p247 制作班级规则海报、cne_p169 谈论笔友和爱好、cne_p170 读懂笔友介绍、cne_p140 月份、cne_p141 in 加月份、cne_p142 谈论节日在几月、cne_p143 读懂校历、cne_p144 序数词、cne_p145 说出日期、cne_p146 读懂日期通知、cne_p147 名词性物主代词、cne_p149 Whose 与正在做的事、cne_p263 更多月份、cne_p264 谈论校历活动月份、cne_p265 更多序数词、cne_p266 When is your birthday、cne_p267 读懂活动日程表、cne_p269 看图说谁的与正在做什么、cne_p270 安静做事用词、cne_p273 正在做与遵守规则、cne_p274 排队与轮流、cne_p205 用 will 说未来的太空生活、cne_p207 能源与节约词汇、cne_p208 读懂节能倡议、cne_p240 谈论太空探索、cne_p276 博物馆里的综合复习、cne_p180 身高和体重、cne_p181 形容词比较级、cne_p182 用 than 比较、cne_p183 询问身高、cne_p184 读懂比较短文、cne_p196 易混词 there、its、too、cne_p197 读懂一封短信、cne_p277 国家与语言词汇、cne_p278 谈论心目中的英雄、cne_p279 读懂英雄短文、cne_p280 传统文化词汇、cne_p281 读懂传统故事、cne_p282 故事的五要素、cne_p285 发明词汇、cne_p286 谈论发明为什么重要、cne_p287 读懂发明短文、cne_p288 毕业周综合复习。（6）弱落点不硬塞（1 点：cne_p238 聚会与邀请词汇，五上 Unit 1 目录未列聚会邀请词目，仅语篇推断，不落点）。科普版教材中未单独落点的单元/课及原因：（1）各册复习单元（共 10 处：三上 U12、三下 U12、四上 U12、四下 U12、五上 U10、五下 L6/L12、六上 U10、六下 L5/L10）为综合复习，不单设落点；（2）跨学科拓展单元（三下 U11 Clothes and green living 织物材质、四上 U11 Sports 骨骼与测量、四下 U11 Healthy eating 营养素）与核心英语知识点无一对一对应，不硬塞；（3）四下 U3 Amazing animals（oo 语音已并入 cne_p296）与四下 U9 Clothes（衣物词汇已落三下 U5、进行时已落四下 U10、一般疑问句升调已并入 cne_p179）不重复落点；（4）现行版五下与六下同主题重叠课（五下 L1 电话与 May I 优先落五上 U6、L3/L5/L7–L11 分别与五上 U7/三下 U9–10/四下 U4–6/五上 U2 重叠；六下 L1/L2–L3/L8 分别与五上 U6/六上 U1–2/六上 U5 重叠；五下 L4 询问住处、六下 L7 野生动物栖息地与已落点主题交叉；六下 L9 超出预览范围仅见课名），均优先落 2022 课标修订版，不重复或不硬塞。",
+  "entries": {
+    "cne_p001": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 1 Hello",
+      "chapter": "Letters Aa–Gg（全册 Unit 1–5 分散学完 Aa–Zz）",
+      "note": "26 个字母分散在三上 Unit 1–4 的 Letters 栏教学并在 Unit 5 汇总复习 Aa–Zz，此处取首次教学落点"
+    },
+    "cne_p002": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 1 Hello",
+      "chapter": "Letters Aa–Gg（全册 Unit 1–5）",
+      "note": "随 Unit 1–5 Letters 栏同步学习 26 个字母大小写配对与书写，此处取首次教学落点"
+    },
+    "cne_p004": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 1 Hello",
+      "chapter": "Letters Aa–Gg；Unit 9 Phonics b",
+      "note": "只取字母 Bb 于 Unit 1 认读，辅音 b 拼读在 Unit 9 语音栏目巩固"
+    },
+    "cne_p005": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 1 Hello",
+      "chapter": "Get Ready；Let's Learn"
+    },
+    "cne_p006": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 1 Hello",
+      "chapter": "Let's Learn"
+    },
+    "cne_p007": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 1 Hello",
+      "chapter": "Get Ready；Let's Learn",
+      "note": "本单元集中学习 Hi/Hello/Good morning/Nice to meet you，thanks 见 Unit 4，告别语分散于各单元对话"
+    },
+    "cne_p008": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 1 Hello",
+      "chapter": "Let's Learn；Let's Read",
+      "note": "Unit 1 学自我介绍，Unit 2 续学询问与回答姓名"
+    },
+    "cne_p014": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 2 My name",
+      "chapter": "Let's Learn；Unit 5 Let's Learn",
+      "note": "Unit 2 学近指介绍，Unit 5 学询问近处与远处物品，两单元合构近指与远指"
+    },
+    "cne_p017": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 3 Visit to the farm",
+      "chapter": "Get Ready；Let's Learn",
+      "note": "本单元学习 dog、duck、cow、sheep、horse、rabbit、pig、chicken，bird 见 Unit 5，词包与人教略异"
+    },
+    "cne_p096": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 3 Visit to the farm",
+      "chapter": "Get Ready；Let's Learn",
+      "note": "本单元学习 cow、horse、sheep 等农场动物，tomato、potato 等蔬菜见三下 Unit 8 Vegetables"
+    },
+    "cne_p252": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 3 Visit to the farm",
+      "chapter": "Get Ready；Let's Learn",
+      "note": "本单元集中学习农场动物，蔬菜作物词见三下 Unit 8 Vegetables"
+    },
+    "cne_p013": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 4 My body",
+      "chapter": "Get Ready；Let's Learn"
+    },
+    "cne_p015": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 4 My body",
+      "chapter": "Let's Learn",
+      "note": "本单元以介绍与指认身体部位的祈使表达学习部位词"
+    },
+    "cne_p016": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 4 My body",
+      "chapter": "Let's Read"
+    },
+    "cne_p018": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 5 Animals around us",
+      "chapter": "Get Ready；Let's Learn",
+      "note": "本单元用 What's this/that? It's a ... 识别并介绍身边动物（bee、bird、fish、frog 等）"
+    },
+    "cne_p019": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 5 Animals around us",
+      "chapter": "Let's Read",
+      "note": "阅读身边小动物配图故事，颜色搭配在 Unit 7 展开"
+    },
+    "cne_p063": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 6 My schoolbag",
+      "chapter": "Get Ready；Let's Learn"
+    },
+    "cne_p064": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 6 My schoolbag",
+      "chapter": "Let's Learn",
+      "note": "本单元以询问文具归属的一般疑问句谈论和确认归属"
+    },
+    "cne_p065": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 6 My schoolbag",
+      "chapter": "Let's Read"
+    },
+    "cne_p029": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 6 My schoolbag",
+      "chapter": "Phonics a (cat, Sam, dad, fat)"
+    },
+    "cne_p009": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 7 Colours",
+      "chapter": "Get Ready；Let's Learn"
+    },
+    "cne_p010": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 7 Colours",
+      "chapter": "Let's Learn"
+    },
+    "cne_p011": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 7 Colours",
+      "chapter": "Let's Learn"
+    },
+    "cne_p012": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 7 Colours",
+      "chapter": "Let's Learn；Let's Read"
+    },
+    "cne_p059": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 7 Colours",
+      "chapter": "Let's Learn",
+      "note": "以 Let's colour it ...! 首次集中引入 Let's 建议句"
+    },
+    "cne_p034": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 7 Colours",
+      "chapter": "Phonics e (pen, Ken, hen, jet)"
+    },
+    "cne_p024": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 8 My age",
+      "chapter": "Get Ready；Let's Learn"
+    },
+    "cne_p027": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 8 My age",
+      "chapter": "Let's Learn"
+    },
+    "cne_p039": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 8 My age",
+      "chapter": "Phonics i (pig, rip, lip, milk, quilt)"
+    },
+    "cne_p035": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 9 My family",
+      "chapter": "Get Ready；Let's Learn"
+    },
+    "cne_p036": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 9 My family",
+      "chapter": "Let's Learn"
+    },
+    "cne_p037": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 9 My family",
+      "chapter": "Let's Learn",
+      "note": "结合 Unit 2 近指介绍与本单元询问家人身份的问答介绍家人"
+    },
+    "cne_p038": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 9 My family",
+      "chapter": "Let's Read"
+    },
+    "cne_p043": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 9 My family",
+      "chapter": "Phonics o (box, sock, dog, pot)"
+    },
+    "cne_p030": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 10 My new friends",
+      "chapter": "Get Ready；Let's Learn"
+    },
+    "cne_p031": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 10 My new friends",
+      "chapter": "Let's Learn"
+    },
+    "cne_p032": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 10 My new friends",
+      "chapter": "Let's Learn"
+    },
+    "cne_p033": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 10 My new friends",
+      "chapter": "Let's Read"
+    },
+    "cne_p048": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 10 My new friends",
+      "chapter": "Phonics u (mum, duck, yum)"
+    },
+    "cne_p003": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 10 My new friends",
+      "chapter": "Phonics（Unit 6–10 汇齐 a/e/i/o/u 五个元音字母）",
+      "note": "五个元音字母于三上 Unit 6–10 依次学完短元音拼读"
+    },
+    "cne_p289": {
+      "grade": 3,
+      "term": 1,
+      "unit": "Unit 11 Maths in everyday life",
+      "chapter": "Get Ready；Let's Learn"
+    },
+    "cne_p040": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit 1 Animals in the zoo",
+      "chapter": "Get Ready；Let's Learn"
+    },
+    "cne_p041": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit 1 Animals in the zoo",
+      "chapter": "Let's Learn"
+    },
+    "cne_p042": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit 1 Animals in the zoo",
+      "chapter": "Let's Read"
+    },
+    "cne_p057": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit 1 Animals in the zoo",
+      "chapter": "Phonics a-e (name, make, cake, gate)"
+    },
+    "cne_p049": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit 1 Animals in the zoo",
+      "chapter": "Phonics（三下 Unit 1–5 集中对照开音节长元音与三上短元音）",
+      "note": "三上 Unit 6–10 学完五个短元音，三下 Unit 1–5 依次学习 a-e、e-e、i-e、o-e、u-e 长元音以形成短长音对比"
+    },
+    "cne_p044": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit 2 My room",
+      "chapter": "Get Ready；Let's Learn",
+      "note": "本单元学习 chair、desk、bed 等，book 与 bag 在相邻 Unit 3 Gifts 学习"
+    },
+    "cne_p045": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit 2 My room",
+      "chapter": "Get Ready；Let's Learn",
+      "note": "本单元学习 on、in、under，behind 在 Unit 3 续学"
+    },
+    "cne_p046": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit 2 My room",
+      "chapter": "Let's Learn"
+    },
+    "cne_p047": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit 2 My room",
+      "chapter": "Let's Read"
+    },
+    "cne_p076": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit 2 My room",
+      "chapter": "Phonics -e, e-e (he, she, Eve, Pete)"
+    },
+    "cne_p062": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit 3 Gifts",
+      "chapter": "Phonics -i, i-e (hi, Mike, kite, bike)"
+    },
+    "cne_p025": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit 4 Toys",
+      "chapter": "Get Ready；Let's Learn",
+      "note": "本单元学习 toy car、doll、toy bus，ball 见 Unit 2，礼物主题见 Unit 3 Gifts"
+    },
+    "cne_p066": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit 4 Toys",
+      "chapter": "Phonics -o, o-e (no, rose, bone, home)"
+    },
+    "cne_p100": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit 5 My clothes",
+      "chapter": "Get Ready；Let's Learn",
+      "note": "本单元学习 skirt、T-shirt、dress、hat、shirt，pants/jeans/jacket 等见四下 Unit 9 Clothes"
+    },
+    "cne_p102": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit 5 My clothes",
+      "chapter": "Let's Learn",
+      "note": "本单元以描述衣物新旧与颜色的句子学习衣物特征表达"
+    },
+    "cne_p071": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit 5 My clothes",
+      "chapter": "Phonics u-e (cute, cube, tube, mule)"
+    },
+    "cne_p290": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit 6 Learning about the body",
+      "chapter": "Phonics ar（Unit 6–10 依次学 ar、ir、or、er、ur）",
+      "note": "Unit 6 ar、Unit 7 ir、Unit 8 or、Unit 9 er、Unit 10 ur 连续五单元系统教学，此处取首次教学落点"
+    },
+    "cne_p072": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit 7 My house",
+      "chapter": "Get Ready；Let's Learn"
+    },
+    "cne_p073": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit 7 My house",
+      "chapter": "Let's Learn"
+    },
+    "cne_p074": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit 7 My house",
+      "chapter": "Let's Learn"
+    },
+    "cne_p075": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit 7 My house",
+      "chapter": "Let's Read"
+    },
+    "cne_p052": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit 8 Vegetables",
+      "chapter": "Get Ready；Let's Learn",
+      "note": "结合蔬菜词复数词形与询问近处、远处物品的问句学习可数名词复数"
+    },
+    "cne_p097": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit 8 Vegetables",
+      "chapter": "Let's Learn"
+    },
+    "cne_p098": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit 8 Vegetables",
+      "chapter": "Let's Learn",
+      "note": "本单元以常见蔬菜练习询问近处与远处物品，农场动物已于三上 Unit 3 学习"
+    },
+    "cne_p099": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit 8 Vegetables",
+      "chapter": "Let's Read",
+      "note": "以蔬菜识别与问答阅读为主，与农场作物主题对应"
+    },
+    "cne_p080": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit 9 Jobs",
+      "chapter": "Get Ready；Let's Learn"
+    },
+    "cne_p081": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit 9 Jobs",
+      "chapter": "Let's Learn"
+    },
+    "cne_p082": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit 9 Jobs",
+      "chapter": "Let's Learn"
+    },
+    "cne_p083": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit 9 Jobs",
+      "chapter": "Let's Read"
+    },
+    "cne_p291": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit 9 Jobs",
+      "chapter": "Let's Learn"
+    },
+    "cne_p172": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit 9 Jobs",
+      "chapter": "Let's Learn",
+      "note": "本单元学习询问职业与回答职业的问答，工作地点在 Unit 10 续学"
+    },
+    "cne_p171": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit 10 Work places",
+      "chapter": "Get Ready；Let's Learn",
+      "note": "结合 factory、hospital、farm、fire station、restaurant 等工作场所扩展职业语境，worker/farmer 见 Unit 9"
+    },
+    "cne_p173": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit 10 Work places",
+      "chapter": "Let's Learn"
+    },
+    "cne_p174": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit 10 Work places",
+      "chapter": "Let's Read"
+    },
+    "cne_p214": {
+      "grade": 3,
+      "term": 2,
+      "unit": "Unit 10 Work places",
+      "chapter": "Get Ready；Let's Learn",
+      "note": "覆盖 hospital、school、farm、factory、fire station、restaurant 等社区与工作场所，library 见四上 Unit 6"
+    },
+    "cne_p020": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit 1 Healthy eating and drinking",
+      "chapter": "Get Ready；Let's Learn"
+    },
+    "cne_p022": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit 1 Healthy eating and drinking",
+      "chapter": "Let's Learn"
+    },
+    "cne_p023": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit 1 Healthy eating and drinking",
+      "chapter": "Let's Read"
+    },
+    "cne_p293": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit 1 Healthy eating and drinking",
+      "chapter": "Phonics al（Unit 1–8 依次学 al、aw、ee、oi、oa、oy）",
+      "note": "Unit 1 al、Unit 2 aw、Unit 5 ee、Unit 6 oi、Unit 7 oa、Unit 8 oy 分单元教学，此处取首次教学落点"
+    },
+    "cne_p121": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit 2 I can",
+      "chapter": "Get Ready；Let's Learn"
+    },
+    "cne_p122": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit 2 I can",
+      "chapter": "Let's Learn"
+    },
+    "cne_p123": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit 2 I can",
+      "chapter": "Let's Learn"
+    },
+    "cne_p124": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit 2 I can",
+      "chapter": "Let's Read"
+    },
+    "cne_p050": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit 3 Fruits",
+      "chapter": "Get Ready；Let's Learn"
+    },
+    "cne_p021": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit 3 Fruits",
+      "chapter": "Let's Learn"
+    },
+    "cne_p051": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit 3 Fruits",
+      "chapter": "Let's Learn"
+    },
+    "cne_p053": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit 3 Fruits",
+      "chapter": "Let's Read"
+    },
+    "cne_p292": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit 4 Subjects",
+      "chapter": "Get Ready；Let's Learn"
+    },
+    "cne_p198": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit 4 Subjects",
+      "chapter": "Phonics ay (today)",
+      "note": "本单元 Phonics 教授 ay（today），未单列 ai"
+    },
+    "cne_p054": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit 5 Numbers around us",
+      "chapter": "Get Ready；Let's Learn",
+      "note": "本单元学习 eleven 至 seventeen，eighteen 至 twenty 接续于四下 Unit 4 Numbers and time"
+    },
+    "cne_p026": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit 5 Numbers around us",
+      "chapter": "Let's Learn"
+    },
+    "cne_p055": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit 5 Numbers around us",
+      "chapter": "Let's Learn"
+    },
+    "cne_p028": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit 5 Numbers around us",
+      "chapter": "Let's Read"
+    },
+    "cne_p056": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit 5 Numbers around us",
+      "chapter": "Let's Read"
+    },
+    "cne_p084": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit 6 My school",
+      "chapter": "Get Ready；Let's Learn"
+    },
+    "cne_p085": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit 6 My school",
+      "chapter": "Let's Learn",
+      "note": "本单元目录核心句为 They're on the second bookshelf.，涉及序数词与校园空间位置"
+    },
+    "cne_p086": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit 6 My school",
+      "chapter": "Let's Learn"
+    },
+    "cne_p087": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit 6 My school",
+      "chapter": "Let's Read"
+    },
+    "cne_p101": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit 7 Helping",
+      "chapter": "Let's Learn"
+    },
+    "cne_p103": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit 7 Helping",
+      "chapter": "Let's Read",
+      "note": "阅读以 coat、shoes、umbrella、skipping rope 等物品归属认领为主"
+    },
+    "cne_p294": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit 8 Playing sports",
+      "chapter": "Get Ready；Let's Learn",
+      "note": "Unit 11 Sports 另补充 kick a ball、throw a ball、jump、run 等运动动词"
+    },
+    "cne_p168": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit 8 Playing sports",
+      "chapter": "Let's Learn"
+    },
+    "cne_p067": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit 9 Our teachers and classmates",
+      "chapter": "Get Ready；Let's Learn"
+    },
+    "cne_p068": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit 9 Our teachers and classmates",
+      "chapter": "Let's Learn",
+      "note": "本单元学习描述头发长短与颜色的句子，第一人称 have 已于三下 Unit 4 引入"
+    },
+    "cne_p069": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit 9 Our teachers and classmates",
+      "chapter": "Let's Learn"
+    },
+    "cne_p070": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit 9 Our teachers and classmates",
+      "chapter": "Let's Read"
+    },
+    "cne_p109": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit 9 Our teachers and classmates",
+      "chapter": "Get Ready；Let's Learn"
+    },
+    "cne_p110": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit 9 Our teachers and classmates",
+      "chapter": "Let's Learn",
+      "note": "本单元以询问人物外貌与特征的问句学习外貌描述"
+    },
+    "cne_p111": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit 9 Our teachers and classmates",
+      "chapter": "Let's Learn"
+    },
+    "cne_p112": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit 9 Our teachers and classmates",
+      "chapter": "Let's Read"
+    },
+    "cne_p212": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit 9 Our teachers and classmates",
+      "chapter": "Get Ready；Let's Learn",
+      "note": "以 lovely、strong 等描述同学与老师特点，词包与人教略异"
+    },
+    "cne_p058": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit 10 Following rules",
+      "chapter": "Get Ready；Let's Learn"
+    },
+    "cne_p060": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit 10 Following rules",
+      "chapter": "Let's Learn",
+      "note": "以教室值日与守则类祈使句提出要求"
+    },
+    "cne_p061": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit 10 Following rules",
+      "chapter": "Let's Read"
+    },
+    "cne_p151": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit 10 Following rules",
+      "chapter": "Get Ready；Let's Learn",
+      "note": "含 quiet、clean、blackboard 等教室规则用词"
+    },
+    "cne_p152": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit 10 Following rules",
+      "chapter": "Let's Learn"
+    },
+    "cne_p153": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit 10 Following rules",
+      "chapter": "Let's Learn"
+    },
+    "cne_p154": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit 10 Following rules",
+      "chapter": "Let's Read"
+    },
+    "cne_p272": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit 10 Following rules",
+      "chapter": "Let's Learn"
+    },
+    "cne_p275": {
+      "grade": 4,
+      "term": 1,
+      "unit": "Unit 10 Following rules",
+      "chapter": "Let's Read"
+    },
+    "cne_p077": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit 1 Foods",
+      "chapter": "Get Ready；Let's Learn"
+    },
+    "cne_p079": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit 1 Foods",
+      "chapter": "Let's Read"
+    },
+    "cne_p118": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit 1 Foods",
+      "chapter": "Get Ready；Let's Learn",
+      "note": "本单元覆盖 hamburgers、sandwiches、salad，tea 见四上 Unit 1 及本册 Unit 2"
+    },
+    "cne_p120": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit 1 Foods",
+      "chapter": "Let's Read"
+    },
+    "cne_p295": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit 1 Foods",
+      "chapter": "Let's Learn；Unit 2 Get Ready"
+    },
+    "cne_p078": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit 2 Healthy foods and drinks",
+      "chapter": "Let's Learn"
+    },
+    "cne_p119": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit 2 Healthy foods and drinks",
+      "chapter": "Let's Learn"
+    },
+    "cne_p296": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit 2 Healthy foods and drinks",
+      "chapter": "Phonics ea（Unit 2–5 依次学 ea、oo、ow、ou）",
+      "note": "Unit 2 ea、Unit 3 oo、Unit 4 ow、Unit 5 ou 连续四单元教学，此处取首次教学落点"
+    },
+    "cne_p297": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit 4 Numbers and time",
+      "chapter": "Get Ready；五上 Unit 4 Get Ready",
+      "note": "本单元学习 eighteen 至 fifty，sixty 至 one hundred and twenty 在五上 Unit 4 续学"
+    },
+    "cne_p089": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit 4 Numbers and time",
+      "chapter": "Let's Learn"
+    },
+    "cne_p090": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit 4 Numbers and time",
+      "chapter": "Let's Learn"
+    },
+    "cne_p248": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit 4 Numbers and time",
+      "chapter": "Let's Learn"
+    },
+    "cne_p091": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit 4 Numbers and time",
+      "chapter": "Let's Read"
+    },
+    "cne_p249": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit 4 Numbers and time",
+      "chapter": "Let's Read"
+    },
+    "cne_p088": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit 5 A day's activities",
+      "chapter": "Get Ready；Let's Learn"
+    },
+    "cne_p133": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit 5 A day's activities",
+      "chapter": "Get Ready；Let's Learn"
+    },
+    "cne_p134": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit 5 A day's activities",
+      "chapter": "Let's Learn",
+      "note": "本单元以询问时刻与日常活动的问答学习作息表达"
+    },
+    "cne_p135": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit 5 A day's activities",
+      "chapter": "Let's Learn"
+    },
+    "cne_p136": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit 5 A day's activities",
+      "chapter": "Let's Read"
+    },
+    "cne_p113": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit 6 My weekdays at school",
+      "chapter": "Get Ready；Let's Learn"
+    },
+    "cne_p114": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit 6 My weekdays at school",
+      "chapter": "Let's Learn",
+      "note": "结合四上 Unit 4 学科与本单元星期及课后活动表达一周校园安排（目录未单列星期介词搭配，属主题推断）"
+    },
+    "cne_p117": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit 6 My weekdays at school",
+      "chapter": "Let's Read",
+      "note": "阅读校园工作日与课后活动安排"
+    },
+    "cne_p298": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit 6 My weekdays at school",
+      "chapter": "Pronunciation（Unit 6 双音节词重音；Unit 7 多音节词重音）"
+    },
+    "cne_p137": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit 7 Seasons",
+      "chapter": "Get Ready；Let's Learn"
+    },
+    "cne_p092": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit 7 Seasons",
+      "chapter": "Get Ready；Let's Learn",
+      "note": "本单元学习 warm、hot、cool、cold，晴雨风雪天气词见 Unit 8 Weather"
+    },
+    "cne_p138": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit 7 Seasons",
+      "chapter": "Let's Learn"
+    },
+    "cne_p261": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit 7 Seasons",
+      "chapter": "Let's Learn"
+    },
+    "cne_p139": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit 7 Seasons",
+      "chapter": "Let's Read"
+    },
+    "cne_p262": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit 7 Seasons",
+      "chapter": "Let's Read"
+    },
+    "cne_p220": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit 7 Seasons",
+      "chapter": "Let's Learn；Let's Read",
+      "note": "结合季节偏好与游泳等活动表达，具体活动词包与人教略异"
+    },
+    "cne_p260": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit 7 Seasons",
+      "chapter": "Let's Learn；Let's Read",
+      "note": "以季节特征与对应活动表达为主，具体词包与人教略异"
+    },
+    "cne_p093": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit 8 Weather",
+      "chapter": "Get Ready；Let's Learn"
+    },
+    "cne_p094": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit 8 Weather",
+      "chapter": "Let's Learn",
+      "note": "结合城市与季节天气问答谈论不同天气情况"
+    },
+    "cne_p095": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit 8 Weather",
+      "chapter": "Let's Read"
+    },
+    "cne_p218": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit 8 Weather",
+      "chapter": "Let's Read"
+    },
+    "cne_p179": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit 8 Weather",
+      "chapter": "Pronunciation（Unit 8 降调；Unit 9 升调；Unit 10 选择疑问句语调）"
+    },
+    "cne_p115": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit 10 Helping at home",
+      "chapter": "Get Ready；Let's Learn"
+    },
+    "cne_p148": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit 10 Helping at home",
+      "chapter": "Let's Learn"
+    },
+    "cne_p268": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit 10 Helping at home",
+      "chapter": "Let's Learn",
+      "note": "随 Unit 9–10（wearing/tidying/doing/watching）与五上 Unit 1（making/taking）现在进行时学习动词 -ing 变化"
+    },
+    "cne_p150": {
+      "grade": 4,
+      "term": 2,
+      "unit": "Unit 10 Helping at home",
+      "chapter": "Let's Read"
+    },
+    "cne_p300": {
+      "grade": 5,
+      "term": 1,
+      "unit": "Unit 1 Festivals",
+      "chapter": "Get Ready；Let's Read；Let's Challenge"
+    },
+    "cne_p299": {
+      "grade": 5,
+      "term": 1,
+      "unit": "Unit 1 Festivals",
+      "chapter": "Phonics br/cr/gr/fr（Unit 1–8 依次学开头与词尾辅音连缀）",
+      "note": "Unit 1–5 学开头辅音连缀，Unit 6–8 学词尾辅音连缀，此处取首次教学落点"
+    },
+    "cne_p116": {
+      "grade": 5,
+      "term": 1,
+      "unit": "Unit 2 Activities and habits",
+      "chapter": "Let's Learn"
+    },
+    "cne_p258": {
+      "grade": 5,
+      "term": 1,
+      "unit": "Unit 2 Activities and habits",
+      "chapter": "Let's Learn",
+      "note": "本单元集中学习 often、never、always、sometimes，usually 在五下 Lesson 11 复现"
+    },
+    "cne_p259": {
+      "grade": 5,
+      "term": 1,
+      "unit": "Unit 2 Activities and habits",
+      "chapter": "Let's Learn；Let's Read"
+    },
+    "cne_p167": {
+      "grade": 5,
+      "term": 1,
+      "unit": "Unit 2 Activities and habits",
+      "chapter": "Get Ready；Let's Learn",
+      "note": "以 play the piano、play Chinese chess、go swimming、go to the drawing club 等课余爱好与活动为主"
+    },
+    "cne_p209": {
+      "grade": 5,
+      "term": 1,
+      "unit": "Unit 3 Helping hands at home",
+      "chapter": "Get Ready；Let's Learn"
+    },
+    "cne_p210": {
+      "grade": 5,
+      "term": 1,
+      "unit": "Unit 3 Helping hands at home",
+      "chapter": "Let's Learn"
+    },
+    "cne_p211": {
+      "grade": 5,
+      "term": 1,
+      "unit": "Unit 3 Helping hands at home",
+      "chapter": "Let's Read；Let's Challenge"
+    },
+    "cne_p301": {
+      "grade": 5,
+      "term": 1,
+      "unit": "Unit 3 Helping hands at home",
+      "chapter": "Let's Learn"
+    },
+    "cne_p105": {
+      "grade": 5,
+      "term": 1,
+      "unit": "Unit 4 Using money the right way",
+      "chapter": "Let's Learn"
+    },
+    "cne_p107": {
+      "grade": 5,
+      "term": 1,
+      "unit": "Unit 4 Using money the right way",
+      "chapter": "Let's Learn；Let's Read"
+    },
+    "cne_p201": {
+      "grade": 5,
+      "term": 1,
+      "unit": "Unit 4 Using money the right way",
+      "chapter": "Get Ready；Let's Learn；Let's Read",
+      "note": "对应合理花销主题与 yuan 价格表达，具体零花钱词项与人教略异"
+    },
+    "cne_p202": {
+      "grade": 5,
+      "term": 1,
+      "unit": "Unit 4 Using money the right way",
+      "chapter": "Get Ready；Let's Learn",
+      "note": "本单元学习 sixty 至 one hundred and twenty 的价格表达，未单列 thousand"
+    },
+    "cne_p203": {
+      "grade": 5,
+      "term": 1,
+      "unit": "Unit 4 Using money the right way",
+      "chapter": "Let's Read；Let's Challenge"
+    },
+    "cne_p239": {
+      "grade": 5,
+      "term": 1,
+      "unit": "Unit 4 Using money the right way",
+      "chapter": "Let's Read；Let's Challenge",
+      "note": "围绕 Using money the right way 谈论合理消费与计划"
+    },
+    "cne_p251": {
+      "grade": 5,
+      "term": 1,
+      "unit": "Unit 4 Using money the right way",
+      "chapter": "Let's Read"
+    },
+    "cne_p104": {
+      "grade": 5,
+      "term": 1,
+      "unit": "Unit 5 Doing the right thing",
+      "chapter": "Get Ready；Let's Learn",
+      "note": "覆盖 scarf、gloves、trousers、shorts、socks、sweater，umbrella 见四上 Unit 7"
+    },
+    "cne_p106": {
+      "grade": 5,
+      "term": 1,
+      "unit": "Unit 5 Doing the right thing",
+      "chapter": "Let's Learn"
+    },
+    "cne_p250": {
+      "grade": 5,
+      "term": 1,
+      "unit": "Unit 5 Doing the right thing",
+      "chapter": "Let's Learn",
+      "note": "本单元学习挑选尺码、颜色与评价衣物等购物交际用语"
+    },
+    "cne_p108": {
+      "grade": 5,
+      "term": 1,
+      "unit": "Unit 5 Doing the right thing",
+      "chapter": "Phonics bl/cl（fl 见 Unit 3 Phonics）"
+    },
+    "cne_p302": {
+      "grade": 5,
+      "term": 1,
+      "unit": "Unit 6 Healthy living",
+      "chapter": "Get Ready；Let's Learn"
+    },
+    "cne_p303": {
+      "grade": 5,
+      "term": 1,
+      "unit": "Unit 6 Healthy living",
+      "chapter": "Let's Learn",
+      "note": "五下 Lesson 1 复现礼貌请求许可的表达"
+    },
+    "cne_p125": {
+      "grade": 5,
+      "term": 1,
+      "unit": "Unit 7 Helpers",
+      "chapter": "Get Ready；Let's Learn",
+      "note": "本单元学习 sofa、flower、table、fridge、fan，bed 见三下 Unit 2"
+    },
+    "cne_p126": {
+      "grade": 5,
+      "term": 1,
+      "unit": "Unit 7 Helpers",
+      "chapter": "Let's Learn"
+    },
+    "cne_p127": {
+      "grade": 5,
+      "term": 1,
+      "unit": "Unit 7 Helpers",
+      "chapter": "Let's Learn"
+    },
+    "cne_p128": {
+      "grade": 5,
+      "term": 1,
+      "unit": "Unit 7 Helpers",
+      "chapter": "Let's Read"
+    },
+    "cne_p253": {
+      "grade": 5,
+      "term": 1,
+      "unit": "Unit 7 Helpers",
+      "chapter": "Let's Learn",
+      "note": "科普版在五上 Unit 7–9 以家居与动植物家园语境呈现 There is / There are，不限于农场语境"
+    },
+    "cne_p130": {
+      "grade": 5,
+      "term": 1,
+      "unit": "Unit 8 Animals and plants",
+      "chapter": "Let's Learn"
+    },
+    "cne_p131": {
+      "grade": 5,
+      "term": 1,
+      "unit": "Unit 8 Animals and plants",
+      "chapter": "Let's Learn",
+      "note": "以花园与动植物语境练习存在句问答"
+    },
+    "cne_p132": {
+      "grade": 5,
+      "term": 1,
+      "unit": "Unit 8 Animals and plants",
+      "chapter": "Let's Read"
+    },
+    "cne_p129": {
+      "grade": 5,
+      "term": 1,
+      "unit": "Unit 9 Homes for people and animals",
+      "chapter": "Get Ready；Let's Learn",
+      "note": "本单元学习 forest、river、lake、Arctic 等自然地貌与动物家园词，mountain 见六上 Unit 6"
+    },
+    "cne_p160": {
+      "grade": 5,
+      "term": 2,
+      "unit": "Lesson 2 We mustn't cross the street now.",
+      "chapter": "Let's talk；Let's learn",
+      "note": "provisional：现行版依据，待修订版出版后复核。本课集中教学红绿灯、过马路与 must/mustn't 交通规则（含 turn left、No parking、No u-turn 标识）。"
+    },
+    "cne_p162": {
+      "grade": 5,
+      "term": 2,
+      "unit": "Lesson 2 We mustn't cross the street now.",
+      "chapter": "Let's talk；Let's learn",
+      "note": "provisional：现行版依据，待修订版出版后复核。本课围绕交通信号与禁行标识理解道路通行规则。"
+    },
+    "cne_p246": {
+      "grade": 5,
+      "term": 2,
+      "unit": "Lesson 2 We mustn't cross the street now.",
+      "chapter": "Let's talk；Let's learn",
+      "note": "provisional：现行版依据，待修订版出版后复核。本课以交通规则语境系统教授 must 与 mustn't，非班规语境。"
+    },
+    "cne_p271": {
+      "grade": 5,
+      "term": 2,
+      "unit": "Lesson 2 We mustn't cross the street now.",
+      "chapter": "Let's learn",
+      "note": "provisional：现行版依据，待修订版出版后复核。本课图示标识含 No parking、No left turn、No u-turn 等 No 类禁令规则。"
+    },
+    "cne_p185": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 1 Learning from life",
+      "chapter": "Let's Learn；Let's Read"
+    },
+    "cne_p186": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 1 Learning from life",
+      "chapter": "Let's Learn"
+    },
+    "cne_p187": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 1 Learning from life",
+      "chapter": "Let's Learn"
+    },
+    "cne_p188": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 1 Learning from life",
+      "chapter": "Let's Read；Let's Challenge"
+    },
+    "cne_p241": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 1 Learning from life",
+      "chapter": "Get Ready；Let's Learn",
+      "note": "本单元核心活动词为 watch the race、play tennis、watch videos、surf the Internet、join a club，与人教词包略有差异"
+    },
+    "cne_p242": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 1 Learning from life",
+      "chapter": "Let's Learn"
+    },
+    "cne_p243": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 1 Learning from life",
+      "chapter": "Let's Learn"
+    },
+    "cne_p244": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 1 Learning from life",
+      "chapter": "Let's Learn；Let's Read"
+    },
+    "cne_p305": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 1 Learning from life",
+      "chapter": "Pronunciation（Unit 1–2 不完全爆破；Unit 7–8 连读与同化）",
+      "note": "Unit 1–2 教授词内与词间不完全爆破，Unit 7–8 教授辅音与元音连读及 /j/ 音连读同化，此处取首次教学落点"
+    },
+    "cne_p189": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 2 Travelling",
+      "chapter": "Let's Learn；书后 Irregular verbs",
+      "note": "本单元结合询问暑期出行地点的过去时问答引入不规则动词过去式，书后附不规则动词汇总表"
+    },
+    "cne_p190": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 2 Travelling",
+      "chapter": "Let's Learn"
+    },
+    "cne_p191": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 2 Travelling",
+      "chapter": "Let's Read；Let's Challenge"
+    },
+    "cne_p223": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 2 Travelling",
+      "chapter": "Get Ready；Let's Learn",
+      "note": "以世界及中国名胜（The Great Wall、The Palace Museum 等）与暑期旅行活动展开，具体短语与人教略异"
+    },
+    "cne_p224": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 2 Travelling",
+      "chapter": "Let's Learn"
+    },
+    "cne_p225": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 2 Travelling",
+      "chapter": "Let's Learn"
+    },
+    "cne_p227": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 2 Travelling",
+      "chapter": "Let's Learn；Let's Read"
+    },
+    "cne_p228": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 2 Travelling",
+      "chapter": "Let's Read；Let's Challenge"
+    },
+    "cne_p175": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 3 How we feel",
+      "chapter": "Get Ready；Let's Learn"
+    },
+    "cne_p177": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 3 How we feel",
+      "chapter": "Let's Learn",
+      "note": "本单元以询问发生了什么与情绪词描述感受与起因，提建议的表达在 Unit 8 集中学习"
+    },
+    "cne_p178": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 3 How we feel",
+      "chapter": "Let's Read；Let's Challenge"
+    },
+    "cne_p304": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 3 How we feel",
+      "chapter": "Pronunciation（Unit 3–5 句子重音；Unit 6 意群停顿与弱读）",
+      "note": "Unit 3–5 依次学习实词、疑问词、数词及简略答语的句子重音，Unit 6 学习意群停顿与虚词弱读，此处取首次教学落点"
+    },
+    "cne_p192": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 4 Then and now",
+      "chapter": "Get Ready；Let's Learn"
+    },
+    "cne_p193": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 4 Then and now",
+      "chapter": "Let's Learn"
+    },
+    "cne_p194": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 4 Then and now",
+      "chapter": "Let's Learn"
+    },
+    "cne_p195": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 4 Then and now",
+      "chapter": "Let's Read；Let's Challenge"
+    },
+    "cne_p283": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 4 Then and now",
+      "chapter": "Get Ready；Let's Learn"
+    },
+    "cne_p284": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 4 Then and now",
+      "chapter": "Let's Read；Let's Challenge"
+    },
+    "cne_p163": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 5 Weekend plans",
+      "chapter": "Get Ready；Let's Learn"
+    },
+    "cne_p164": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 5 Weekend plans",
+      "chapter": "Let's Learn"
+    },
+    "cne_p165": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 5 Weekend plans",
+      "chapter": "Let's Learn"
+    },
+    "cne_p166": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 5 Weekend plans",
+      "chapter": "Let's Read；Let's Challenge"
+    },
+    "cne_p254": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 5 Weekend plans",
+      "chapter": "Get Ready；Let's Learn"
+    },
+    "cne_p257": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 5 Weekend plans",
+      "chapter": "Let's Read；Let's Challenge"
+    },
+    "cne_p159": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 6 Wonderful places in China",
+      "chapter": "Get Ready；Let's Learn",
+      "note": "本单元目录列出 plane、ship 及 By ... 出行方式，其余交通工具分散复现"
+    },
+    "cne_p161": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 6 Wonderful places in China",
+      "chapter": "Let's Learn"
+    },
+    "cne_p221": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 6 Wonderful places in China",
+      "chapter": "Let's Read；Let's Challenge",
+      "note": "阅读寒假国内旅游目的地、景观与出行计划短文"
+    },
+    "cne_p255": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 7 Fun at school",
+      "chapter": "Let's Learn",
+      "note": "本单元用将来时谈论运动会计划与打算，不限于周末语境"
+    },
+    "cne_p256": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 7 Fun at school",
+      "chapter": "Let's Learn",
+      "note": "以询问运动会活动计划与邀请参加的问句讨论活动计划"
+    },
+    "cne_p176": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 8 Healthy habits",
+      "chapter": "Let's Learn"
+    },
+    "cne_p235": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 8 Healthy habits",
+      "chapter": "Get Ready；Let's Learn"
+    },
+    "cne_p236": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 8 Healthy habits",
+      "chapter": "Let's Learn"
+    },
+    "cne_p237": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 8 Healthy habits",
+      "chapter": "Let's Read；Let's Challenge"
+    },
+    "cne_p204": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 9 Learning about space",
+      "chapter": "Get Ready；Let's Learn"
+    },
+    "cne_p206": {
+      "grade": 6,
+      "term": 1,
+      "unit": "Unit 9 Learning about space",
+      "chapter": "Let's Read"
+    },
+    "cne_p226": {
+      "grade": 6,
+      "term": 2,
+      "unit": "Lesson 4 What did you do last Saturday?",
+      "chapter": "Let's talk",
+      "note": "provisional：现行版依据，待修订版出版后复核。本课以对话教学询问同伴与过去出行方式的问答。"
+    },
+    "cne_p155": {
+      "grade": 6,
+      "term": 2,
+      "unit": "Lesson 6 Is there a library near here?",
+      "chapter": "Let's talk",
+      "note": "provisional：现行版依据，待修订版出版后复核。本课围绕图书馆、街道等社区场所问答位置，具体场所词包与人教略异。"
+    },
+    "cne_p156": {
+      "grade": 6,
+      "term": 2,
+      "unit": "Lesson 6 Is there a library near here?",
+      "chapter": "Let's talk",
+      "note": "provisional：现行版依据，待修订版出版后复核。本课教学沿街直行、路口转弯等指路表达。"
+    },
+    "cne_p157": {
+      "grade": 6,
+      "term": 2,
+      "unit": "Lesson 6 Is there a library near here?",
+      "chapter": "Let's talk",
+      "note": "provisional：现行版依据，待修订版出版后复核。本课教学询问附近场所与问路指路对话。"
+    },
+    "cne_p158": {
+      "grade": 6,
+      "term": 2,
+      "unit": "Lesson 6 Is there a library near here?",
+      "chapter": "Let's talk；Listen and say",
+      "note": "provisional：现行版依据，待修订版出版后复核。按本课指路对话与乡村方位描述对应。"
+    }
+  }
+}

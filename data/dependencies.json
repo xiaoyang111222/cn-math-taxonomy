@@ -43078,5 +43078,215 @@
     "prerequisiteId": "cnm_118",
     "strength": "hard",
     "reason": "反证法属于间接证明，需要先掌握几何证明的逻辑推导规范。"
+  },
+  {
+    "topicId": "cne_p289",
+    "prerequisiteId": "cne_p024",
+    "strength": "hard",
+    "reason": "用英文说出简单加减算式需要先掌握 1 到 10 的英文数词。"
+  },
+  {
+    "topicId": "cne_p289",
+    "prerequisiteId": "cne_p014",
+    "strength": "soft",
+    "reason": "介绍身边图形时常承接 It's a / This is a 的指代句型。"
+  },
+  {
+    "topicId": "cne_p290",
+    "prerequisiteId": "cne_p003",
+    "strength": "hard",
+    "reason": "学习 r 控元音组合需先认识五个元音字母 a、e、i、o、u。"
+  },
+  {
+    "topicId": "cne_p290",
+    "prerequisiteId": "cne_p049",
+    "strength": "soft",
+    "reason": "拼读 r 控元音组合承接五个短元音与长元音的拼读基础。"
+  },
+  {
+    "topicId": "cne_p291",
+    "prerequisiteId": "cne_p036",
+    "strength": "hard",
+    "reason": "用 Is he/she A or B? 提问和作答需先掌握 Who is 与 He/She is 句型。"
+  },
+  {
+    "topicId": "cne_p291",
+    "prerequisiteId": "cne_p006",
+    "strength": "soft",
+    "reason": "构成选择疑问句承接基础 be 动词人称搭配。"
+  },
+  {
+    "topicId": "cne_p292",
+    "prerequisiteId": "cne_p021",
+    "strength": "hard",
+    "reason": "表达自己喜欢哪门学科需先掌握 I like 表达喜好的句型。"
+  },
+  {
+    "topicId": "cne_p292",
+    "prerequisiteId": "cne_p063",
+    "strength": "soft",
+    "reason": "学校学科词汇与文具学习用品同属校园生活主题。"
+  },
+  {
+    "topicId": "cne_p293",
+    "prerequisiteId": "cne_p076",
+    "strength": "hard",
+    "reason": "学习 ee 等长元音字母组合需先认识开音节长元音 e 的读音。"
+  },
+  {
+    "topicId": "cne_p293",
+    "prerequisiteId": "cne_p290",
+    "strength": "soft",
+    "reason": "本点在三下 r 控元音组合基础上进一步拓展元音字母组合拼读。"
+  },
+  {
+    "topicId": "cne_p294",
+    "prerequisiteId": "cne_p021",
+    "strength": "hard",
+    "reason": "谈论喜欢的运动项目需先掌握 I like 表达喜好。"
+  },
+  {
+    "topicId": "cne_p294",
+    "prerequisiteId": "cne_p025",
+    "strength": "soft",
+    "reason": "球类运动词汇承接低年级 ball 等玩具与活动用词。"
+  },
+  {
+    "topicId": "cne_p295",
+    "prerequisiteId": "cne_p052",
+    "strength": "hard",
+    "reason": "区分可数与不可数名词的数量用法需先掌握可数名词复数。"
+  },
+  {
+    "topicId": "cne_p295",
+    "prerequisiteId": "cne_p026",
+    "strength": "hard",
+    "reason": "对比 How much 与 How many 需先掌握 How many 询问数量。"
+  },
+  {
+    "topicId": "cne_p295",
+    "prerequisiteId": "cne_p020",
+    "strength": "soft",
+    "reason": "量词短语与食物饮品词汇直接结合运用。"
+  },
+  {
+    "topicId": "cne_p296",
+    "prerequisiteId": "cne_p293",
+    "strength": "hard",
+    "reason": "学习多音元音字母组合需建立在已学单音元音组合拼读基础上。"
+  },
+  {
+    "topicId": "cne_p296",
+    "prerequisiteId": "cne_p066",
+    "strength": "soft",
+    "reason": "辨析 ow 发 /əʊ/ 音可承接 o-e 的长音读音认识。"
+  },
+  {
+    "topicId": "cne_p297",
+    "prerequisiteId": "cne_p054",
+    "strength": "hard",
+    "reason": "学习 21 到 100 的数词需先熟练掌握 11 到 20 的数词。"
+  },
+  {
+    "topicId": "cne_p297",
+    "prerequisiteId": "cne_p024",
+    "strength": "soft",
+    "reason": "组合两位英文数词的个位部分依赖 1 到 10 的数词。"
+  },
+  {
+    "topicId": "cne_p298",
+    "prerequisiteId": "cne_p003",
+    "strength": "hard",
+    "reason": "辨别音节与词重音需要先掌握元音字母构成音节的基础概念。"
+  },
+  {
+    "topicId": "cne_p298",
+    "prerequisiteId": "cne_p290",
+    "strength": "soft",
+    "reason": "区分词尾轻读 er 与重读音节可结合 r 控元音组合的语音经验。"
+  },
+  {
+    "topicId": "cne_p299",
+    "prerequisiteId": "cne_p108",
+    "strength": "soft",
+    "reason": "与 bl、cl、fl 等基础开头辅音连缀互相参照，不依赖教材先后顺序。"
+  },
+  {
+    "topicId": "cne_p299",
+    "prerequisiteId": "cne_p004",
+    "strength": "hard",
+    "reason": "拼读 br 等 r 音连缀需先掌握辅音 b 等单辅音的开头音。"
+  },
+  {
+    "topicId": "cne_p300",
+    "prerequisiteId": "cne_p115",
+    "strength": "hard",
+    "reason": "学习节日庆祝活动短语承接日常及周末常见动词短语。"
+  },
+  {
+    "topicId": "cne_p300",
+    "prerequisiteId": "cne_p035",
+    "strength": "soft",
+    "reason": "描述家庭共度节日的语篇常结合家庭成员词汇。"
+  },
+  {
+    "topicId": "cne_p301",
+    "prerequisiteId": "cne_p116",
+    "strength": "hard",
+    "reason": "用 How often 询问具体次数频率需建立在用 often 谈论日常习惯的基础上。"
+  },
+  {
+    "topicId": "cne_p301",
+    "prerequisiteId": "cne_p209",
+    "strength": "soft",
+    "reason": "频率问答常结合做家务等日常活动词汇运用。"
+  },
+  {
+    "topicId": "cne_p302",
+    "prerequisiteId": "cne_p013",
+    "strength": "hard",
+    "reason": "理解 headache、toothache 等病痛构词需先掌握 head 等身体部位词汇。"
+  },
+  {
+    "topicId": "cne_p302",
+    "prerequisiteId": "cne_p068",
+    "strength": "hard",
+    "reason": "表达他人病情（He/She has a cold）需先掌握 I have 与 He/She has 的人称区分。"
+  },
+  {
+    "topicId": "cne_p303",
+    "prerequisiteId": "cne_p007",
+    "strength": "hard",
+    "reason": "使用 May I 礼貌请求许可承接日常礼貌交际用语基础。"
+  },
+  {
+    "topicId": "cne_p303",
+    "prerequisiteId": "cne_p122",
+    "strength": "soft",
+    "reason": "May 与 can 同为情态动词，后面都接动词原形。"
+  },
+  {
+    "topicId": "cne_p304",
+    "prerequisiteId": "cne_p298",
+    "strength": "hard",
+    "reason": "把握句子重音需要先建立单词重音与轻重读音节的听辨基础。"
+  },
+  {
+    "topicId": "cne_p304",
+    "prerequisiteId": "cne_p299",
+    "strength": "soft",
+    "reason": "流畅按意群朗读句子承接高年级自然拼读与连贯朗读能力。"
+  },
+  {
+    "topicId": "cne_p305",
+    "prerequisiteId": "cne_p299",
+    "strength": "hard",
+    "reason": "辨别语流中辅音相邻时的不完全爆破与连读需先熟悉辅音连续拼读。"
+  },
+  {
+    "topicId": "cne_p305",
+    "prerequisiteId": "cne_p304",
+    "strength": "soft",
+    "reason": "不完全爆破与连读和句子重音、意群停顿共同构成高年级自然语流朗读技能。"
   }
 ]

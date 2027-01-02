@@ -122087,5 +122087,464 @@
         "note": "华东师大版八上第13章 13.1「反证法」对应课标体会反证法含义要求，按新增点规范标 inferred 待核。"
       }
     ]
+  },
+  {
+    "id": "cne_p289",
+    "name": "常见平面图形与简单英文加减",
+    "domain": "词汇",
+    "grade": 3,
+    "semester": "上",
+    "chapter": "三年级上册 第十一单元 Maths in everyday life（科普版）",
+    "type": "conceptual",
+    "description": "认读 square、triangle、circle 等常见平面图形词，以及 plus、minus、equals 等简单英文加减法表达，能读懂并用英文说出 10 以内的简单加减算式。",
+    "mastery_criteria": [
+      "能认读并区分 square、triangle、circle 三种常见平面图形词汇",
+      "能理解 What's ... plus/minus ...? 与 ... plus/minus ... equals ... 表示的简单加减运算"
+    ],
+    "external": false,
+    "subject": "english",
+    "standards": [
+      {
+        "id": "ces-2022:1.VO.01",
+        "confidence": "inferred",
+        "note": "科普版小学英语三上 Unit 11 Maths in everyday life（2022 课标修订版）增补，课标归类按一级词汇要求相关性推断。"
+      }
+    ],
+    "diagnostic_question": {
+      "question": "单词 triangle 的中文意思是？",
+      "answer": "三角形"
+    }
+  },
+  {
+    "id": "cne_p290",
+    "name": "r 控元音字母组合 ar、er、ir、or、ur",
+    "domain": "语音",
+    "grade": 3,
+    "semester": "下",
+    "chapter": "三年级下册 第六单元 Learning about the body（科普版）",
+    "type": "procedural",
+    "description": "掌握元音字母与 r 组合形成的 ar（car、park）、or（horse、short）、ir（bird、girl）、ur（nurse、purple）及词尾 er（teacher、mother）的常见读音规律，能借此拼读和分辨含 r 控元音的简单单词。",
+    "mastery_criteria": [
+      "能辨认 ar、or、ir、ur 以及词尾 er 的常见读音，并按读音对例词归类",
+      "能运用 r 控元音字母组合规律判断单词中画线部分的读音是否相同"
+    ],
+    "external": false,
+    "subject": "english",
+    "standards": [
+      {
+        "id": "ces-2022:2.PH.01",
+        "confidence": "inferred",
+        "note": "科普版小学英语三下 Unit 6–10 Phonics（2022 课标修订版）连续五单元系统教授 ar/ir/or/er/ur，按字母组合拼读课标要求推断。"
+      }
+    ],
+    "diagnostic_question": {
+      "question": "下列单词中，字母组合 ar 发 /ɑː/ 音（与 car 相同）的是？",
+      "answer": "park"
+    }
+  },
+  {
+    "id": "cne_p291",
+    "name": "选择疑问句（or）",
+    "domain": "语法",
+    "grade": 3,
+    "semester": "下",
+    "chapter": "三年级下册 第九单元 Jobs（科普版）",
+    "type": "procedural",
+    "description": "理解由 or 连接两个候选项的选择疑问句（如 Is she a doctor or a nurse? / Is he strong or thin?），知道回答时需直接选出其中一项作答，不能用 Yes 或 No 回答。",
+    "mastery_criteria": [
+      "能用 or 连接两个并列选项构成简单的选择疑问句",
+      "能正确区分一般疑问句与选择疑问句的答法，避免用 Yes/No 回答选择疑问句"
+    ],
+    "external": false,
+    "subject": "english",
+    "standards": [
+      {
+        "id": "ces-2022:1.GR.01",
+        "confidence": "inferred",
+        "note": "科普版小学英语三下 Unit 9、四上 Unit 9 及四下 Unit 10 均明确教授 or 选择疑问句，按一级句式语法要求推断。"
+      }
+    ],
+    "diagnostic_question": {
+      "question": "回答选择疑问句 \"Is she a doctor or a nurse?\" 时，下列哪项答句正确？",
+      "answer": "She is a doctor."
+    }
+  },
+  {
+    "id": "cne_p292",
+    "name": "学校学科词汇与谈论课程",
+    "domain": "词汇",
+    "grade": 4,
+    "semester": "上",
+    "chapter": "四年级上册 第四单元 Subjects（科普版）",
+    "type": "conceptual",
+    "description": "认读 Chinese、maths、English、PE、art、music、science 等常见学校学科词，能用 What subjects do you like? 与 What subjects do you have today? 谈论喜欢的学科和当天课程。",
+    "mastery_criteria": [
+      "能认读并匹配常见中小学学科英文名称（含缩写 PE）",
+      "能用 I like ... 和 We have ... 回答关于喜欢的学科和当日课程的提问"
+    ],
+    "external": false,
+    "subject": "english",
+    "standards": [
+      {
+        "id": "ces-2022:1.VO.01",
+        "confidence": "inferred",
+        "note": "科普版小学英语四上 Unit 4 Subjects（2022 课标修订版）专设学科单元，按一级学校主题词汇要求推断。"
+      }
+    ],
+    "diagnostic_question": {
+      "question": "单词 science 对应的学校学科是？",
+      "answer": "科学"
+    }
+  },
+  {
+    "id": "cne_p293",
+    "name": "元音字母组合 ee、oa、oi、oy 与 al、aw",
+    "domain": "语音",
+    "grade": 4,
+    "semester": "上",
+    "chapter": "四年级上册 第一单元 Healthy eating and drinking（科普版）",
+    "type": "procedural",
+    "description": "掌握常见元音字母组合 ee（sheep、tree）、oa（coat、boat）、oi/oy（toilet、coin、boy、toy）以及 al/aw（small、tall、draw）的典型读音规律，能辨别同音与异音词组。",
+    "mastery_criteria": [
+      "能辨认 ee 发 /iː/、oa 发 /əʊ/、oi/oy 发 /ɔɪ/、al/aw 发 /ɔː/ 的常见读音",
+      "能根据字母组合读音规律判断一组常见单词读音是否一致"
+    ],
+    "external": false,
+    "subject": "english",
+    "standards": [
+      {
+        "id": "ces-2022:2.PH.01",
+        "confidence": "inferred",
+        "note": "科普版小学英语四上 Unit 1–8 Phonics（2022 课标修订版）分单元教授 al/aw/ee/oi/oa/oy，按字母组合拼读课标要求推断。"
+      }
+    ],
+    "diagnostic_question": {
+      "question": "下列单词中，字母组合 ee 发长元音 /iː/（与 tree 相同）的是？",
+      "answer": "sheep"
+    }
+  },
+  {
+    "id": "cne_p294",
+    "name": "常见球类与体育运动词汇",
+    "domain": "词汇",
+    "grade": 4,
+    "semester": "上",
+    "chapter": "四年级上册 第八单元 Playing sports（科普版）",
+    "type": "conceptual",
+    "description": "认读 basketball、volleyball、badminton、football、ping-pong 等常见球类与体育运动词汇，能在谈论运动喜好与课外活动的语境中正确选用。",
+    "mastery_criteria": [
+      "能认读并区分五种常见球类运动英文词汇及常见运动动作词",
+      "能在简单句子和对话中准确理解与选用表示运动的词汇"
+    ],
+    "external": false,
+    "subject": "english",
+    "standards": [
+      {
+        "id": "ces-2022:2.VO.01",
+        "confidence": "inferred",
+        "note": "科普版小学英语四上 Unit 8 Playing sports 与 Unit 11 Sports（2022 课标修订版）集中教学体育运动词汇，按运动主题词汇课标要求推断。"
+      }
+    ],
+    "diagnostic_question": {
+      "question": "单词 badminton 的中文意思是？",
+      "answer": "羽毛球"
+    }
+  },
+  {
+    "id": "cne_p295",
+    "name": "不可数名词的数量与量词短语",
+    "domain": "语法",
+    "grade": 4,
+    "semester": "下",
+    "chapter": "四年级下册 第一单元 Foods（科普版）",
+    "type": "procedural",
+    "description": "区分可数名词与不可数名词在询问数量时的差异：用 How many 接可数名词复数，用 How much 接不可数名词（如 chicken、water、milk）；并能使用 a bottle of、a glass of、a cup of 等常见量词短语表达饮品或食物数量。",
+    "mastery_criteria": [
+      "能根据名词是否可数正确选用 How many 或 How much 询问数量",
+      "能认读并正确使用 a bottle of water、a glass of juice、a cup of tea 等常见量词短语"
+    ],
+    "external": false,
+    "subject": "english",
+    "standards": [
+      {
+        "id": "ces-2022:1.GR.06",
+        "confidence": "inferred",
+        "note": "科普版小学英语四下 Unit 1–2（2022 课标修订版）对比 How much/How many 问食物数量并教授量词短语，按数量询问语法课标推断。"
+      }
+    ],
+    "diagnostic_question": {
+      "question": "表达「一杯茶」，下列哪一项写法正确？",
+      "answer": "a cup of tea"
+    }
+  },
+  {
+    "id": "cne_p296",
+    "name": "元音字母组合 ea、oo、ow、ou 的读音",
+    "domain": "语音",
+    "grade": 4,
+    "semester": "下",
+    "chapter": "四年级下册 第二单元 Healthy foods and drinks（科普版）",
+    "type": "procedural",
+    "description": "掌握常见多音元音字母组合 ea（meat /iː/、bread /e/）、oo（food /uː/、book /ʊ/）、ow（show /əʊ/、brown /aʊ/）以及 ou（house /aʊ/）的常见读音与辨音规律。",
+    "mastery_criteria": [
+      "能区分 ea（长 /iː/ 与短 /e/）、oo（长 /uː/ 与短 /ʊ/）、ow（/əʊ/ 与 /aʊ/）的不同读音",
+      "能借助例词判断含 ea、oo、ow、ou 的单词中字母组合读音是否一致"
+    ],
+    "external": false,
+    "subject": "english",
+    "standards": [
+      {
+        "id": "ces-2022:2.PH.01",
+        "confidence": "inferred",
+        "note": "科普版小学英语四下 Unit 2–5 Phonics（2022 课标修订版）连续四单元教授 ea/oo/ow/ou，按字母组合拼读课标要求推断。"
+      }
+    ],
+    "diagnostic_question": {
+      "question": "下列单词中，字母组合 ea 发长音 /iː/（与 tea 相同）的是？",
+      "answer": "meat"
+    }
+  },
+  {
+    "id": "cne_p297",
+    "name": "21 到 100 的数词",
+    "domain": "词汇",
+    "grade": 4,
+    "semester": "下",
+    "chapter": "四年级下册 第四单元 Numbers and time（科普版）",
+    "type": "conceptual",
+    "description": "认读并掌握整十数词 twenty、thirty、forty、fifty、sixty、seventy、eighty、ninety 与 one hundred，以及 twenty-one 至 ninety-nine 的连字符构成规则，能在时间、数量和价格语境中准确识别。",
+    "mastery_criteria": [
+      "能准确拼写并辨认整十数词（特别注意 forty、fifty 的拼写）与 one hundred",
+      "能理解十位与个位之间加连字符的构成方式（如 thirty-five、forty-two）并在句子中读出数量"
+    ],
+    "external": false,
+    "subject": "english",
+    "standards": [
+      {
+        "id": "ces-2022:1.GR.06",
+        "confidence": "inferred",
+        "note": "科普版小学英语四下 Unit 4 与五上 Unit 4（2022 课标修订版）分两册教授 18–50 与 60–120，按基数词课标要求推断。"
+      }
+    ],
+    "diagnostic_question": {
+      "question": "数字 40 的正确英文拼写是？",
+      "answer": "forty"
+    }
+  },
+  {
+    "id": "cne_p298",
+    "name": "双音节和多音节词的重音",
+    "domain": "语音",
+    "grade": 4,
+    "semester": "下",
+    "chapter": "四年级下册 第六单元 My weekdays at school（科普版）",
+    "type": "procedural",
+    "description": "初步感知英语双音节词（如 mother 重音在前、about 重音在后）与三音节词（如 family 重音在第一音节、tomato 重音在第二音节）的词重音位置，朗读时做到重音清晰、非重读音节轻读。",
+    "mastery_criteria": [
+      "能辨认常见双音节词（如 mother、teacher、about、today）的重读音节位置",
+      "能辨认常见多音节词（如 family、tomato）的重音位置，并能按重音位置分组"
+    ],
+    "external": false,
+    "subject": "english",
+    "standards": [
+      {
+        "id": "ces-2022:2.PH.02",
+        "confidence": "inferred",
+        "note": "科普版小学英语四下 Unit 6–7 Pronunciation（2022 课标修订版）专设双音节与多音节词重音栏，按小学高段朗读重音课标推断。"
+      }
+    ],
+    "diagnostic_question": {
+      "question": "双音节单词 mother（mo-ther）的重音落在哪一个音节上？",
+      "answer": "第一个音节"
+    }
+  },
+  {
+    "id": "cne_p299",
+    "name": "更多辅音连缀（br、cr、gr、fr、dr、tr 与词尾 nt、nd、ld、lk、nk、mp）",
+    "domain": "语音",
+    "grade": 5,
+    "semester": "上",
+    "chapter": "五年级上册 第一单元 Festivals（科普版）",
+    "type": "procedural",
+    "description": "拓展拼读词首 r 音连缀 br、cr、gr、fr、dr、tr，以及词尾辅音连缀 nt、nd、ld、lk、nk、mp，做到连贯拼读、不在两辅音间加插元音。",
+    "mastery_criteria": [
+      "能辨认并拼读含词首辅音连缀 br、cr、gr、fr、dr、tr 的常见单词",
+      "能辨认并归类含词尾辅音连缀 nt、nd、ld、lk、nk、mp 的常见单词"
+    ],
+    "external": false,
+    "subject": "english",
+    "standards": [
+      {
+        "id": "ces-2022:2.PH.01",
+        "confidence": "inferred",
+        "note": "科普版小学英语五上 Unit 1–8 Phonics（2022 课标修订版）系统教授开头与词尾辅音连缀，按二级辅音连缀拼读课标推断。"
+      }
+    ],
+    "diagnostic_question": {
+      "question": "下列哪个单词以辅音连缀 gr 开头？",
+      "answer": "green"
+    }
+  },
+  {
+    "id": "cne_p300",
+    "name": "中外常见节日与庆祝活动",
+    "domain": "词汇",
+    "grade": 5,
+    "semester": "上",
+    "chapter": "五年级上册 第一单元 Festivals（科普版）",
+    "type": "conceptual",
+    "description": "认读 Spring Festival、Mid-Autumn Festival、Children's Day、Christmas 等中外常见节日名称，以及 make mooncakes、make cards、have dinner、tell a story 等节日庆祝活动短语。",
+    "mastery_criteria": [
+      "能认读中外常见节日的英文名称（注意节日专有名词首字母大写）",
+      "能在简短语篇中把常见节日与对应的庆祝活动短语准确匹配"
+    ],
+    "external": false,
+    "subject": "english",
+    "standards": [
+      {
+        "id": "ces-2022:2.VO.01",
+        "confidence": "inferred",
+        "note": "科普版小学英语五上 Unit 1 Festivals（2022 课标修订版）专设中外节日与活动单元，按二级主题词汇课标推断。"
+      }
+    ],
+    "diagnostic_question": {
+      "question": "英文短语 the Mid-Autumn Festival 指的是哪个节日？",
+      "answer": "中秋节"
+    }
+  },
+  {
+    "id": "cne_p301",
+    "name": "How often 询问频率",
+    "domain": "语法",
+    "grade": 5,
+    "semester": "上",
+    "chapter": "五年级上册 第三单元 Helping hands at home（科普版）",
+    "type": "procedural",
+    "description": "掌握用 How often 询问做某事的频率（如 How often do you sweep the floor?），并能用 once a week、twice a week、three times a week、every day 等次数频度短语准确回答。",
+    "mastery_criteria": [
+      "能辨识 How often 用于询问频率，与 How many、How much、How old 区分清楚",
+      "能用 once / twice / 数词 + times + a day/week 等结构表达具体频率"
+    ],
+    "external": false,
+    "subject": "english",
+    "standards": [
+      {
+        "id": "ces-2022:2.GR.04",
+        "confidence": "inferred",
+        "note": "科普版小学英语五上 Unit 3 Helping hands at home（2022 课标修订版）教授 How often 与 once a week，按频度表达课标推断。"
+      }
+    ],
+    "diagnostic_question": {
+      "question": "询问对方「你多久打扫一次房间？」，句首应选用哪个疑问词组？",
+      "answer": "How often"
+    }
+  },
+  {
+    "id": "cne_p302",
+    "name": "常见病痛词汇与询问病情",
+    "domain": "词汇",
+    "grade": 5,
+    "semester": "上",
+    "chapter": "五年级上册 第六单元 Healthy living（科普版）",
+    "type": "application",
+    "description": "认读 have a cold、have a fever、have a headache、have a stomachache、have a toothache、have a cough 等常见病痛短语，能用 What's wrong? 询问病情并用 I have ... / He/She has ... 表达身体不适。",
+    "mastery_criteria": [
+      "能认读并区分常见病痛短语（cold、fever、headache、stomachache、toothache、cough）",
+      "能用 What's wrong? 与 have/has 搭配病痛短语完成简短问诊对话与短文理解"
+    ],
+    "external": false,
+    "subject": "english",
+    "standards": [
+      {
+        "id": "ces-2022:2.VO.01",
+        "confidence": "inferred",
+        "note": "科普版小学英语五上 Unit 6 Healthy living（2022 课标修订版）与六下 Lesson 1 均系统教授病痛表达，按健康主题词汇课标推断。"
+      }
+    ],
+    "diagnostic_question": {
+      "question": "英文短语 have a fever 的中文意思是？",
+      "answer": "发烧"
+    }
+  },
+  {
+    "id": "cne_p303",
+    "name": "May I 礼貌请求许可",
+    "domain": "日常表达",
+    "grade": 5,
+    "semester": "上",
+    "chapter": "五年级上册 第六单元 Healthy living（科普版）",
+    "type": "application",
+    "description": "掌握用情态动词 May I + 动词原形 ...? 礼貌请求允许做某事，以及肯定回应（Yes, you may. / Sure. / Certainly.）与礼貌拒绝（No, you may not. / Sorry, you can't.）的用法。",
+    "mastery_criteria": [
+      "能用 May I + 动词原形构成礼貌请求许可的问句，不误加动词 -s 或 -ing",
+      "能根据安全与礼仪语境选择恰当的肯定或否定回应"
+    ],
+    "external": false,
+    "subject": "english",
+    "standards": [
+      {
+        "id": "ces-2022:2.FU.02",
+        "confidence": "inferred",
+        "note": "科普版小学英语五上 Unit 6（2022 课标修订版）及五下 Lesson 1 均教授 May I 请求许可与回应，按二级日常交际功能课标推断。"
+      }
+    ],
+    "diagnostic_question": {
+      "question": "在教室门口礼貌地请求「我可以进来吗？」，下面哪一句最合适？",
+      "answer": "May I come in?"
+    }
+  },
+  {
+    "id": "cne_p304",
+    "name": "句子重音与意群停顿",
+    "domain": "语音",
+    "grade": 6,
+    "semester": "上",
+    "chapter": "六年级上册 第三单元 How we feel（科普版）",
+    "type": "procedural",
+    "description": "了解英语朗读中的句子重音原则（名词、主要动词、形容词、副词、数词、疑问词及简略答语中的否定/关键肯定词通常重读，冠词、介词、连词等虚词通常轻读），并能在较长句子中按意群自然停顿，不把完整短语拆开。",
+    "mastery_criteria": [
+      "能辨认简单陈述句、疑问句及简略答语中通常需要重读的关键词",
+      "能在并列列举或较长句子中选出符合意群边界的自然停顿位置"
+    ],
+    "external": false,
+    "subject": "english",
+    "standards": [
+      {
+        "id": "ces-2022:2.PH.02",
+        "confidence": "inferred",
+        "note": "科普版小学英语六上 Unit 3–6 Pronunciation（2022 课标修订版）连续四单元教授句子重音与意群停顿，按二级句子重音课标推断。"
+      }
+    ],
+    "diagnostic_question": {
+      "question": "朗读陈述句 \"It is on the table.\" 时，下列哪个实词通常需要重读？",
+      "answer": "table"
+    }
+  },
+  {
+    "id": "cne_p305",
+    "name": "不完全爆破与连读",
+    "domain": "语音",
+    "grade": 6,
+    "semester": "上",
+    "chapter": "六年级上册 第一单元 Learning from life（科普版）",
+    "type": "procedural",
+    "description": "初步感知英语自然语流中的不完全爆破现象（爆破音 /p, b, t, d, k, g/ 后紧接另一辅音时只做口型阻塞而不清晰送气，如 football、September、a red coat、next time）以及辅音结尾词与元音开头词之间的连读现象（如 an apple、it is、an hour、there are）。",
+    "mastery_criteria": [
+      "能辨认单词内部和词间常见的不完全爆破组合（爆破音后紧接辅音）",
+      "能识别前一词末尾辅音与后一词开头元音音素之间的连读条件"
+    ],
+    "external": false,
+    "subject": "english",
+    "standards": [
+      {
+        "id": "ces-2022:2.PH.02",
+        "confidence": "inferred",
+        "note": "科普版小学英语六上 Unit 1–2 与 Unit 7–8 Pronunciation（2022 课标修订版）教授不完全爆破与连读，课标二级朗读要求未单列此细项，按相关性推断。"
+      }
+    ],
+    "diagnostic_question": {
+      "question": "在单词 football 中，字母 t 后紧跟辅音 b，朗读时字母 t 常出现哪种语音现象？",
+      "answer": "不完全爆破（只做口型阻塞不清晰爆破）"
+    }
   }
 ]

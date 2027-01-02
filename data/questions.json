@@ -457454,5 +457454,1909 @@
     "topicId": "cnm_324",
     "max_items": 1,
     "single_value": true
+  },
+  {
+    "id": "cne_p289_q1",
+    "topicId": "cne_p289",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "单词 triangle 的中文意思是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "正方形"
+      },
+      {
+        "key": "B",
+        "text": "三角形"
+      },
+      {
+        "key": "C",
+        "text": "圆形"
+      },
+      {
+        "key": "D",
+        "text": "长方形"
+      }
+    ],
+    "answer": "B",
+    "explanation": "triangle 表示「三角形」。",
+    "verify": "\"三角形\""
+  },
+  {
+    "id": "cne_p289_q2",
+    "topicId": "cne_p289",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "下列哪个英文单词表示「圆形」？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "circle"
+      },
+      {
+        "key": "B",
+        "text": "square"
+      },
+      {
+        "key": "C",
+        "text": "triangle"
+      },
+      {
+        "key": "D",
+        "text": "ruler"
+      }
+    ],
+    "answer": "A",
+    "explanation": "circle 表示「圆形」，square 表示「正方形」，triangle 表示「三角形」。",
+    "verify": "\"circle\""
+  },
+  {
+    "id": "cne_p289_q3",
+    "topicId": "cne_p289",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "英文句子 \"Four plus five equals nine.\" 对应的数学算式是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "4 + 5 = 9"
+      },
+      {
+        "key": "B",
+        "text": "5 - 4 = 1"
+      },
+      {
+        "key": "C",
+        "text": "9 - 4 = 5"
+      },
+      {
+        "key": "D",
+        "text": "4 × 5 = 20"
+      }
+    ],
+    "answer": "A",
+    "explanation": "plus 表示「加」，equals 表示「等于」，故对应 4 + 5 = 9。",
+    "verify": "\"4 + 5 = 9\""
+  },
+  {
+    "id": "cne_p289_q4",
+    "topicId": "cne_p289",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "选出正确的答句：— What's ten minus three? — ______",
+    "choices": [
+      {
+        "key": "A",
+        "text": "Ten plus three equals thirteen."
+      },
+      {
+        "key": "B",
+        "text": "Ten minus three equals six."
+      },
+      {
+        "key": "C",
+        "text": "Ten minus three equals seven."
+      },
+      {
+        "key": "D",
+        "text": "It is a triangle."
+      }
+    ],
+    "answer": "C",
+    "explanation": "minus 表示「减」，10 减 3 等于 7，即 Ten minus three equals seven.",
+    "verify": "\"Ten minus three equals seven.\""
+  },
+  {
+    "id": "cne_p290_q1",
+    "topicId": "cne_p290",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "下列单词中，字母组合 ar 发 /ɑː/ 音（与 car 相同）的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "park"
+      },
+      {
+        "key": "B",
+        "text": "bird"
+      },
+      {
+        "key": "C",
+        "text": "horse"
+      },
+      {
+        "key": "D",
+        "text": "nurse"
+      }
+    ],
+    "answer": "A",
+    "explanation": "park 与 car 中的 ar 均发 /ɑː/ 音。",
+    "verify": "\"park\""
+  },
+  {
+    "id": "cne_p290_q2",
+    "topicId": "cne_p290",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "下面哪一组单词中，字母组合 ir 与 ur 的读音相同？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "car 和 bird"
+      },
+      {
+        "key": "B",
+        "text": "bird 和 nurse"
+      },
+      {
+        "key": "C",
+        "text": "horse 和 park"
+      },
+      {
+        "key": "D",
+        "text": "star 和 fork"
+      }
+    ],
+    "answer": "B",
+    "explanation": "bird 中的 ir 与 nurse 中的 ur 均发 /ɜː/ 音。",
+    "verify": "\"bird 和 nurse\""
+  },
+  {
+    "id": "cne_p290_q3",
+    "topicId": "cne_p290",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "选出元音与 r 字母组合读音与其他三项不同的一项：",
+    "choices": [
+      {
+        "key": "A",
+        "text": "car"
+      },
+      {
+        "key": "B",
+        "text": "farm"
+      },
+      {
+        "key": "C",
+        "text": "star"
+      },
+      {
+        "key": "D",
+        "text": "horse"
+      }
+    ],
+    "answer": "D",
+    "explanation": "car、farm、star 中的 ar 发 /ɑː/，horse 中的 or 发 /ɔː/。",
+    "verify": "\"horse\""
+  },
+  {
+    "id": "cne_p290_q4",
+    "topicId": "cne_p290",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "单词 sister、water、driver 词尾的 er 通常发轻短的 /ə/ 音，下列哪个单词的词尾也符合这一规律？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "shirt"
+      },
+      {
+        "key": "B",
+        "text": "short"
+      },
+      {
+        "key": "C",
+        "text": "teacher"
+      },
+      {
+        "key": "D",
+        "text": "sharp"
+      }
+    ],
+    "answer": "C",
+    "explanation": "teacher 词尾为非重读 er，读轻短的 /ə/ 音。",
+    "verify": "\"teacher\""
+  },
+  {
+    "id": "cne_p291_q1",
+    "topicId": "cne_p291",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "回答选择疑问句 \"Is she a doctor or a nurse?\" 时，下列哪项答句正确？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "Yes, she is."
+      },
+      {
+        "key": "B",
+        "text": "No, she isn't."
+      },
+      {
+        "key": "C",
+        "text": "She is a doctor."
+      },
+      {
+        "key": "D",
+        "text": "Yes, a nurse."
+      }
+    ],
+    "answer": "C",
+    "explanation": "选择疑问句不能用 Yes 或 No 回答，应直接选出其中一项：She is a doctor.",
+    "verify": "\"She is a doctor.\""
+  },
+  {
+    "id": "cne_p291_q2",
+    "topicId": "cne_p291",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "补全选择疑问句：Is that boy tall ______ short?",
+    "choices": [
+      {
+        "key": "A",
+        "text": "or"
+      },
+      {
+        "key": "B",
+        "text": "and"
+      },
+      {
+        "key": "C",
+        "text": "but"
+      },
+      {
+        "key": "D",
+        "text": "in"
+      }
+    ],
+    "answer": "A",
+    "explanation": "选择疑问句中用连词 or 连接两个供选择的项。",
+    "verify": "\"or\""
+  },
+  {
+    "id": "cne_p291_q3",
+    "topicId": "cne_p291",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "选出恰当的答句：— Do you want tea or milk? — ______",
+    "choices": [
+      {
+        "key": "A",
+        "text": "Yes, I do."
+      },
+      {
+        "key": "B",
+        "text": "No, I don't."
+      },
+      {
+        "key": "C",
+        "text": "Milk, please."
+      },
+      {
+        "key": "D",
+        "text": "Yes, tea."
+      }
+    ],
+    "answer": "C",
+    "explanation": "面对「茶还是牛奶」的选择疑问句，应直接说出想要的一项，如 Milk, please.",
+    "verify": "\"Milk, please.\""
+  },
+  {
+    "id": "cne_p291_q4",
+    "topicId": "cne_p291",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "读对话，下列哪项回应符合选择疑问句的规则？— Is your bag red or blue? — ______",
+    "choices": [
+      {
+        "key": "A",
+        "text": "Yes, it is blue."
+      },
+      {
+        "key": "B",
+        "text": "No, it is red."
+      },
+      {
+        "key": "C",
+        "text": "Yes, it is."
+      },
+      {
+        "key": "D",
+        "text": "It is blue."
+      }
+    ],
+    "answer": "D",
+    "explanation": "选择疑问句直接陈述所选颜色即可（It is blue.），不能加 Yes 或 No。",
+    "verify": "\"It is blue.\""
+  },
+  {
+    "id": "cne_p292_q1",
+    "topicId": "cne_p292",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "单词 science 对应的学校学科是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "美术"
+      },
+      {
+        "key": "B",
+        "text": "科学"
+      },
+      {
+        "key": "C",
+        "text": "体育"
+      },
+      {
+        "key": "D",
+        "text": "音乐"
+      }
+    ],
+    "answer": "B",
+    "explanation": "science 表示「科学」学科。",
+    "verify": "\"科学\""
+  },
+  {
+    "id": "cne_p292_q2",
+    "topicId": "cne_p292",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "课程表上的英文缩写 PE 代表哪一门课？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "体育"
+      },
+      {
+        "key": "B",
+        "text": "语文"
+      },
+      {
+        "key": "C",
+        "text": "数学"
+      },
+      {
+        "key": "D",
+        "text": "英语"
+      }
+    ],
+    "answer": "A",
+    "explanation": "PE 是 Physical Education 的缩写，表示「体育」。",
+    "verify": "\"体育\""
+  },
+  {
+    "id": "cne_p292_q3",
+    "topicId": "cne_p292",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "选出合适的答句：— What subjects do you like? — ______",
+    "choices": [
+      {
+        "key": "A",
+        "text": "I am ten years old."
+      },
+      {
+        "key": "B",
+        "text": "It is on the desk."
+      },
+      {
+        "key": "C",
+        "text": "I like art and music."
+      },
+      {
+        "key": "D",
+        "text": "They are apples."
+      }
+    ],
+    "answer": "C",
+    "explanation": "问喜欢的学科，应用 I like 加学科名称回答：I like art and music.",
+    "verify": "\"I like art and music.\""
+  },
+  {
+    "id": "cne_p292_q4",
+    "topicId": "cne_p292",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "读课程说明：We have Chinese, maths and science on Tuesday morning. We have PE in the afternoon. 星期二下午上什么课？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "语文课"
+      },
+      {
+        "key": "B",
+        "text": "数学课"
+      },
+      {
+        "key": "C",
+        "text": "科学课"
+      },
+      {
+        "key": "D",
+        "text": "体育课"
+      }
+    ],
+    "answer": "D",
+    "explanation": "句中说明 in the afternoon（下午）上的是 PE（体育课）。",
+    "verify": "\"体育课\""
+  },
+  {
+    "id": "cne_p293_q1",
+    "topicId": "cne_p293",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "下列单词中，字母组合 ee 发长元音 /iː/（与 tree 相同）的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "sheep"
+      },
+      {
+        "key": "B",
+        "text": "coat"
+      },
+      {
+        "key": "C",
+        "text": "boy"
+      },
+      {
+        "key": "D",
+        "text": "draw"
+      }
+    ],
+    "answer": "A",
+    "explanation": "sheep 与 tree 中的 ee 均发长元音 /iː/。",
+    "verify": "\"sheep\""
+  },
+  {
+    "id": "cne_p293_q2",
+    "topicId": "cne_p293",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "下面哪一组单词的元音字母组合（oi 与 oy）读音相同？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "boat 和 boy"
+      },
+      {
+        "key": "B",
+        "text": "coin 和 toy"
+      },
+      {
+        "key": "C",
+        "text": "sheep 和 draw"
+      },
+      {
+        "key": "D",
+        "text": "small 和 coat"
+      }
+    ],
+    "answer": "B",
+    "explanation": "coin 中的 oi 与 toy 中的 oy 均发双元音 /ɔɪ/。",
+    "verify": "\"coin 和 toy\""
+  },
+  {
+    "id": "cne_p293_q3",
+    "topicId": "cne_p293",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "下列单词中，元音字母组合读音与 boat 中 oa 相同的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "green"
+      },
+      {
+        "key": "B",
+        "text": "small"
+      },
+      {
+        "key": "C",
+        "text": "coat"
+      },
+      {
+        "key": "D",
+        "text": "toy"
+      }
+    ],
+    "answer": "C",
+    "explanation": "coat 与 boat 中的 oa 均发 /əʊ/。",
+    "verify": "\"coat\""
+  },
+  {
+    "id": "cne_p293_q4",
+    "topicId": "cne_p293",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "单词 small（al）和 draw（aw）的字母组合都发长音 /ɔː/，下列哪个词的字母组合也发相同的音？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "goat"
+      },
+      {
+        "key": "B",
+        "text": "feet"
+      },
+      {
+        "key": "C",
+        "text": "point"
+      },
+      {
+        "key": "D",
+        "text": "tall"
+      }
+    ],
+    "answer": "D",
+    "explanation": "tall 中的 al 与 small、draw 一样发长音 /ɔː/。",
+    "verify": "\"tall\""
+  },
+  {
+    "id": "cne_p294_q1",
+    "topicId": "cne_p294",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "单词 badminton 的中文意思是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "排球"
+      },
+      {
+        "key": "B",
+        "text": "羽毛球"
+      },
+      {
+        "key": "C",
+        "text": "篮球"
+      },
+      {
+        "key": "D",
+        "text": "足球"
+      }
+    ],
+    "answer": "B",
+    "explanation": "badminton 表示「羽毛球」。",
+    "verify": "\"羽毛球\""
+  },
+  {
+    "id": "cne_p294_q2",
+    "topicId": "cne_p294",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "下列哪一组词全部表示球类运动？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "basketball, volleyball, football"
+      },
+      {
+        "key": "B",
+        "text": "ruler, eraser, pencil"
+      },
+      {
+        "key": "C",
+        "text": "apple, pear, grape"
+      },
+      {
+        "key": "D",
+        "text": "tiger, bear, monkey"
+      }
+    ],
+    "answer": "A",
+    "explanation": "basketball（篮球）、volleyball（排球）、football（足球）均属于球类运动。",
+    "verify": "\"basketball, volleyball, football\""
+  },
+  {
+    "id": "cne_p294_q3",
+    "topicId": "cne_p294",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "选词填空：Tom likes sports. He often plays ______ with his friends after school.",
+    "choices": [
+      {
+        "key": "A",
+        "text": "maths"
+      },
+      {
+        "key": "B",
+        "text": "kitchen"
+      },
+      {
+        "key": "C",
+        "text": "ping-pong"
+      },
+      {
+        "key": "D",
+        "text": "winter"
+      }
+    ],
+    "answer": "C",
+    "explanation": "play ping-pong 表示「打乒乓球」，符合 likes sports 的语境。",
+    "verify": "\"ping-pong\""
+  },
+  {
+    "id": "cne_p294_q4",
+    "topicId": "cne_p294",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "读短文：Lin plays volleyball on Monday and badminton on Friday. Her brother plays basketball on Friday. 谁在星期五打羽毛球？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "Lin 的哥哥"
+      },
+      {
+        "key": "B",
+        "text": "两人都打羽毛球"
+      },
+      {
+        "key": "C",
+        "text": "两人都不打"
+      },
+      {
+        "key": "D",
+        "text": "Lin"
+      }
+    ],
+    "answer": "D",
+    "explanation": "句中写明 Lin plays ... badminton on Friday，故星期五打羽毛球的是 Lin。",
+    "verify": "\"Lin\""
+  },
+  {
+    "id": "cne_p295_q1",
+    "topicId": "cne_p295",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "表达「一杯茶」，下列哪一项写法正确？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "a cup of tea"
+      },
+      {
+        "key": "B",
+        "text": "a teas of cup"
+      },
+      {
+        "key": "C",
+        "text": "two cup of tea"
+      },
+      {
+        "key": "D",
+        "text": "a cup tea"
+      }
+    ],
+    "answer": "A",
+    "explanation": "tea 是不可数名词，「一杯茶」应用量词短语 a cup of tea。",
+    "verify": "\"a cup of tea\""
+  },
+  {
+    "id": "cne_p295_q2",
+    "topicId": "cne_p295",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "补全询问数量的句子：______ milk do you want?",
+    "choices": [
+      {
+        "key": "A",
+        "text": "How many"
+      },
+      {
+        "key": "B",
+        "text": "How much"
+      },
+      {
+        "key": "C",
+        "text": "How old"
+      },
+      {
+        "key": "D",
+        "text": "What colour"
+      }
+    ],
+    "answer": "B",
+    "explanation": "milk 是不可数名词，询问数量应用 How much。",
+    "verify": "\"How much\""
+  },
+  {
+    "id": "cne_p295_q3",
+    "topicId": "cne_p295",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "比较可数名词与不可数名词的用法，下列哪一句语法正确？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "How many water do you want?"
+      },
+      {
+        "key": "B",
+        "text": "How much apples do you want?"
+      },
+      {
+        "key": "C",
+        "text": "How many sandwiches do you want?"
+      },
+      {
+        "key": "D",
+        "text": "I want a glass of apples."
+      }
+    ],
+    "answer": "C",
+    "explanation": "sandwiches 是可数名词复数，配 How many；water 不可数不能用 How many，apples 可数不能用 How much。",
+    "verify": "\"How many sandwiches do you want?\""
+  },
+  {
+    "id": "cne_p295_q4",
+    "topicId": "cne_p295",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "读点单：Two bottles of water, a glass of orange juice and three hamburgers. 这份点单里一共点了几种饮品？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "1 种"
+      },
+      {
+        "key": "B",
+        "text": "3 种"
+      },
+      {
+        "key": "C",
+        "text": "6 种"
+      },
+      {
+        "key": "D",
+        "text": "2 种"
+      }
+    ],
+    "answer": "D",
+    "explanation": "饮品只有 water（水）和 orange juice（橙汁）2 种，hamburgers 是食物。",
+    "verify": "\"2 种\""
+  },
+  {
+    "id": "cne_p296_q1",
+    "topicId": "cne_p296",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "下列单词中，字母组合 ea 发长音 /iː/（与 tea 相同）的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "meat"
+      },
+      {
+        "key": "B",
+        "text": "bread"
+      },
+      {
+        "key": "C",
+        "text": "head"
+      },
+      {
+        "key": "D",
+        "text": "heavy"
+      }
+    ],
+    "answer": "A",
+    "explanation": "meat 与 tea 中的 ea 发长音 /iː/；bread、head、heavy 中的 ea 发短音 /e/。",
+    "verify": "\"meat\""
+  },
+  {
+    "id": "cne_p296_q2",
+    "topicId": "cne_p296",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "下列单词中，字母组合 oo 发长音 /uː/（与 food 相同）的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "book"
+      },
+      {
+        "key": "B",
+        "text": "moon"
+      },
+      {
+        "key": "C",
+        "text": "look"
+      },
+      {
+        "key": "D",
+        "text": "good"
+      }
+    ],
+    "answer": "B",
+    "explanation": "moon 与 food 中的 oo 发长音 /uː/；book、look、good 中的 oo 发短音 /ʊ/。",
+    "verify": "\"moon\""
+  },
+  {
+    "id": "cne_p296_q3",
+    "topicId": "cne_p296",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "单词 house（ou）与 brown（ow）中的字母组合都发 /aʊ/ 音，下列哪个单词的字母组合也发 /aʊ/ 音？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "snow"
+      },
+      {
+        "key": "B",
+        "text": "show"
+      },
+      {
+        "key": "C",
+        "text": "mouse"
+      },
+      {
+        "key": "D",
+        "text": "window"
+      }
+    ],
+    "answer": "C",
+    "explanation": "mouse 中的 ou 发 /aʊ/ 音；snow、show、window 中的 ow 均发 /əʊ/ 音。",
+    "verify": "\"mouse\""
+  },
+  {
+    "id": "cne_p296_q4",
+    "topicId": "cne_p296",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "选出元音字母组合读音不相同的一组单词：",
+    "choices": [
+      {
+        "key": "A",
+        "text": "meat 和 sea"
+      },
+      {
+        "key": "B",
+        "text": "food 和 zoo"
+      },
+      {
+        "key": "C",
+        "text": "book 和 foot"
+      },
+      {
+        "key": "D",
+        "text": "snow 和 cow"
+      }
+    ],
+    "answer": "D",
+    "explanation": "snow 中的 ow 发 /əʊ/，而 cow 中的 ow 发 /aʊ/，其余三组每组内读音相同。",
+    "verify": "\"snow 和 cow\""
+  },
+  {
+    "id": "cne_p297_q1",
+    "topicId": "cne_p297",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "数字 40 的正确英文拼写是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "forty"
+      },
+      {
+        "key": "B",
+        "text": "fourty"
+      },
+      {
+        "key": "C",
+        "text": "fourteen"
+      },
+      {
+        "key": "D",
+        "text": "fifty"
+      }
+    ],
+    "answer": "A",
+    "explanation": "40 写作 forty（不含字母 u），fourteen 是 14，fifty 是 50。",
+    "verify": "\"forty\""
+  },
+  {
+    "id": "cne_p297_q2",
+    "topicId": "cne_p297",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "英文 one hundred 对应的中文数字是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "六十"
+      },
+      {
+        "key": "B",
+        "text": "一百"
+      },
+      {
+        "key": "C",
+        "text": "八十"
+      },
+      {
+        "key": "D",
+        "text": "九十"
+      }
+    ],
+    "answer": "B",
+    "explanation": "one hundred 表示「一百」。",
+    "verify": "\"一百\""
+  },
+  {
+    "id": "cne_p297_q3",
+    "topicId": "cne_p297",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "表示数字 35 时，英文规范写法是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "thirteen-five"
+      },
+      {
+        "key": "B",
+        "text": "three-five"
+      },
+      {
+        "key": "C",
+        "text": "thirty-five"
+      },
+      {
+        "key": "D",
+        "text": "fifty-three"
+      }
+    ],
+    "answer": "C",
+    "explanation": "35 由 30（thirty）和 5（five）加连字符组成：thirty-five。",
+    "verify": "\"thirty-five\""
+  },
+  {
+    "id": "cne_p297_q4",
+    "topicId": "cne_p297",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "读句子：There are forty-two desks and fifty chairs in the room. 房间里桌子和椅子哪一种数量更多？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "桌子更多"
+      },
+      {
+        "key": "B",
+        "text": "一样多"
+      },
+      {
+        "key": "C",
+        "text": "无法比较"
+      },
+      {
+        "key": "D",
+        "text": "椅子更多"
+      }
+    ],
+    "answer": "D",
+    "explanation": "forty-two 是 42，fifty 是 50，50 大于 42，故椅子更多。",
+    "verify": "\"椅子更多\""
+  },
+  {
+    "id": "cne_p298_q1",
+    "topicId": "cne_p298",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "双音节单词 mother（mo-ther）的重音落在哪一个音节上？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "第一个音节"
+      },
+      {
+        "key": "B",
+        "text": "第二个音节"
+      },
+      {
+        "key": "C",
+        "text": "第三个音节"
+      },
+      {
+        "key": "D",
+        "text": "没有重音"
+      }
+    ],
+    "answer": "A",
+    "explanation": "mother 读作 /ˈmʌðə(r)/，重音落在第一个音节上。",
+    "verify": "\"第一个音节\""
+  },
+  {
+    "id": "cne_p298_q2",
+    "topicId": "cne_p298",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "下列双音节单词中，重音落在第二个音节上的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "teacher"
+      },
+      {
+        "key": "B",
+        "text": "about"
+      },
+      {
+        "key": "C",
+        "text": "apple"
+      },
+      {
+        "key": "D",
+        "text": "father"
+      }
+    ],
+    "answer": "B",
+    "explanation": "about 读作 /əˈbaʊt/，重音在第二音节；teacher、apple、father 重音均在第一音节。",
+    "verify": "\"about\""
+  },
+  {
+    "id": "cne_p298_q3",
+    "topicId": "cne_p298",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "三音节单词 tomato（to-ma-to）的重音落在哪个音节上？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "第一个音节（to）"
+      },
+      {
+        "key": "B",
+        "text": "第三个音节（to）"
+      },
+      {
+        "key": "C",
+        "text": "第二个音节（ma）"
+      },
+      {
+        "key": "D",
+        "text": "三个音节一样重"
+      }
+    ],
+    "answer": "C",
+    "explanation": "tomato 读作 /təˈmɑːtəʊ/（美 /təˈmeɪtoʊ/），重音在第二个音节 ma。",
+    "verify": "\"第二个音节（ma）\""
+  },
+  {
+    "id": "cne_p298_q4",
+    "topicId": "cne_p298",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "下列哪一组单词的重音位置相同（都在第一个音节上）？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "about 和 mother"
+      },
+      {
+        "key": "B",
+        "text": "today 和 apple"
+      },
+      {
+        "key": "C",
+        "text": "tomato 和 tiger"
+      },
+      {
+        "key": "D",
+        "text": "family 和 sister"
+      }
+    ],
+    "answer": "D",
+    "explanation": "family 与 sister 的重音均在第一个音节上；about、today、tomato 的重音均在第二个音节上。",
+    "verify": "\"family 和 sister\""
+  },
+  {
+    "id": "cne_p299_q1",
+    "topicId": "cne_p299",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "下列哪个单词以辅音连缀 gr 开头？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "green"
+      },
+      {
+        "key": "B",
+        "text": "brown"
+      },
+      {
+        "key": "C",
+        "text": "draw"
+      },
+      {
+        "key": "D",
+        "text": "tree"
+      }
+    ],
+    "answer": "A",
+    "explanation": "green 以 gr 开头；brown 以 br、draw 以 dr、tree 以 tr 开头。",
+    "verify": "\"green\""
+  },
+  {
+    "id": "cne_p299_q2",
+    "topicId": "cne_p299",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "单词 bread 和 brother 开头相同的辅音连缀是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "cr"
+      },
+      {
+        "key": "B",
+        "text": "br"
+      },
+      {
+        "key": "C",
+        "text": "fr"
+      },
+      {
+        "key": "D",
+        "text": "dr"
+      }
+    ],
+    "answer": "B",
+    "explanation": "bread 和 brother 均以辅音连缀 br 开头。",
+    "verify": "\"br\""
+  },
+  {
+    "id": "cne_p299_q3",
+    "topicId": "cne_p299",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "下列单词中，以词尾辅音连缀 nk 结尾的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "jump"
+      },
+      {
+        "key": "B",
+        "text": "hand"
+      },
+      {
+        "key": "C",
+        "text": "thank"
+      },
+      {
+        "key": "D",
+        "text": "plant"
+      }
+    ],
+    "answer": "C",
+    "explanation": "thank 以词尾辅音连缀 nk 结尾；jump 为 mp、hand 为 nd、plant 为 nt。",
+    "verify": "\"thank\""
+  },
+  {
+    "id": "cne_p299_q4",
+    "topicId": "cne_p299",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "按词尾辅音连缀归类，下列哪一组两个单词属于同一种词尾连缀？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "find 和 aunt"
+      },
+      {
+        "key": "B",
+        "text": "pink 和 milk"
+      },
+      {
+        "key": "C",
+        "text": "old 和 thank"
+      },
+      {
+        "key": "D",
+        "text": "jump 和 lamp"
+      }
+    ],
+    "answer": "D",
+    "explanation": "jump 和 lamp 均以词尾辅音连缀 mp 结尾。",
+    "verify": "\"jump 和 lamp\""
+  },
+  {
+    "id": "cne_p300_q1",
+    "topicId": "cne_p300",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "英文短语 the Mid-Autumn Festival 指的是哪个节日？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "中秋节"
+      },
+      {
+        "key": "B",
+        "text": "春节"
+      },
+      {
+        "key": "C",
+        "text": "儿童节"
+      },
+      {
+        "key": "D",
+        "text": "圣诞节"
+      }
+    ],
+    "answer": "A",
+    "explanation": "the Mid-Autumn Festival 指「中秋节」。",
+    "verify": "\"中秋节\""
+  },
+  {
+    "id": "cne_p300_q2",
+    "topicId": "cne_p300",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "在中秋节，人们常见的传统活动对应的英文短语是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "make a snowman"
+      },
+      {
+        "key": "B",
+        "text": "make mooncakes"
+      },
+      {
+        "key": "C",
+        "text": "go skating"
+      },
+      {
+        "key": "D",
+        "text": "play football"
+      }
+    ],
+    "answer": "B",
+    "explanation": "make mooncakes 表示「做月饼」，是中秋节常见活动。",
+    "verify": "\"make mooncakes\""
+  },
+  {
+    "id": "cne_p300_q3",
+    "topicId": "cne_p300",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "选词填空：On ______, children have parties, play games and get nice gifts.",
+    "choices": [
+      {
+        "key": "A",
+        "text": "Monday morning"
+      },
+      {
+        "key": "B",
+        "text": "rainy weather"
+      },
+      {
+        "key": "C",
+        "text": "Children's Day"
+      },
+      {
+        "key": "D",
+        "text": "classroom rules"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Children's Day（儿童节）与孩子们开派对、玩游戏、收礼物的语境吻合。",
+    "verify": "\"Children's Day\""
+  },
+  {
+    "id": "cne_p300_q4",
+    "topicId": "cne_p300",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "读短文：On the Mid-Autumn Festival, Li Ming's family have a big dinner together. They eat mooncakes and look at the bright moon. 短文没有提到他们做什么？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "吃大餐"
+      },
+      {
+        "key": "B",
+        "text": "吃月饼"
+      },
+      {
+        "key": "C",
+        "text": "赏月"
+      },
+      {
+        "key": "D",
+        "text": "堆雪人"
+      }
+    ],
+    "answer": "D",
+    "explanation": "短文提到 have a big dinner（吃大餐）、eat mooncakes（吃月饼）和 look at the bright moon（赏月），未提到堆雪人。",
+    "verify": "\"堆雪人\""
+  },
+  {
+    "id": "cne_p301_q1",
+    "topicId": "cne_p301",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "询问对方「你多久打扫一次房间？」，句首应选用哪个疑问词组？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "How often"
+      },
+      {
+        "key": "B",
+        "text": "How tall"
+      },
+      {
+        "key": "C",
+        "text": "How much"
+      },
+      {
+        "key": "D",
+        "text": "How old"
+      }
+    ],
+    "answer": "A",
+    "explanation": "询问动作发生的频率应使用 How often。",
+    "verify": "\"How often\""
+  },
+  {
+    "id": "cne_p301_q2",
+    "topicId": "cne_p301",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "频率短语 twice a week 的中文意思是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "每周一次"
+      },
+      {
+        "key": "B",
+        "text": "每周两次"
+      },
+      {
+        "key": "C",
+        "text": "每天两次"
+      },
+      {
+        "key": "D",
+        "text": "每月两次"
+      }
+    ],
+    "answer": "B",
+    "explanation": "twice 表示「两次」，a week 表示「每周」，故为「每周两次」。",
+    "verify": "\"每周两次\""
+  },
+  {
+    "id": "cne_p301_q3",
+    "topicId": "cne_p301",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "选出恰当的答句：— How often do you water the plants? — ______",
+    "choices": [
+      {
+        "key": "A",
+        "text": "At seven o'clock."
+      },
+      {
+        "key": "B",
+        "text": "In the kitchen."
+      },
+      {
+        "key": "C",
+        "text": "Once a week."
+      },
+      {
+        "key": "D",
+        "text": "Five yuan."
+      }
+    ],
+    "answer": "C",
+    "explanation": "How often 问频率，应答 Once a week.（每周一次）。",
+    "verify": "\"Once a week.\""
+  },
+  {
+    "id": "cne_p301_q4",
+    "topicId": "cne_p301",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "读家务记录：Ben sweeps the floor on Monday, Wednesday and Friday every week. 用英文回答 Ben 多久扫一次地，最准确的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "Once a week."
+      },
+      {
+        "key": "B",
+        "text": "Twice a week."
+      },
+      {
+        "key": "C",
+        "text": "Never."
+      },
+      {
+        "key": "D",
+        "text": "Three times a week."
+      }
+    ],
+    "answer": "D",
+    "explanation": "每周一、周三、周五共三次，即 Three times a week.",
+    "verify": "\"Three times a week.\""
+  },
+  {
+    "id": "cne_p302_q1",
+    "topicId": "cne_p302",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "英文短语 have a fever 的中文意思是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "发烧"
+      },
+      {
+        "key": "B",
+        "text": "牙痛"
+      },
+      {
+        "key": "C",
+        "text": "胃痛"
+      },
+      {
+        "key": "D",
+        "text": "咳嗽"
+      }
+    ],
+    "answer": "A",
+    "explanation": "have a fever 表示「发烧」。",
+    "verify": "\"发烧\""
+  },
+  {
+    "id": "cne_p302_q2",
+    "topicId": "cne_p302",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "询问别人「你怎么了？哪里不舒服？」，常用的问句是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "What colour is it?"
+      },
+      {
+        "key": "B",
+        "text": "What's wrong?"
+      },
+      {
+        "key": "C",
+        "text": "What day is it?"
+      },
+      {
+        "key": "D",
+        "text": "How many are there?"
+      }
+    ],
+    "answer": "B",
+    "explanation": "What's wrong? 用于关心并询问对方出了什么状况或哪里不舒服。",
+    "verify": "\"What's wrong?\""
+  },
+  {
+    "id": "cne_p302_q3",
+    "topicId": "cne_p302",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "选出合适的一项补全对话：— What's wrong with Lucy? — She eats too many sweets. She ______.",
+    "choices": [
+      {
+        "key": "A",
+        "text": "has a classroom"
+      },
+      {
+        "key": "B",
+        "text": "is in Class One"
+      },
+      {
+        "key": "C",
+        "text": "has a toothache"
+      },
+      {
+        "key": "D",
+        "text": "likes drawing"
+      }
+    ],
+    "answer": "C",
+    "explanation": "吃太多糖容易牙痛，主语是 She，动词用第三人称单数 has a toothache。",
+    "verify": "\"has a toothache\""
+  },
+  {
+    "id": "cne_p302_q4",
+    "topicId": "cne_p302",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "读记录：Sam has a cold and a cough. He should drink warm water and have a good rest. Sam 现在有什么症状？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "牙痛并且发烧"
+      },
+      {
+        "key": "B",
+        "text": "胃痛并且头痛"
+      },
+      {
+        "key": "C",
+        "text": "只发烧不咳嗽"
+      },
+      {
+        "key": "D",
+        "text": "感冒并且咳嗽"
+      }
+    ],
+    "answer": "D",
+    "explanation": "have a cold 是感冒，a cough 是咳嗽，故为「感冒并且咳嗽」。",
+    "verify": "\"感冒并且咳嗽\""
+  },
+  {
+    "id": "cne_p303_q1",
+    "topicId": "cne_p303",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "在教室门口礼貌地请求「我可以进来吗？」，下面哪一句最合适？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "May I come in?"
+      },
+      {
+        "key": "B",
+        "text": "Come in now!"
+      },
+      {
+        "key": "C",
+        "text": "Are you coming?"
+      },
+      {
+        "key": "D",
+        "text": "What do you come?"
+      }
+    ],
+    "answer": "A",
+    "explanation": "May I come in? 是最常用的礼貌请求许可表达。",
+    "verify": "\"May I come in?\""
+  },
+  {
+    "id": "cne_p303_q2",
+    "topicId": "cne_p303",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "补全句子：May I ______ your ruler?",
+    "choices": [
+      {
+        "key": "A",
+        "text": "uses"
+      },
+      {
+        "key": "B",
+        "text": "use"
+      },
+      {
+        "key": "C",
+        "text": "using"
+      },
+      {
+        "key": "D",
+        "text": "used"
+      }
+    ],
+    "answer": "B",
+    "explanation": "情态动词 May 后应接动词原形 use。",
+    "verify": "\"use\""
+  },
+  {
+    "id": "cne_p303_q3",
+    "topicId": "cne_p303",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "选出恰当的答句：— May I play football in the street? — ______ It is not safe.",
+    "choices": [
+      {
+        "key": "A",
+        "text": "Yes, you may."
+      },
+      {
+        "key": "B",
+        "text": "Sure, here you are."
+      },
+      {
+        "key": "C",
+        "text": "No, you may not."
+      },
+      {
+        "key": "D",
+        "text": "Yes, I am."
+      }
+    ],
+    "answer": "C",
+    "explanation": "后句说明在马路上踢球不安全，应予以拒绝：No, you may not.",
+    "verify": "\"No, you may not.\""
+  },
+  {
+    "id": "cne_p303_q4",
+    "topicId": "cne_p303",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "读对话：— May I open the window? It is hot here. — Sure, go ahead. 对方对这一请求的态度是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "拒绝开窗"
+      },
+      {
+        "key": "B",
+        "text": "要求关窗"
+      },
+      {
+        "key": "C",
+        "text": "没听清问题"
+      },
+      {
+        "key": "D",
+        "text": "同意开窗"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Sure, go ahead. 表示「当然可以，请便」，即同意开窗。",
+    "verify": "\"同意开窗\""
+  },
+  {
+    "id": "cne_p304_q1",
+    "topicId": "cne_p304",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "朗读陈述句 \"It is on the table.\" 时，下列哪个实词通常需要重读？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "table"
+      },
+      {
+        "key": "B",
+        "text": "It"
+      },
+      {
+        "key": "C",
+        "text": "is"
+      },
+      {
+        "key": "D",
+        "text": "the"
+      }
+    ],
+    "answer": "A",
+    "explanation": "实词（名词 table）承载主要信息通常重读，代词、be 动词和冠词通常轻读。",
+    "verify": "\"table\""
+  },
+  {
+    "id": "cne_p304_q2",
+    "topicId": "cne_p304",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "朗读特殊疑问句 \"Where is my football?\" 时，通常要重读的两个词是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "is 和 my"
+      },
+      {
+        "key": "B",
+        "text": "Where 和 football"
+      },
+      {
+        "key": "C",
+        "text": "只有 is"
+      },
+      {
+        "key": "D",
+        "text": "只有 my"
+      }
+    ],
+    "answer": "B",
+    "explanation": "疑问词 Where 与核心名词 football 承载关键信息，通常重读。",
+    "verify": "\"Where 和 football\""
+  },
+  {
+    "id": "cne_p304_q3",
+    "topicId": "cne_p304",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "按意群停顿朗读 \"She is good at football, basketball and baseball.\" 时，哪一处停顿最自然？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "在 good 和 at 之间停顿"
+      },
+      {
+        "key": "B",
+        "text": "在 is 和 good 之间停顿"
+      },
+      {
+        "key": "C",
+        "text": "在 football 之后停顿"
+      },
+      {
+        "key": "D",
+        "text": "在 and 和 baseball 之间停顿"
+      }
+    ],
+    "answer": "C",
+    "explanation": "并列运动名词之间可以自然停顿，不能把固定短语 be good at 从中间拆开。",
+    "verify": "\"在 football 之后停顿\""
+  },
+  {
+    "id": "cne_p304_q4",
+    "topicId": "cne_p304",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "在简略答语 \"— Is he a student? — No, he isn't.\" 中，为了突出否定含义，朗读答句时通常重读？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "只有 he"
+      },
+      {
+        "key": "B",
+        "text": "三个词都轻读"
+      },
+      {
+        "key": "C",
+        "text": "只有 student"
+      },
+      {
+        "key": "D",
+        "text": "No 和 isn't"
+      }
+    ],
+    "answer": "D",
+    "explanation": "否定简略答语中，No 与否定缩略形式 isn't 承载核心否定信息，通常重读。",
+    "verify": "\"No 和 isn't\""
+  },
+  {
+    "id": "cne_p305_q1",
+    "topicId": "cne_p305",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "在单词 football 中，字母 t 后紧跟辅音 b，朗读时字母 t 常出现哪种语音现象？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "不完全爆破（只做口型阻塞不清晰爆破）"
+      },
+      {
+        "key": "B",
+        "text": "重读拉长"
+      },
+      {
+        "key": "C",
+        "text": "读成双元音"
+      },
+      {
+        "key": "D",
+        "text": "与词尾 l 连读"
+      }
+    ],
+    "answer": "A",
+    "explanation": "爆破音 /t/ 后紧接另一爆破音 /b/，发生不完全爆破。",
+    "verify": "\"不完全爆破（只做口型阻塞不清晰爆破）\""
+  },
+  {
+    "id": "cne_p305_q2",
+    "topicId": "cne_p305",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "下列哪个短语中，前一词末尾辅音与后一词开头元音最容易发生连读？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "a big bus"
+      },
+      {
+        "key": "B",
+        "text": "an apple"
+      },
+      {
+        "key": "C",
+        "text": "a red coat"
+      },
+      {
+        "key": "D",
+        "text": "next time"
+      }
+    ],
+    "answer": "B",
+    "explanation": "an 以辅音 /n/ 结尾，apple 以元音开头，相邻自然连读。",
+    "verify": "\"an apple\""
+  },
+  {
+    "id": "cne_p305_q3",
+    "topicId": "cne_p305",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "下列短语中，存在「爆破音 + 辅音」词间不完全爆破现象的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "it is"
+      },
+      {
+        "key": "B",
+        "text": "an hour"
+      },
+      {
+        "key": "C",
+        "text": "a red coat"
+      },
+      {
+        "key": "D",
+        "text": "for it"
+      }
+    ],
+    "answer": "C",
+    "explanation": "a red coat 中 red 词尾的爆破音 /d/ 后紧接 coat 词首的爆破音 /k/，发生不完全爆破。",
+    "verify": "\"a red coat\""
+  },
+  {
+    "id": "cne_p305_q4",
+    "topicId": "cne_p305",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "朗读短语 \"an hour\" 时也会发生辅音与元音连读，这是因为单词 hour 的开头字母 h？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "发清晰辅音 /h/"
+      },
+      {
+        "key": "B",
+        "text": "与 n 构成辅音连缀"
+      },
+      {
+        "key": "C",
+        "text": "在句尾失去爆破"
+      },
+      {
+        "key": "D",
+        "text": "不发音，词首实际读元音音素"
+      }
+    ],
+    "answer": "D",
+    "explanation": "hour 中的首字母 h 不发音，词首实际以元音音素开头，故与 an 词尾的 /n/ 连读。",
+    "verify": "\"不发音，词首实际读元音音素\""
   }
 ]
