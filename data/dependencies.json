@@ -43288,5 +43288,203 @@
     "prerequisiteId": "cne_p304",
     "strength": "soft",
     "reason": "不完全爆破与连读和句子重音、意群停顿共同构成高年级自然语流朗读技能。"
+  },
+  {
+    "topicId": "cne_p306",
+    "prerequisiteId": "cne_p001",
+    "strength": "hard",
+    "reason": "将常见辅音字母对应到词首读音需要先认读 26 个英文字母。"
+  },
+  {
+    "topicId": "cne_p306",
+    "prerequisiteId": "cne_p004",
+    "strength": "hard",
+    "reason": "由单个辅音字母 b 的开头音迁移扩展到其余常见辅音及 qu 的词首读音。"
+  },
+  {
+    "topicId": "cne_p307",
+    "prerequisiteId": "cne_p006",
+    "strength": "hard",
+    "reason": "学习 have got / has got 的主谓搭配需建立在基础人称代词与简单陈述句结构之上。"
+  },
+  {
+    "topicId": "cne_p307",
+    "prerequisiteId": "cne_p013",
+    "strength": "soft",
+    "reason": "have got / has got 常用于描述身体部位和外貌特征。"
+  },
+  {
+    "topicId": "cne_p308",
+    "prerequisiteId": "cne_p045",
+    "strength": "hard",
+    "reason": "拓展 behind、beside、in front of、between 需以基础方位介词 in、on、under 为前提。"
+  },
+  {
+    "topicId": "cne_p308",
+    "prerequisiteId": "cne_p046",
+    "strength": "soft",
+    "reason": "更多方位介词常用于回答 Where is / are 的位置询问。"
+  },
+  {
+    "topicId": "cne_p309",
+    "prerequisiteId": "cne_p021",
+    "strength": "hard",
+    "reason": "用 like / love + 动词 -ing 表达爱好承接基础句型 I like 的用法。"
+  },
+  {
+    "topicId": "cne_p309",
+    "prerequisiteId": "cne_p080",
+    "strength": "soft",
+    "reason": "谈论个人擅长与爱好常与介绍职业理想结合运用。"
+  },
+  {
+    "topicId": "cne_p310",
+    "prerequisiteId": "cne_p089",
+    "strength": "hard",
+    "reason": "学习 half past、quarter 及 AM/PM 需先掌握整点时刻问答基础。"
+  },
+  {
+    "topicId": "cne_p310",
+    "prerequisiteId": "cne_p297",
+    "strength": "soft",
+    "reason": "认读非整点分钟与钟点换算需要 21 到 60 等数词支撑。"
+  },
+  {
+    "topicId": "cne_p311",
+    "prerequisiteId": "cne_p306",
+    "strength": "hard",
+    "reason": "区分辅音字母组合 ch、sh、th、ph 的新读音需先熟悉单个辅音字母的常规发音。"
+  },
+  {
+    "topicId": "cne_p311",
+    "prerequisiteId": "cne_p049",
+    "strength": "soft",
+    "reason": "在完整单词中拼读辅音字母组合承接基础元音拼读能力。"
+  },
+  {
+    "topicId": "cne_p312",
+    "prerequisiteId": "cne_p089",
+    "strength": "hard",
+    "reason": "辨析时间介词 in、on、at 需先认识具体时刻等基本时间表达。"
+  },
+  {
+    "topicId": "cne_p312",
+    "prerequisiteId": "cne_p045",
+    "strength": "soft",
+    "reason": "理解介词 in、on 在时间语境中的分工承接方位介词的基本概念。"
+  },
+  {
+    "topicId": "cne_p313",
+    "prerequisiteId": "cne_p306",
+    "strength": "hard",
+    "reason": "连贯拼读词首双辅音连缀需先掌握单个辅音字母的清晰发音。"
+  },
+  {
+    "topicId": "cne_p313",
+    "prerequisiteId": "cne_p311",
+    "strength": "soft",
+    "reason": "区分辅音连缀（各辅音均发音）与辅音字母组合（合成单音）有助准确拼读。"
+  },
+  {
+    "topicId": "cne_p314",
+    "prerequisiteId": "cne_p003",
+    "strength": "hard",
+    "reason": "划分英语单词音节数需以认识五个元音字母及其发音作用为基础。"
+  },
+  {
+    "topicId": "cne_p314",
+    "prerequisiteId": "cne_p049",
+    "strength": "soft",
+    "reason": "识别开闭音节和词尾不发音 e 承接长短元音对比拼读基础。"
+  },
+  {
+    "topicId": "cne_p315",
+    "prerequisiteId": "cne_p298",
+    "strength": "hard",
+    "reason": "感知非重读音节里的元音弱读需先建立多音节词重音位置的意识。"
+  },
+  {
+    "topicId": "cne_p315",
+    "prerequisiteId": "cne_p314",
+    "strength": "soft",
+    "reason": "区分强读与弱读音节需要先能正确拆分单词的音节数。"
+  },
+  {
+    "topicId": "cne_p316",
+    "prerequisiteId": "cne_p052",
+    "strength": "hard",
+    "reason": "学习词尾 -s/-es 的读音分类需先掌握可数名词复数的构形规则。"
+  },
+  {
+    "topicId": "cne_p316",
+    "prerequisiteId": "cne_p168",
+    "strength": "soft",
+    "reason": "动词第三人称单数词尾同样遵循 -s/-es 的 /s/、/z/、/ɪz/ 发音规律。"
+  },
+  {
+    "topicId": "cne_p316",
+    "prerequisiteId": "cne_p306",
+    "strength": "soft",
+    "reason": "判断词尾读 /s/ 还是 /z/ 依赖对词干末尾清辅音与浊辅音的听辨基础。"
+  },
+  {
+    "topicId": "cne_p317",
+    "prerequisiteId": "cne_p017",
+    "strength": "hard",
+    "reason": "拓展极地与海洋动物词汇需以常见基础动物词汇的认读为起点。"
+  },
+  {
+    "topicId": "cne_p317",
+    "prerequisiteId": "cne_p129",
+    "strength": "soft",
+    "reason": "理解南北极与海洋栖息地词汇承接河流、湖泊、森林等自然地理词汇。"
+  },
+  {
+    "topicId": "cne_p318",
+    "prerequisiteId": "cne_p317",
+    "strength": "hard",
+    "reason": "读懂海洋与野生动物保护倡议需先认识相关动物与自然栖息地词汇。"
+  },
+  {
+    "topicId": "cne_p318",
+    "prerequisiteId": "cne_p152",
+    "strength": "hard",
+    "reason": "理解环保海报中的禁止与呼吁标语需掌握肯定和否定祈使句结构。"
+  },
+  {
+    "topicId": "cne_p318",
+    "prerequisiteId": "cne_p176",
+    "strength": "soft",
+    "reason": "环保倡议短文常结合 should / shouldn't 提出保护行动建议。"
+  },
+  {
+    "topicId": "cne_p319",
+    "prerequisiteId": "cne_p092",
+    "strength": "hard",
+    "reason": "学习暴风雪、洪水等自然灾害词汇需以常见天气词汇为基础。"
+  },
+  {
+    "topicId": "cne_p319",
+    "prerequisiteId": "cne_p219",
+    "strength": "soft",
+    "reason": "自然灾害防灾词汇承接低中年级恶劣天气安全提醒的主题认知。"
+  },
+  {
+    "topicId": "cne_p320",
+    "prerequisiteId": "cne_p319",
+    "strength": "hard",
+    "reason": "针对地震、海啸等灾害给出安全建议需先掌握相应自然灾害与避险场所词汇。"
+  },
+  {
+    "topicId": "cne_p320",
+    "prerequisiteId": "cne_p176",
+    "strength": "hard",
+    "reason": "表达灾害中应该做和不应该做的行为直接运用 should / shouldn't 提建议句型。"
+  },
+  {
+    "topicId": "cne_p320",
+    "prerequisiteId": "cne_p152",
+    "strength": "soft",
+    "reason": "防灾提示卡常以简明祈使句和否定祈使句呈现行动指令。"
   }
 ]

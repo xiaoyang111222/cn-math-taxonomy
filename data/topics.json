@@ -122546,5 +122546,410 @@
       "question": "在单词 football 中，字母 t 后紧跟辅音 b，朗读时字母 t 常出现哪种语音现象？",
       "answer": "不完全爆破（只做口型阻塞不清晰爆破）"
     }
+  },
+  {
+    "id": "cne_p306",
+    "name": "常见辅音字母的开头音（c、d、f、g、h、j、k、l、m、n、p、qu、r、s、t、v、w、y、z）",
+    "domain": "语音",
+    "grade": 3,
+    "semester": "下",
+    "chapter": "三年级下册 外研版 Unit 2 Know your body",
+    "type": "procedural",
+    "description": "在掌握字母 b 词首读音的基础上，进一步将常见辅音字母 c、d、f、g、h、j、k、l、m、n、p、r、s、t、v、w、y、z 及字母组合 qu 与单词开头的常见读音对应起来，能辨认硬音 c（/k/）、硬音 g（/ɡ/）与 qu（/kw/）的典型拼读规律。",
+    "mastery_criteria": [
+      "能将常见辅音字母及 qu 与单词开头的对应读音准确匹配",
+      "能辨别常见词首辅音读音相同或不同的单词组（含硬音 c/g 与软音的初步区分）"
+    ],
+    "external": false,
+    "subject": "english",
+    "standards": [
+      {
+        "id": "ces-2022:1.PH.04",
+        "confidence": "inferred",
+        "note": "外研社版小学英语（刘兆义主编）三下 Unit 1–5 Phonics（2022 课标修订版）连续五单元分组教授词首辅音及 qu，按一级辅音对应课标要求推断。"
+      }
+    ],
+    "diagnostic_question": {
+      "question": "下列单词中，开头辅音字母读音与 cat（/k/）相同的是？",
+      "answer": "cup"
+    }
+  },
+  {
+    "id": "cne_p307",
+    "name": "have got 与 has got 表示拥有",
+    "domain": "语法",
+    "grade": 3,
+    "semester": "下",
+    "chapter": "三年级下册 外研版 Unit 2 Know your body",
+    "type": "procedural",
+    "description": "掌握用 have got（I/you/we/they）与 has got（he/she/it 及单数主语）表达「拥有、长有（外貌特征或物品）」，了解常见缩略形式（I've got、He's got）、否定形式（haven't got、hasn't got）与一般疑问句结构。",
+    "mastery_criteria": [
+      "能根据主语人称和数正确选用 have got 或 has got",
+      "能把含 have got / has got 的陈述句正确改写为否定句或一般疑问句并作简略回答"
+    ],
+    "external": false,
+    "subject": "english",
+    "standards": [
+      {
+        "id": "ces-2022:1.GR.05",
+        "confidence": "inferred",
+        "note": "外研社版小学英语（刘兆义主编）三下 Unit 2 Know your body（2022 课标修订版）集中教授 have got / has got，按一级表达拥有课标要求推断。"
+      }
+    ],
+    "diagnostic_question": {
+      "question": "补全句子：My sister ______ big eyes and long hair.",
+      "answer": "has got"
+    }
+  },
+  {
+    "id": "cne_p308",
+    "name": "更多方位介词：behind、beside、in front of 与 between",
+    "domain": "语法",
+    "grade": 4,
+    "semester": "上",
+    "chapter": "四年级上册 外研版 Unit 2 In town",
+    "type": "procedural",
+    "description": "在掌握 in、on、under 的基础上，拓展掌握 behind（在……后面）、beside（在……旁边）、in front of（在……前面）和 between ... and ...（在两者之间）等方位介词与短语，能用来准确描述教室物品、人物座位或街区建筑的相对位置。",
+    "mastery_criteria": [
+      "能准确区分 behind、beside、in front of 和 between ... and ... 表示的空间关系",
+      "能根据文字描述推断人物或建筑之间的左右、前后与中间位置顺序"
+    ],
+    "external": false,
+    "subject": "english",
+    "standards": [
+      {
+        "id": "ces-2022:1.GR.04",
+        "confidence": "inferred",
+        "note": "外研社版小学英语（刘兆义主编）三上 Unit 5 教授 behind/beside/in front of、四上 Unit 2 教授 between（2022 课标修订版），按方位介词课标要求推断。"
+      }
+    ],
+    "diagnostic_question": {
+      "question": "表示「在……前面」的英语方位介词短语是？",
+      "answer": "in front of"
+    }
+  },
+  {
+    "id": "cne_p309",
+    "name": "like doing 与 be good at 表达爱好和擅长",
+    "domain": "语法",
+    "grade": 4,
+    "semester": "上",
+    "chapter": "四年级上册 外研版 Unit 3 Cool jobs",
+    "type": "procedural",
+    "description": "掌握用 like / love + 动词 -ing 形式表达喜爱做某事，以及用 be good at + 名词或动词 -ing 形式表达擅长某项技能或活动，并能在谈论个人特长与职业理想时连贯运用。",
+    "mastery_criteria": [
+      "能正确使用 be good at 搭配名词或动词 -ing 表达擅长的事",
+      "能在语境中用 like / love doing 谈论爱好，并结合特长理解相关职业描述"
+    ],
+    "external": false,
+    "subject": "english",
+    "standards": [
+      {
+        "id": "ces-2022:2.GR.01",
+        "confidence": "inferred",
+        "note": "外研社版小学英语（刘兆义主编）四上 Unit 3 Cool jobs（2022 课标修订版）专练 like/love doing 与 be good at，按二级一般现在时及爱好表达课标推断。"
+      }
+    ],
+    "diagnostic_question": {
+      "question": "补全句子：Sam is good ______ playing table tennis.",
+      "answer": "at"
+    }
+  },
+  {
+    "id": "cne_p310",
+    "name": "钟点表达中的 half past、quarter 与 AM/PM",
+    "domain": "语法",
+    "grade": 4,
+    "semester": "下",
+    "chapter": "四年级下册 外研版 Unit 1 Around the clock",
+    "type": "procedural",
+    "description": "在掌握整点（o'clock）的基础上，学会用 half past（……点半）、a quarter past（……点一刻）、a quarter to（差一刻到……点）等常见钟点表达读出时刻，并能区分 AM（上午）与 PM（下午/晚上）。",
+    "mastery_criteria": [
+      "能把 half past、a quarter past、a quarter to 准确换算为对应的数字时刻",
+      "能区分 AM 与 PM 所表示的上午、下午或晚间时段"
+    ],
+    "external": false,
+    "subject": "english",
+    "standards": [
+      {
+        "id": "ces-2022:1.GR.06",
+        "confidence": "inferred",
+        "note": "外研社版小学英语（刘兆义主编）四下 Unit 1 Around the clock（2022 课标修订版）教授 half past、分钟与 AM/PM，五下 Starter 续学 quarter past/to，按时刻表达课标推断。"
+      }
+    ],
+    "diagnostic_question": {
+      "question": "英文时间表达 \"half past seven\" 对应的数字时刻是？",
+      "answer": "7:30"
+    }
+  },
+  {
+    "id": "cne_p311",
+    "name": "辅音字母组合 ch、sh、th 与 ph 的读音",
+    "domain": "语音",
+    "grade": 4,
+    "semester": "下",
+    "chapter": "四年级下册 外研版 Unit 1 Around the clock",
+    "type": "procedural",
+    "description": "掌握常见辅音字母组合 ch（/tʃ/，如 chair、lunch）、sh（/ʃ/，如 ship、wash）、ph（/f/，如 photo、elephant）以及 th 的清辅音 /θ/（如 thank、three）与浊辅音 /ð/（如 this、brother）两种常见读音规律。",
+    "mastery_criteria": [
+      "能准确识别并拼读含 ch、sh、ph 的常见小学词汇",
+      "能区分常见词中 th 的清辅音 /θ/ 与浊辅音 /ð/ 读音"
+    ],
+    "external": false,
+    "subject": "english",
+    "standards": [
+      {
+        "id": "ces-2022:2.PH.01",
+        "confidence": "inferred",
+        "note": "外研社版小学英语（刘兆义主编）四下 Unit 1（ch/sh）与 Unit 2（th/ph）Phonics（2022 课标修订版）系统教学四组辅音字母组合，按二级字母组合拼读课标推断。"
+      }
+    ],
+    "diagnostic_question": {
+      "question": "下列单词中，字母组合 ph 发 /f/ 音的是？",
+      "answer": "photo"
+    }
+  },
+  {
+    "id": "cne_p312",
+    "name": "时间介词 in、on、at 的用法辨析",
+    "domain": "语法",
+    "grade": 4,
+    "semester": "下",
+    "chapter": "四年级下册 外研版 Unit 2 All year round",
+    "type": "procedural",
+    "description": "系统区分三大常用时间介词的搭配规律：in 用于月份、季节、年份及泛指的上午/下午/晚上（in May、in autumn、in the morning）；on 用于星期几、具体某一天或具体日期（on Wednesday、on a sunny Saturday）；at 用于具体钟点或正午/午夜等时间点（at 6:45、at noon）。",
+    "mastery_criteria": [
+      "能根据时间名词的粒度（季节月份、星期日期、具体钟点）正确选用 in、on 或 at",
+      "能在包含多处时间状语的复合语境中避免混淆 in、on、at"
+    ],
+    "external": false,
+    "subject": "english",
+    "standards": [
+      {
+        "id": "ces-2022:2.GR.04",
+        "confidence": "inferred",
+        "note": "外研社版小学英语（刘兆义主编）四下 Unit 2 All year round（2022 课标修订版）设专框对比 in、on、at 时间介词，按二级时间表达课标推断。"
+      }
+    ],
+    "diagnostic_question": {
+      "question": "补全句子：My school art show is ______ May.",
+      "answer": "in"
+    }
+  },
+  {
+    "id": "cne_p313",
+    "name": "辅音连缀 gl、pl、sl 与 sm、sn、sp、st、sw",
+    "domain": "语音",
+    "grade": 4,
+    "semester": "下",
+    "chapter": "四年级下册 外研版 Unit 5 A great day out",
+    "type": "procedural",
+    "description": "掌握词首 l 音连缀 gl（glass、glue）、pl（plane、play）、sl（sleep、slow）以及五组 s 开头辅音连缀 sm（smile、small）、sn（snake、snow）、sp（spring、sport）、st（stop、story）、sw（swim、sweater）的连贯拼读与辨音规律。",
+    "mastery_criteria": [
+      "能辨认并归类含 gl、pl、sl 及 sm、sn、sp、st、sw 词首辅音连缀的常见单词",
+      "能将 s 开头辅音连缀与 l/r 音连缀、单辅音字母组合区分清楚"
+    ],
+    "external": false,
+    "subject": "english",
+    "standards": [
+      {
+        "id": "ces-2022:2.PH.01",
+        "confidence": "inferred",
+        "note": "外研社版小学英语（刘兆义主编）四下 Unit 3（gl/pl/sl）与 Unit 5（sm/sn/sp/st/sw）Phonics（2022 课标修订版）系统教学上述连缀，按二级辅音连缀课标推断。"
+      }
+    ],
+    "diagnostic_question": {
+      "question": "下列单词中，以辅音连缀 sw 开头（与 swim 相同）的是？",
+      "answer": "sweater"
+    }
+  },
+  {
+    "id": "cne_p314",
+    "name": "英语单词的音节数辨识（单音节、双音节与三音节）",
+    "domain": "语音",
+    "grade": 5,
+    "semester": "上",
+    "chapter": "五年级上册 外研版 Unit 2 School activities are fun!",
+    "type": "procedural",
+    "description": "初步理解英语单词按元音音素划分音节的概念，能准确听辨和判断小学常见词汇属于单音节词（如 cake、book）、双音节词（如 tiger、music）还是三音节词（如 umbrella、tomato），不把词尾不发音的字母 e 误算作一个音节。",
+    "mastery_criteria": [
+      "能准确判断常见小学英语单词的音节数（1 个、2 个或 3 个音节）",
+      "能区分带不发音词尾 e 的单音节词与真正的多音节词"
+    ],
+    "external": false,
+    "subject": "english",
+    "standards": [
+      {
+        "id": "ces-2022:2.PH.02",
+        "confidence": "inferred",
+        "note": "外研社版小学英语（刘兆义主编）五上 Unit 2 Phonics（2022 课标修订版）专课教授单、双、三音节辨识，按二级朗读与语音节奏课标推断。"
+      }
+    ],
+    "diagnostic_question": {
+      "question": "下列英文单词中，属于单音节词（1 个音节）的是？",
+      "answer": "cake"
+    }
+  },
+  {
+    "id": "cne_p315",
+    "name": "元音的强读与弱读（非重读音节）",
+    "domain": "语音",
+    "grade": 5,
+    "semester": "上",
+    "chapter": "五年级上册 外研版 Unit 4 I love the sea!",
+    "type": "procedural",
+    "description": "初步感知英语多音节词中重读音节元音清晰饱满、非重读音节元音往往弱化为轻短中央元音 /ə/ 的现象（如 about 的首音节、panda 与 sofa 的尾音节、man 与 woman 以及 come 与 welcome 中的元音强弱变化）。",
+    "mastery_criteria": [
+      "能找出常见双音节词中的轻读弱读音节（如 about、panda、sofa）",
+      "能识别同一词素进入非重读位置后元音发生弱读的词组（如 man/woman、come/welcome）"
+    ],
+    "external": false,
+    "subject": "english",
+    "standards": [
+      {
+        "id": "ces-2022:2.PH.02",
+        "confidence": "inferred",
+        "note": "外研社版小学英语（刘兆义主编）五上 Unit 4 Phonics（2022 课标修订版）专课对比强读与弱读元音，按二级重音与语音节奏课标推断。"
+      }
+    ],
+    "diagnostic_question": {
+      "question": "在双音节词 about（/əˈbaʊt/）中，轻读的弱读音节位于？",
+      "answer": "第一个音节 a-"
+    }
+  },
+  {
+    "id": "cne_p316",
+    "name": "词尾 -s 与 -es 的读音规律（/s/、/z/、/ɪz/）",
+    "domain": "语音",
+    "grade": 5,
+    "semester": "上",
+    "chapter": "五年级上册 外研版 Unit 5 Work it out!",
+    "type": "procedural",
+    "description": "掌握名词复数、动词第三人称单数及名词所有格词尾 -s/-es 的三类常见读音规律：在 /p, t, k, f/ 等清辅音后读 /s/（如 books、maps、plants）；在浊辅音或元音后读 /z/（如 dogs、bags、pens、reads）；在 /s, z, ʃ, tʃ, dʒ/ 等咝音后读 /ɪz/（如 boxes、buses、watches、classes）。",
+    "mastery_criteria": [
+      "能按词尾读音 /s/、/z/、/ɪz/ 对常见复数名词与三单动词准确归类",
+      "能结合词干末尾清浊辅音或咝音规律判断未知常见词的 -s/-es 读音"
+    ],
+    "external": false,
+    "subject": "english",
+    "standards": [
+      {
+        "id": "ces-2022:2.PH.01",
+        "confidence": "inferred",
+        "note": "外研社版小学英语（刘兆义主编）五上 Unit 5 Phonics（2022 课标修订版）专课教授词尾 -s/-es 的 /s/、/z/、/ɪz/ 辨音，按二级语音规律课标推断。"
+      }
+    ],
+    "diagnostic_question": {
+      "question": "下列复数名词中，词尾 -s 发清辅音 /s/（与 books 相同）的是？",
+      "answer": "maps"
+    }
+  },
+  {
+    "id": "cne_p317",
+    "name": "极地与海洋自然及动物词汇",
+    "domain": "词汇",
+    "grade": 5,
+    "semester": "上",
+    "chapter": "五年级上册 外研版 Unit 3 The ice world",
+    "type": "conceptual",
+    "description": "认读与南北极及海洋生态相关的常用自然与动物词汇，包括 the Arctic（北极）、the Antarctic（南极）、ocean、sea、ice、polar bear、penguin、whale、seal、sea turtle 等，能在地理科普与自然保护语境中准确选用。",
+    "mastery_criteria": [
+      "能认读并区分 polar bear、penguin、whale、seal、sea turtle 等极地与海洋动物词汇",
+      "能结合南北极与海洋环境特征读懂简短的自然栖息地描述"
+    ],
+    "external": false,
+    "subject": "english",
+    "standards": [
+      {
+        "id": "ces-2022:2.VO.01",
+        "confidence": "inferred",
+        "note": "外研社版小学英语（刘兆义主编）五上 Unit 3 The ice world 与 Unit 4 I love the sea!（2022 课标修订版）系统呈现极地与海洋生态词汇，按二级主题词汇课标推断。"
+      }
+    ],
+    "diagnostic_question": {
+      "question": "下列英文单词中，表示「企鹅」的是？",
+      "answer": "penguin"
+    }
+  },
+  {
+    "id": "cne_p318",
+    "name": "野生动物保护与环保倡议阅读",
+    "domain": "读写",
+    "grade": 6,
+    "semester": "上",
+    "chapter": "六年级上册 外研版 Unit 3 Call of the wild",
+    "type": "procedural",
+    "description": "读懂关于濒危野生动物与海洋/森林环境保护的简短英文语篇与倡议海报，理解 in danger、wild animals、plastic rubbish、cut down trees、keep beaches clean、protect 等核心表达，能提取动物濒危原因并识别合理的环保倡议措施。",
+    "mastery_criteria": [
+      "能理解野生动物保护语篇中的濒危原因（如塑料垃圾污染、砍伐森林）",
+      "能选出或读懂契合保护海洋、森林与野生动物主题的英文环保标语和倡议"
+    ],
+    "external": false,
+    "subject": "english",
+    "standards": [
+      {
+        "id": "ces-2022:2.RW.01",
+        "confidence": "inferred",
+        "note": "外研社版小学英语（刘兆义主编）六上 Unit 3 Call of the wild 及五上 Unit 3–4 环保倡议（2022 课标修订版）增补，按二级主题阅读课标推断。"
+      }
+    ],
+    "diagnostic_question": {
+      "question": "英文短语 in danger 在保护野生动物语篇中的意思是？",
+      "answer": "处于危险中 / 濒危"
+    }
+  },
+  {
+    "id": "cne_p319",
+    "name": "常见自然灾害与应急救援词汇",
+    "domain": "词汇",
+    "grade": 6,
+    "semester": "上",
+    "chapter": "六年级上册 外研版 Unit 5 Powerful earth",
+    "type": "conceptual",
+    "description": "认读常见自然灾害及应急救援相关英文词汇，包括 earthquake（地震）、flood（洪水）、snowstorm（暴风雪）、tsunami（海啸）、firefighter（消防员）、rescue team（救援队）、safe place（安全地点）等，能根据天气或灾情描述准确匹配灾害名称。",
+    "mastery_criteria": [
+      "能认读并区分 earthquake、flood、snowstorm、tsunami 四种常见自然灾害名称",
+      "能在应急救援语境中理解 firefighter、rescue team、safe place 等核心词汇"
+    ],
+    "external": false,
+    "subject": "english",
+    "standards": [
+      {
+        "id": "ces-2022:2.VO.01",
+        "confidence": "inferred",
+        "note": "外研社版小学英语（刘兆义主编）六上 Unit 5 Powerful earth（2022 课标修订版）专设自然灾害与救援单元，按二级主题词汇课标推断。"
+      }
+    ],
+    "diagnostic_question": {
+      "question": "英文单词 earthquake 的中文意思是？",
+      "answer": "地震"
+    }
+  },
+  {
+    "id": "cne_p320",
+    "name": "自然灾害中的安全自救建议",
+    "domain": "日常表达",
+    "grade": 6,
+    "semester": "上",
+    "chapter": "六年级上册 外研版 Unit 5 Powerful earth",
+    "type": "procedural",
+    "description": "结合地震、海啸、暴风雪等自然灾害情境，能运用 should / shouldn't 与肯定、否定祈使句（如 Go under a strong desk、Keep away from windows、Do not use the lift、Move to high ground）理解并给出清晰正确的防灾避险与安全自救建议。",
+    "mastery_criteria": [
+      "能用 should / shouldn't 及祈使句准确表达地震、海啸等灾害中的避险做法",
+      "能读懂简短英文防灾提示卡，辨别符合或违背安全准则的行为"
+    ],
+    "external": false,
+    "subject": "english",
+    "standards": [
+      {
+        "id": "ces-2022:2.FU.02",
+        "confidence": "inferred",
+        "note": "外研社版小学英语（刘兆义主编）六上 Unit 5 Powerful earth（2022 课标修订版）专练自然灾害安全建议，按二级给出简单建议课标推断。"
+      }
+    ],
+    "diagnostic_question": {
+      "question": "教室里突然发生地震时，下列哪条英文安全建议是正确的？",
+      "answer": "Go under a strong desk and protect your head."
+    }
   }
 ]

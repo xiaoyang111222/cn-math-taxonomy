@@ -459358,5 +459358,1685 @@
     "answer": "D",
     "explanation": "hour 中的首字母 h 不发音，词首实际以元音音素开头，故与 an 词尾的 /n/ 连读。",
     "verify": "\"不发音，词首实际读元音音素\""
+  },
+  {
+    "id": "cne_p306_q1",
+    "topicId": "cne_p306",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "下列单词中，开头辅音字母读音与 cat（/k/）相同的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "city"
+      },
+      {
+        "key": "B",
+        "text": "cup"
+      },
+      {
+        "key": "C",
+        "text": "chair"
+      },
+      {
+        "key": "D",
+        "text": "circle"
+      }
+    ],
+    "answer": "B",
+    "explanation": "cup 中字母 c 发硬音 /k/，与 cat 相同；city 与 circle 中 c 发 /s/，chair 以字母组合 ch 发 /tʃ/ 开头。",
+    "verify": "\"cup\""
+  },
+  {
+    "id": "cne_p306_q2",
+    "topicId": "cne_p306",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "下列单词中，开头含有字母组合 qu 且发 /kw/ 音的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "clock"
+      },
+      {
+        "key": "B",
+        "text": "kite"
+      },
+      {
+        "key": "C",
+        "text": "water"
+      },
+      {
+        "key": "D",
+        "text": "quick"
+      }
+    ],
+    "answer": "D",
+    "explanation": "quick 以字母组合 qu 开头，读 /kw/；kite 读 /k/，water 读 /w/，clock 以连缀 cl 开头。",
+    "verify": "\"quick\""
+  },
+  {
+    "id": "cne_p306_q3",
+    "topicId": "cne_p306",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "下列每组单词中，三个词开头辅音读音完全相同的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "goat, giraffe, game"
+      },
+      {
+        "key": "B",
+        "text": "sun, shop, sit"
+      },
+      {
+        "key": "C",
+        "text": "dog, door, desk"
+      },
+      {
+        "key": "D",
+        "text": "pen, photo, pig"
+      }
+    ],
+    "answer": "C",
+    "explanation": "dog、door、desk 词首 d 均发 /d/；giraffe 词首 g 发 /dʒ/，shop 词首 sh 发 /ʃ/，photo 词首 ph 发 /f/。",
+    "verify": "\"dog, door, desk\""
+  },
+  {
+    "id": "cne_p306_q4",
+    "topicId": "cne_p306",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "下列单词中，开头辅音字母 g 的读音与其他三项不同的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "giant"
+      },
+      {
+        "key": "B",
+        "text": "green"
+      },
+      {
+        "key": "C",
+        "text": "garden"
+      },
+      {
+        "key": "D",
+        "text": "good"
+      }
+    ],
+    "answer": "A",
+    "explanation": "good、green、garden 词首 g 均发硬音 /ɡ/，giant 词首 g 发 /dʒ/。",
+    "verify": "\"giant\""
+  },
+  {
+    "id": "cne_p307_q1",
+    "topicId": "cne_p307",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "补全句子：My sister ______ big eyes and long hair.",
+    "choices": [
+      {
+        "key": "A",
+        "text": "have got"
+      },
+      {
+        "key": "B",
+        "text": "are got"
+      },
+      {
+        "key": "C",
+        "text": "is got"
+      },
+      {
+        "key": "D",
+        "text": "has got"
+      }
+    ],
+    "answer": "D",
+    "explanation": "主语 My sister 为第三人称单数，表示「长有、拥有」应使用 has got。",
+    "verify": "\"has got\""
+  },
+  {
+    "id": "cne_p307_q2",
+    "topicId": "cne_p307",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "下列句子中，用 have got 正确表达「我有一只小狗」的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "I has got a little dog."
+      },
+      {
+        "key": "B",
+        "text": "I am got a little dog."
+      },
+      {
+        "key": "C",
+        "text": "I have got a little dog."
+      },
+      {
+        "key": "D",
+        "text": "I got have a little dog."
+      }
+    ],
+    "answer": "C",
+    "explanation": "第一人称单数 I 搭配 have got，构成 I have got a little dog.",
+    "verify": "\"I have got a little dog.\""
+  },
+  {
+    "id": "cne_p307_q3",
+    "topicId": "cne_p307",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "选出正确的一般疑问句与肯定回答：— ______ Tim got a new bike? — Yes, he ______.",
+    "choices": [
+      {
+        "key": "A",
+        "text": "Has; has"
+      },
+      {
+        "key": "B",
+        "text": "Have; have"
+      },
+      {
+        "key": "C",
+        "text": "Do; does"
+      },
+      {
+        "key": "D",
+        "text": "Is; is"
+      }
+    ],
+    "answer": "A",
+    "explanation": "含 has got 的句子变一般疑问句时将 Has 提前，肯定简略回答为 Yes, he has.",
+    "verify": "\"Has; has\""
+  },
+  {
+    "id": "cne_p307_q4",
+    "topicId": "cne_p307",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "将句子 \"The robot has got two long arms.\" 改为否定句，正确的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "The robot don't have got two long arms."
+      },
+      {
+        "key": "B",
+        "text": "The robot hasn't got two long arms."
+      },
+      {
+        "key": "C",
+        "text": "The robot haven't got two long arms."
+      },
+      {
+        "key": "D",
+        "text": "The robot isn't got two long arms."
+      }
+    ],
+    "answer": "B",
+    "explanation": "has got 的否定形式直接在 has 后加 not，缩略为 hasn't got。",
+    "verify": "\"The robot hasn't got two long arms.\""
+  },
+  {
+    "id": "cne_p308_q1",
+    "topicId": "cne_p308",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "表示「在……前面」的英语方位介词短语是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "behind"
+      },
+      {
+        "key": "B",
+        "text": "beside"
+      },
+      {
+        "key": "C",
+        "text": "between"
+      },
+      {
+        "key": "D",
+        "text": "in front of"
+      }
+    ],
+    "answer": "D",
+    "explanation": "in front of 表示「在……前面」，behind 表示「在……后面」，beside 表示「在……旁边」，between 表示「在两者之间」。",
+    "verify": "\"in front of\""
+  },
+  {
+    "id": "cne_p308_q2",
+    "topicId": "cne_p308",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "补全句子：The library is ______ the park and the post office.（表示图书馆在公园和邮局之间）",
+    "choices": [
+      {
+        "key": "A",
+        "text": "between"
+      },
+      {
+        "key": "B",
+        "text": "behind"
+      },
+      {
+        "key": "C",
+        "text": "under"
+      },
+      {
+        "key": "D",
+        "text": "beside"
+      }
+    ],
+    "answer": "A",
+    "explanation": "between ... and ... 是固定搭配，表示「在……和……之间」。",
+    "verify": "\"between\""
+  },
+  {
+    "id": "cne_p308_q3",
+    "topicId": "cne_p308",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "读句判断位置：\"Tom sits behind Lily.\" 由此可以直接推断出？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "Lily sits beside Tom."
+      },
+      {
+        "key": "B",
+        "text": "Lily sits in front of Tom."
+      },
+      {
+        "key": "C",
+        "text": "Tom sits in front of Lily."
+      },
+      {
+        "key": "D",
+        "text": "Lily sits behind Tom."
+      }
+    ],
+    "answer": "B",
+    "explanation": "汤姆坐在莉莉后面，反过来就是莉莉坐在汤姆前面（Lily sits in front of Tom.）。",
+    "verify": "\"Lily sits in front of Tom.\""
+  },
+  {
+    "id": "cne_p308_q4",
+    "topicId": "cne_p308",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "读短文选出三座建筑从左到右的正确顺序：\"The bakery is between the bank and the cinema. The bank is on the left of the bakery.\"",
+    "choices": [
+      {
+        "key": "A",
+        "text": "cinema — bakery — bank"
+      },
+      {
+        "key": "B",
+        "text": "bank — cinema — bakery"
+      },
+      {
+        "key": "C",
+        "text": "bank — bakery — cinema"
+      },
+      {
+        "key": "D",
+        "text": "bakery — bank — cinema"
+      }
+    ],
+    "answer": "C",
+    "explanation": "面包店在银行和电影院之间，且银行在面包店左侧，故从左到右依次为 bank — bakery — cinema。",
+    "verify": "\"bank — bakery — cinema\""
+  },
+  {
+    "id": "cne_p309_q1",
+    "topicId": "cne_p309",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "补全句子：Sam is good ______ playing table tennis.",
+    "choices": [
+      {
+        "key": "A",
+        "text": "in"
+      },
+      {
+        "key": "B",
+        "text": "at"
+      },
+      {
+        "key": "C",
+        "text": "on"
+      },
+      {
+        "key": "D",
+        "text": "to"
+      }
+    ],
+    "answer": "B",
+    "explanation": "be good at 是固定短语，表示「擅长……」，介词用 at。",
+    "verify": "\"at\""
+  },
+  {
+    "id": "cne_p309_q2",
+    "topicId": "cne_p309",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "补全句子：Lucy likes ______ pictures in her free time.",
+    "choices": [
+      {
+        "key": "A",
+        "text": "draw"
+      },
+      {
+        "key": "B",
+        "text": "draws"
+      },
+      {
+        "key": "C",
+        "text": "drawing"
+      },
+      {
+        "key": "D",
+        "text": "drew"
+      }
+    ],
+    "answer": "C",
+    "explanation": "表达喜爱做某事用 like + 动词 -ing 形式，故填 drawing。",
+    "verify": "\"drawing\""
+  },
+  {
+    "id": "cne_p309_q3",
+    "topicId": "cne_p309",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "补全对话：— What are you good at? — ______",
+    "choices": [
+      {
+        "key": "A",
+        "text": "It is sunny today."
+      },
+      {
+        "key": "B",
+        "text": "I am a pupil."
+      },
+      {
+        "key": "C",
+        "text": "I go to school at seven."
+      },
+      {
+        "key": "D",
+        "text": "I am good at singing."
+      }
+    ],
+    "answer": "D",
+    "explanation": "问句询问「你擅长什么？」，应以 I am good at + 名词/动词 -ing 作答。",
+    "verify": "\"I am good at singing.\""
+  },
+  {
+    "id": "cne_p309_q4",
+    "topicId": "cne_p309",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "根据短文回答问题：\"Lin Tao loves helping animals and is good at looking after cats and dogs. He wants to work in an animal hospital.\" What does Lin Tao want to be?",
+    "choices": [
+      {
+        "key": "A",
+        "text": "An animal doctor."
+      },
+      {
+        "key": "B",
+        "text": "A maths teacher."
+      },
+      {
+        "key": "C",
+        "text": "A cook."
+      },
+      {
+        "key": "D",
+        "text": "A bus driver."
+      }
+    ],
+    "answer": "A",
+    "explanation": "短文写到林涛喜爱帮助动物、擅长照顾猫狗并想在动物医院工作，因此他想当动物医生。",
+    "verify": "\"An animal doctor.\""
+  },
+  {
+    "id": "cne_p310_q1",
+    "topicId": "cne_p310",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "英文时间表达 \"half past seven\" 对应的数字时刻是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "6:30"
+      },
+      {
+        "key": "B",
+        "text": "7:15"
+      },
+      {
+        "key": "C",
+        "text": "7:30"
+      },
+      {
+        "key": "D",
+        "text": "7:45"
+      }
+    ],
+    "answer": "C",
+    "explanation": "half past 表示「过半小时（……点半）」，half past seven 即 7:30。",
+    "verify": "\"7:30\""
+  },
+  {
+    "id": "cne_p310_q2",
+    "topicId": "cne_p310",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "英文时刻 \"8:00 AM\" 表示一天中的哪个时段？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "上午 8 点"
+      },
+      {
+        "key": "B",
+        "text": "晚上 8 点"
+      },
+      {
+        "key": "C",
+        "text": "中午 12 点"
+      },
+      {
+        "key": "D",
+        "text": "午夜 12 点"
+      }
+    ],
+    "answer": "A",
+    "explanation": "AM 表示上午（午夜 12 点至正午 12 点之前），8:00 AM 即上午 8 点。",
+    "verify": "\"上午 8 点\""
+  },
+  {
+    "id": "cne_p310_q3",
+    "topicId": "cne_p310",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "用英语表示时刻 \"9:15\"，正确的一项是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "a quarter to nine"
+      },
+      {
+        "key": "B",
+        "text": "a quarter past ten"
+      },
+      {
+        "key": "C",
+        "text": "half past nine"
+      },
+      {
+        "key": "D",
+        "text": "a quarter past nine"
+      }
+    ],
+    "answer": "D",
+    "explanation": "a quarter 表示一刻钟（15 分钟），past 表示「过」，9 点过 15 分即 a quarter past nine。",
+    "verify": "\"a quarter past nine\""
+  },
+  {
+    "id": "cne_p310_q4",
+    "topicId": "cne_p310",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "英文时刻 \"a quarter to five\"（差一刻钟到五点）对应的数字时刻是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "5:15"
+      },
+      {
+        "key": "B",
+        "text": "4:45"
+      },
+      {
+        "key": "C",
+        "text": "4:15"
+      },
+      {
+        "key": "D",
+        "text": "5:45"
+      }
+    ],
+    "answer": "B",
+    "explanation": "to 表示「差……到下一个整点」，差 15 分钟到 5 点即 4:45。",
+    "verify": "\"4:45\""
+  },
+  {
+    "id": "cne_p311_q1",
+    "topicId": "cne_p311",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "下列单词中，字母组合 ph 发 /f/ 音的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "photo"
+      },
+      {
+        "key": "B",
+        "text": "peach"
+      },
+      {
+        "key": "C",
+        "text": "sheep"
+      },
+      {
+        "key": "D",
+        "text": "path"
+      }
+    ],
+    "answer": "A",
+    "explanation": "photo 中的字母组合 ph 发 /f/ 音；peach 含 ch，sheep 含 sh，path 含 th。",
+    "verify": "\"photo\""
+  },
+  {
+    "id": "cne_p311_q2",
+    "topicId": "cne_p311",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "下列哪组单词中，两个词都含有发 /tʃ/ 音的字母组合 ch？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "school, Christmas"
+      },
+      {
+        "key": "B",
+        "text": "chair, lunch"
+      },
+      {
+        "key": "C",
+        "text": "ship, wash"
+      },
+      {
+        "key": "D",
+        "text": "phone, elephant"
+      }
+    ],
+    "answer": "B",
+    "explanation": "chair 与 lunch 中的 ch 均发 /tʃ/；school 与 Christmas 中 ch 发 /k/，ship/wash 含 sh，phone/elephant 含 ph。",
+    "verify": "\"chair, lunch\""
+  },
+  {
+    "id": "cne_p311_q3",
+    "topicId": "cne_p311",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "下列单词中，字母组合 th 发清辅音 /θ/（与 three 相同）的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "this"
+      },
+      {
+        "key": "B",
+        "text": "mother"
+      },
+      {
+        "key": "C",
+        "text": "they"
+      },
+      {
+        "key": "D",
+        "text": "thank"
+      }
+    ],
+    "answer": "D",
+    "explanation": "thank 中 th 发清辅音 /θ/，与 three 相同；this、mother、they 中 th 均发浊辅音 /ð/。",
+    "verify": "\"thank\""
+  },
+  {
+    "id": "cne_p311_q4",
+    "topicId": "cne_p311",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "下列单词中，字母组合 th 发浊辅音 /ð/（与 that 相同）的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "thin"
+      },
+      {
+        "key": "B",
+        "text": "math"
+      },
+      {
+        "key": "C",
+        "text": "brother"
+      },
+      {
+        "key": "D",
+        "text": "mouth"
+      }
+    ],
+    "answer": "C",
+    "explanation": "brother 中 th 发浊辅音 /ð/，与 that 相同；thin、math、mouth 中 th 均发清辅音 /θ/。",
+    "verify": "\"brother\""
+  },
+  {
+    "id": "cne_p312_q1",
+    "topicId": "cne_p312",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "补全句子：My school art show is ______ May.",
+    "choices": [
+      {
+        "key": "A",
+        "text": "to"
+      },
+      {
+        "key": "B",
+        "text": "on"
+      },
+      {
+        "key": "C",
+        "text": "at"
+      },
+      {
+        "key": "D",
+        "text": "in"
+      }
+    ],
+    "answer": "D",
+    "explanation": "月份前使用时间介词 in，即 in May。",
+    "verify": "\"in\""
+  },
+  {
+    "id": "cne_p312_q2",
+    "topicId": "cne_p312",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "补全句子：We have a music lesson ______ Wednesday.",
+    "choices": [
+      {
+        "key": "A",
+        "text": "in"
+      },
+      {
+        "key": "B",
+        "text": "at"
+      },
+      {
+        "key": "C",
+        "text": "on"
+      },
+      {
+        "key": "D",
+        "text": "of"
+      }
+    ],
+    "answer": "C",
+    "explanation": "星期几前使用时间介词 on，即 on Wednesday。",
+    "verify": "\"on\""
+  },
+  {
+    "id": "cne_p312_q3",
+    "topicId": "cne_p312",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "补全句子：Ben usually gets up ______ 6:45 in the morning.",
+    "choices": [
+      {
+        "key": "A",
+        "text": "in"
+      },
+      {
+        "key": "B",
+        "text": "at"
+      },
+      {
+        "key": "C",
+        "text": "on"
+      },
+      {
+        "key": "D",
+        "text": "for"
+      }
+    ],
+    "answer": "B",
+    "explanation": "具体钟点前使用时间介词 at，即 at 6:45。",
+    "verify": "\"at\""
+  },
+  {
+    "id": "cne_p312_q4",
+    "topicId": "cne_p312",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "依次填入合适的时间介词：Our class goes camping ______ autumn, usually ______ a sunny Saturday, and we meet at the school gate ______ 8:00 am.",
+    "choices": [
+      {
+        "key": "A",
+        "text": "in; on; at"
+      },
+      {
+        "key": "B",
+        "text": "at; on; in"
+      },
+      {
+        "key": "C",
+        "text": "in; at; on"
+      },
+      {
+        "key": "D",
+        "text": "on; in; at"
+      }
+    ],
+    "answer": "A",
+    "explanation": "季节前用 in（in autumn），具体某一天前用 on（on a sunny Saturday），具体钟点前用 at（at 8:00 am）。",
+    "verify": "\"in; on; at\""
+  },
+  {
+    "id": "cne_p313_q1",
+    "topicId": "cne_p313",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "下列单词中，以辅音连缀 sw 开头（与 swim 相同）的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "snow"
+      },
+      {
+        "key": "B",
+        "text": "star"
+      },
+      {
+        "key": "C",
+        "text": "spring"
+      },
+      {
+        "key": "D",
+        "text": "sweater"
+      }
+    ],
+    "answer": "D",
+    "explanation": "sweater 以 sw 开头，与 swim 相同；snow、spring、star 分别以 sn、sp、st 开头。",
+    "verify": "\"sweater\""
+  },
+  {
+    "id": "cne_p313_q2",
+    "topicId": "cne_p313",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "下列单词中，以辅音连缀 pl 开头的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "glass"
+      },
+      {
+        "key": "B",
+        "text": "sleep"
+      },
+      {
+        "key": "C",
+        "text": "plane"
+      },
+      {
+        "key": "D",
+        "text": "smile"
+      }
+    ],
+    "answer": "C",
+    "explanation": "plane 以辅音连缀 pl 开头；glass、sleep、smile 分别以 gl、sl、sm 开头。",
+    "verify": "\"plane\""
+  },
+  {
+    "id": "cne_p313_q3",
+    "topicId": "cne_p313",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "下列四组单词中，每个词都以 s 开头辅音连缀构成的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "small, snake, sport, stop"
+      },
+      {
+        "key": "B",
+        "text": "black, clean, floor, glad"
+      },
+      {
+        "key": "C",
+        "text": "ship, chair, phone, three"
+      },
+      {
+        "key": "D",
+        "text": "bread, green, tree, frog"
+      }
+    ],
+    "answer": "A",
+    "explanation": "small（sm）、snake（sn）、sport（sp）、stop（st）均为 s 开头辅音连缀；其余三组分别为 l 连缀、辅音字母组合与 r 连缀。",
+    "verify": "\"small, snake, sport, stop\""
+  },
+  {
+    "id": "cne_p313_q4",
+    "topicId": "cne_p313",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "下列单词中，开头含有与 glass、glad 相同辅音连缀的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "plate"
+      },
+      {
+        "key": "B",
+        "text": "glue"
+      },
+      {
+        "key": "C",
+        "text": "story"
+      },
+      {
+        "key": "D",
+        "text": "slow"
+      }
+    ],
+    "answer": "B",
+    "explanation": "glue 与 glass、glad 均以辅音连缀 gl 开头。",
+    "verify": "\"glue\""
+  },
+  {
+    "id": "cne_p314_q1",
+    "topicId": "cne_p314",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "下列英文单词中，属于单音节词（1 个音节）的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "panda"
+      },
+      {
+        "key": "B",
+        "text": "banana"
+      },
+      {
+        "key": "C",
+        "text": "happy"
+      },
+      {
+        "key": "D",
+        "text": "cake"
+      }
+    ],
+    "answer": "D",
+    "explanation": "cake（/keɪk/）词尾 e 不发音，只有 1 个音节；panda、happy 为双音节词，banana 为三音节词。",
+    "verify": "\"cake\""
+  },
+  {
+    "id": "cne_p314_q2",
+    "topicId": "cne_p314",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "下列英文单词中，属于双音节词（2 个音节）的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "tiger"
+      },
+      {
+        "key": "B",
+        "text": "dog"
+      },
+      {
+        "key": "C",
+        "text": "elephant"
+      },
+      {
+        "key": "D",
+        "text": "sun"
+      }
+    ],
+    "answer": "A",
+    "explanation": "tiger（ti-ger）有 2 个音节；dog 和 sun 是单音节词，elephant（el-e-phant）是三音节词。",
+    "verify": "\"tiger\""
+  },
+  {
+    "id": "cne_p314_q3",
+    "topicId": "cne_p314",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "下列英文单词中，属于三音节词（3 个音节）的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "desk"
+      },
+      {
+        "key": "B",
+        "text": "umbrella"
+      },
+      {
+        "key": "C",
+        "text": "music"
+      },
+      {
+        "key": "D",
+        "text": "red"
+      }
+    ],
+    "answer": "B",
+    "explanation": "umbrella（um-brel-la）有 3 个音节；desk 和 red 是单音节词，music（mu-sic）是双音节词。",
+    "verify": "\"umbrella\""
+  },
+  {
+    "id": "cne_p314_q4",
+    "topicId": "cne_p314",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "下列哪组单词的音节数依次为「1 个、2 个、3 个」？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "banana — pen — panda"
+      },
+      {
+        "key": "B",
+        "text": "apple — book — music"
+      },
+      {
+        "key": "C",
+        "text": "book — apple — tomato"
+      },
+      {
+        "key": "D",
+        "text": "pen — duck — animal"
+      }
+    ],
+    "answer": "C",
+    "explanation": "book（1 个音节）、apple（ap-ple，2 个音节）、tomato（to-ma-to，3 个音节）依次为 1、2、3 个音节。",
+    "verify": "\"book — apple — tomato\""
+  },
+  {
+    "id": "cne_p315_q1",
+    "topicId": "cne_p315",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "在双音节词 about（/əˈbaʊt/）中，轻读的弱读音节位于？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "全词没有弱读音节"
+      },
+      {
+        "key": "B",
+        "text": "第二个音节 -bout"
+      },
+      {
+        "key": "C",
+        "text": "两个音节同等重读"
+      },
+      {
+        "key": "D",
+        "text": "第一个音节 a-"
+      }
+    ],
+    "answer": "D",
+    "explanation": "about 的重音在第二音节 -bout 上，第一音节 a- 处于非重读位置，弱读为 /ə/。",
+    "verify": "\"第一个音节 a-\""
+  },
+  {
+    "id": "cne_p315_q2",
+    "topicId": "cne_p315",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "对比单词 man（/mæn/）与 woman（/ˈwʊmən/），关于字母 a 的读音说法正确的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "两个词中的 a 都读强读音 /æ/"
+      },
+      {
+        "key": "B",
+        "text": "woman 中的 a 位于非重读音节，弱读为 /ə/"
+      },
+      {
+        "key": "C",
+        "text": "man 中的 a 弱读为 /ə/"
+      },
+      {
+        "key": "D",
+        "text": "woman 中的 a 不发音且不构成音节"
+      }
+    ],
+    "answer": "B",
+    "explanation": "man 为重读单音节，a 读 /æ/；woman 重音在第一音节，后半部分 -man 弱读为 /mən/。",
+    "verify": "\"woman 中的 a 位于非重读音节，弱读为 /ə/\""
+  },
+  {
+    "id": "cne_p315_q3",
+    "topicId": "cne_p315",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "下列单词中，词尾字母 a 处于非重读音节且发弱读音 /ə/（与 panda 词尾相同）的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "cat"
+      },
+      {
+        "key": "B",
+        "text": "name"
+      },
+      {
+        "key": "C",
+        "text": "sofa"
+      },
+      {
+        "key": "D",
+        "text": "bag"
+      }
+    ],
+    "answer": "C",
+    "explanation": "sofa（/ˈsəʊfə/）重音在首音节，词尾 a 弱读为 /ə/，与 panda（/ˈpændə/）相同；cat、name、bag 均为单音节强读词。",
+    "verify": "\"sofa\""
+  },
+  {
+    "id": "cne_p315_q4",
+    "topicId": "cne_p315",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "下列每组词中，第二个词里与第一个词拼写相同的部分因变为非重读音节而发生元音弱读的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "come — welcome"
+      },
+      {
+        "key": "B",
+        "text": "hat — cat"
+      },
+      {
+        "key": "C",
+        "text": "sun — run"
+      },
+      {
+        "key": "D",
+        "text": "pen — ten"
+      }
+    ],
+    "answer": "A",
+    "explanation": "come 单独重读为 /kʌm/，进入双音节词 welcome（/ˈwelkəm/）的非重读音节后元音弱化为 /ə/。",
+    "verify": "\"come — welcome\""
+  },
+  {
+    "id": "cne_p316_q1",
+    "topicId": "cne_p316",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "下列复数名词中，词尾 -s 发清辅音 /s/（与 books 相同）的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "dogs"
+      },
+      {
+        "key": "B",
+        "text": "boxes"
+      },
+      {
+        "key": "C",
+        "text": "bags"
+      },
+      {
+        "key": "D",
+        "text": "maps"
+      }
+    ],
+    "answer": "D",
+    "explanation": "map 以清辅音 /p/ 结尾，加 -s 后读 /s/，与 books 相同；dogs 与 bags 读 /z/，boxes 读 /ɪz/。",
+    "verify": "\"maps\""
+  },
+  {
+    "id": "cne_p316_q2",
+    "topicId": "cne_p316",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "下列复数名词中，词尾 -es 发 /ɪz/（与 buses 相同）的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "caps"
+      },
+      {
+        "key": "B",
+        "text": "pens"
+      },
+      {
+        "key": "C",
+        "text": "watches"
+      },
+      {
+        "key": "D",
+        "text": "cats"
+      }
+    ],
+    "answer": "C",
+    "explanation": "watch 以 /tʃ/ 结尾，加 -es 构成 watches，词尾读 /ɪz/；caps 与 cats 读 /s/，pens 读 /z/。",
+    "verify": "\"watches\""
+  },
+  {
+    "id": "cne_p316_q3",
+    "topicId": "cne_p316",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "下列单词中，词尾 -s 发浊辅音 /z/（与 pens 相同）的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "bags"
+      },
+      {
+        "key": "B",
+        "text": "cups"
+      },
+      {
+        "key": "C",
+        "text": "desks"
+      },
+      {
+        "key": "D",
+        "text": "hats"
+      }
+    ],
+    "answer": "A",
+    "explanation": "bag 以浊辅音 /ɡ/ 结尾，加 -s 读 /z/，与 pens 相同；cups、desks、hats 词尾均读 /s/。",
+    "verify": "\"bags\""
+  },
+  {
+    "id": "cne_p316_q4",
+    "topicId": "cne_p316",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "下列四组词中，词尾 -s/-es 的读音依次对应 /s/、/z/、/ɪz/ 的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "boxes — caps — dogs"
+      },
+      {
+        "key": "B",
+        "text": "plants — reads — classes"
+      },
+      {
+        "key": "C",
+        "text": "books — buses — pens"
+      },
+      {
+        "key": "D",
+        "text": "dogs — watches — books"
+      }
+    ],
+    "answer": "B",
+    "explanation": "plants 词尾读 /s/，reads 词尾读 /z/，classes 词尾读 /ɪz/，与顺序完全对应。",
+    "verify": "\"plants — reads — classes\""
+  },
+  {
+    "id": "cne_p317_q1",
+    "topicId": "cne_p317",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "下列英文单词中，表示「企鹅」的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "penguin"
+      },
+      {
+        "key": "B",
+        "text": "whale"
+      },
+      {
+        "key": "C",
+        "text": "seal"
+      },
+      {
+        "key": "D",
+        "text": "turtle"
+      }
+    ],
+    "answer": "A",
+    "explanation": "penguin 表示「企鹅」，whale 是鲸，seal 是海豹，turtle 是海龟/乌龟。",
+    "verify": "\"penguin\""
+  },
+  {
+    "id": "cne_p317_q2",
+    "topicId": "cne_p317",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "英文短语 polar bear 的中文意思是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "企鹅"
+      },
+      {
+        "key": "B",
+        "text": "海龟"
+      },
+      {
+        "key": "C",
+        "text": "北极熊"
+      },
+      {
+        "key": "D",
+        "text": "海豹"
+      }
+    ],
+    "answer": "C",
+    "explanation": "polar bear 表示「北极熊」。",
+    "verify": "\"北极熊\""
+  },
+  {
+    "id": "cne_p317_q3",
+    "topicId": "cne_p317",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "下列动物中，主要生活在海洋（sea / ocean）里的一组是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "panda, tiger, rabbit"
+      },
+      {
+        "key": "B",
+        "text": "whale, seal, sea turtle"
+      },
+      {
+        "key": "C",
+        "text": "horse, cow, sheep"
+      },
+      {
+        "key": "D",
+        "text": "hen, duck, pig"
+      }
+    ],
+    "answer": "B",
+    "explanation": "whale（鲸）、seal（海豹）、sea turtle（海龟）均为常见海洋动物。",
+    "verify": "\"whale, seal, sea turtle\""
+  },
+  {
+    "id": "cne_p317_q4",
+    "topicId": "cne_p317",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "读短文选出正确的地理名称：\"This very cold place is in the far south of the earth. Penguins live on the ice and swim in the cold ocean there.\" 这段话描述的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "the desert"
+      },
+      {
+        "key": "B",
+        "text": "the forest"
+      },
+      {
+        "key": "C",
+        "text": "the farm"
+      },
+      {
+        "key": "D",
+        "text": "the Antarctic"
+      }
+    ],
+    "answer": "D",
+    "explanation": "地球最南端极冷的冰雪之地、企鹅的栖息地是南极（the Antarctic）。",
+    "verify": "\"the Antarctic\""
+  },
+  {
+    "id": "cne_p318_q1",
+    "topicId": "cne_p318",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "英文短语 in danger 在保护野生动物语篇中的意思是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "处于危险中 / 濒危"
+      },
+      {
+        "key": "B",
+        "text": "在公园里"
+      },
+      {
+        "key": "C",
+        "text": "在假期中"
+      },
+      {
+        "key": "D",
+        "text": "在教室里"
+      }
+    ],
+    "answer": "A",
+    "explanation": "in danger 表示「处于危险之中」，在野生动物保护语篇中常指物种面临濒危处境。",
+    "verify": "\"处于危险中 / 濒危\""
+  },
+  {
+    "id": "cne_p318_q2",
+    "topicId": "cne_p318",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "下列哪条英文标语适合写在「保护海洋动物」的环保海报上？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "Throw plastic bags into the sea."
+      },
+      {
+        "key": "B",
+        "text": "Keep beaches clean and use fewer plastic bags."
+      },
+      {
+        "key": "C",
+        "text": "Cut down more trees."
+      },
+      {
+        "key": "D",
+        "text": "Leave rubbish on the sand."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Keep beaches clean and use fewer plastic bags.（保持海滩清洁、少用塑料袋）是正确的海洋保护倡议。",
+    "verify": "\"Keep beaches clean and use fewer plastic bags.\""
+  },
+  {
+    "id": "cne_p318_q3",
+    "topicId": "cne_p318",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "阅读短文回答问题：\"Many sea turtles get hurt because there is too much plastic rubbish in the ocean. We should stop throwing rubbish on the beach.\" Why do many sea turtles get hurt?",
+    "choices": [
+      {
+        "key": "A",
+        "text": "Because the water is too clean."
+      },
+      {
+        "key": "B",
+        "text": "Because there are no fish in the sea."
+      },
+      {
+        "key": "C",
+        "text": "Because there is too much plastic rubbish in the ocean."
+      },
+      {
+        "key": "D",
+        "text": "Because they cannot swim."
+      }
+    ],
+    "answer": "C",
+    "explanation": "短文第一句用 because 明确指出原因：海洋中有太多塑料垃圾（too much plastic rubbish in the ocean）。",
+    "verify": "\"Because there is too much plastic rubbish in the ocean.\""
+  },
+  {
+    "id": "cne_p318_q4",
+    "topicId": "cne_p318",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "阅读短文回答问题：\"Wild pandas and snow leopards need safe homes. When people cut down forests, wild animals lose their homes and food. Let's plant trees and protect wild animals together!\" 这篇倡议的核心目的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "介绍如何去动物园买票"
+      },
+      {
+        "key": "B",
+        "text": "说明如何饲养宠物猫狗"
+      },
+      {
+        "key": "C",
+        "text": "比较森林和海洋的面积"
+      },
+      {
+        "key": "D",
+        "text": "呼吁人们保护森林与野生动物的栖息地"
+      }
+    ],
+    "answer": "D",
+    "explanation": "短文先指出砍伐森林会让野生动物失去家园和食物，最后呼吁大家植树并共同保护野生动物栖息地。",
+    "verify": "\"呼吁人们保护森林与野生动物的栖息地\""
+  },
+  {
+    "id": "cne_p319_q1",
+    "topicId": "cne_p319",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "英文单词 earthquake 的中文意思是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "洪水"
+      },
+      {
+        "key": "B",
+        "text": "地震"
+      },
+      {
+        "key": "C",
+        "text": "暴风雪"
+      },
+      {
+        "key": "D",
+        "text": "海啸"
+      }
+    ],
+    "answer": "B",
+    "explanation": "earthquake 表示「地震」，flood 是洪水，snowstorm 是暴风雪，tsunami 是海啸。",
+    "verify": "\"地震\""
+  },
+  {
+    "id": "cne_p319_q2",
+    "topicId": "cne_p319",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "下列英文单词中，表示「洪水」的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "flood"
+      },
+      {
+        "key": "B",
+        "text": "wind"
+      },
+      {
+        "key": "C",
+        "text": "cloud"
+      },
+      {
+        "key": "D",
+        "text": "snow"
+      }
+    ],
+    "answer": "A",
+    "explanation": "flood 表示「洪水」；wind、cloud、snow 分别为风、云、雪。",
+    "verify": "\"flood\""
+  },
+  {
+    "id": "cne_p319_q3",
+    "topicId": "cne_p319",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "下列职业或团队词汇中，指灾害发生时奔赴现场抢险救人的「消防员与救援队」的是？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "cook and waiter"
+      },
+      {
+        "key": "B",
+        "text": "singer and dancer"
+      },
+      {
+        "key": "C",
+        "text": "firefighter and rescue team"
+      },
+      {
+        "key": "D",
+        "text": "farmer and driver"
+      }
+    ],
+    "answer": "C",
+    "explanation": "firefighter 表示消防员，rescue team 表示救援队。",
+    "verify": "\"firefighter and rescue team\""
+  },
+  {
+    "id": "cne_p319_q4",
+    "topicId": "cne_p319",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "读句子匹配自然灾害名称：\"Heavy snow fell all night with strong wind. The streets were covered with deep snow and cars could not move.\" 句子描述的是哪种自然灾害？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "flood"
+      },
+      {
+        "key": "B",
+        "text": "earthquake"
+      },
+      {
+        "key": "C",
+        "text": "tsunami"
+      },
+      {
+        "key": "D",
+        "text": "snowstorm"
+      }
+    ],
+    "answer": "D",
+    "explanation": "整夜暴雪伴随大风、街道被深雪覆盖致车辆无法通行，描述的是暴风雪（snowstorm）。",
+    "verify": "\"snowstorm\""
+  },
+  {
+    "id": "cne_p320_q1",
+    "topicId": "cne_p320",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "教室里突然发生地震时，下列哪条英文安全建议是正确的？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "Stand next to the glass windows."
+      },
+      {
+        "key": "B",
+        "text": "Take the lift quickly."
+      },
+      {
+        "key": "C",
+        "text": "Go under a strong desk and protect your head."
+      },
+      {
+        "key": "D",
+        "text": "Run back to get your toys."
+      }
+    ],
+    "answer": "C",
+    "explanation": "地震时在室内应迅速躲到坚固课桌下并护住头部，不可靠近玻璃窗或乘坐电梯。",
+    "verify": "\"Go under a strong desk and protect your head.\""
+  },
+  {
+    "id": "cne_p320_q2",
+    "topicId": "cne_p320",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "补全防灾建议：In an earthquake, you ______ keep away from tall buildings and windows.",
+    "choices": [
+      {
+        "key": "A",
+        "text": "should"
+      },
+      {
+        "key": "B",
+        "text": "shouldn't"
+      },
+      {
+        "key": "C",
+        "text": "can't"
+      },
+      {
+        "key": "D",
+        "text": "mustn't"
+      }
+    ],
+    "answer": "A",
+    "explanation": "地震时应当远离高大建筑和窗户，肯定建议用 should。",
+    "verify": "\"should\""
+  },
+  {
+    "id": "cne_p320_q3",
+    "topicId": "cne_p320",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "海边发现海水异常迅速退去、可能发生海啸（tsunami）时，下列哪条建议最合理？",
+    "choices": [
+      {
+        "key": "A",
+        "text": "Walk closer to the sea to take photos."
+      },
+      {
+        "key": "B",
+        "text": "Get away from the beach and move to high ground quickly."
+      },
+      {
+        "key": "C",
+        "text": "Swim into the deep water."
+      },
+      {
+        "key": "D",
+        "text": "Sit on the sand and wait."
+      }
+    ],
+    "answer": "B",
+    "explanation": "可能发生海啸时应立刻远离海滩并迅速向高处转移（Get away from the beach and move to high ground quickly.）。",
+    "verify": "\"Get away from the beach and move to high ground quickly.\""
+  },
+  {
+    "id": "cne_p320_q4",
+    "topicId": "cne_p320",
+    "difficulty": "challenge",
+    "type": "choice",
+    "prompt": "读防灾提示卡，选出不符合安全规则的一项：\"Earthquake Safety Tips: 1. Stay calm and listen to your teacher. 2. Keep away from windows. 3. Do not use the lift. 4. Go to an open safe place after the shaking stops.\"",
+    "choices": [
+      {
+        "key": "A",
+        "text": "保持冷静并听从老师指挥"
+      },
+      {
+        "key": "B",
+        "text": "远离窗户玻璃"
+      },
+      {
+        "key": "C",
+        "text": "震动停止后前往开阔安全地带"
+      },
+      {
+        "key": "D",
+        "text": "立即乘坐电梯下楼"
+      }
+    ],
+    "answer": "D",
+    "explanation": "提示卡第 3 条明确写明 Do not use the lift.（不要使用电梯），故「立即乘坐电梯下楼」不符合安全规则。",
+    "verify": "\"立即乘坐电梯下楼\""
   }
 ]
