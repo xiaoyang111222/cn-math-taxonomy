@@ -43486,5 +43486,323 @@
     "prerequisiteId": "cne_p152",
     "strength": "soft",
     "reason": "防灾提示卡常以简明祈使句和否定祈使句呈现行动指令。"
+  },
+  {
+    "topicId": "cns_p295",
+    "prerequisiteId": "cns_p012",
+    "strength": "hard",
+    "reason": "区分直接观察到的事实与猜想，需要先学会运用眼、耳、鼻、舌、皮肤等感官进行观察。"
+  },
+  {
+    "topicId": "cns_p296",
+    "prerequisiteId": "cns_p012",
+    "strength": "hard",
+    "reason": "辨认身边物体的特征来区分自然物和人造物，需要先学会运用感官观察。"
+  },
+  {
+    "topicId": "cns_p296",
+    "prerequisiteId": "cns_p001",
+    "strength": "soft",
+    "reason": "先认识身边的植物等常见自然物，有助于理解自然世界与人工世界的区别。"
+  },
+  {
+    "topicId": "cns_p297",
+    "prerequisiteId": "cns_p016",
+    "strength": "hard",
+    "reason": "归纳金属的光泽、轻重、软硬等性质，需要先掌握观察物体外部特征的方法。"
+  },
+  {
+    "topicId": "cns_p297",
+    "prerequisiteId": "cns_p033",
+    "strength": "soft",
+    "reason": "先了解家里物品材料与用途的关系，有助于理解为什么不同器具会选用不同金属。"
+  },
+  {
+    "topicId": "cns_p298",
+    "prerequisiteId": "cns_p003",
+    "strength": "hard",
+    "reason": "理解植物与土壤的相互依存关系，需要先知道大多数植物生长在土壤中。"
+  },
+  {
+    "topicId": "cns_p298",
+    "prerequisiteId": "cns_p038",
+    "strength": "soft",
+    "reason": "先知道土壤是地球家园的重要组成部分，有助于进一步探究土壤肥力与水土保持。"
+  },
+  {
+    "topicId": "cns_p299",
+    "prerequisiteId": "cns_p017",
+    "strength": "hard",
+    "reason": "根据物质不同特性选择分离方法，需要先学会按特征给物体分类。"
+  },
+  {
+    "topicId": "cns_p299",
+    "prerequisiteId": "cns_p018",
+    "strength": "hard",
+    "reason": "验证固体混合前后总质量不变，需要先学会用天平比较和测量物体轻重。"
+  },
+  {
+    "topicId": "cns_p299",
+    "prerequisiteId": "cns_p054",
+    "strength": "soft",
+    "reason": "利用磁铁分离含铁固体混合物，先知道磁铁能吸引铁有帮助。"
+  },
+  {
+    "topicId": "cns_p300",
+    "prerequisiteId": "cns_p020",
+    "strength": "hard",
+    "reason": "理解雨水向地下渗透流动，需要先认识水具有流动性的特征。"
+  },
+  {
+    "topicId": "cns_p300",
+    "prerequisiteId": "cns_p038",
+    "strength": "soft",
+    "reason": "先知道地球上有水、土壤和岩石，有助于理解地下水在土壤和岩层中的储存。"
+  },
+  {
+    "topicId": "cns_p301",
+    "prerequisiteId": "cns_p296",
+    "strength": "hard",
+    "reason": "区分天然材料与人造材料，需要先建立自然物与人造物的基本概念。"
+  },
+  {
+    "topicId": "cns_p301",
+    "prerequisiteId": "cns_p033",
+    "strength": "hard",
+    "reason": "认识材料分类，需要先了解身边常见物品由哪些材料制成。"
+  },
+  {
+    "topicId": "cns_p302",
+    "prerequisiteId": "cns_p301",
+    "strength": "hard",
+    "reason": "理解纺织、建筑及新型材料的发展，需要先区分天然材料与人造材料。"
+  },
+  {
+    "topicId": "cns_p302",
+    "prerequisiteId": "cns_p297",
+    "strength": "soft",
+    "reason": "先认识金属等具体材料的特性，有助于比较不同材料的性能与用途。"
+  },
+  {
+    "topicId": "cns_p303",
+    "prerequisiteId": "cns_p003",
+    "strength": "hard",
+    "reason": "探究植物如何适应特殊环境，需要先知道植物生活在陆地、水中等不同地方。"
+  },
+  {
+    "topicId": "cns_p303",
+    "prerequisiteId": "cns_p002",
+    "strength": "soft",
+    "reason": "先能识别植物的根、茎、叶，有助于观察这些器官在不同环境中的形态变化。"
+  },
+  {
+    "topicId": "cns_p304",
+    "prerequisiteId": "cns_p062",
+    "strength": "hard",
+    "reason": "规范使用液体温度计测水温，需要先认识温度计的结构和刻度读数方法。"
+  },
+  {
+    "topicId": "cns_p304",
+    "prerequisiteId": "cns_p070",
+    "strength": "soft",
+    "reason": "先了解水的沸腾与温度概念，有助于理解水温变化测量实验。"
+  },
+  {
+    "topicId": "cns_p305",
+    "prerequisiteId": "cns_p087",
+    "strength": "hard",
+    "reason": "归纳昆虫这一类动物的共同特征，需要先掌握按身体特征给动物分类的方法。"
+  },
+  {
+    "topicId": "cns_p305",
+    "prerequisiteId": "cns_p091",
+    "strength": "soft",
+    "reason": "先了解昆虫一生的发育阶段，有助于全面认识昆虫成虫的身体结构。"
+  },
+  {
+    "topicId": "cns_p306",
+    "prerequisiteId": "cns_p120",
+    "strength": "hard",
+    "reason": "对比营养繁殖与种子繁殖，需要先认识植物用种子繁殖新生命的方式。"
+  },
+  {
+    "topicId": "cns_p306",
+    "prerequisiteId": "cns_p122",
+    "strength": "hard",
+    "reason": "辨别植物用根、茎还是叶繁殖，需要先认识根、茎、叶三种营养器官。"
+  },
+  {
+    "topicId": "cns_p307",
+    "prerequisiteId": "cns_p001",
+    "strength": "hard",
+    "reason": "归纳生物的共同生命特征，需要先知道植物是有生命的。"
+  },
+  {
+    "topicId": "cns_p307",
+    "prerequisiteId": "cns_p024",
+    "strength": "hard",
+    "reason": "归纳生物的共同生命特征，需要先知道动物是有生命的。"
+  },
+  {
+    "topicId": "cns_p308",
+    "prerequisiteId": "cns_p096",
+    "strength": "hard",
+    "reason": "理解太阳热量穿越太空到达地球的热辐射现象，需要先知道太阳给地球带来光和热。"
+  },
+  {
+    "topicId": "cns_p308",
+    "prerequisiteId": "cns_p304",
+    "strength": "soft",
+    "reason": "先理解物体冷热变化与温度测量，有助于比较不同方式的热传递过程。"
+  },
+  {
+    "topicId": "cns_p309",
+    "prerequisiteId": "cns_p271",
+    "strength": "hard",
+    "reason": "探究力对物体运动状态的影响，需要先认识常见的推力和拉力。"
+  },
+  {
+    "topicId": "cns_p309",
+    "prerequisiteId": "cns_p079",
+    "strength": "hard",
+    "reason": "比较受力后物体运动快慢的变化，需要先掌握比较物体运动快慢的方法。"
+  },
+  {
+    "topicId": "cns_p310",
+    "prerequisiteId": "cns_p035",
+    "strength": "soft",
+    "reason": "理解拱形和薄壳结构增强承重能力的道理，需要先知道结构形状会影响稳固程度。"
+  },
+  {
+    "topicId": "cns_p310",
+    "prerequisiteId": "cns_p019",
+    "strength": "hard",
+    "reason": "先认识球形、弧形等立体形状，有助于观察蛋壳和穹顶的曲面特征。"
+  },
+  {
+    "topicId": "cns_p311",
+    "prerequisiteId": "cns_p118",
+    "strength": "hard",
+    "reason": "理解回声定位与声呐工作过程，需要先知道声音能在空气和水中传播。"
+  },
+  {
+    "topicId": "cns_p311",
+    "prerequisiteId": "cns_p276",
+    "strength": "soft",
+    "reason": "先了解动物感知环境的特殊本领，有助于理解人类向动物学习开展仿生发明。"
+  },
+  {
+    "topicId": "cns_p312",
+    "prerequisiteId": "cns_p043",
+    "strength": "hard",
+    "reason": "理解昼夜光照变化对生物的影响，需要先认识太阳东升西落带来白天与黑夜。"
+  },
+  {
+    "topicId": "cns_p312",
+    "prerequisiteId": "cns_p166",
+    "strength": "soft",
+    "reason": "先知道生物会适应环境变化，有助于理解动植物顺应昼夜节律的适应机制。"
+  },
+  {
+    "topicId": "cns_p313",
+    "prerequisiteId": "cns_p280",
+    "strength": "hard",
+    "reason": "学习遗传规律与杂交育种，需要先认识动植物子代与亲代之间的遗传与变异现象。"
+  },
+  {
+    "topicId": "cns_p314",
+    "prerequisiteId": "cns_p280",
+    "strength": "hard",
+    "reason": "理解生物随代际变化不断演化，需要先认识生物的遗传与变异现象。"
+  },
+  {
+    "topicId": "cns_p314",
+    "prerequisiteId": "cns_p047",
+    "strength": "soft",
+    "reason": "先了解化石是古代生物遗体在岩石中长期保存形成的，有助于理解用化石作演化证据。"
+  },
+  {
+    "topicId": "cns_p315",
+    "prerequisiteId": "cns_p145",
+    "strength": "hard",
+    "reason": "分析复杂机械中的省力部件，需要先认识杠杆的原理。"
+  },
+  {
+    "topicId": "cns_p315",
+    "prerequisiteId": "cns_p148",
+    "strength": "hard",
+    "reason": "理解车把、脚踏板和齿轮轴的工作方式，需要先认识轮轴的原理。"
+  },
+  {
+    "topicId": "cns_p316",
+    "prerequisiteId": "cns_p129",
+    "strength": "hard",
+    "reason": "理解报警器电路通电工作，需要先掌握闭合回路与简易电路连接。"
+  },
+  {
+    "topicId": "cns_p316",
+    "prerequisiteId": "cns_p229",
+    "strength": "hard",
+    "reason": "理解浮子触点如何触发报警，需要先知道开关控制电路通断的作用。"
+  },
+  {
+    "topicId": "cns_p316",
+    "prerequisiteId": "cns_p278",
+    "strength": "soft",
+    "reason": "理解水位升高带动浮子上浮，先了解浮力现象有帮助。"
+  },
+  {
+    "topicId": "cns_p317",
+    "prerequisiteId": "cns_p068",
+    "strength": "hard",
+    "reason": "理解露由水蒸气遇冷凝结而成，需要先掌握水蒸气遇冷凝结成小水珠的现象。"
+  },
+  {
+    "topicId": "cns_p317",
+    "prerequisiteId": "cns_p071",
+    "strength": "hard",
+    "reason": "区分露和霜的 0℃ 温度分界，需要先知道水在 0℃ 时开始结冰。"
+  },
+  {
+    "topicId": "cns_p317",
+    "prerequisiteId": "cns_p181",
+    "strength": "soft",
+    "reason": "先了解蒸发吸热与凝结放热，有助于理解水蒸气状态变化与热量的关系。"
+  },
+  {
+    "topicId": "cns_p318",
+    "prerequisiteId": "cns_p179",
+    "strength": "hard",
+    "reason": "深入认识煤、石油和天然气，需要先学会区分可再生能源与不可再生能源。"
+  },
+  {
+    "topicId": "cns_p318",
+    "prerequisiteId": "cns_p176",
+    "strength": "soft",
+    "reason": "先了解空气污染等环境问题，有助于认识大量燃烧化石能源带来的环境影响。"
+  },
+  {
+    "topicId": "cns_p319",
+    "prerequisiteId": "cns_p179",
+    "strength": "hard",
+    "reason": "理解开发新能源的价值，需要先区分可再生与不可再生能源。"
+  },
+  {
+    "topicId": "cns_p319",
+    "prerequisiteId": "cns_p318",
+    "strength": "soft",
+    "reason": "先了解煤、石油、天然气等化石能源的局限与污染，有助于理解开发清洁新能源的必要性。"
+  },
+  {
+    "topicId": "cns_p320",
+    "prerequisiteId": "cns_p166",
+    "strength": "hard",
+    "reason": "理解生物与栖息地的依存关系，需要先知道环境改变会影响生物生存。"
+  },
+  {
+    "topicId": "cns_p320",
+    "prerequisiteId": "cns_p167",
+    "strength": "soft",
+    "reason": "先了解生物之间吃与被吃的食物链关系，有助于理解同一栖息地中多种生物的相互依存。"
   }
 ]

@@ -1,6 +1,6 @@
 # 中小学·高中知识图谱（数学 + 语文 + 科学 + 英语 + 物理 + 历史 + 地理 + 生物 + 化学 + 道德与法治 + 思想政治 + 人工智能素养 + 编程）
 
-13 个学科的知识图谱：4,512 个知识点、7,248 条先修关系、18,216 道题，按国家课程标准逐条核对，附自适应前置诊断与题库。[在线试用 math.pansgo.com](https://math.pansgo.com/)。
+13 个学科的知识图谱：4,538 个知识点、7,301 条先修关系、18,320 道题，按国家课程标准逐条核对，附自适应前置诊断与题库。[在线试用 math.pansgo.com](https://math.pansgo.com/)。
 
 ## 数据快速开始
 
@@ -76,7 +76,7 @@ print([topics[p]["name"] for p in pre])  # 「配方法」的先修知识点
 | 初中语文（7–9 年级） | 189 | 243（hard 59，soft 184；其中 19 条硬边指向小学语文） | 12（2022 语文第四学段，转述；人教社电子书印刷页 14–16，未对教育部 PDF） | 756 |
 | 高中语文（必修上、下，选必上、中、下） | 144 | 249（hard 135，soft 114；其中 63 条指向初中语文，3 条指向小学语文） | 20（2017 高中，本图谱自编号 ccs-hs-2017，2026-11-22 已逐条对照课标 PDF，19 条记课标印刷页码、1 条课标无对应仍待核） | 576 |
 
-上表是数学、英语、物理、语文四科的分学段明细；另有道德与法治 269 个知识点、科学 434 个、历史 254 个、生物 201 个、地理 178 个、化学 147 个、思想政治 153 个、人工智能素养 36 个（小学、初中、高中学段各 12 个）、编程 10 个（对应编程闯关 10 关），明细见下文各学科章节。全站合计：4,512 个知识点、7,248 条先修边、18,216 道题、1,158 条课程标准条目（实测口径见「仓库结构」）。
+上表是数学、英语、物理、语文四科的分学段明细；另有道德与法治 269 个知识点、科学 460 个、历史 254 个、生物 201 个、地理 178 个、化学 147 个、思想政治 153 个、人工智能素养 36 个（小学、初中、高中学段各 12 个）、编程 10 个（对应编程闯关 10 关），明细见下文各学科章节。全站合计：4,538 个知识点、7,301 条先修边、18,320 道题、1,158 条课程标准条目（实测口径见「仓库结构」）。
 
 数据格式参考 [Marble os-taxonomy](https://github.com/withmarbleapp/os-taxonomy)（`topics` + `dependencies`）。
 
@@ -174,7 +174,7 @@ print([topics[p]["name"] for p in pre])  # 「配方法」的先修知识点
 
 ### 数据规模
 
-全站 **4,512** 个知识点、**7,248** 条先修边（hard 3,911，soft 3,337）、**18,216** 道题、**13** 个学科，课程标准条目 **1,158** 条。分学科如下：
+全站 **4,538** 个知识点、**7,301** 条先修边（hard 3,945，soft 3,356）、**18,320** 道题、**13** 个学科，课程标准条目 **1,158** 条。分学科如下：
 
 | 学科 | 知识点 | 题 |
 | --- | ---: | ---: |
@@ -183,7 +183,7 @@ print([topics[p]["name"] for p in pre])  # 「配方法」的先修知识点
 | 英语 | 835 | 3,340 |
 | 物理 | 269 | 1,076 |
 | 道德与法治 | 269 | 1,076 |
-| 科学 | 434 | 1,736 |
+| 科学 | 460 | 1,840 |
 | 历史 | 254 | 1,016 |
 | 生物 | 201 | 804 |
 | 地理 | 178 | 712 |
@@ -191,7 +191,7 @@ print([topics[p]["name"] for p in pre])  # 「配方法」的先修知识点
 | 化学 | 147 | 588 |
 | 人工智能素养 | 36 | 144 |
 | 编程 | 10 | 40 |
-| 合计 | 4,512 | 18,216 |
+| 合计 | 4,538 | 18,320 |
 
 数字取自 `data/topics.json`、`data/dependencies.json`、`data/questions/index.json` 的条数和 `python3 scripts/validate.py` 的输出，数据更新后会变，以文件为准。
 
@@ -206,7 +206,7 @@ print([topics[p]["name"] for p in pre])  # 「配方法」的先修知识点
 - `coding-cross-links.json`：编程与数学知识点的跨学科关联，共 2 条（`cnpr_p001` 顺序执行 → `cnm_p015` 上下前后左右；`cnpr_p004` 重复循环 → `cnm_p060` 简单的变化规律）。只作关联，不是先修边，诊断不沿这些关联回溯。
 - `english/days.json`：英语每日一句句子表，共 30 天，每天一句，含译文、逐词释义、提示和变体句。
 - `mappings/`：各版本教材映射文件（按版本、学科、学段拆分）。
-  - 连字符命名的运行时映射文件（如 `hujiao-math.json` 沪教版小学数学映射 195 条，以及苏教（`sujiao-biology-junior.json` 初中生物 61 条）、苏科（`suke-math-junior.json` 初中数学 278 条、`suke-physics-junior.json` 初中物理 80 条、`suke-biology-junior.json` 初中生物 64 条）、北师大、冀教、鲁教（`lujiao-math-junior.json` 初中数学 297 条、`lujiao-english-junior.json` 初中英语 175 条）、译林（`yilin-english.json` 小学英语 230 条、`yilin-english-junior.json` 初中英语 136 条）、教科（`jiaoke-science.json` 小学科学 262 条、`jiaoke-physics-junior.json` 初中物理 81 条）、北京（`beijing-math.json` 小学数学 248 条、`beijing-math-junior.json` 初中数学 273 条、`beijing-english.json` 小学英语 194 条、`beijing-biology-junior.json` 初中生物 63 条、`beijing-chemistry-junior.json` 初中化学 36 条）、青岛（`qingdao-math.json` 小学数学 250 条、`qingdao-math-junior.json` 初中数学 292 条、`qingdao-science.json` 小学科学 99 条）、大象（`daxian-science.json` 小学科学 200 条）、华东师大（`huashida-math-junior.json` 初中数学 299 条）、科普（`kepu-english.json` 小学英语 246 条）、湘教（`xiangjiao-math-junior.json` 初中数学 273 条、`xiangjiao-math-senior.json` 高中数学 249 条、`xiangjiao-geography-junior.json` 初中地理 51 条、`xiangjiao-geography-senior.json` 高中地理 94 条）、浙教、沪科技（`hukeji-math-junior.json` 初中数学 292 条）、外研（`waiyan-english.json` 小学英语 236 条、`waiyan-english-junior.json` 初中英语 134 条）、中图等版本分学科/学段映射）：站点运行时读取，方案与格式见 [docs/hujiao-mapping-plan.md](docs/hujiao-mapping-plan.md)。
+  - 连字符命名的运行时映射文件（如 `hujiao-math.json` 沪教版小学数学映射 195 条，以及苏教（`sujiao-math.json` 小学数学 277 条、`sujiao-biology-junior.json` 初中生物 61 条、`sujiao-science.json` 小学科学 232 条）、苏科（`suke-math-junior.json` 初中数学 278 条、`suke-physics-junior.json` 初中物理 80 条、`suke-biology-junior.json` 初中生物 64 条）、北师大、冀教、鲁教（`lujiao-math-junior.json` 初中数学 297 条、`lujiao-english-junior.json` 初中英语 175 条）、译林（`yilin-english.json` 小学英语 230 条、`yilin-english-junior.json` 初中英语 136 条）、教科（`jiaoke-science.json` 小学科学 262 条、`jiaoke-physics-junior.json` 初中物理 81 条）、北京（`beijing-math.json` 小学数学 248 条、`beijing-math-junior.json` 初中数学 273 条、`beijing-english.json` 小学英语 194 条、`beijing-biology-junior.json` 初中生物 63 条、`beijing-chemistry-junior.json` 初中化学 36 条）、青岛（`qingdao-math.json` 小学数学 250 条、`qingdao-math-junior.json` 初中数学 292 条、`qingdao-science.json` 小学科学 99 条）、大象（`daxian-science.json` 小学科学 200 条）、华东师大（`huashida-math-junior.json` 初中数学 299 条）、科普（`kepu-english.json` 小学英语 246 条）、湘教（`xiangjiao-math-junior.json` 初中数学 273 条、`xiangjiao-math-senior.json` 高中数学 249 条、`xiangjiao-geography-junior.json` 初中地理 51 条、`xiangjiao-geography-senior.json` 高中地理 94 条）、浙教、沪科技（`hukeji-math-junior.json` 初中数学 292 条）、外研（`waiyan-english.json` 小学英语 236 条、`waiyan-english-junior.json` 初中英语 134 条）、中图等版本分学科/学段映射）：站点运行时读取，方案与格式见 [docs/hujiao-mapping-plan.md](docs/hujiao-mapping-plan.md)。
   - `sd54_math.json`（12 条）：尚未迁移的其他版本对照草稿，状态均为 draft，站点不读取，贡献约定见 [docs/edition-mappings.md](docs/edition-mappings.md)。
   - `hujiao_math.example.json`：格式示例（6 条占位值，不是真实对照）。
 - 题库核验与生成留档：`verification_report.json`（答案自动核验加独立第二遍复核的报告）、`second_pass_log.json`（第二遍复核的裁决与修正记录）、`_second_pass/`（73 个文件，解题者的原始答案和推导）、`_qbatches/`（8 个文件，题库生成批次，便于对照）、`_distractor_changelog.json`（干扰项改写记录）。

@@ -91931,6 +91931,708 @@
     ]
   },
   {
+    "id": "cns_p295",
+    "name": "事实、猜想与验证",
+    "domain": "物质科学",
+    "grade": 1,
+    "semester": "上",
+    "chapter": "一年级上册 苏教版 第三单元 用大脑思考",
+    "type": "reasoning",
+    "description": "能区分用感官直接观察到的事实和基于经验做出的猜想，知道猜想需要通过进一步观察或实验来验证。",
+    "mastery_criteria": [
+      "能分辨描述中哪些是直接观察到的事实、哪些是根据线索提出的猜想",
+      "知道面对未知问题时要先观察收集事实，再提出猜想并通过观察或实验加以验证"
+    ],
+    "diagnostic_question": {
+      "question": "用手摸桌上的杯子觉得烫，用眼睛看到杯口冒白气，这些直接观察到的现象属于什么？",
+      "answer": "事实"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:1.WZ.01",
+        "confidence": "inferred",
+        "note": "苏教版小学科学该课的常见教学内容。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_p296",
+    "name": "自然物与人造物",
+    "domain": "技术与工程",
+    "grade": 1,
+    "semester": "上",
+    "chapter": "一年级上册 苏教版 第四单元 用双手创造",
+    "type": "conceptual",
+    "description": "能辨别大自然中原本存在的自然物和人类设计制造的人造物，知道人造物构成了人工世界以满足人类生活需要。",
+    "mastery_criteria": [
+      "能准确区分常见物体中哪些是自然物、哪些是人造物",
+      "知道许多人造物是利用自然物加工改造而成的，用来改善和方便人类生活"
+    ],
+    "diagnostic_question": {
+      "question": "下面哪一样物体是自然界原本就有的自然物？",
+      "answer": "河滩上的鹅卵石"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:1.JG.01",
+        "confidence": "inferred",
+        "note": "苏教版小学科学该课的常见教学内容。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_p297",
+    "name": "常见金属的共同特征",
+    "domain": "物质科学",
+    "grade": 2,
+    "semester": "上",
+    "chapter": "二年级上册 苏教版 第一单元 它们是用什么做的",
+    "type": "conceptual",
+    "description": "认识铜、铁、铝等常见金属具有金属光泽、容易传热、有延展性（锤打不易碎）等共同性质，了解不同金属的特点与用途。",
+    "mastery_criteria": [
+      "能说出铜、铁、铝等常见金属具有金属光泽、易传热和有延展性等共同特征",
+      "能结合不同金属的轻重、硬度、防锈等特点解释生活中的选材实例"
+    ],
+    "diagnostic_question": {
+      "question": "用砂纸打磨铜丝、铁丝和铝丝的表面，它们共同呈现出的特征是什么？",
+      "answer": "都具有金属光泽"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:1.WZ.01",
+        "confidence": "inferred",
+        "note": "苏教版小学科学该课的常见教学内容。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_p298",
+    "name": "肥沃的土壤与植被护土",
+    "domain": "地球与宇宙科学",
+    "grade": 3,
+    "semester": "上",
+    "chapter": "三年级上册 苏教版 第一单元 研究土壤",
+    "type": "conceptual",
+    "description": "知道表层土富含腐殖质而更肥沃，了解动植物遗体和蚯蚓能增加土壤肥力，理解植物根系能固持土壤、减缓雨水冲刷、防止水土流失。",
+    "mastery_criteria": [
+      "能说明表层土比下层土肥沃的原因与腐殖质的作用，知道堆肥和保护蚯蚓能改良土壤",
+      "能通过对比有植被与无植被土坡的冲刷实验，说明植被对保持水土的重要作用"
+    ],
+    "diagnostic_question": {
+      "question": "土壤的表层通常颜色较深、比较肥沃，主要因为表层土中富含什么成分？",
+      "answer": "动植物遗体腐烂形成的腐殖质"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:2.DQ.01",
+        "confidence": "inferred",
+        "note": "苏教版小学科学该课的常见教学内容。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_p299",
+    "name": "固体混合物的分离与质量不变",
+    "domain": "物质科学",
+    "grade": 3,
+    "semester": "上",
+    "chapter": "三年级上册 苏教版 第二单元 固体和液体",
+    "type": "procedural",
+    "description": "知道固体混合前后总质量不变、总体积可能变化，能根据颗粒大小、磁性、轻重或是否溶于水等性质差异选用合适方法分离固体混合物。",
+    "mastery_criteria": [
+      "知道不同固体混合后总质量等于各部分质量之和，混合前后质量不变",
+      "能根据颗粒大小、磁性、轻重或沉浮等差异，选择筛分、磁铁吸引、风吹或水浮法分离常见固体混合物"
+    ],
+    "diagnostic_question": {
+      "question": "把 50 克黄豆和 50 克绿豆倒进碗里混合均匀，混合后的总质量是多少？",
+      "answer": "100 克，混合前后总质量不变"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:2.WZ.02",
+        "confidence": "inferred",
+        "note": "苏教版小学科学该课的常见教学内容。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_p300",
+    "name": "地下水的形成与保护",
+    "domain": "地球与宇宙科学",
+    "grade": 3,
+    "semester": "上",
+    "chapter": "三年级上册 苏教版 第三单元 地球上的水体",
+    "type": "conceptual",
+    "description": "知道雨水等降水经土壤和透水岩层缝隙向下渗透、被不透水岩层阻挡后积聚形成地下水，了解水井与泉水的来源以及铺设透水地面、防止污染和过度开采的重要性。",
+    "mastery_criteria": [
+      "能说明降水下渗遇到不透水层积聚形成地下水的过程，知道井水和泉水来自地下水",
+      "能说出铺设透水砖、节约用水、防治污染对补充和保护地下水的作用"
+    ],
+    "diagnostic_question": {
+      "question": "自然界中的地下水主要是怎样形成的？",
+      "answer": "雨水和融雪经土壤和岩石缝隙向下渗透，被不透水岩层阻挡后积聚而成"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:2.DQ.02",
+        "confidence": "inferred",
+        "note": "苏教版小学科学该课的常见教学内容。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_p301",
+    "name": "天然材料与人造材料",
+    "domain": "物质科学",
+    "grade": 3,
+    "semester": "上",
+    "chapter": "三年级上册 苏教版 第五单元 材料的演变",
+    "type": "conceptual",
+    "description": "能区分直接来自大自然的天然材料和经过人工加工或合成制成的人造材料，知道许多人造材料是以天然材料为原料加工而成的。",
+    "mastery_criteria": [
+      "能准确区分木材、棉花、羊毛、石料等天然材料与纸、玻璃、塑料、化纤等人造材料",
+      "能说明常见人造材料（如纸、玻璃）与对应天然原料之间的加工转化关系"
+    ],
+    "diagnostic_question": {
+      "question": "下面哪一组材料全部属于直接来自大自然的天然材料？",
+      "answer": "棉花、木材、羊毛、石料"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:2.WZ.02",
+        "confidence": "inferred",
+        "note": "苏教版小学科学该课的常见教学内容。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_p302",
+    "name": "常见纺织、建筑材料与新型材料",
+    "domain": "物质科学",
+    "grade": 3,
+    "semester": "上",
+    "chapter": "三年级上册 苏教版 第五单元 材料的演变",
+    "type": "application",
+    "description": "了解棉、毛、丝、化纤等纺织材料的特性与建筑材料的演变，初步认识纳米材料等现代新型材料的特点及其在生活中的应用。",
+    "mastery_criteria": [
+      "能比较纯棉、羊毛、尼龙等常见纺织材料在吸湿透气、保暖和耐磨性上的差异",
+      "能说出建筑材料从土坯砖木向钢筋混凝土和新型玻璃演变的意义，了解纳米材料疏水防污等特性"
+    ],
+    "diagnostic_question": {
+      "question": "与纯棉布料相比，常见的化纤（如尼龙）面料通常具有什么特点？",
+      "answer": "结实耐磨、弹性好，但吸湿透气性一般不如纯棉"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:2.WZ.02",
+        "confidence": "inferred",
+        "note": "苏教版小学科学该课的常见教学内容。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_p303",
+    "name": "植物适应不同环境的形态特征",
+    "domain": "生命科学",
+    "grade": 3,
+    "semester": "下",
+    "chapter": "三年级下册 苏教版 第三单元 不同环境里的植物",
+    "type": "conceptual",
+    "description": "知道水生植物、沙漠植物和岩石表面植物等具有与生存环境相适应的形态结构，理解植物形态与环境之间的密切关系。",
+    "mastery_criteria": [
+      "能举例说明水生植物（中空通气结构、气囊）、沙漠植物（叶退化成刺、肉质茎储水、发达根系）适应环境的特点",
+      "能说明苔藓、卷柏等生长在岩石或贫瘠处的植物如何适应少土缺水的环境"
+    ],
+    "diagnostic_question": {
+      "question": "沙漠中的仙人掌叶子退化成针刺状、茎肥厚多汁，这样的结构主要适应什么环境？",
+      "answer": "干旱少雨、蒸发强烈的沙漠环境"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:2.SM.02",
+        "confidence": "inferred",
+        "note": "苏教版小学科学该课的常见教学内容。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_p304",
+    "name": "温度计的规范使用与热水变凉规律",
+    "domain": "物质科学",
+    "grade": 4,
+    "semester": "下",
+    "chapter": "四年级下册 苏教版 第一单元 冷和热",
+    "type": "procedural",
+    "description": "知道用温度准确表示物体的冷热程度，掌握使用液体温度计测量水温的规范步骤，知道热水在室内自然冷却时温度先快后慢下降，最终接近室温。",
+    "mastery_criteria": [
+      "能说出液体温度计测水温的规范操作：玻璃泡全浸、不碰杯壁杯底、液柱稳定后不离开水、视线与液面平视",
+      "能描述热水自然变凉过程中温度「先快后慢」下降并趋近室温的规律"
+    ],
+    "diagnostic_question": {
+      "question": "用液体温度计测量一杯热水的温度时，下面哪种做法是正确的？",
+      "answer": "玻璃泡完全浸入水中，不碰杯底和杯壁，待液柱稳定后平视读数"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:2.WZ.02",
+        "confidence": "inferred",
+        "note": "苏教版小学科学该课的常见教学内容。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_p305",
+    "name": "昆虫的主要身体特征",
+    "domain": "生命科学",
+    "grade": 4,
+    "semester": "下",
+    "chapter": "四年级下册 苏教版 第三单元 昆虫",
+    "type": "conceptual",
+    "description": "知道昆虫是动物界种类最多的类群，其身体分为头、胸、腹三部分，头部有一对触角，胸部有三对足、多数有两对翅，能据此辨别昆虫与非昆虫。",
+    "mastery_criteria": [
+      "能准确说出昆虫身体分头、胸、腹三部分，头部一对触角，胸部三对足的主要特征",
+      "能依据身体特征判断蚂蚁、蜜蜂、蝴蝶、蜘蛛、蜈蚣、蚯蚓等哪些属于昆虫"
+    ],
+    "diagnostic_question": {
+      "question": "昆虫的身体通常分为哪三个部分？",
+      "answer": "头、胸、腹三部分"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:2.SM.02",
+        "confidence": "inferred",
+        "note": "苏教版小学科学该课的常见教学内容。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_p306",
+    "name": "植物用根、茎、叶繁殖",
+    "domain": "生命科学",
+    "grade": 4,
+    "semester": "下",
+    "chapter": "四年级下册 苏教版 第四单元 繁殖",
+    "type": "conceptual",
+    "description": "知道除用种子繁殖外，许多植物还可以利用根、茎、叶等营养器官繁殖后代（营养繁殖），了解常见农作物与花卉的营养繁殖实例。",
+    "mastery_criteria": [
+      "能列举用根（如红薯）、茎（如马铃薯、生姜、月季扦插）、叶（如落地生根、多肉）繁殖后代的植物实例",
+      "知道用根、茎、叶繁殖能较好地保持母本原有优良性状"
+    ],
+    "diagnostic_question": {
+      "question": "农民常把带芽眼的马铃薯块切块埋进土里长出新植株，马铃薯在这里是用什么器官繁殖的？",
+      "answer": "茎（块茎）"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:2.SM.02",
+        "confidence": "inferred",
+        "note": "苏教版小学科学该课的常见教学内容。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_p307",
+    "name": "生物与非生物的特征区分",
+    "domain": "生命科学",
+    "grade": 4,
+    "semester": "下",
+    "chapter": "四年级下册 苏教版 第五单元 生物与环境",
+    "type": "conceptual",
+    "description": "知道生物具有需要营养和水分、能生长发育、能繁殖后代、对外界刺激有反应、有生命周期等基本生命特征，能据此区分生物与非生物。",
+    "mastery_criteria": [
+      "能说出生物区别于非生物的几项主要生命特征（需要营养、生长、繁殖、对外界刺激有反应等）",
+      "能准确分辨机器人、钟乳石、枯枝等容易混淆的物体是否属于生物"
+    ],
+    "diagnostic_question": {
+      "question": "下面哪一组全部属于有生命的生物？",
+      "answer": "蘑菇、银杏树、金鱼、细菌"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:2.SM.02",
+        "confidence": "inferred",
+        "note": "苏教版小学科学该课的常见教学内容。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_p308",
+    "name": "热辐射与三种热传递方式",
+    "domain": "物质科学",
+    "grade": 5,
+    "semester": "上",
+    "chapter": "五年级上册 苏教版 第二单元 热传递",
+    "type": "conceptual",
+    "description": "知道热可以不依靠空气、水或固体介质直接向周围发射传递，称为热辐射，能区分热传导、热对流与热辐射三种热传递方式并解释生活实例。",
+    "mastery_criteria": [
+      "知道热辐射不需要依靠介质，可以在真空中直接传递热量（如太阳向地球传热）",
+      "能分辨生活中常见传热现象主要属于热传导、热对流还是热辐射"
+    ],
+    "diagnostic_question": {
+      "question": "太阳与地球之间隔着几乎没有空气的广袤太空，太阳的热量主要通过哪种方式传到地球？",
+      "answer": "热辐射"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:3.WZ.02",
+        "confidence": "inferred",
+        "note": "苏教版小学科学该课的常见教学内容。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_p309",
+    "name": "力对物体运动状态的影响",
+    "domain": "物质科学",
+    "grade": 5,
+    "semester": "上",
+    "chapter": "五年级上册 苏教版 第三单元 常见的力",
+    "type": "conceptual",
+    "description": "知道力可以使静止的物体开始运动、使运动的物体停下来，还可以改变物体运动的快慢和方向；力越大、物体质量越小，运动状态越容易改变。",
+    "mastery_criteria": [
+      "能举例说明力能使物体启动、停止、加速、减速或改变运动方向",
+      "能通过对比实验说明施加的力越大、物体质量越小，物体的运动状态变化越明显"
+    ],
+    "diagnostic_question": {
+      "question": "踢静止在草地上的足球使它飞出去，以及守门员伸手接住飞来的足球使它停下，这说明力具有什么作用？",
+      "answer": "力可以改变物体的运动状态"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:3.WZ.01",
+        "confidence": "inferred",
+        "note": "苏教版小学科学该课的常见教学内容。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_p310",
+    "name": "薄壳结构与拱形的承重原理",
+    "domain": "技术与工程",
+    "grade": 5,
+    "semester": "上",
+    "chapter": "五年级上册 苏教版 第五单元 仿生",
+    "type": "conceptual",
+    "description": "知道蛋壳、穹顶和拱桥等拱形与薄壳结构能够把受到的外力均匀分散到四周，从而用较薄的材料承受较大压力，了解其在建筑与安全防护中的仿生应用。",
+    "mastery_criteria": [
+      "能解释薄蛋壳和拱形结构承重能力强的力学原理（分散外力、抵住拱足）",
+      "能列举穹顶屋顶、拱桥、安全头盔等应用薄壳和拱形结构的工程实例"
+    ],
+    "diagnostic_question": {
+      "question": "鸡蛋壳很薄，但用手掌均匀握住整颗鸡蛋却很难捏碎，主要原因是什么？",
+      "answer": "蛋壳的薄壳拱形结构能把受到的压力向四周均匀分散"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:3.JG.02",
+        "confidence": "inferred",
+        "note": "苏教版小学科学该课的常见教学内容。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_p311",
+    "name": "回声定位与声呐、雷达仿生",
+    "domain": "技术与工程",
+    "grade": 5,
+    "semester": "上",
+    "chapter": "五年级上册 苏教版 第五单元 仿生",
+    "type": "application",
+    "description": "知道海豚和蝙蝠通过发出声波并接收物体反射的回声来判断位置和距离（回声定位），了解人类仿生发明声呐与雷达的基本原理和应用。",
+    "mastery_criteria": [
+      "能说明蝙蝠和海豚利用发出声波与接收回声进行回声定位的过程",
+      "能举例说明声呐（水下探测）和雷达（空中探测）的仿生原理及两者的主要区别"
+    ],
+    "diagnostic_question": {
+      "question": "蝙蝠在漆黑的夜里飞行、海豚在浑浊的海水中捕食，它们主要依靠什么本领确定障碍物和猎物的位置？",
+      "answer": "发出超声波并接收反射回来的回声（回声定位）"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:3.JG.01",
+        "confidence": "inferred",
+        "note": "苏教版小学科学该课的常见教学内容。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_p312",
+    "name": "昼夜变化对动植物的影响",
+    "domain": "生命科学",
+    "grade": 5,
+    "semester": "下",
+    "chapter": "五年级下册 苏教版 第三单元 地球的运动",
+    "type": "conceptual",
+    "description": "知道昼夜交替带来的光照与温度变化会影响植物的开花、叶片舒展以及动物的活动习性，能区分昼行性动物和夜行性动物，了解生物钟现象。",
+    "mastery_criteria": [
+      "能举例说明不同植物随昼夜变化定时开花或闭合的现象",
+      "能区分常见昼行性动物和夜行性动物，知道光照时长可以调节动植物节律"
+    ],
+    "diagnostic_question": {
+      "question": "牵牛花清晨开放、郁金香白天盛开夜晚闭合、昙花常在夜间开放，这些现象说明什么？",
+      "answer": "昼夜交替与光照变化会影响植物的开花节律"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:3.SM.03",
+        "confidence": "inferred",
+        "note": "苏教版小学科学该课的常见教学内容。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_p313",
+    "name": "遗传规律与杂交育种",
+    "domain": "生命科学",
+    "grade": 6,
+    "semester": "上",
+    "chapter": "六年级上册 苏教版 第二单元 生命的演化",
+    "type": "conceptual",
+    "description": "了解孟德尔豌豆实验揭示的遗传基本规律，能区分可遗传的变异和不可遗传的变异，知道人工选择与杂交育种在农业生产中的应用。",
+    "mastery_criteria": [
+      "知道孟德尔通过豌豆实验发现遗传规律，能分辨可遗传变异与仅由环境引起的不可遗传变异",
+      "能举例说明杂交水稻等杂交育种与人工选择在培育优良品种中的作用"
+    ],
+    "diagnostic_question": {
+      "question": "科学家孟德尔通过长期研究哪一种植物的杂交实验，发现了生物性状遗传的基本规律？",
+      "answer": "豌豆"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:3.SM.04",
+        "confidence": "inferred",
+        "note": "苏教版小学科学该课的常见教学内容。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_p314",
+    "name": "生物的演化与化石证据",
+    "domain": "生命科学",
+    "grade": 6,
+    "semester": "上",
+    "chapter": "六年级上册 苏教版 第二单元 生命的演化",
+    "type": "reasoning",
+    "description": "知道通过比较不同地层中的化石与现代生物的形态异同，可以推测生物由简单到复杂、不断适应环境演化的历程，认识「活化石」与过渡类型化石的科学价值。",
+    "mastery_criteria": [
+      "能结合马的演化、始祖鸟化石等实例，说明化石是研究生物演化的直接证据",
+      "知道银杏、大熊猫、中华鲟等「活化石」的含义，了解地层深浅与生物复杂程度的大致关系"
+    ],
+    "diagnostic_question": {
+      "question": "科学家比较不同年代地层中的马化石时，发现马的体型逐渐变大、脚趾由多趾演变为单趾，这为哪一科学观点提供了直接证据？",
+      "answer": "生物随着环境变迁在漫长时间里不断演化"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:3.SM.04",
+        "confidence": "inferred",
+        "note": "苏教版小学科学该课的常见教学内容。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_p315",
+    "name": "复杂机械与齿轮、链条传动",
+    "domain": "技术与工程",
+    "grade": 6,
+    "semester": "上",
+    "chapter": "六年级上册 苏教版 第三单元 它们是怎样工作的",
+    "type": "application",
+    "description": "知道自行车、手摇卷笔刀等复杂机械由杠杆、轮轴、斜面和传动装置组合而成，掌握齿轮直接咬合与链条传动的转向和变速规律。",
+    "mastery_criteria": [
+      "能拆解指出自行车等常见复杂机械中包含的杠杆、轮轴、斜面与链条传动部分",
+      "知道咬合齿轮转向相反、链条传动转向相同，大齿轮带小齿轮增速、小齿轮带大齿轮省力"
+    ],
+    "diagnostic_question": {
+      "question": "自行车是一种由多种简单机械组成的复杂机械，车把和脚踏曲柄分别主要利用了哪一种简单机械？",
+      "answer": "都是轮轴"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:3.JG.01",
+        "confidence": "inferred",
+        "note": "苏教版小学科学该课的常见教学内容。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_p316",
+    "name": "简单自动控制系统的组成与原理",
+    "domain": "技术与工程",
+    "grade": 6,
+    "semester": "上",
+    "chapter": "六年级上册 苏教版 第三单元 它们是怎样工作的",
+    "type": "modeling",
+    "description": "结合水位报警器、联合收割机等实例，认识简单工程控制系统由感知检测部件、控制开关、电源电路和执行部件协同组成，能按条件自动响应并排查常见故障。",
+    "mastery_criteria": [
+      "能说出水位报警器中浮子触点（控制开关）、电源导线和蜂鸣器/灯（执行报警）各自的作用",
+      "知道复杂工程设备由多个子系统协同完成任务，能初步排查报警器不响的常见原因"
+    ],
+    "diagnostic_question": {
+      "question": "简易水位报警器中，当水位上升时浮子随之上浮推动触点接通电路，使蜂鸣器发声报警，这里的浮子触点相当于电路中的什么元件？",
+      "answer": "开关（控制通断）"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:3.JG.02",
+        "confidence": "inferred",
+        "note": "苏教版小学科学该课的常见教学内容。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_p317",
+    "name": "露和霜的形成条件",
+    "domain": "地球与宇宙科学",
+    "grade": 6,
+    "semester": "上",
+    "chapter": "六年级上册 苏教版 第四单元 大气中的水",
+    "type": "conceptual",
+    "description": "知道夜间地面物体散热降温，当温度降到 0℃ 以上时空气中水蒸气凝结成小水珠形成露，降到 0℃ 以下时水蒸气直接凝华成小冰晶形成霜。",
+    "mastery_criteria": [
+      "能区分露（0℃ 以上水蒸气凝结成液态小水珠）和霜（0℃ 以下水蒸气直接凝华成固态小冰晶）的形成条件",
+      "能解释实验室中在冰块里加盐制造低温模拟霜形成的原理"
+    ],
+    "diagnostic_question": {
+      "question": "夏秋晴朗无风的清晨，草叶上常常挂着晶莹的小露珠，露主要是怎样形成的？",
+      "answer": "空气中的水蒸气遇冷在 0℃ 以上的草叶表面凝结成小水珠"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:3.DQ.01",
+        "confidence": "inferred",
+        "note": "苏教版小学科学该课的常见教学内容。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_p318",
+    "name": "煤、石油和天然气等化石能源",
+    "domain": "地球与宇宙科学",
+    "grade": 6,
+    "semester": "上",
+    "chapter": "六年级上册 苏教版 第五单元 自然资源",
+    "type": "conceptual",
+    "description": "知道煤、石油和天然气是古代动植物遗体经亿万年地质作用形成的不可再生化石能源，能量追根溯源来自太阳能，了解其重要用途与燃烧带来的环境问题。",
+    "mastery_criteria": [
+      "能说明煤、石油和天然气的成因、不可再生性及其能量最终来源于太阳能",
+      "能说出过度依赖化石能源面临的储量有限、空气污染与温室气体排放问题"
+    ],
+    "diagnostic_question": {
+      "question": "煤、石油和天然气被称为化石能源，它们主要是由什么经过亿万年地质作用形成的？",
+      "answer": "古代植物和动物的遗体"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:3.DQ.03",
+        "confidence": "inferred",
+        "note": "苏教版小学科学该课的常见教学内容。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_p319",
+    "name": "新能源的开发与利用",
+    "domain": "地球与宇宙科学",
+    "grade": 6,
+    "semester": "上",
+    "chapter": "六年级上册 苏教版 第五单元 自然资源",
+    "type": "application",
+    "description": "认识太阳能、风能、水能、地热能、潮汐能、生物质能等清洁可再生新能源的特点与利用方式，理解开发新能源对能源安全和环境保护的意义。",
+    "mastery_criteria": [
+      "能列举太阳能、风能、地热能、潮汐能等常见新能源及其发电或供热方式",
+      "能比较新能源与传统化石能源的优缺点，理解多能互补和储能的意义"
+    ],
+    "diagnostic_question": {
+      "question": "下面哪一组全部属于正在大力开发的清洁新能源？",
+      "answer": "太阳能、风能、地热能、潮汐能"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:3.DQ.03",
+        "confidence": "inferred",
+        "note": "苏教版小学科学该课的常见教学内容。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_p320",
+    "name": "生物的栖息地与生存条件",
+    "domain": "生命科学",
+    "grade": 6,
+    "semester": "下",
+    "chapter": "六年级下册 苏教版 第二单元 生物和栖息地",
+    "type": "conceptual",
+    "description": "知道栖息地是生物长期生活的环境，为生物提供阳光、空气、水、适宜的温度和食物等基本生存条件，不同栖息地生活着相互依存的多种生物。",
+    "mastery_criteria": [
+      "能说出栖息地为生物提供阳光、空气、水、适宜的温度、食物和庇护所等基本条件",
+      "能说明破坏栖息地会危及生物生存，理解保护栖息地对维护生物多样性的重要性"
+    ],
+    "diagnostic_question": {
+      "question": "栖息地之所以能让多种生物长期生存繁衍，是因为它为生物提供了哪些基本条件？",
+      "answer": "阳光、空气、水、适宜的温度和食物等基本生存条件"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:3.SM.03",
+        "confidence": "inferred",
+        "note": "苏教版小学科学该课的常见教学内容。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
     "id": "cns_j001",
     "name": "科学并不神秘",
     "domain": "物质科学",
